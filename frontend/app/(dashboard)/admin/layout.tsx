@@ -3,6 +3,7 @@ import { requireDashboardRole } from "@/lib/dashboard-auth";
 
 const links = [
   { href: "/admin", label: "Overview", icon: "layout" as const },
+  { href: "/admin/bookings", label: "All bookings", icon: "inbox" as const },
   { href: "/admin/villas", label: "Villas", icon: "building" as const },
   { href: "/admin/packages", label: "Packages", icon: "box" as const },
   { href: "/admin/expenses", label: "Expenses", icon: "money" as const },

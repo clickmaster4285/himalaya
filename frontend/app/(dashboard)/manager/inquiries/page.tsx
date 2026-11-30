@@ -107,6 +107,7 @@ export default function ManagerInquiriesPage() {
   const [error, setError] = useState<string | null>(null);
   const [query, setQuery] = useState("");
   const [dateFilter, setDateFilter] = useState<DateFilterPreset>("all");
+  const [statusFilter, setStatusFilter] = useState<"all" | InquiryStatus>("all");
   const [customFrom, setCustomFrom] = useState("");
   const [customTo, setCustomTo] = useState("");
   const [exportFrom, setExportFrom] = useState("");
@@ -175,8 +176,12 @@ export default function ManagerInquiriesPage() {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return dateFiltered;
-    return dateFiltered.filter((row) => {
+    const byStatus =
+      statusFilter === "all"
+        ? dateFiltered
+        : dateFiltered.filter((row) => (row.status ?? "pending").toLowerCase() === statusFilter);
+    if (!q) return byStatus;
+    return byStatus.filter((row) => {
       const haystack = [
         row.fullName,
         row.email,
@@ -192,7 +197,16 @@ export default function ManagerInquiriesPage() {
         .toLowerCase();
       return haystack.includes(q);
     });
-  }, [dateFiltered, query]);
+  }, [dateFiltered, query, statusFilter]);
+
+  const statusCounts = useMemo(() => {
+    const counts: Record<InquiryStatus, number> = { pending: 0, contacted: 0, interested: 0, booked: 0, closed: 0 };
+    for (const row of dateFiltered) {
+      const st = (row.status ?? "pending").toLowerCase() as InquiryStatus;
+      if (st in counts) counts[st] += 1;
+    }
+    return counts;
+  }, [dateFiltered]);
 
   const totalPages = Math.ceil(filtered.length / ITEMS_PER_PAGE);
 
@@ -203,7 +217,7 @@ export default function ManagerInquiriesPage() {
 
   useEffect(() => {
     setCurrentPage(1);
-  }, [query, dateFilter, customFrom, customTo]);
+  }, [query, dateFilter, customFrom, customTo, statusFilter]);
 
 
 
@@ -270,6 +284,7 @@ export default function ManagerInquiriesPage() {
 
   const handleClearFilters = () => {
     setDateFilter("all");
+    setStatusFilter("all");
     setCustomFrom("");
     setCustomTo("");
     setQuery("");
@@ -351,9 +366,11 @@ export default function ManagerInquiriesPage() {
     <p className="mt-1 font-sans text-[13px] text-[#6b655c]">
       Showing {filtered.length} of {stats.showing} inquiries
       {dateFilter !== "all" ? ` (${formatRangeLabel(activeRange)})` : ""}
+      {statusFilter !== "all" ? ` · ${INQUIRY_STATUS_LABELS[statusFilter]}` : ""}
     </p>
 
     <div className="mt-4 space-y-4">
+      <div className="grid gap-4 sm:grid-cols-2">
       {/* Date Filter */}
       <div className="space-y-2">
         <Label className="font-sans text-[12px] uppercase tracking-wide text-[#7a6f62]">Date filter</Label>
@@ -369,6 +386,27 @@ export default function ManagerInquiriesPage() {
             ))}
           </SelectContent>
         </Select>
+      </div>
+
+      {/* Status Filter */}
+      <div className="space-y-2">
+        <Label className="font-sans text-[12px] uppercase tracking-wide text-[#7a6f62]">Status</Label>
+        <Select value={statusFilter} onValueChange={(v) => setStatusFilter(v as "all" | InquiryStatus)}>
+          <SelectTrigger className="border-[#ebe4dc] bg-[#faf8f5]">
+            <SelectValue placeholder="All statuses" />
+          </SelectTrigger>
+          <SelectContent>
+            <SelectItem value="all">
+              All statuses ({dateFiltered.length})
+            </SelectItem>
+            {INQUIRY_STATUS_OPTIONS.map((opt) => (
+              <SelectItem key={opt.value} value={opt.value}>
+                {opt.label} ({statusCounts[opt.value]})
+              </SelectItem>
+            ))}
+          </SelectContent>
+        </Select>
+      </div>
       </div>
 
       {/* Custom Date Range */}
@@ -501,7 +539,7 @@ export default function ManagerInquiriesPage() {
 ) : filtered.length === 0 ? (
   <div className="rounded-2xl border border-dashed border-[#e5dcc8] bg-white/60 px-6 py-14 text-center">
     <p className="font-display text-xl text-[#3d3830]">
-      {query || dateFilter !== "all" ? "No inquiries match your filters." : "No inquiries yet."}
+      {query || dateFilter !== "all" || statusFilter !== "all" ? "No inquiries match your filters." : "No inquiries yet."}
     </p>
     <p className="mt-2 font-sans text-[14px] text-[#6b655c]">
       Try another date range or export period.

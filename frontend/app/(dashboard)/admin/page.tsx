@@ -6,7 +6,6 @@ import {
   Activity,
   ArrowUpRight,
   Banknote,
-  Building2,
   CalendarCheck,
   ChevronLeft,
   ChevronRight,
@@ -18,7 +17,6 @@ import {
   RefreshCw,
   Search,
   Trash2,
-  Users,
 } from "lucide-react";
 import { useDashboardBookings, type DashboardBooking } from "@/components/dashboard/use-dashboard-bookings";
 import type { SafeUser } from "@/lib/user-public";
@@ -119,8 +117,6 @@ export default function SuperadminDashboardPage() {
   const [me, setMe] = useState<SafeUser | null>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
   const [actionError, setActionError] = useState<string | null>(null);
-  const [userCount, setUserCount] = useState<number | null>(null);
-  const [villaCount, setVillaCount] = useState<number | null>(null);
 
   const [inquiries, setInquiries] = useState<InquiryRow[]>([]);
   const [inquiriesLoading, setInquiriesLoading] = useState(true);
@@ -143,17 +139,13 @@ export default function SuperadminDashboardPage() {
   }, []);
 
   const loadSide = useCallback(async () => {
-    const [uRes, vRes, iRes, aRes] = await Promise.all([
-      fetch("/api/admin/users", { credentials: "include" }).catch(() => null),
-      fetch("/api/admin/villas", { credentials: "include" }).catch(() => null),
+    const [iRes, aRes] = await Promise.all([
       fetch("/api/inquiries", { credentials: "include" }).catch(() => null),
       fetch("/api/activities?limit=500", { credentials: "include" }).catch(() => null),
     ]);
-    const [uData, vData, iData, aData] = await Promise.all(
-      [uRes, vRes, iRes, aRes].map((r) => (r ? r.json().catch(() => ({})) : Promise.resolve({}))),
+    const [iData, aData] = await Promise.all(
+      [iRes, aRes].map((r) => (r ? r.json().catch(() => ({})) : Promise.resolve({}))),
     );
-    setUserCount(uRes?.ok && Array.isArray(uData.users) ? uData.users.length : null);
-    setVillaCount(vRes?.ok && Array.isArray(vData.villas) ? vData.villas.length : null);
     setInquiries(iRes?.ok && Array.isArray(iData.inquiries) ? iData.inquiries : []);
     const acts: ActivityRow[] = aRes?.ok && Array.isArray(aData.data) ? aData.data : [];
     setActivities(acts);
@@ -498,28 +490,6 @@ export default function SuperadminDashboardPage() {
         </Panel>
       </section>
 
-      {/* Shortcuts */}
-      <section className="grid gap-4 sm:grid-cols-3">
-        <Shortcut
-          href="/admin/users"
-          icon={<Users className="h-5 w-5" strokeWidth={1.75} />}
-          title="Users & roles"
-          text={userCount === null ? "Manage guests, managers and admins" : `${userCount} account${userCount === 1 ? "" : "s"}`}
-        />
-        <Shortcut
-          href="/admin/villas"
-          icon={<Building2 className="h-5 w-5" strokeWidth={1.75} />}
-          title="Villas"
-          text={villaCount === null ? "List & publish on the site" : `${villaCount} villa${villaCount === 1 ? "" : "s"} listed`}
-        />
-        <Shortcut
-          href="/admin/expenses"
-          icon={<Banknote className="h-5 w-5" strokeWidth={1.75} />}
-          title="Expenses"
-          text="Extras and charges per booking"
-        />
-      </section>
-
       {/* Master register */}
       <section
         id="master-bookings"
@@ -798,22 +768,6 @@ function PanelLoader() {
 
 function EmptyState({ text }: { text: string }) {
   return <p className="px-6 py-14 text-center font-sans text-[14px] text-[#7a7168]">{text}</p>;
-}
-
-function Shortcut({ href, icon, title, text }: { href: string; icon: React.ReactNode; title: string; text: string }) {
-  return (
-    <Link
-      href={href}
-      className="group flex items-center gap-4 rounded-2xl border border-[#e8e0d4] bg-white px-5 py-4 shadow-[0_1px_2px_rgba(28,22,16,0.04)] transition hover:border-[#c9a55b]/50 hover:shadow-md"
-    >
-      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#f3eee4] text-[#7a6129]">{icon}</span>
-      <div className="min-w-0 flex-1">
-        <p className="font-sans text-[14px] font-semibold text-[#1a1816]">{title}</p>
-        <p className="truncate font-sans text-[12px] text-[#7a7168]">{text}</p>
-      </div>
-      <ArrowUpRight className="h-4 w-4 shrink-0 text-[#b8ad9f] transition group-hover:text-[#9a7b3a]" aria-hidden />
-    </Link>
-  );
 }
 
 function PagerButton({

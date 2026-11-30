@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
-import { Check, ChevronDown, ChevronUp, Loader2, Search, XCircle } from "lucide-react";
+import { Fragment, useEffect, useMemo, useState } from "react";
+import { Check, ChevronDown, ChevronUp, Loader2, Search, Trash2, XCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { DashboardStatCard } from "@/components/dashboard/DashboardStatCard";
@@ -26,6 +26,7 @@ export default function ManagerDashboardPage() {
   const [query, setQuery] = useState("");
   const [statusFilter, setStatusFilter] = useState<"ALL" | BookingStatus>("ALL");
   const [expandedId, setExpandedId] = useState<string | null>(null);
+  const [actionError, setActionError] = useState<string | null>(null);
 
   useEffect(() => {
     fetch("/api/auth/me", { credentials: "include" })
@@ -49,7 +50,32 @@ export default function ManagerDashboardPage() {
     }
   }
 
-  const name = me?.fullName?.split(/\s+/)[0] ?? "Manager";
+  const isAdmin = me?.role === "SUPERADMIN";
+
+  async function deleteBooking(id: string, reference: string) {
+    const ok = window.confirm(
+      `Delete booking ${reference}? Its expenses will be deleted too. This cannot be undone.`,
+    );
+    if (!ok) return;
+    setBusyId(id);
+    setActionError(null);
+    try {
+      const res = await fetch(`/api/bookings/${id}`, { method: "DELETE", credentials: "include" });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setActionError(typeof data.error === "string" ? data.error : `Could not delete booking (HTTP ${res.status}).`);
+        return;
+      }
+      if (expandedId === id) setExpandedId(null);
+      await reload();
+    } catch {
+      setActionError("Could not reach the server.");
+    } finally {
+      setBusyId(null);
+    }
+  }
+
+  const name = me?.fullName?.split(/\s+/)[0] ?? (isAdmin ? "Admin" : "Manager");
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -127,7 +153,7 @@ export default function ManagerDashboardPage() {
   return (
     <div className="mx-auto  space-y-8">
       <div>
-        <p className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-[#9a7b3a]">Booking manager</p>
+        <p className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-[#9a7b3a]">{isAdmin ? "Admin · All bookings" : "Booking manager"}</p>
         <h1 className="font-display text-3xl font-semibold tracking-tight text-[#1a1816] md:text-[2rem]">
           Hello, {name}
         </h1>
@@ -157,6 +183,10 @@ export default function ManagerDashboardPage() {
             <DashboardStatCard label="Declined / cancelled" value={stats.cancelled} tone="rose" />
           </div>
         </>
+      )}
+
+      {actionError && (
+        <p className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 font-sans text-sm font-medium text-red-800">{actionError}</p>
       )}
 
       {error && (
@@ -224,9 +254,8 @@ export default function ManagerDashboardPage() {
                     const expanded = expandedId === b.id;
                     const canExpand = b.experienceType === "Book Your Stay";
                     return (
-                      <>
+                      <Fragment key={b.id}>
                         <tr
-                          key={b.id}
                           className={cn(
                             "border-t border-[#f2ebe3] align-top transition-colors hover:bg-[#fdfaf6]",
                             i % 2 === 1 && "bg-[#fdfcfa]/80",
@@ -324,6 +353,20 @@ export default function ManagerDashboardPage() {
                                 {expanded ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
                                 Details
                               </Button>
+                              {isAdmin && (
+                                <Button
+                                  type="button"
+                                  size="sm"
+                                  variant="outline"
+                                  disabled={busy}
+                                  onClick={() => deleteBooking(b.id, b.reference)}
+                                  aria-label={`Delete booking ${b.reference}`}
+                                  className="h-9 rounded-lg border-rose-200 bg-white px-3 font-sans text-[12px] font-semibold text-rose-700 hover:bg-rose-50 hover:text-rose-800"
+                                >
+                                  {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Trash2 className="h-4 w-4" />}
+                                  Delete
+                                </Button>
+                              )}
                             </div>
                           </td>
                         </tr>
@@ -339,7 +382,7 @@ export default function ManagerDashboardPage() {
                             </td>
                           </tr>
                         )}
-                      </>
+                      </Fragment>
                     );
                   })}
                 </tbody>

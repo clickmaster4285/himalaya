@@ -1,7 +1,7 @@
 // lib/seo/cms-sitemap.ts
 // Pages created in the ERP (Page Creation, GET /public/:domain/pages) go into
 // the sitemap that matches them, the same way code-owned pages are split:
-//   /blogs/… or pageType "blog"     → sitemap_blogs.xml (and sitemap_blog.xml)
+//   /blogs/… or pageType "blog"     → sitemap_blogs.xml (sitemap_blog.xml redirects there)
 //   /events/… or pageType "event"   → sitemap_events.xml
 //   /villas/… or pageType "villa"   → sitemap_villas.xml
 //   /book/…                         → sitemap_book.xml
@@ -30,6 +30,8 @@ const SECTION_BY_PAGE_TYPE: Record<string, CmsSitemapSection> = {
   blogs: "blogs",
   article: "blogs",
   post: "blogs",
+  // Rendered in the article layout like blog posts (components/cms/CmsArticle.tsx).
+  news: "blogs",
   event: "events",
   events: "events",
   villa: "villas",
@@ -70,7 +72,8 @@ export async function getCmsSitemapEntries(
   return visible.flatMap((page) => {
     if (seen.has(page.slug)) return [];
     seen.add(page.slug);
-    const date = new Date(page.publishedAt);
+    // Last change in the ERP, else the publish date; missing → the sitemap's default.
+    const date = new Date(page.updatedAt || page.publishedAt);
     return [{ path: page.slug, lastmod: Number.isNaN(date.getTime()) ? undefined : date.toISOString().split("T")[0] }];
   });
 }

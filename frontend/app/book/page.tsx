@@ -10,6 +10,7 @@ import BookingReviews from "@/components/book-page/BookingReviews";
 import BookingAbout from "@/components/book-page/BookingAbout";
 import BookingLocation from "@/components/book-page/BookingLocation";
 import BookingCTA from "@/components/book-page/BookingCTA";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const bookingServiceSchema = {
   "@context": "https://schema.org",
@@ -26,7 +27,7 @@ const bookingServiceSchema = {
 
 
 
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "Hotel Booking in Murree | Himalaya Villas",
   description: "Book a stay at Himalaya Villas in Bhurban. Rates are confirmed in the quote.",
   path: "/book",
@@ -60,4 +61,9 @@ export default function BookNowLandingPage() {
       <Footer />
     </div>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/book", baseMetadata);
 }

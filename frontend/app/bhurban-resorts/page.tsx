@@ -6,8 +6,9 @@ import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { absoluteUrl } from "@/lib/seo/site-config";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "Bhurban Resorts: The Complete 2026 Guide to Every Resort Tier & Rate",
   description:
     "Every resort tier in Bhurban compared — from Pearl Continental to cottage resorts and the ridge's only single-group private estate. Real 2026 rates, honest trade-offs, and how to choose.",
@@ -594,4 +595,9 @@ export default function BhurbanResortsPage() {
       <Footer />
     </section>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/bhurban-resorts", baseMetadata);
 }

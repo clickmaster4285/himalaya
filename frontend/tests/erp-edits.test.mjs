@@ -76,6 +76,29 @@ test('parser: keeps sections, drops invalid custom CSS and unsafe theme values',
   assert.equal(isSafeThemeStyle('-moz-binding', 'x'), false);
 });
 
+test('parser: paste (copy & paste, icons) with every position, invalid ones dropped', () => {
+  const edits = parsePageEdits({
+    operations: [
+      { action: 'paste', selector: 'h1', id: 'p1', position: 'start', html: '<span class="erp-icon">i</span>' },
+      { action: 'paste', selector: 'h1', id: 'p2', position: 'inside', html: '<div>x</div>' },
+      { action: 'paste', selector: 'h1', id: 'p3', position: 'before', html: '<div>x</div>' },
+      { action: 'paste', selector: 'h1', id: 'p4', position: 'weird', html: '<div>x</div>' },
+      { action: 'paste', selector: 'h1', id: 'bad id!', html: '<div>x</div>' },
+      { action: 'paste', selector: 'h1', id: 'p5', html: '   ' },
+      { action: 'paste', selector: '', id: 'p6', html: '<div>x</div>' },
+    ],
+  });
+  assert.deepEqual(
+    edits.map((e) => [e.type, e.id, e.position]),
+    [
+      ['sectionPaste', 'p1', 'start'],
+      ['sectionPaste', 'p2', 'inside'],
+      ['sectionPaste', 'p3', 'before'],
+      ['sectionPaste', 'p4', 'after'],
+    ],
+  );
+});
+
 /* ------------------------------ sanitizer ------------------------------ */
 
 async function sanitizerSource() {
@@ -108,6 +131,8 @@ const HOSTILE = [
   '<div style="width:expression(alert(1))">x</div>',
   '<video src="javascript:alert(1)" poster="http://ok.example/p.jpg" onplay="alert(1)"></video>',
   '<p data-erp-clone="other">clash</p>',
+  '<span data-erp-color="" style="color:url(javascript:alert(1)) !important">bad colour</span>',
+  '<span style="color:expression(alert(1))">expr</span>',
   '<math><mi xlink:href="javascript:alert(1)">x</mi></math>',
 ].join('');
 
@@ -165,8 +190,41 @@ test('sanitizer: hostile HTML is neutralised in every mode', async (t) => {
   assert.match(section, /<a class="erp-btn erp-btn-outline" href="\/book">/);
   assert.match(section, /<a href="\/a">A<\/a>/);
   assert.match(section, /<div class="erp-cards"><div class="erp-card"><h3>C<\/h3><\/div><\/div>u/);
-  assert.match(section, /<span style="font-size:20px">big<\/span>/);
+  // Multi-colour text: size and plain colour kept, colour marked and !important.
+  assert.match(section, /<span style="font-size:20px;color:red !important" data-erp-color="">big<\/span>/);
   assert.doesNotMatch(section, /iframe/);
+
+  // Colour spans: only plain colours survive; a span with nothing allowed is unwrapped.
+  const colours = await page.evaluate(() =>
+    window.__sanitize(
+      'The <span data-erp-color="" style="color:#e11d48 !important">48</span>-Hour Ru<span data-erp-color="" style="color:rgb(37, 99, 235) !important">le</span>' +
+        '<span style="color:url(https://x.example/a.png)">u</span><span style="color:var(--x)">v</span>',
+      'rich',
+    ),
+  );
+  assert.equal(
+    colours,
+    'The <span style="color:#e11d48 !important" data-erp-color="">48</span>-Hour Ru<span style="color:rgb(37, 99, 235) !important" data-erp-color="">le</span>uv',
+  );
+
+  // text-align is the only style kept on paragraphs and headings outside custom sections.
+  const aligned = await page.evaluate(() =>
+    window.__sanitize('<p style="text-align:center;color:red">c</p><h3 style="text-align:evil">e</h3><h2 style="TEXT-ALIGN: Right">r</h2>', 'section'),
+  );
+  assert.equal(aligned, '<p style="text-align:center">c</p><h3>e</h3><h2 style="text-align:right">r</h2>');
+
+  // A pasted icon (custom list) keeps its inline SVG and size; data-erp-color survives in custom HTML.
+  const icon = await page.evaluate(() =>
+    window.__sanitize(
+      '<span class="erp-icon" role="img" aria-label="credit card" style="display:inline-flex;width:60px;height:60px;color:#ea580c;padding:14px;background-color:#fff7ed;border-radius:50%">' +
+        '<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" class="erp-icon-svg lucide-credit-card"><rect x="2" y="5" width="20" height="14" rx="2"></rect></svg></span>' +
+        '<h2>A <span data-erp-color="" style="color:#e11d48 !important">red</span> word</h2>',
+      'custom',
+    ),
+  );
+  assert.match(icon, /^<span class="erp-icon" role="img" aria-label="credit card" style="display:inline-flex;width:60px;height:60px;color:#ea580c;padding:14px;background-color:#fff7ed;border-radius:50%">/);
+  assert.match(icon, /<svg [^>]*viewBox="0 0 24 24"[^>]*class="erp-icon-svg lucide-credit-card"><rect /);
+  assert.match(icon, /<span data-erp-color="" style="color:#e11d48 !important">red<\/span>/);
 
   const rich = await page.evaluate(() =>
     window.__sanitize('<p><strong>Bold</strong> <a href="https://x.example" target="_blank">link</a></p><h2>T</h2><ul><li>i</li></ul>', 'rich'),

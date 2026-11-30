@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { GUIDE_TOPICS, GUIDES_BY_TOPIC, guideHubPath, guideTopic } from "@/lib/guides";
 import { withEditedPageSeo } from "@/lib/erp-edits";
+import { getDeletedPathsForRender, pathOfSiteUrl } from "@/lib/erp-deleted-pages-server";
 import CmsRoute, { cmsRouteMetadata } from "@/components/cms/CmsRoute";
 
 // Slugs the code does not own fall back to pages created in the ERP CMS
@@ -37,7 +38,9 @@ export default async function GuideHubPage({ params }: { params: Promise<{ topic
   const { topic: id } = await params;
   const topic = guideTopic(id);
   if (!topic) return <CmsRoute path={`/guides/${id.toLowerCase()}`} />;
-  const guides = GUIDES_BY_TOPIC[topic.id];
+  // ERP Page Delete Requests: deleted guides leave the listing.
+  const deleted = await getDeletedPathsForRender();
+  const guides = GUIDES_BY_TOPIC[topic.id].filter((g) => !deleted.has(pathOfSiteUrl(g.href) ?? ""));
 
   return (
     <div className="min-h-screen bg-white">

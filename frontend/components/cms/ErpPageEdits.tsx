@@ -36,8 +36,10 @@ const CACHE_TTL_MS = 60_000;
 const MAX_HIDE_MS = 1500;
 const MAX_WAIT_FOR_DOM_MS = 1500;
 const API = '/api/erp-edits';
-// How often an open page checks the ERP for newly published edits.
-const LIVE_POLL_MS = Math.max(2000, Number(process.env.NEXT_PUBLIC_ERP_LIVE_POLL_MS) || 5000);
+// An open page re-checks for newly published edits when its tab gets focus
+// again, at most this often. No timer: a fixed poll from every open tab would
+// add up to the ERP's per-IP rate limit (all requests leave from this server).
+const RECHECK_MIN_MS = 30_000;
 
 const warn = (...args: unknown[]) => {
   if (process.env.NODE_ENV !== 'production') console.warn('[erp-edits]', ...args);
@@ -81,9 +83,11 @@ function editedPaths(): Cached<Set<string>> {
 function pageEdits(path: string): Promise<ErpEdit[]> {
   const cached = editsCache.get(path);
   if (fresh(cached)) return cached.promise;
-  const promise = getJson(`${API}?path=${encodeURIComponent(path)}`).then((json) =>
-    Array.isArray(json.edits) ? (json.edits as ErpEdit[]) : [],
-  );
+  const promise = getJson(`${API}?path=${encodeURIComponent(path)}`).then((json) => {
+    // ERP unreachable: an error, not "no edits", so nothing already applied is reverted.
+    if (json.ok === false) throw new Error('ERP unreachable');
+    return Array.isArray(json.edits) ? (json.edits as ErpEdit[]) : [];
+  });
   const entry: Cached<ErpEdit[]> = { at: Date.now(), promise };
   promise.then((value) => (entry.value = value)).catch(() => editsCache.delete(path));
   editsCache.set(path, entry);
@@ -246,7 +250,28 @@ const BUTTON_VARIABLES: Record<string, string> = {
   'border-radius': '--erp-btn-radius',
 };
 
+/*
+ * Always on edited pages (pasted icons and coloured words can appear without
+ * any added section). Keeps site rules such as `svg{width:…}`, `span{display:block}`
+ * or `h1 span{color:…}` from resizing icons or repainting coloured words.
+ */
+const EDIT_BASE_STYLE_ID = 'erp-edit-base-style';
+const EDIT_BASE_CSS =
+  '.erp-icon{display:inline-flex;flex-shrink:0;vertical-align:middle;line-height:0}' +
+  '.erp-icon>svg.erp-icon-svg{display:block;width:100%;height:100%;max-width:none;max-height:none;flex-shrink:0}' +
+  'h1 .erp-icon,h2 .erp-icon,h3 .erp-icon,h4 .erp-icon,h5 .erp-icon,h6 .erp-icon,p .erp-icon,a .erp-icon,button .erp-icon,li .erp-icon{margin-inline-end:.35em}' +
+  'span[data-erp-color]{display:inline}';
+
+function ensureEditBaseStyle() {
+  if (document.getElementById(EDIT_BASE_STYLE_ID)) return;
+  const style = document.createElement('style');
+  style.id = EDIT_BASE_STYLE_ID;
+  style.textContent = EDIT_BASE_CSS;
+  document.head.appendChild(style);
+}
+
 type InsertEdit = Extract<ErpEdit, { type: 'sectionInsert' }>;
+type PasteEdit = Extract<ErpEdit, { type: 'sectionPaste' }>;
 type ElementEdit = Extract<ErpEdit, { type: 'elementEdit' }>;
 
 function ensureSectionStyle() {
@@ -396,8 +421,13 @@ class EditSession {
   private replaceContent(el: Styled, content: Node[] | DocumentFragment) {
     const nodes = Array.from(el.childNodes);
     this.undo.push(() => el.replaceChildren(...nodes));
-    if (content instanceof DocumentFragment) el.replaceChildren(content);
-    else el.replaceChildren(...content);
+    // Elements added inside it by earlier steps (a pasted icon in a heading,
+    // data-erp-clone) stay where they were: before the text if they led it.
+    const added = nodes.filter((n): n is Element => n instanceof Element && n.hasAttribute('data-erp-clone'));
+    const leading = added.filter((n) => nodes.indexOf(n) === 0);
+    const trailing = added.filter((n) => nodes.indexOf(n) !== 0);
+    const fresh = content instanceof DocumentFragment ? Array.from(content.childNodes) : content;
+    el.replaceChildren(...leading, ...fresh, ...trailing);
   }
 
   /** <style> in <head> for one added section, removed again on revert. */
@@ -452,7 +482,13 @@ class EditSession {
             ? el.querySelectorAll('th,td')
             : null;
       descendants?.forEach((child) => {
-        if ('style' in child) this.setStyle(child as Styled, property, value);
+        if (!('style' in child)) return;
+        // Words coloured in the text editor keep their own colour.
+        if (property === 'color') {
+          const colored = child.closest('[data-erp-color]');
+          if (colored && colored !== el && el.contains(colored)) return;
+        }
+        this.setStyle(child as Styled, property, value);
       });
     }
   }
@@ -506,6 +542,38 @@ class EditSession {
     // React doesn't know about copies: always take them out again on cleanup.
     this.undo.push(() => copy.remove());
     this.makeRoomFor(copy, gaps);
+  }
+
+  /**
+   * Copy & paste of an element (also from another page) or an icon from the
+   * ERP icon library. Mirrors the "paste" branch of the ERP's page-edits.js.
+   */
+  private paste(anchor: Styled, edit: PasteEdit) {
+    if (!isCopyId(edit.id) || document.querySelector(`[data-erp-clone="${edit.id}"]`)) return;
+    const holder = document.createElement('template');
+    holder.content.append(sanitizeErpHtml(edit.html, 'custom'));
+    const looseText = Array.from(holder.content.childNodes).some(
+      (node) => node.nodeType === Node.TEXT_NODE && (node.nodeValue ?? '').trim(),
+    );
+    let pasted: Element;
+    if (holder.content.children.length === 1 && !looseText) {
+      pasted = holder.content.firstElementChild!;
+    } else {
+      pasted = document.createElement('div');
+      pasted.append(holder.content);
+    }
+    if (!pasted.childNodes.length && !pasted.attributes.length) return; // nothing survived sanitizing
+    pasted.setAttribute('data-erp-clone', edit.id);
+    // A copy of a section added in the editor keeps its base layout.
+    if (pasted.matches('.erp-section') || pasted.querySelector('.erp-section')) ensureSectionStyle();
+    const gaps = topGaps(anchor);
+    if (edit.position === 'before') anchor.before(pasted);
+    else if (edit.position === 'inside') anchor.appendChild(pasted);
+    else if (edit.position === 'start') anchor.insertBefore(pasted, anchor.firstChild);
+    else anchor.after(pasted);
+    // React doesn't know about pasted elements: always take them out on cleanup.
+    this.undo.push(() => pasted.remove());
+    if ('style' in pasted) this.grow.push([pasted as Styled, gaps]);
   }
 
   private coverBackground(node: Styled) {
@@ -600,6 +668,7 @@ class EditSession {
 
   apply(resolved: Resolved[]) {
     const generation = this.generation;
+    ensureEditBaseStyle();
     // Layout before the text changes, to keep heroes from growing upwards.
     const gaps = new Map<Resolved, Gap[]>();
     for (const entry of resolved) {
@@ -631,6 +700,8 @@ class EditSession {
         this.duplicate(live, edit.id);
       } else if (edit.type === 'sectionInsert') {
         this.insert(live, edit);
+      } else if (edit.type === 'sectionPaste') {
+        this.paste(live, edit);
       }
     }
     // 3. Last: element edits on copies and added sections (their own text and colours).
@@ -673,21 +744,31 @@ function removeAntiFlicker() {
   document.getElementById(ANTI_FLICKER_STYLE_ID)?.remove();
 }
 
-/** Hides <main> while edits load; returns an idempotent reveal function. */
+const NOT_CONTENT = /^(SCRIPT|NOSCRIPT|STYLE|LINK|TEMPLATE)$/;
+
+/**
+ * Hides the page content while edits load: <main>, or on pages without one
+ * (most code-owned pages render straight into <body>) the page's top-level
+ * elements. Returns an idempotent reveal function; never hides longer than MAX_HIDE_MS.
+ */
 function hideMain(): () => void {
   const main = document.querySelector<HTMLElement>('body > main');
-  if (!main) return () => {};
-  const value = main.style.getPropertyValue('opacity');
-  const priority = main.style.getPropertyPriority('opacity');
-  main.style.setProperty('opacity', '0', 'important');
+  const targets = main
+    ? [main]
+    : Array.from(document.body.children).filter((el): el is HTMLElement => el instanceof HTMLElement && !NOT_CONTENT.test(el.tagName));
+  if (!targets.length) return () => {};
+  const saved = targets.map((el) => [el, el.style.getPropertyValue('opacity'), el.style.getPropertyPriority('opacity')] as const);
+  for (const el of targets) el.style.setProperty('opacity', '0', 'important');
   let revealed = false;
   const timer = setTimeout(() => reveal(), MAX_HIDE_MS);
   function reveal() {
     if (revealed) return;
     revealed = true;
     clearTimeout(timer);
-    if (value) main!.style.setProperty('opacity', value, priority);
-    else main!.style.removeProperty('opacity');
+    for (const [el, value, priority] of saved) {
+      if (value) el.style.setProperty('opacity', value, priority);
+      else el.style.removeProperty('opacity');
+    }
   }
   return reveal;
 }
@@ -707,6 +788,7 @@ export default function ErpPageEdits() {
     let applied = '[]';
     let ready = false;
     let checking = false;
+    let lastCheck = Date.now();
 
     // First load of an edited page: the <head> script has hidden <main> since
     // the first paint and already requested this path's edits. Its <style> is
@@ -750,12 +832,13 @@ export default function ErpPageEdits() {
         ready = true;
       });
 
-    // Ask the ERP again in the background (only while the tab is visible) and
-    // swap in the new edits when they changed, so a publish shows on an open
-    // page without a refresh. Asks per path, so a page that had no edits on
-    // load picks up its first ones too.
+    // When the tab gets focus again (at most every RECHECK_MIN_MS), ask once
+    // more and swap in the new edits if they changed, so a publish shows on a
+    // page left open without a refresh. A failed check changes nothing.
     const check = async () => {
       if (!ready || checking || cancelled || document.visibilityState !== 'visible') return;
+      if (Date.now() - lastCheck < RECHECK_MIN_MS) return;
+      lastCheck = Date.now();
       checking = true;
       try {
         const edits = await pageEdits(path);
@@ -772,14 +855,12 @@ export default function ErpPageEdits() {
         checking = false;
       }
     };
-    const timer = setInterval(check, LIVE_POLL_MS);
     const onVisible = () => void check();
     document.addEventListener('visibilitychange', onVisible);
     window.addEventListener('focus', onVisible);
 
     return () => {
       cancelled = true;
-      clearInterval(timer);
       document.removeEventListener('visibilitychange', onVisible);
       window.removeEventListener('focus', onVisible);
       if (!initial) reveal();

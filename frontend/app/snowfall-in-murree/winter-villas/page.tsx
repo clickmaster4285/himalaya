@@ -1,8 +1,10 @@
 // app/winter-villas/page.tsx
 import WinterVillasClient from "./WinterVillasClient";
 import { VILLA_CATALOG_LISTINGS } from "@/lib/villa-catalog";
+import type { Metadata } from "next";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata = {
+const baseMetadata: Metadata = {
   title: "Winter Villas in Bhurban | Himalaya Villas & Resort",
   description:
     "Explore our luxury winter snowfall villas in Bhurban & Murree Hills — private fireplaces, panoramic ridge views, and exclusive winter packages.",
@@ -61,4 +63,9 @@ export const villas: Villa[] = VILLA_CATALOG_LISTINGS.filter((v) =>
 
 export default function Page() {
   return <WinterVillasClient villas={villas} />;
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/snowfall-in-murree/winter-villas", baseMetadata);
 }

@@ -25,12 +25,12 @@ export async function GET() {
   const cmsEntries = await getCmsSitemapEntries("book", bookRoutes.map((route) => route.path));
   const routes = [
     ...deletedFiltered,
-    ...cmsEntries.map((page) => ({ path: page.path, priority: 0.8, changeFrequency: "weekly" as const })),
+    ...cmsEntries.map((page) => ({ path: page.path, priority: 0.8, changeFrequency: "weekly" as const, lastmod: page.lastmod })),
   ];
   const entries = routes.map((route) => {
     return `  <url>
     <loc>${origin}${route.path}</loc>
-    <lastmod>${DEFAULT_LASTMOD}</lastmod>
+    <lastmod>${("lastmod" in route && route.lastmod) || DEFAULT_LASTMOD}</lastmod>
     <changefreq>${route.changeFrequency}</changefreq>
     <priority>${route.priority}</priority>
   </url>`;

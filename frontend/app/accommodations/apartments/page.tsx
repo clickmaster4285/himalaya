@@ -19,6 +19,7 @@ import {
   CalendarCheck,
 } from "lucide-react";
 import { getVillaBookingHref } from "@/lib/villa-booking";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const PAGE_PATH = "/accommodations/apartments";
 const META_TITLE = "Apartments in Murree, Bhurban | Himalaya Villas and Resort";
@@ -39,7 +40,7 @@ const baseMetadata = createPageMetadata({
   appendSiteBrand: false,
 });
 
-export const metadata: Metadata = {
+const routeMetadata: Metadata = {
   ...baseMetadata,
   title: { absolute: META_TITLE },
 };
@@ -515,4 +516,9 @@ visiting Murree. Browse our{" "}
       <Footer />
     </div>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/accommodations/apartments", routeMetadata);
 }

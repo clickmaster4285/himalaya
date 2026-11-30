@@ -10,10 +10,11 @@ import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { absoluteUrl } from "@/lib/seo/site-config";
 import VillasAccommodations from "@/components/VillasAccommodations";
 import VirtualTourBookButton from "@/components/VirtualTourBookButton";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "Virtual Tour - Himalaya Villas & Resorts Bhurban Murree",
   description:
     "Take a virtual tour of Himalaya Villas in Bhurban, Murree—explore luxury suites, mountain views & private terraces online before you book your stay.",
@@ -205,4 +206,9 @@ export default async function ExperiencePage() {
       <Footer />
     </section>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/virtual-tour", baseMetadata);
 }

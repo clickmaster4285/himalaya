@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const privacySchema = {
   "@context": "https://schema.org",
@@ -14,7 +15,7 @@ const privacySchema = {
   "dateModified": "2024-01-01"
 };
 
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "Privacy Policy | Himalaya Villas & Resort",
   description: "Privacy Policy for Himalaya Villas & Resorts. How the estate handles personal information.",
   path: "/privacy-policy",
@@ -126,4 +127,9 @@ export default function PrivacyPolicyPage() {
       <Footer />
     </>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/privacy-policy", baseMetadata);
 }

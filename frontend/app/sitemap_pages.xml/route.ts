@@ -203,13 +203,15 @@ export async function GET() {
     return "monthly";
   };
 
+  // ERP pages carry their own last-change date.
+  const cmsLastmod = new Map(cmsPages.map((page) => [page.path, page.lastmod]));
   const entries = uniquePages.map((path) => {
     const priority = getPriority(path);
     const changeFrequency = getChangeFrequency(path);
     
     return `  <url>
     <loc>${origin}${path}</loc>
-    <lastmod>${DEFAULT_LASTMOD}</lastmod>
+    <lastmod>${cmsLastmod.get(path) ?? DEFAULT_LASTMOD}</lastmod>
     <changefreq>${changeFrequency}</changefreq>
     <priority>${priority}</priority>
   </url>`;

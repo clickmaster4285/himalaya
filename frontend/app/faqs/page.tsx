@@ -2,8 +2,9 @@
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import type { Metadata } from "next";
 import FaqsClient from "./FaqsClient";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "FAQ — Himalaya Villas & Resorts, Bhurban Murree",
   description: "Answers abouts reservations, villas, dining, private events and getting to Himalaya Villas & Resorts in Bhurban, Murree.",
   path: "/faqs",
@@ -18,4 +19,9 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function FaqPage() {
   return <FaqsClient />;
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/faqs", baseMetadata);
 }

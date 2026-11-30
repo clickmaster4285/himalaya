@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Book a Murree Hotel Online | Himalaya Villas & Resort",
   description: "Book Murree hotel online at Himalaya Villas Bhurban. Easy hotel booking with best rates, secure payment, instant confirmation. Luxury rooms, suites, and villas available. Reserve your stay today!",
   keywords: "book Murree hotel, online hotel booking Murree, Murree hotel reservation, Bhurban hotel booking, luxury hotel Murree, Himalaya Villas booking, hotel rooms Murree, suite booking Bhurban",
@@ -21,4 +22,9 @@ export default function BookMurreeHotelLayout({
   children: React.ReactNode;
 }) {
   return children;
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/book-murree-hotel", baseMetadata);
 }

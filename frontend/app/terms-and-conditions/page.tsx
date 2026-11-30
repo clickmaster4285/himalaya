@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const termsSchema = {
   "@context": "https://schema.org",
@@ -14,7 +15,7 @@ const termsSchema = {
   "dateModified": "2024-01-01"
 };
 
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "Terms and Conditions | Himalaya Villas & Resort",
   description: "Terms and Conditions for Himalaya Villas & Resorts. Booking terms and guest policies.",
   path: "/terms-and-conditions",
@@ -144,4 +145,9 @@ export default function TermsAndConditionsPage() {
       <Footer />
     </>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/terms-and-conditions", baseMetadata);
 }

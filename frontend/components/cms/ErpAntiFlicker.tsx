@@ -4,7 +4,8 @@
 // body is parsed, so the decision is made before the first paint:
 //   - the list of edited paths is embedded by the server (cached, tag
 //     erp-edited-pages; the same list on every route, so pages stay static);
-//   - if the current path is in it, <main> is hidden by a <style>, and the
+//   - if the current path is in it, <main> (or, on pages without one, the
+//     page's top-level elements) is hidden by a <style>, and the
 //     request for that path's edits starts at once, in parallel with the JS
 //     bundle (window.__erpEditsPromise, consumed by ErpPageEdits.tsx).
 // Fail-safe: the hiding is a 1.5 s CSS animation, so the page shows on its own
@@ -14,7 +15,11 @@
 import { getEditedPaths } from '@/lib/erp-edits';
 import { ANTI_FLICKER_STYLE_ID, BOOT_EDITS_KEY } from '@/lib/erp-edits-shared';
 
-const HIDE_CSS = 'main{animation:erp-hide 1.5s!important}@keyframes erp-hide{from,to{opacity:0}}';
+// <main> when the page has one; most code-owned pages render straight into
+// <body> (no <main>), so then the page's own top-level elements are hidden.
+const HIDE_TARGETS =
+  'main,body:not(:has(>main))>:not(script):not(noscript):not(style):not(link):not(template)';
+const HIDE_CSS = `${HIDE_TARGETS}{animation:erp-hide 1.5s!important}@keyframes erp-hide{from,to{opacity:0}}`;
 
 // Path normalization mirrors normalizeEditPath (lib/erp-edits-shared.ts).
 // The promise resolves to the API JSON, or null on any failure (never rejects,

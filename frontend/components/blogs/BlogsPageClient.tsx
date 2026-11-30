@@ -6,7 +6,7 @@ import { useRef } from "react";
 import { shouldUnoptimizeImageSrc, getValidImageSrc } from "@/lib/image-utils";
 import { motion, useInView, useReducedMotion } from "framer-motion";
 import type { Villa } from "@/lib/villa-types";
-import { VILLA_BLOG_POSTS as ALL_VILLA_BLOG_POSTS } from "@/lib/villa-blog-posts";
+import { VILLA_BLOG_POSTS as ALL_VILLA_BLOG_POSTS, type VillaBlogPost } from "@/lib/villa-blog-posts";
 import { isRedirectedDuplicate } from "@/lib/seo/intent-canonicals";
 
 /** Posts merged into an intent survivor redirect away, so the listing leaves them out. */
@@ -26,7 +26,16 @@ function fadeUp(delay = 0) {
   };
 }
 
-export default function BlogsPageClient({ villas, deletedPaths = [] }: { villas: Villa[]; deletedPaths?: string[] }) {
+export default function BlogsPageClient({
+  villas,
+  deletedPaths = [],
+  erpPosts = [],
+}: {
+  villas: Villa[];
+  deletedPaths?: string[];
+  /** Blog pages published in the ERP (newest first), linking to their own slug. */
+  erpPosts?: VillaBlogPost[];
+}) {
   const reduceMotion = useReducedMotion();
   const heroRef = useRef(null);
   const gridRef = useRef(null);
@@ -36,14 +45,17 @@ export default function BlogsPageClient({ villas, deletedPaths = [] }: { villas:
   const asideInView = useInView(asideRef, { once: true, margin: "-60px" });
 
   const dur = reduceMotion ? 0 : 0.55;
-  const getPostHref = (post: (typeof VILLA_BLOG_POSTS)[number]) =>
-    `/blogs/${encodeURIComponent(post.slug.toLowerCase())}`;
+  const getPostHref = (post: VillaBlogPost) =>
+    post.href ?? `/blogs/${encodeURIComponent(post.slug.toLowerCase())}`;
   // Pages deleted in the ERP (normalized paths from the server) are not listed.
   const deleted = new Set(deletedPaths);
   const posts = deleted.size
     ? VILLA_BLOG_POSTS.filter((post) => !deleted.has(`/blogs/${post.slug.toLowerCase()}`))
     : VILLA_BLOG_POSTS;
-  const [featured, ...rest] = posts;
+  // The curated featured post stays first; ERP posts come right after it, newest first.
+  const [featured, ...others] = posts;
+  const erpHrefs = new Set(erpPosts.map((p) => p.href));
+  const rest = [...erpPosts, ...others.filter((p) => !erpHrefs.has(getPostHref(p)))];
 
   return (
     <>

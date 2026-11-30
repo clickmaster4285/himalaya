@@ -121,16 +121,30 @@ export async function getEditedPaths({ fresh = false }: FetchOptions = {}): Prom
  * unreachable). Checks the list first, so unedited paths never hit the
  * per-page endpoint.
  */
-export async function getEditedPage(path: string, { fresh = false }: FetchOptions = {}): Promise<EditedPage | null> {
+export async function getEditedPage(path: string, options: FetchOptions = {}): Promise<EditedPage | null> {
+  return (await getEditedPageResult(path, options)).page;
+}
+
+/**
+ * Like getEditedPage, but also says whether the ERP answered (`ok: false` on a
+ * network error, 5xx or the failure backoff). Lets /api/erp-edits tell "no
+ * edits" apart from "ERP unreachable", so open pages keep their edits during
+ * an outage instead of reverting to the original.
+ */
+export async function getEditedPageResult(
+  path: string,
+  { fresh = false }: FetchOptions = {},
+): Promise<{ page: EditedPage | null; ok: boolean }> {
   const slug = normalizeEditPath(path);
-  if (!EDIT_PATH_REGEX.test(slug)) return null;
+  if (!EDIT_PATH_REGEX.test(slug)) return { page: null, ok: true };
   const paths = await getEditedPaths({ fresh });
-  if (!paths.includes(slug)) return null;
+  if (Date.now() - lastFailureAt < FAILURE_BACKOFF_MS) return { page: null, ok: false };
+  if (!paths.includes(slug)) return { page: null, ok: true };
   try {
-    return await (fresh ? fetchEditedPage(slug) : fetchEditedPageCached(slug));
+    return { page: await (fresh ? fetchEditedPage(slug) : fetchEditedPageCached(slug)), ok: true };
   } catch (error) {
     if (isDev) console.warn(`[erp-edits] failed to fetch edited page ${slug}:`, error);
-    return null;
+    return { page: null, ok: false };
   }
 }
 

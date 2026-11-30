@@ -5,8 +5,9 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Check, X, Building, TreePine, MapPin, Coffee, Star } from "lucide-react";
 import { ContentReviewNote } from "@/components/seo/ContentReviewNote";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Best Hotels in Murree, Pakistan | Himalaya Villas",
   description:
     "Looking for the best hotels in Murree Pakistan? Discover why discerning guests choose Himalaya Villas in Bhurban — private villas, panoramic views, in-villa dining. 1 hour from Islamabad.",
@@ -586,4 +587,9 @@ export default function BestHotelsMurreePage() {
       <Footer />
     </div>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/best-hotels-murree-pakistan", baseMetadata);
 }

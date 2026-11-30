@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HotelsInBhurbanClient from "./HotelsInBhurbanClient";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const PAGE_TITLE =
   "Hotels in Bhurban: A Private Villa Estate in Murree | Himalaya Villas & Resort";
@@ -7,7 +8,7 @@ const PAGE_TITLE =
 const PAGE_DESCRIPTION =
   "Looking for hotels in Bhurban? Himalaya Villas & Resorts is one of the best hotel in Bhurban murree, only private luxury estate — panoramic Himalayan views, dedicated concierge, complete privacy. Book direct via WhatsApp.";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: PAGE_TITLE },
   description: PAGE_DESCRIPTION,
   keywords:
@@ -25,4 +26,9 @@ export const metadata: Metadata = {
 
 export default function HotelsInBhurbanPage() {
   return <HotelsInBhurbanClient />;
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/hotels-in-bhurban", baseMetadata);
 }

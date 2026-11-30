@@ -1,7 +1,14 @@
 import { routeMetadata } from "@/lib/seo/route-titles";
+import type { Metadata } from "next";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata = routeMetadata("/premium-page");
+const baseMetadata: Metadata = routeMetadata("/premium-page");
 
 export default function RouteLayout({ children }: { children: React.ReactNode }) {
   return children;
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/premium-page", baseMetadata);
 }

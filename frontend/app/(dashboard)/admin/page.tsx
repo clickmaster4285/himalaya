@@ -201,7 +201,11 @@ export default function SuperadminDashboardPage() {
       const res = await fetch(`/api/bookings/${id}`, { method: "DELETE", credentials: "include" });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
-        setActionError(typeof data.error === "string" ? data.error : "Could not delete booking.");
+        setActionError(
+          typeof data.error === "string"
+            ? data.error
+            : `Could not delete booking (HTTP ${res.status}). Is the backend running with the latest code?`,
+        );
         return;
       }
       await reload();
@@ -499,7 +503,7 @@ export default function SuperadminDashboardPage() {
           <div>
             <h2 className="font-display text-xl font-semibold tracking-tight text-[#1a1816]">All bookings</h2>
             <p className="mt-0.5 font-sans text-[13px] text-[#7a7168]">
-              {filteredBookings.length} of {bookings.length} · change status or delete any booking
+              {filteredBookings.length} of {bookings.length} · change status or delete unconfirmed bookings
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -612,6 +616,7 @@ export default function SuperadminDashboardPage() {
                           </Select>
                         </td>
                         <td className="px-5 py-3.5 text-right">
+                          {status !== "CONFIRMED" && (
                           <button
                             type="button"
                             disabled={busyId === b.id}
@@ -626,6 +631,7 @@ export default function SuperadminDashboardPage() {
                               <Trash2 className="h-4 w-4" aria-hidden />
                             )}
                           </button>
+                          )}
                         </td>
                       </tr>
                     );

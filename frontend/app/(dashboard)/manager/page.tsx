@@ -5,7 +5,8 @@ import { Check, ChevronDown, ChevronUp, Loader2, Search, Trash2, XCircle } from 
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { DashboardStatCard } from "@/components/dashboard/DashboardStatCard";
-import { useDashboardBookings, type DashboardBooking } from "@/components/dashboard/use-dashboard-bookings";
+import { useDashboardBookings } from "@/components/dashboard/use-dashboard-bookings";
+import BookingDetailsPanel from "@/components/dashboard/BookingDetailsPanel";
 import type { SafeUser } from "@/lib/user-public";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 
@@ -18,6 +19,10 @@ const STATUS_LABEL: Record<BookingStatus, string> = {
   CANCELLED: "Cancelled",
   COMPLETED: "Completed",
 };
+
+/** Shared look for the row action buttons (explicit hover colours, no inherited variant styles). */
+const ACTION_BTN =
+  "inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border px-2.5 font-sans text-[12px] font-semibold shadow-sm transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a55b]/40 disabled:cursor-not-allowed disabled:opacity-45";
 
 export default function ManagerDashboardPage() {
   const { bookings, stats, loading, error, reload } = useDashboardBookings();
@@ -98,57 +103,6 @@ export default function ManagerDashboardPage() {
       return haystack.includes(q);
     });
   }, [bookings, query, statusFilter]);
-
-  function stayDetailLines(b: DashboardBooking) {
-    if (b.experienceType !== "Book Your Stay") return null;
-    const lines: string[] = [];
-    if (b.adults != null) {
-      lines.push(
-        `Guests: ${b.adults} adult${b.adults === 1 ? "" : "s"}${b.children != null ? `, ${b.children} child${b.children === 1 ? "" : "ren"}` : ""}`,
-      );
-    }
-    if (b.roomsBooked != null) lines.push(`Rooms: ${b.roomsBooked}`);
-    if (b.villaSlug) lines.push(`Villa slug: ${b.villaSlug}`);
-    if (b.guestFirstName || b.guestLastName) {
-      lines.push(`Lead guest: ${[b.guestFirstName, b.guestLastName].filter(Boolean).join(" ")}`);
-    }
-    if (b.guestPhone) lines.push(`Phone: ${b.guestPhone}`);
-    if (b.guestContactEmail) lines.push(`Contact email: ${b.guestContactEmail}`);
-    if (b.guestDocumentNumber) lines.push(`ID document: ${b.guestDocumentNumber}`);
-    if (b.expectedArrivalTime) lines.push(`Expected arrival: ${b.expectedArrivalTime}`);
-    const guestAddress = [
-      b.guestAddress,
-      b.guestAddress2,
-      b.guestCity,
-      b.guestRegion,
-      b.guestPostalCode,
-      b.guestCountry,
-    ].filter(Boolean).join(", ");
-    if (guestAddress) lines.push(`Address: ${guestAddress}`);
-    if (b.termsAccepted) {
-      lines.push(
-        `Terms accepted${b.termsAcceptedAt ? `: ${new Date(b.termsAcceptedAt).toLocaleString()}` : ""}`,
-      );
-    }
-    if (b.paymentMethod) lines.push(`Payment: ${b.paymentMethod}`);
-    if (b.specialRequests) lines.push(`Special requests: ${b.specialRequests}`);
-    if (b.notes) lines.push(`Staff notes: ${b.notes}`);
-    if (b.extrasNote) lines.push(`Extras requested: ${b.extrasNote}`);
-    if (Array.isArray(b.extras) && b.extras.length > 0) {
-      const items = b.extras
-        .map((x) => `${x.title}${x.quantity > 1 ? ` ×${x.quantity}` : ""}${x.amount > 0 ? ` (PKR ${x.amount.toLocaleString()})` : ""}`)
-        .join(" · ");
-      lines.push(`Extras items: ${items}`);
-    }
-    if (lines.length === 0) return null;
-    return (
-      <ul className="mt-3 space-y-1.5 font-sans text-[12px] leading-relaxed text-[#5c564c]">
-        {lines.map((line) => (
-          <li key={line}>{line}</li>
-        ))}
-      </ul>
-    );
-  }
 
   return (
     <div className="mx-auto  space-y-8">
@@ -235,7 +189,7 @@ export default function ManagerDashboardPage() {
             </div>
 
             <div className="overflow-x-auto">
-              <table className="w-full min-w-[980px] text-left text-sm">
+              <table className="w-full min-w-[1080px] text-left text-sm">
                 <thead className="bg-[#1c1916] font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-[#c9bfb0]">
                   <tr>
                     <th className="px-4 py-3.5 font-medium md:px-5">Ref</th>
@@ -313,59 +267,54 @@ export default function ManagerDashboardPage() {
                             </Select>
                           </td>
                           <td className="px-4 py-3.5 md:px-5">
-                            <div className="flex flex-wrap items-center gap-2">
-                              {b.status === "PENDING" ? (
-                                <>
-                                  <Button
-                                    type="button"
-                                    size="sm"
-                                    disabled={busy}
-                                    onClick={() => updateStatus(b.id, "CONFIRMED")}
-                                    className="h-9 rounded-lg bg-[#9a7b3a] px-3 font-sans text-[12px] font-semibold text-white hover:bg-[#856a32]"
-                                  >
-                                    {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Check className="h-4 w-4" strokeWidth={2.5} />}
-                                    Confirm
-                                  </Button>
-                                  <Button
-                                    type="button"
-                                    size="sm"
-                                    variant="outline"
-                                    disabled={busy}
-                                    onClick={() => updateStatus(b.id, "CANCELLED")}
-                                    className="h-9 rounded-lg border-[#ddd4c8] bg-white px-3 font-sans text-[12px] font-semibold text-[#1a1816] hover:bg-[#f6f1ea]"
-                                  >
-                                    <XCircle className="h-4 w-4 text-red-600" strokeWidth={2} />
-                                    Decline
-                                  </Button>
-                                </>
-                              ) : null}
-                              <Button
+                            <div className="flex flex-nowrap items-center gap-1.5">
+                              {b.status === "PENDING" && (
+                                <button
+                                  type="button"
+                                  disabled={busy}
+                                  onClick={() => updateStatus(b.id, "CONFIRMED")}
+                                  className={cn(ACTION_BTN, "border-[#9a7b3a] bg-[#9a7b3a] text-white hover:border-[#7f6530] hover:bg-[#7f6530]")}
+                                >
+                                  {busy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Check className="h-3.5 w-3.5" strokeWidth={2.5} />}
+                                  Confirm
+                                </button>
+                              )}
+                              <button
                                 type="button"
-                                size="sm"
-                                variant="outline"
                                 disabled={!canExpand}
+                                aria-expanded={expanded}
                                 onClick={() => setExpandedId(expanded ? null : b.id)}
                                 className={cn(
-                                  "h-9 rounded-lg border-[#ddd4c8] bg-white px-3 font-sans text-[12px] font-semibold text-[#1a1816] hover:bg-[#f6f1ea]",
-                                  !canExpand && "opacity-50",
+                                  ACTION_BTN,
+                                  "border-[#ddd4c8] bg-white text-[#1a1816] hover:border-[#c9a55b]/60 hover:bg-[#faf6ef]",
+                                  expanded && "border-[#c9a55b]/60 bg-[#faf6ef]",
                                 )}
                               >
-                                {expanded ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
+                                {expanded ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
                                 Details
-                              </Button>
-                              {isAdmin && (
-                                <Button
+                              </button>
+                              {isAdmin && b.status !== "CONFIRMED" && (
+                                <button
                                   type="button"
-                                  size="sm"
-                                  variant="outline"
                                   disabled={busy}
                                   onClick={() => deleteBooking(b.id, b.reference)}
                                   aria-label={`Delete booking ${b.reference}`}
-                                  className="h-9 rounded-lg border-rose-200 bg-white px-3 font-sans text-[12px] font-semibold text-rose-700 hover:bg-rose-50 hover:text-rose-800"
+                                  className={cn(ACTION_BTN, "border-rose-200 bg-white text-rose-700 hover:border-rose-600 hover:bg-rose-600 hover:text-white")}
                                 >
-                                  {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Trash2 className="h-4 w-4" />}
+                                  <Trash2 className="h-3.5 w-3.5" />
                                   Delete
-                                </Button>
+                                </button>
+                              )}
+                              {!isAdmin && b.status === "PENDING" && (
+                                <button
+                                  type="button"
+                                  disabled={busy}
+                                  onClick={() => updateStatus(b.id, "CANCELLED")}
+                                  className={cn(ACTION_BTN, "border-[#ddd4c8] bg-white text-[#1a1816] hover:border-rose-300 hover:bg-rose-50 hover:text-rose-800")}
+                                >
+                                  <XCircle className="h-3.5 w-3.5 text-rose-600" strokeWidth={2} />
+                                  Decline
+                                </button>
                               )}
                             </div>
                           </td>
@@ -373,12 +322,7 @@ export default function ManagerDashboardPage() {
                         {expanded && (
                           <tr key={`${b.id}-details`} className="border-t border-[#f2ebe3] bg-[#fbf8f3]">
                             <td colSpan={8} className="px-4 py-4 md:px-5">
-                              <div className="rounded-xl border border-[#efe8de] bg-white px-4 py-3">
-                                <p className="font-sans text-[11px] font-bold uppercase tracking-[0.18em] text-[#9a7b3a]">
-                                  Stay details
-                                </p>
-                                {stayDetailLines(b)}
-                              </div>
+                              <BookingDetailsPanel booking={b} />
                             </td>
                           </tr>
                         )}

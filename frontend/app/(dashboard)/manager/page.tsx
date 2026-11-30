@@ -59,7 +59,7 @@ export default function ManagerDashboardPage() {
 
   async function deleteBooking(id: string, reference: string) {
     const ok = window.confirm(
-      `Delete booking ${reference}? Its expenses will be deleted too. This cannot be undone.`,
+      `Delete booking ${reference}? It will be removed from the dashboard and its villa dates freed up. The record is kept in the database.`,
     );
     if (!ok) return;
     setBusyId(id);

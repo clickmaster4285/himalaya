@@ -262,7 +262,7 @@ export default function ManagerInquiriesPage() {
   }
 
   async function removeInquiry(id: string, fullName: string) {
-    const ok = window.confirm(`Delete inquiry from "${fullName}"? This cannot be undone.`);
+    const ok = window.confirm(`Delete inquiry from "${fullName}"? It will be removed from the dashboard. The record is kept in the database.`);
     if (!ok) return;
 
     setDeletingId(id);

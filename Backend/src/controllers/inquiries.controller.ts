@@ -1,7 +1,7 @@
 import type { Request, Response } from "express";
 import { InquiryM } from "../models/schemas";
 import { getSessionFromRequest } from "../middleware/req-session";
-import { sendInquiryNotificationEmail } from "../services/inquiry-email.service";
+import { sendInquiryNotificationEmail, type InquiryEmailResult } from "../services/inquiry-email.service";
 import { findUserById } from "../services/user.service";
 import { canManageBookings, isSuperAdmin } from "../utils/user-dto";
 
@@ -84,12 +84,10 @@ export async function createInquiry(req: Request, res: Response) {
       status,
     });
 
-    let emailResult = {
+    let emailResult: InquiryEmailResult = {
       emailSent: false,
       staffEmailSent: false,
       guestEmailSent: false,
-      method: undefined as string | undefined,
-      detail: undefined as string | undefined,
     };
 
     try {
@@ -149,7 +147,10 @@ export async function updateInquiry(req: Request, res: Response) {
     if (!id) return res.status(400).json({ error: "Inquiry id is required." });
 
     const status = normalizeInquiryStatus(req.body?.status);
-    const updated = await InquiryM.findByIdAndUpdate(id, { $set: { status } }, { new: true, runValidators: true }).lean();
+    const updated = await InquiryM.findByIdAndUpdate(id, { $set: { status } }, { new: true, runValidators: true }).lean<{
+      _id: unknown;
+      status?: unknown;
+    } | null>();
 
     if (!updated) {
       return res.status(404).json({ error: "Inquiry not found." });

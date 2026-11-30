@@ -10,3 +10,4 @@ bookingsRouter.post("/", bookingsController.createBooking);
 bookingsRouter.post("/:id/send-email", bookingsController.sendBookingEmailRoute);
 bookingsRouter.get("/:id", bookingsController.getBooking);
 bookingsRouter.patch("/:id", bookingsController.patchBooking);
+bookingsRouter.delete("/:id", bookingsController.deleteBooking);

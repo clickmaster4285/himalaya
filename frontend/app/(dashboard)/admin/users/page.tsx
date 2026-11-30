@@ -1,7 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Search, Shield, UsersRound } from "lucide-react";
+import { Search, Shield, UserPlus, UsersRound } from "lucide-react";
+import CreateUserDialog from "./CreateUserDialog";
 import type { SafeUser } from "@/lib/user-public";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -39,6 +40,7 @@ export default function SuperadminUsersPage() {
   const [error, setError] = useState<string | null>(null);
   const [query, setQuery] = useState("");
   const [loading, setLoading] = useState(true);
+  const [createOpen, setCreateOpen] = useState(false);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -100,10 +102,20 @@ export default function SuperadminUsersPage() {
               </p>
             </div>
           </div>
-          <div className="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 font-sans text-[13px] text-[#c9bfb0] backdrop-blur-sm">
-            <UsersRound className="h-4 w-4 text-[#d4b87a]" aria-hidden />
-            <span className="tabular-nums font-semibold text-[#fdf9f3]">{users.length}</span>
-            <span>accounts</span>
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 font-sans text-[13px] text-[#c9bfb0] backdrop-blur-sm">
+              <UsersRound className="h-4 w-4 text-[#d4b87a]" aria-hidden />
+              <span className="tabular-nums font-semibold text-[#fdf9f3]">{users.length}</span>
+              <span>accounts</span>
+            </div>
+            <button
+              type="button"
+              onClick={() => setCreateOpen(true)}
+              className="inline-flex items-center gap-2 rounded-xl bg-[#c9a55b] px-4 py-2.5 font-sans text-[13px] font-semibold text-[#1c1916] transition hover:bg-[#d4b46e]"
+            >
+              <UserPlus className="h-4 w-4" strokeWidth={2.25} aria-hidden />
+              Create user
+            </button>
           </div>
         </div>
       </header>
@@ -222,6 +234,8 @@ export default function SuperadminUsersPage() {
           )}
         </div>
       </div>
+
+      <CreateUserDialog open={createOpen} onOpenChange={setCreateOpen} onCreated={() => load()} />
     </div>
   );
 }

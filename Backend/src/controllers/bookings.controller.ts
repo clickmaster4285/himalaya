@@ -1,6 +1,6 @@
 import type { Request, Response } from "express";
 import { getSessionFromRequest } from "../middleware/req-session";
-import { canManageBookings } from "../utils/user-dto";
+import { canManageBookings, isSuperAdmin } from "../utils/user-dto";
 import { findUserById } from "../services/user.service";
 import {
   listBookingsForStaff,
@@ -8,6 +8,7 @@ import {
   findBookingById,
   createBookingForUser,
   updateBookingById,
+  deleteBookingById,
   listStayOccupiedRangesForVilla,
   hasStayOverlapForVilla,
 } from "../services/booking.service";
@@ -441,4 +442,28 @@ export async function sendBookingEmailRoute(req: Request, res: Response) {
   }
 
   return res.json({ ok: true, ...result });
+}
+
+/** Superadmin only: permanently delete a booking (and its expenses). */
+export async function deleteBooking(req: Request, res: Response) {
+  const session = await getSessionFromRequest(req);
+  if (!session) {
+    return res.status(401).json({ error: "Unauthorized." });
+  }
+
+  const user = await findUserById(session.userId);
+  if (!user?.isActive || !isSuperAdmin(user.role)) {
+    return res.status(403).json({ error: "Forbidden. Only admins can delete bookings." });
+  }
+
+  try {
+    const deleted = await deleteBookingById(String(req.params.id ?? "").trim());
+    if (!deleted) {
+      return res.status(404).json({ error: "Booking not found." });
+    }
+    return res.json({ ok: true });
+  } catch (err) {
+    console.error("[bookings] delete", err);
+    return res.status(500).json({ error: "Could not delete booking." });
+  }
 }

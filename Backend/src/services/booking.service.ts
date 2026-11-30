@@ -1,5 +1,8 @@
 import type { BookingStatus } from "../utils/types";
-import { BookingM, ExpenseM, UserM } from "../models/schemas";
+import { BookingM, UserM } from "../models/schemas";
+
+/** Mongo filter for bookings that have not been soft-deleted (also matches docs without the field). */
+export const NOT_DELETED = { deletedAt: null } as const;
 
 export function generateBookingReference() {
   return `HV-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).slice(2, 7).toUpperCase()}`;
@@ -163,17 +166,17 @@ async function attachUsers(bookings: Array<Record<string, unknown>>): Promise<Bo
 }
 
 export async function listBookingsForStaff() {
-  const rows = await BookingM.find().sort({ createdAt: -1 }).lean();
+  const rows = await BookingM.find({ ...NOT_DELETED }).sort({ createdAt: -1 }).lean();
   return attachUsers(rows as Array<Record<string, unknown>>);
 }
 
 export async function listBookingsForGuest(userId: string) {
-  const rows = await BookingM.find({ userId }).sort({ createdAt: -1 }).lean();
+  const rows = await BookingM.find({ userId, ...NOT_DELETED }).sort({ createdAt: -1 }).lean();
   return attachUsers(rows as Array<Record<string, unknown>>);
 }
 
 export async function findBookingById(id: string) {
-  const row = await BookingM.findById(id).lean();
+  const row = await BookingM.findOne({ _id: id, ...NOT_DELETED }).lean();
   if (!row) return null;
   const [withUser] = await attachUsers([row as Record<string, unknown>]);
   return withUser;
@@ -196,6 +199,7 @@ export function stayRangesOverlap(
 export async function listStayOccupiedRangesForVilla(villaSlug: string) {
   const slug = villaSlug.trim().toLowerCase();
   const rows = await BookingM.find({
+    ...NOT_DELETED,
     experienceType: "Book Your Stay",
     villaSlug: slug,
     status: { $in: ["PENDING", "CONFIRMED"] },
@@ -222,6 +226,7 @@ export async function hasStayOverlapForVilla(
 ): Promise<boolean> {
   const slug = villaSlug.trim().toLowerCase();
   const q: Record<string, unknown> = {
+    ...NOT_DELETED,
     experienceType: "Book Your Stay",
     villaSlug: slug,
     status: { $in: ["PENDING", "CONFIRMED"] },
@@ -321,7 +326,7 @@ export async function updateBookingById(
     extrasNote?: string | null;
   },
 ) {
-  const existing = await BookingM.findById(id).lean();
+  const existing = await BookingM.findOne({ _id: id, ...NOT_DELETED }).lean();
   if (!existing) return null;
   const ex = existing as unknown as {
     status: BookingStatus;
@@ -334,16 +339,20 @@ export async function updateBookingById(
   const nextExtras = data.extras !== undefined ? data.extras : (Array.isArray(ex.extras) ? ex.extras : []);
   const nextExtrasNote = data.extrasNote !== undefined ? data.extrasNote : (ex.extrasNote ?? null);
   await BookingM.updateOne(
-    { _id: id },
+    { _id: id, ...NOT_DELETED },
     { $set: { status: nextStatus, notes: nextNotes, extras: nextExtras, extrasNote: nextExtrasNote } },
   );
   return findBookingById(id);
 }
 
-/** Permanently delete a booking and its linked expenses. Returns false if not found. */
-export async function deleteBookingById(id: string): Promise<boolean> {
-  const result = await BookingM.deleteOne({ _id: id });
-  if (result.deletedCount === 0) return false;
-  await ExpenseM.deleteMany({ bookingId: id });
-  return true;
+/**
+ * Soft-delete a booking: it is hidden everywhere and no longer blocks villa dates,
+ * but the record (and its expenses) stay in the database. Returns false if not found.
+ */
+export async function deleteBookingById(id: string, deletedBy: string): Promise<boolean> {
+  const result = await BookingM.updateOne(
+    { _id: id, ...NOT_DELETED },
+    { $set: { deletedAt: new Date(), deletedBy } },
+  );
+  return result.matchedCount > 0;
 }

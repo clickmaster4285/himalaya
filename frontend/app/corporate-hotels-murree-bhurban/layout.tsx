@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Corporate Hotels in Murree and Bhurban | Himalaya Villas & Resort",
   description: "Corporate hotels in Murree Bhurban for business meetings, conferences, and corporate retreats. Premium facilities, conference rooms, team building activities at Himalaya Villas. Book your corporate event.",
   keywords: "corporate hotels Murree, business hotels Bhurban, corporate retreats Murree, conference facilities Bhurban, business meetings Murree Hills, team building Pakistan, corporate events Himalaya Villas",
@@ -21,4 +22,9 @@ export default function CorporateHotelsLayout({
   children: React.ReactNode;
 }) {
   return children;
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/corporate-hotels-murree-bhurban", baseMetadata);
 }

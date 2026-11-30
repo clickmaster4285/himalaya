@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "Holiday Homes in Murree: Rental Guide, Areas & Prices 2026",
   description:
     "A practical guide to renting a holiday home in Murree — what the term means, where the best areas are, what nightly rates actually cost, and how to book safely.",
@@ -27,4 +28,9 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/holiday-homes-murree", baseMetadata);
 }

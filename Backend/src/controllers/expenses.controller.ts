@@ -28,17 +28,22 @@ export async function listExpenses(req: Request, res: Response) {
     ),
   ];
 
-  const [bookings, users] = await Promise.all([
-    BookingM.find({ _id: { $in: bookingIds } })
+  const [bookings, users, deletedBookings] = await Promise.all([
+    BookingM.find({ _id: { $in: bookingIds }, deletedAt: null })
       .select("_id reference experienceType packageName userId guestFirstName guestLastName guestContactEmail")
       .lean(),
     UserM.find({ _id: { $in: userIds } }).select("_id fullName email").lean(),
+    BookingM.find({ _id: { $in: bookingIds }, deletedAt: { $ne: null } }).select("_id").lean(),
   ]);
+  // Expenses of soft-deleted bookings are kept in the DB but hidden from the list.
+  const deletedBookingIds = new Set((deletedBookings as Array<Record<string, unknown>>).map((b) => String(b._id)));
 
   const bookingMap = new Map((bookings as Array<Record<string, unknown>>).map((b) => [String(b._id), b]));
   const userMap = new Map((users as Array<Record<string, unknown>>).map((u) => [String(u._id), u]));
 
-  const expenses = (rows as Array<Record<string, unknown>>).map((r) => {
+  const expenses = (rows as Array<Record<string, unknown>>)
+    .filter((r) => !deletedBookingIds.has(String(r.bookingId)))
+    .map((r) => {
     const booking = bookingMap.get(String(r.bookingId));
     const customer = userMap.get(String(r.customerUserId));
     const creator = userMap.get(String(r.createdByUserId));
@@ -98,7 +103,7 @@ export async function createExpense(req: Request, res: Response) {
     return res.status(400).json({ error: "bookingId, title, and valid amount are required." });
   }
 
-  const booking = await BookingM.findById(bookingId).select("_id userId").lean();
+  const booking = await BookingM.findOne({ _id: bookingId, deletedAt: null }).select("_id userId").lean();
   if (!booking) return res.status(404).json({ error: "Booking not found." });
   const bookingUserId = (booking as Record<string, unknown>).userId;
 

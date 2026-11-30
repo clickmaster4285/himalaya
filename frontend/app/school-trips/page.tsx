@@ -3,6 +3,7 @@ import { preload } from "react-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SchoolTripsClient from "./SchoolTripsClient";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 import "./school-trips.css";
 
 /* /school-trips — ported from the Clickmasters static reference build (05_Landing_Page/index.html, 8 Nov 2026).
@@ -11,7 +12,7 @@ import "./school-trips.css";
 const TITLE = "School & College Group Trips to Bhurban, Murree | Himalaya Villas";
 const IMG = "/school-trips/images";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: TITLE,
   description:
     "Day excursions, evening programmes and overnight stays for schools, colleges and universities in Bhurban, Murree — about 1 hr 20 min from Islamabad by car. Request a customised group plan and quotation.",
@@ -512,4 +513,9 @@ export default function SchoolTripsPage() {
       </div>
     </>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/school-trips", baseMetadata);
 }

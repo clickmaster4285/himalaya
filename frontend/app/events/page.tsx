@@ -15,11 +15,12 @@ import "./globals.css";
 import { buildWhatsAppBookingUrl } from "@/lib/whatsapp";
 import { trackAndOpen } from "@/lib/trackedClick";
 import EventsHero from "@/components/EventsHero";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 // HIM-TECH-0010: cacheable HTML, regenerated every five minutes.
 export const revalidate = 300;
 
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "Events at Himalaya Villas | Weddings & Celebrations ",
   description:
     "Host weddings, corporate events & celebrations at Himalaya Villas, Bhurban. Scenic mountain venues, indoor-outdoor spaces & full event support.",
@@ -483,4 +484,9 @@ export default function EventsPage() {
       <Footer />
     </div>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/events", baseMetadata);
 }

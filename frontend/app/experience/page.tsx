@@ -4,9 +4,10 @@ import { createPageMetadata } from "@/lib/seo/build-metadata";
 import Image from "next/image";
 import Link from "next/link";
 import ExperienceClient from "./ExperienceClient";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 // Metadata for the page
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "Luxury Experiences in Bhurban, Murree—Himalaya Villas",
   description:
     "Discover premium experiences at our Bhurban estate. Explore unique experiences at Himalaya Villas, Bhurban. Perfect for families & couples.",
@@ -68,4 +69,9 @@ export const chapters = [
 
 export default function ExperiencePage() {
   return <ExperienceClient chapters={chapters} />;
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/experience", baseMetadata);
 }

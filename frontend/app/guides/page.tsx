@@ -4,15 +4,20 @@ import Footer from "@/components/Footer";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { GUIDE_TOPICS, GUIDES_BY_TOPIC, guideHubPath } from "@/lib/guides";
 import { ESTATE_PAGE_GROUPS } from "@/lib/estate-pages";
+import { getDeletedPathsForRender, pathOfSiteUrl } from "@/lib/erp-deleted-pages-server";
+import type { Metadata } from "next";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "Murree and Bhurban Travel Guides",
   description:
     "Guides to Murree, Bhurban and the Galyat: planning a trip, weather by month, getting here, events and where to stay.",
   path: "/guides",
 });
 
-export default function GuidesIndexPage() {
+export default async function GuidesIndexPage() {
+  // ERP Page Delete Requests: deleted guides leave the listing.
+  const deleted = await getDeletedPathsForRender();
   return (
     <div className="min-h-screen bg-white">
       <Navbar theme="light" />
@@ -26,7 +31,7 @@ export default function GuidesIndexPage() {
 
           <div className="mt-14 grid gap-8 md:grid-cols-2">
             {GUIDE_TOPICS.map((topic) => {
-              const guides = GUIDES_BY_TOPIC[topic.id];
+              const guides = GUIDES_BY_TOPIC[topic.id].filter((g) => !deleted.has(pathOfSiteUrl(g.href) ?? ""));
               return (
                 <section key={topic.id} className="rounded-2xl border border-[#e5e1d8] p-7">
                   <h2 className="font-display text-3xl text-neutral-900">
@@ -77,4 +82,9 @@ export default function GuidesIndexPage() {
       <Footer />
     </div>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/guides", baseMetadata);
 }

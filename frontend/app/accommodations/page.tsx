@@ -9,6 +9,7 @@ import AccommodationTypeCards from "@/components/AccommodationTypeCards";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { Users, LayoutGrid, Lock, Sparkles, CalendarCheck } from "lucide-react";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const PAGE_PATH = "/accommodations";
 const META_TITLE = "Accommodation in Murree | Himalaya Villas and Resort";
@@ -33,7 +34,7 @@ const baseMetadata = createPageMetadata({
 });
 
 // Title is already branded: emit it exactly as the SEO team wrote it (no site suffix).
-export const metadata: Metadata = {
+const routeMetadata: Metadata = {
   ...baseMetadata,
   title: { absolute: META_TITLE },
 };
@@ -438,4 +439,9 @@ export default function AccommodationsPage() {
       <Footer />
     </div>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/accommodations", routeMetadata);
 }

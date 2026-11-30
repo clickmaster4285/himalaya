@@ -5,12 +5,17 @@
 // allow-listed tags are created, and the only attributes kept are a validated
 // href on links, src/alt on images and colspan/rowspan on table cells. Unknown
 // tags are unwrapped; script-like tags are dropped together with their content.
+// Also kept: words coloured in the ERP editor (<span data-erp-color> with a
+// plain colour and/or font size), the editor's image size/float styles, and
+// link target/rel exactly as sent.
 // Tables (ERP comparison / difference tables) are wrapped in a horizontally
 // scrollable box, so wide tables never break the layout on phones.
 
 import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
+import type { CSSProperties } from "react";
 import { safeHref, safeImage } from "./cmsContent";
+import { getSiteOrigin } from "@/lib/seo/site-config";
 
 function tagClasses(onDark: boolean): Record<string, string> {
   const body = onDark ? "text-white/80" : "text-[#5c564c]";
@@ -36,8 +41,10 @@ function tagClasses(onDark: boolean): Record<string, string> {
     pre: "font-mono text-sm bg-black/5 p-4 mt-4 overflow-x-auto rounded-sm",
     hr: onDark ? "my-10 border-white/15" : "my-10 border-[#eadfce]",
     br: "",
-    img: "my-6 block h-auto w-full max-w-full rounded-sm",
-    a: "text-[#c9a55b] underline underline-offset-4 hover:text-[#b8944a] transition-colors",
+    img: "my-6 h-auto max-w-full rounded-sm",
+    span: "",
+    // One underline in the link colour, also over bold/underlined words inside it.
+    a: "text-[#c9a55b] underline underline-offset-4 hover:text-[#b8944a] transition-colors [&_strong]:text-inherit [&_b]:text-inherit [&_u]:no-underline",
     // Tables: header row, bold row names (first cell), zebra rows, roomy cells.
     table: `w-full border-collapse text-left text-sm md:text-base [&_tbody_tr>*:first-child]:font-semibold ${
       onDark
@@ -75,7 +82,7 @@ function articleClasses(): Record<string, string> {
     blockquote: "border-l-2 border-[#c9a55b] pl-5 my-8 font-display italic text-xl text-neutral-800",
     strong: "font-semibold text-neutral-900",
     b: "font-semibold text-neutral-900",
-    a: "text-[#8b6914] underline underline-offset-2 hover:text-[#6f5410]",
+    a: "text-[#8b6914] underline underline-offset-2 hover:text-[#6f5410] [&_strong]:text-inherit [&_b]:text-inherit [&_u]:no-underline",
   };
 }
 
@@ -100,6 +107,11 @@ const DROP_TAGS = new Set([
 type Node = {
   tag: string;
   href?: string;
+  target?: string;
+  rel?: string;
+  style?: CSSProperties;
+  /** <span data-erp-color>: words coloured in the ERP editor. */
+  erpColor?: boolean;
   src?: string;
   alt?: string;
   colSpan?: number;
@@ -120,6 +132,49 @@ export function richTextHeadings(html: string): { id: string; text: string }[] {
       return { id: headingId(text), text };
     })
     .filter((h) => h.id);
+}
+
+// Editor styles that survive (see CMS_funt.md, Part A "Images" and "Multi-colour text").
+const COLOR = /^(#[0-9a-f]{3,8}|(rgb|hsl)a?\([\d\s.,%/]{1,60}\)|[a-z]{3,20})$/i;
+const FONT_SIZE = /^\d{1,3}(\.\d{1,2})?(px|em|rem|%)$/;
+const IMG_WIDTH = /^(\d{1,3}(\.\d{1,2})?%|\d{1,4}px)$/;
+const IMG_MARGIN = /^((-?\d{1,4}(\.\d{1,2})?px|0|auto)\s*){1,4}$/;
+const TARGET = /^_(blank|self|parent|top)$/;
+const REL = /^[a-z][a-z\s-]{0,80}$/i;
+
+/** Declarations of a style attribute (lowercased names, values without !important). */
+function declarations(style: string): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const part of style.split(";")) {
+    const i = part.indexOf(":");
+    if (i < 1) continue;
+    const name = part.slice(0, i).trim().toLowerCase();
+    const value = part.slice(i + 1).replace(/!\s*important\s*$/i, "").trim();
+    if (name && value) out[name] = value;
+  }
+  return out;
+}
+
+/** The editor's image format/size: width, max-width:100%, height:auto, float, display:block, margin. */
+function imageStyle(style: string): CSSProperties | undefined {
+  const d = declarations(style);
+  const css: CSSProperties = {};
+  if (d.width && IMG_WIDTH.test(d.width)) css.width = d.width;
+  if (d["max-width"] === "100%") css.maxWidth = "100%";
+  if (d.height === "auto") css.height = "auto";
+  if (d.float === "left" || d.float === "right") css.float = d.float;
+  if (d.display === "block") css.display = "block";
+  if (d.margin && IMG_MARGIN.test(d.margin)) css.margin = d.margin;
+  return Object.keys(css).length ? css : undefined;
+}
+
+/** Coloured / resized words: plain colour and/or font size only. */
+function spanStyle(style: string): CSSProperties | undefined {
+  const d = declarations(style);
+  const css: CSSProperties = {};
+  if (d["font-size"] && FONT_SIZE.test(d["font-size"])) css.fontSize = d["font-size"];
+  if (d.color && COLOR.test(d.color)) css.color = d.color;
+  return Object.keys(css).length ? css : undefined;
 }
 
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
@@ -210,14 +265,27 @@ function parse(html: string): Node {
 
     const allowed = ALLOWED_TAGS.has(name);
     const node: Node = { tag: allowed ? name : "", children: [] };
-    if (name === "a") {
-      const href = /\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/i.exec(attrs);
-      node.href = safeHref(decodeEntities((href?.[1] ?? href?.[2] ?? href?.[3] ?? "").trim()));
-    }
     const attr = (n: string) => {
-      const m = new RegExp(`\\b${n}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`, "i").exec(attrs);
+      const m = new RegExp(`(?:^|\\s)${n}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`, "i").exec(attrs);
       return decodeEntities((m?.[1] ?? m?.[2] ?? m?.[3] ?? "").trim());
     };
+    if (name === "a") {
+      node.href = safeHref(attr("href"));
+      // Kept exactly as the ERP sent them (it already decides same-site vs external).
+      const target = attr("target").toLowerCase();
+      const rel = attr("rel").replace(/\s+/g, " ");
+      if (TARGET.test(target)) node.target = target;
+      if (rel && REL.test(rel)) node.rel = rel;
+      if (node.target === "_blank" && !/noopener/i.test(node.rel ?? "")) {
+        node.rel = `${node.rel ?? ""} noopener noreferrer`.trim();
+      }
+    }
+    if (name === "span") {
+      // Only a coloured/resized span is kept; any other span is unwrapped.
+      node.style = spanStyle(attr("style"));
+      if (node.style) node.erpColor = true;
+      else node.tag = "";
+    }
     if (name === "th" || name === "td") {
       const colSpan = attr("colspan");
       const rowSpan = attr("rowspan");
@@ -227,6 +295,7 @@ function parse(html: string): Node {
     if (name === "img") {
       node.src = safeImage(attr("src"));
       node.alt = attr("alt").slice(0, 300);
+      node.style = imageStyle(attr("style"));
       if (!node.src) continue;
     }
     top().children.push(node);
@@ -272,18 +341,40 @@ function render(node: Node | string, key: number, ctx: RenderContext): ReactNode
       return <hr key={key} className={className} />;
     case "img":
       // Plain <img>: ERP uploads come from hosts next/image is not configured for.
-      // eslint-disable-next-line @next/next/no-img-element
-      return node.src ? <img key={key} src={node.src} alt={node.alt ?? ""} className={className} loading="lazy" decoding="async" /> : null;
-    case "a":
-      if (!node.href) return <Fragment key={key}>{children}</Fragment>;
-      if (node.href.startsWith("/")) {
-        return <Link key={key} href={node.href} className={className}>{children}</Link>;
-      }
-      return /^https?:/i.test(node.href) ? (
-        <a key={key} href={node.href} className={className} target="_blank" rel="noopener noreferrer">{children}</a>
-      ) : (
-        <a key={key} href={node.href} className={className}>{children}</a>
+      if (!node.src) return null;
+      return (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          key={key}
+          src={node.src}
+          alt={node.alt ?? ""}
+          // Sized in the editor: keep its width/float on desktop; full width, no float on phones.
+          className={`${className} ${
+            node.style?.width || node.style?.float ? "max-md:!float-none max-md:!w-full max-md:!mx-0" : "block w-full"
+          }`}
+          style={node.style}
+          loading="lazy"
+          decoding="async"
+        />
       );
+    case "span":
+      return (
+        <span key={key} style={node.style} data-erp-color={node.erpColor ? "" : undefined}>
+          {children}
+        </span>
+      );
+    case "a": {
+      if (!node.href) return <Fragment key={key}>{children}</Fragment>;
+      const local = sameSitePath(node.href);
+      if (local && !node.target) {
+        return <Link key={key} href={local} className={className} rel={node.rel}>{children}</Link>;
+      }
+      return (
+        <a key={key} href={node.href} className={className} target={node.target} rel={node.rel}>
+          {children}
+        </a>
+      );
+    }
     case "table": {
       // Wide tables scroll sideways inside their box instead of widening the page.
       const columns = Math.max(0, ...rowsOf(node).map((row) => row.children.filter((c) => typeof c !== "string").length));
@@ -306,6 +397,21 @@ function render(node: Node | string, key: number, ctx: RenderContext): ReactNode
       return <Tag key={key} id={id} className={className}>{children}</Tag>;
     }
   }
+}
+
+/** Path for a link to this site (relative or absolute on our domain), else null. */
+function sameSitePath(href: string): string | null {
+  if (href.startsWith("/") && !href.startsWith("//")) return href;
+  try {
+    const url = new URL(href);
+    const site = new URL(getSiteOrigin());
+    if (/^https?:$/.test(url.protocol) && url.hostname.replace(/^www\./, "") === site.hostname.replace(/^www\./, "")) {
+      return `${url.pathname}${url.search}${url.hash}` || "/";
+    }
+  } catch {
+    // not an absolute URL
+  }
+  return null;
 }
 
 /** The rows of a table (directly or in its thead/tbody/tfoot). */
@@ -331,5 +437,10 @@ export default function CmsRichText({
   const article = variant === "article";
   const classes = article ? articleClasses() : tagClasses(onDark);
   const ctx: RenderContext = { classes, anchors: article, onDark: !article && onDark, cell: false };
-  return <div className={className}>{parse(html).children.map((child, i) => render(child, i, ctx))}</div>;
+  // flow-root: images floated in the editor stay inside the text block.
+  return (
+    <div className={`flow-root ${className ?? ""}`.trim()}>
+      {parse(html).children.map((child, i) => render(child, i, ctx))}
+    </div>
+  );
 }

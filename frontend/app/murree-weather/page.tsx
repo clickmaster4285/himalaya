@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ContentReviewNote } from "@/components/seo/ContentReviewNote";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Murree Weather by Season and Month | Himalaya Villas & Resort",
   description: "Murree weather guide with seasonal patterns, a monthly breakdown, and the best time to visit. Check the Pakistan Meteorological Department for the latest forecast before you travel.",
   authors: [{ name: "Himalaya Villas & Resorts" }],
@@ -557,4 +558,9 @@ export default function MurreeWeatherPage() {
       <Footer />
     </div>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/murree-weather", baseMetadata);
 }

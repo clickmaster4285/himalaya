@@ -6,8 +6,9 @@ import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { absoluteUrl } from "@/lib/seo/site-config";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   title: "Guest House in Murree: Rates, Areas & How to Pick the Best One (2026)",
   description:
     "The complete guide to guest houses in Murree — types, realistic 2026 rates, the best areas, what to verify before paying, and the private estate that tops the category.",
@@ -629,4 +630,9 @@ export default function GuestHouseMurreePage() {
       <Footer />
     </section>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/guest-house-murree", baseMetadata);
 }

@@ -82,7 +82,20 @@ export type CmsPageSummary = {
   slug: string;
   pageType: string;
   publishedAt: string;
+  /** Last change in the ERP (sitemap lastmod). */
+  updatedAt: string;
   noindex: boolean;
+};
+
+/** An ERP blog page as a card on the /blogs listing (same shape as the site's own posts). */
+export type CmsBlogCard = {
+  slug: string;
+  href: string;
+  title: string;
+  excerpt: string;
+  date: string;
+  readMinutes: number;
+  coverImage: string;
 };
 
 /**
@@ -104,7 +117,25 @@ export async function getCmsPage(slug: string): Promise<CmsPage | null> {
     const [page, deleted] = await Promise.all([fetchCmsPageCached(slug), getDeletedPathsForRender()]);
     if (!page || deleted.has(normalizeEditPath(slug))) return null;
     if (!deleted.size) return page;
-    return { ...page, posts: page.posts.filter((post) => !deleted.has(pathOfSiteUrl(post.url) ?? "")) };
+    const live = (url: unknown) => !deleted.has(pathOfSiteUrl(typeof url === "string" ? url : "") ?? "");
+    return {
+      ...page,
+      posts: page.posts.filter((post) => live(post.url)),
+      // Hand-picked posts (Blog Posts / Related Posts, mode "manual") lose deleted pages too.
+      sections: page.sections.map((section) =>
+        section.content.mode === "manual" && Array.isArray(section.content.items)
+          ? {
+              ...section,
+              content: {
+                ...section.content,
+                items: section.content.items.filter(
+                  (item) => !(item && typeof item === "object") || live((item as Record<string, unknown>).url),
+                ),
+              },
+            }
+          : section,
+      ),
+    };
   } catch (error) {
     console.error(`[cms] failed to fetch page ${slug}:`, error instanceof Error ? error.message : error);
     return null;
@@ -189,6 +220,7 @@ async function fetchCmsPages(): Promise<CmsPageSummary[]> {
     slug: str(p.slug),
     pageType: str(p.pageType),
     publishedAt: str(p.publishedAt),
+    updatedAt: str(p.updatedAt),
     noindex: p.noindex === true,
   }));
 }
@@ -210,6 +242,43 @@ export async function getCmsPages(): Promise<CmsPageSummary[]> {
     console.error("[cms] failed to list pages:", error instanceof Error ? error.message : error);
     return [];
   }
+}
+
+// Words in a page's text content, for the "N min" read time on blog cards.
+function wordCount(value: unknown): number {
+  if (typeof value === "string") return value.replace(/<[^>]*>/g, " ").split(/\s+/).filter(Boolean).length;
+  if (Array.isArray(value)) return value.reduce((n: number, v) => n + wordCount(v), 0);
+  if (value && typeof value === "object") return Object.values(value).reduce((n: number, v) => n + wordCount(v), 0);
+  return 0;
+}
+
+const BLOG_CARD_FALLBACK_IMAGE = "/assets/journal-group-new.jpg";
+
+/**
+ * Published ERP blog pages (pageType "blog") as /blogs listing cards, newest
+ * first, without deleted pages. Image: featuredImage, else seo.ogImage. Excerpt:
+ * seo.metaDescription. The list has neither, so each page is read through the
+ * cached getCmsPage (tag cms-page). Empty on any ERP error.
+ */
+export async function getCmsBlogCards(): Promise<CmsBlogCard[]> {
+  const summaries = (await getCmsPages()).filter((p) => p.pageType === "blog" && isCmsSlug(p.slug));
+  const pages = await Promise.all(summaries.map((s) => getCmsPage(s.slug)));
+  const cards: CmsBlogCard[] = [];
+  summaries.forEach((summary, i) => {
+    const page = pages[i];
+    if (!page) return; // deleted, unpublished or unreachable
+    const date = page.publishedAt || summary.publishedAt || summary.updatedAt;
+    cards.push({
+      slug: page.slug.replace(/^\//, ""),
+      href: page.slug,
+      title: page.title || summary.title,
+      excerpt: page.seo.metaDescription,
+      date,
+      readMinutes: Math.max(1, Math.round(wordCount(page.sections.map((s) => s.content)) / 200)),
+      coverImage: page.featuredImage || page.seo.ogImage || BLOG_CARD_FALLBACK_IMAGE,
+    });
+  });
+  return cards.sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
 }
 
 /* ------------------------------ metadata ------------------------------ */
@@ -255,7 +324,8 @@ export function buildCmsMetadata(page: CmsPage | null): Metadata {
   const ogImageSource = [seo.ogImage, page.featuredImage, str(heroImage?.image), str(heroImage?.backgroundImage)].find(
     (v) => isHttpUrl(v) || (v.startsWith("/") && !v.startsWith("//")),
   );
-  const isArticle = page.pageType === "blog";
+  // Same set of types that render in the article layout (CmsArticle.tsx).
+  const isArticle = ["blog", "article", "post", "news"].includes(page.pageType.toLowerCase());
   const noindex = /noindex/i.test(seo.robots);
 
   const metadata = createPageMetadata({
@@ -270,6 +340,9 @@ export function buildCmsMetadata(page: CmsPage | null): Metadata {
     noindex,
   });
 
+  // The ERP title is final: no site brand suffix (createPageMetadata adds one
+  // to code-owned pages), no root title template.
+  metadata.title = { absolute: title };
   if (!description) delete metadata.description;
   const ogTitle = seo.ogTitle || title;
   const ogDescription = seo.ogDescription || description || undefined;

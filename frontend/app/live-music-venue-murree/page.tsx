@@ -6,9 +6,10 @@ import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { absoluteUrl } from "@/lib/seo/site-config";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 // --- Metadata & SEO Specification ---
-export const metadata: Metadata = createPageMetadata({
+const baseMetadata: Metadata = createPageMetadata({
   // Title shortened to avoid truncation with site suffix: " | Himalaya Villas & Resort"
   title: "Live Music Venue in Murree & Bhurban (2026 Guide)",
   description:
@@ -1308,4 +1309,9 @@ export default function LiveMusicVenuePage() {
       <Footer />
     </section>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/live-music-venue-murree", baseMetadata);
 }

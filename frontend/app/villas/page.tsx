@@ -18,6 +18,7 @@ import {
   Home,
   CalendarCheck,
 } from "lucide-react";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const PAGE_PATH = "/villas";
 const META_TITLE = "Book Villas in Murree | Himalaya Villas and Resort";
@@ -39,7 +40,7 @@ const baseMetadata = createPageMetadata({
 });
 
 // Title is already branded — emit it exactly as written (no site suffix).
-export const metadata: Metadata = {
+const routeMetadata: Metadata = {
   ...baseMetadata,
   title: { absolute: META_TITLE },
 };
@@ -553,4 +554,9 @@ export default function VillasPage() {
       <Footer />
     </div>
   );
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/villas", routeMetadata);
 }

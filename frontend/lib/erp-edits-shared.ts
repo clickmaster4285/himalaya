@@ -41,7 +41,17 @@ export type ErpEdit =
       /** Custom sections only: the section's own CSS, nested in its scope (isSafeCustomCss). */
       css?: string;
       theme: [tag: ErpThemeTag, styles: ErpStyle[]][];
+    }
+  | {
+      /** Copy & paste of any element, or an icon from the ERP icon library. */
+      type: 'sectionPaste';
+      selector: string;
+      id: string;
+      position: ErpPastePosition;
+      html: string;
     };
+
+export type ErpPastePosition = 'before' | 'after' | 'inside' | 'start';
 
 /**
  * Selectors that point at (or inside) a copy made by a sectionDuplicate edit,
@@ -226,6 +236,8 @@ function parseTheme(raw: unknown): [ErpThemeTag, ErpStyle[]][] {
 }
 
 const position = (v: unknown): 'before' | 'after' => (v === 'before' ? 'before' : 'after');
+const pastePosition = (v: unknown): ErpPastePosition =>
+  v === 'before' || v === 'inside' || v === 'start' ? v : 'after';
 
 function parsePatch(raw: unknown): ErpEdit | null {
   const patch = obj(raw);
@@ -280,6 +292,11 @@ function parseOperation(raw: unknown): ErpEdit | null {
         ...(css ? { css } : {}),
       };
     }
+    case 'paste':
+      if (!isCopyId(op.id) || typeof op.html !== 'string' || !op.html.trim() || op.html.length > MAX_SECTION_HTML_LENGTH) {
+        return null;
+      }
+      return { type: 'sectionPaste', selector: sel, id: op.id, position: pastePosition(op.position), html: op.html };
     default:
       return null;
   }

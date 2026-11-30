@@ -444,7 +444,7 @@ export async function sendBookingEmailRoute(req: Request, res: Response) {
   return res.json({ ok: true, ...result });
 }
 
-/** Superadmin only: permanently delete a booking (and its expenses). */
+/** Superadmin only: soft-delete a booking (kept in the database, hidden from the app). */
 export async function deleteBooking(req: Request, res: Response) {
   const session = await getSessionFromRequest(req);
   if (!session) {
@@ -457,7 +457,7 @@ export async function deleteBooking(req: Request, res: Response) {
   }
 
   try {
-    const deleted = await deleteBookingById(String(req.params.id ?? "").trim());
+    const deleted = await deleteBookingById(String(req.params.id ?? "").trim(), user.id);
     if (!deleted) {
       return res.status(404).json({ error: "Booking not found." });
     }

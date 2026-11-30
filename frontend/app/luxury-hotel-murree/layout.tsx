@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { withEditedPageSeo } from "@/lib/erp-edits";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "5-Star Luxury Hotel Murree | Premium Suites | World-Class Service | Himalaya Villas",
   description: "5-star luxury hotel in Murree with premium suites and world-class service at Himalaya Villas Bhurban. Elegant accommodations, fine dining, spa services. Experience ultimate luxury hospitality in Murree Hills.",
   keywords: "5-star hotel Murree, luxury suites Bhurban, premium hotel Murree Hills, world-class hospitality Pakistan, deluxe accommodation Himalaya Villas, upscale rooms Murree, high-end suites Bhurban",
@@ -21,4 +22,9 @@ export default function LuxuryHotelLayout({
   children: React.ReactNode;
 }) {
   return children;
+}
+
+/** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
+export async function generateMetadata(): Promise<Metadata> {
+  return withEditedPageSeo("/luxury-hotel-murree", baseMetadata);
 }

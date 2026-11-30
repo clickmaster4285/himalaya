@@ -32,6 +32,8 @@ const BookingSchema = new mongoose.Schema(
     },
     notes: { type: String, default: null },
     userId: { type: String, default: null, index: true },
+    deletedAt: { type: Date, default: null, index: true },
+    deletedBy: { type: String, default: null },
     /** Villa stay flow — optional for legacy / non-stay bookings */
     villaSlug: { type: String, default: null },
     checkOutDate: { type: Date, default: null },
@@ -150,6 +152,8 @@ const InquirySchema = new mongoose.Schema(
       trim: true,
       lowercase: true,
     },
+    deletedAt: { type: Date, default: null, index: true },
+    deletedBy: { type: String, default: null },
   },
   { timestamps: true, collection: "Inquiry" },
 );

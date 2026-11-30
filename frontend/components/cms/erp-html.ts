@@ -98,9 +98,14 @@ const IFRAME_SRC = [
   /^https:\/\/www\.google\.com\/maps/i,
 ];
 
-// <span style="font-size:…"> on selected words is the only inline style kept
-// outside custom sections.
+// <span style="font-size:…; color:…" data-erp-color> on selected words or
+// letters (multi-colour text), and text-align on paragraphs and headings, are
+// the only inline styles kept outside custom sections.
 const FONT_SIZE = /^\d{1,3}(\.\d{1,2})?(px|em|rem|%)$/;
+// Plain colours only (no url(), var(), expressions).
+export const ERP_COLOR = /^(#[0-9a-f]{3,8}|(rgb|hsl)a?\([\d\s.,%/]{1,60}\)|[a-z]{3,20})$/i;
+const TEXT_ALIGN = /^(left|center|right|justify)$/i;
+const ALIGNABLE = /^(p|h[1-6])$/;
 const RENAME: Record<string, string> = { h1: 'h2', h5: 'h4', h6: 'h4' };
 const BUTTON_CLASS = new Set(['erp-btn', 'erp-btn erp-btn-outline']);
 const CARD_CLASS = new Set(['erp-cards', 'erp-card']);
@@ -143,15 +148,43 @@ function rename(element: Element, tag: string): Element {
   return replacement;
 }
 
-function fontSizeSpan(element: Element) {
-  const size = /(?:^|;)\s*font-size\s*:\s*([^;]+)/i.exec(element.getAttribute('style') || '')?.[1]?.trim();
-  if (!size || !FONT_SIZE.test(size)) return unwrap(element);
+/** Value of one declaration in a style attribute, without `!important`. */
+function declared(style: string, property: string): string {
+  const match = new RegExp(`(?:^|;)\\s*${property}\\s*:\\s*([^;]+)`, 'i').exec(style)?.[1] ?? '';
+  return match.replace(/!\s*important\s*$/i, '').trim();
+}
+
+/**
+ * Words or letters styled in the text editor: keeps only a valid font-size
+ * and/or plain colour, plus the data-erp-color marker. The colour keeps
+ * `!important` so site rules (e.g. `h1 span{color:…}`) can't override it.
+ * Unwrapped when nothing allowed is left.
+ */
+function styledSpan(element: Element) {
+  const style = element.getAttribute('style') || '';
+  const size = declared(style, 'font-size');
+  const color = declared(style, 'color');
+  const marked = element.hasAttribute('data-erp-color');
+  const parts: string[] = [];
+  if (size && FONT_SIZE.test(size)) parts.push(`font-size:${size}`);
+  if (color && ERP_COLOR.test(color)) parts.push(`color:${color} !important`);
+  if (!parts.length) return unwrap(element);
   for (const { name } of Array.from(element.attributes)) element.removeAttribute(name);
-  element.setAttribute('style', `font-size:${size}`);
+  element.setAttribute('style', parts.join(';'));
+  if (marked || color) element.setAttribute('data-erp-color', '');
+}
+
+/** Keeps only `text-align` on paragraphs and headings in normal/rich HTML. */
+function alignOnly(node: Element, original: string | null) {
+  const align = declared(original || '', 'text-align');
+  if (align && TEXT_ALIGN.test(align)) node.setAttribute('style', `text-align:${align.toLowerCase()}`);
 }
 
 function keepAttribute(mode: ErpHtmlMode, tag: string, name: string, svg: boolean): boolean {
-  if (name.startsWith('on') || name.startsWith('data-erp')) return false;
+  if (name.startsWith('on')) return false;
+  // ERP markers are set by the applier itself (data-erp-clone…); only the
+  // coloured-words marker may come from the HTML.
+  if (name.startsWith('data-erp') && name !== 'data-erp-color') return false;
   if ((ATTRS[mode][tag] || []).includes(name)) return true;
   if (mode !== 'custom') return false;
   if (CUSTOM_GLOBAL_ATTRS.has(name) || /^(aria|data)-[a-z0-9_.-]+$/.test(name)) return true;
@@ -246,7 +279,8 @@ function cleanElement(element: Element, mode: ErpHtmlMode) {
   if (mode !== 'custom' && MEDIA.has(tag)) return element.remove();
   // SVG tags only count inside an <svg>; HTML-namespace look-alikes are unwrapped.
   if (SVG_TAGS.has(tag) && !svg) return unwrap(element);
-  if (tag === 'span' && mode !== 'custom') return fontSizeSpan(element);
+  if (tag === 'span' && mode !== 'custom') return styledSpan(element);
+  const originalStyle = element.getAttribute('style');
 
   let node = element;
   if (mode === 'section' && RENAME[tag]) node = rename(element, RENAME[tag]);
@@ -254,6 +288,7 @@ function cleanElement(element: Element, mode: ErpHtmlMode) {
 
   const finalTag = node.localName.toLowerCase();
   cleanAttributes(node, mode, finalTag, svg);
+  if (mode !== 'custom' && ALIGNABLE.test(finalTag)) alignOnly(node, originalStyle);
   cleanSpecial(node, mode, finalTag);
 }
 

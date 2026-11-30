@@ -115,6 +115,14 @@ export default function ManagerInquiriesPage() {
   const [deletingId, setDeletingId] = useState<string | null>(null);
   const [currentPage, setCurrentPage] = useState(1);
   const ITEMS_PER_PAGE = 5;
+  const [isAdmin, setIsAdmin] = useState(false);
+
+  useEffect(() => {
+    fetch("/api/auth/me", { credentials: "include" })
+      .then((r) => r.json())
+      .then((d) => setIsAdmin(d.user?.role === "SUPERADMIN"))
+      .catch(() => setIsAdmin(false));
+  }, []);
 
 
 
@@ -543,7 +551,8 @@ export default function ManagerInquiriesPage() {
                   {open ? <ChevronUp className="h-5 w-5" /> : <ChevronDown className="h-5 w-5" />}
                 </span>
               </button>
-              {/* <Button
+              {isAdmin && (
+              <Button
                 type="button"
                 variant="outline"
                 size="icon"
@@ -557,7 +566,8 @@ export default function ManagerInquiriesPage() {
                 ) : (
                   <Trash2 className="h-4 w-4" />
                 )}
-              </Button> */}
+              </Button>
+              )}
             </div>
 
             {open && (

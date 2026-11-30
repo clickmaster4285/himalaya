@@ -74,3 +74,20 @@ export async function updateUserRole(id: string, role: Role) {
   if (!doc) throw new Error("NOT_FOUND");
   return mapUser(doc as unknown as Parameters<typeof mapUser>[0]);
 }
+
+/** Admin-created account: active immediately so the person can log in with these credentials. */
+export async function createUserWithRole(params: {
+  fullName: string;
+  email: string;
+  passwordHash: string;
+  role: Role;
+}) {
+  const doc = await UserM.create({
+    fullName: params.fullName.trim(),
+    email: params.email.trim().toLowerCase(),
+    passwordHash: params.passwordHash,
+    role: params.role,
+    isActive: true,
+  });
+  return mapUser(doc.toObject() as Parameters<typeof mapUser>[0]);
+}

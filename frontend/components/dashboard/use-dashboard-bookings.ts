@@ -8,6 +8,7 @@ export type DashboardBooking = {
   experienceType: string;
   packageName: string;
   bookingDate: string;
+  createdAt?: string;
   totalAmount: number;
   status: string;
   user: { fullName: string; email: string; id?: string };

@@ -6,6 +6,8 @@ const links = [
   { href: "/admin/villas", label: "Villas", icon: "building" as const },
   { href: "/admin/packages", label: "Packages", icon: "box" as const },
   { href: "/admin/expenses", label: "Expenses", icon: "money" as const },
+  { href: "/admin/inquiries", label: "Inquiries", icon: "inquiries" as const },
+  { href: "/admin/activity-tracking", label: "Activity Tracking", icon: "activity" as const },
   { href: "/admin/users", label: "Users & roles", icon: "users" as const },
 ];
 

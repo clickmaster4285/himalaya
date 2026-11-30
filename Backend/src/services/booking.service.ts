@@ -1,5 +1,5 @@
 import type { BookingStatus } from "../utils/types";
-import { BookingM, UserM } from "../models/schemas";
+import { BookingM, ExpenseM, UserM } from "../models/schemas";
 
 export function generateBookingReference() {
   return `HV-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).slice(2, 7).toUpperCase()}`;
@@ -338,4 +338,12 @@ export async function updateBookingById(
     { $set: { status: nextStatus, notes: nextNotes, extras: nextExtras, extrasNote: nextExtrasNote } },
   );
   return findBookingById(id);
+}
+
+/** Permanently delete a booking and its linked expenses. Returns false if not found. */
+export async function deleteBookingById(id: string): Promise<boolean> {
+  const result = await BookingM.deleteOne({ _id: id });
+  if (result.deletedCount === 0) return false;
+  await ExpenseM.deleteMany({ bookingId: id });
+  return true;
 }

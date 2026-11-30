@@ -3,7 +3,7 @@ import { InquiryM } from "../models/schemas";
 import { getSessionFromRequest } from "../middleware/req-session";
 import { sendInquiryNotificationEmail } from "../services/inquiry-email.service";
 import { findUserById } from "../services/user.service";
-import { canManageBookings } from "../utils/user-dto";
+import { canManageBookings, isSuperAdmin } from "../utils/user-dto";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const VALID_INQUIRY_STATUSES = ["pending", "contacted", "interested", "booked", "closed"] as const;
@@ -168,8 +168,8 @@ export async function deleteInquiry(req: Request, res: Response) {
     if (!session) return res.status(401).json({ error: "Unauthorized." });
 
     const me = await findUserById(session.userId);
-    if (!me?.isActive || !canManageBookings(me.role)) {
-      return res.status(403).json({ error: "Forbidden." });
+    if (!me?.isActive || !isSuperAdmin(me.role)) {
+      return res.status(403).json({ error: "Forbidden. Only admins can delete inquiries." });
     }
 
     const id = String(req.params.id ?? "").trim();

@@ -50,30 +50,9 @@ function RoomCard({ room }: { room: Room }) {
         <div className="mt-5 h-px w-full bg-[#ece5d3]" />
 
         <div className="mt-4 flex flex-col gap-3">
-          {/* Price and View Detail row */}
-          <div className="flex items-center justify-between">
-            <p className="font-serif italic text-xl text-[#2b2b2b]">
-              PKR {room.price}
-            </p>
-
-            <a
-              href={`/villas/${room.href}`}
-              onClick={(e) =>
-                trackClick(e, {
-                  eventType: "villa_view_detail_click",
-                  elementId: `view_detail_${room.href}`,
-                  metadata: {
-                    villa: room.name,
-                    tag: room.tag,
-                    price: room.price,
-                    slug: room.href,
-                  },
-                })
-              }
-            >
-              View Detail
-            </a>
-          </div>
+          <p className="font-serif italic text-xl text-[#2b2b2b]">
+            PKR {room.price}
+          </p>
 
           {/* Book Now row */}
           <Link

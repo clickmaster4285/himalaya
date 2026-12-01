@@ -1,11 +1,4 @@
-const BOOK_STAY_PATH = "/book/stay";
-
+/** Booking link for a stay: the villa page itself carries the dates/guests booking flow. */
 export function getVillaBookingHref(villaSlug: string): string {
-  const params = new URLSearchParams({
-    villa: villaSlug,
-    adults: "1",
-    children: "0",
-    rooms: "1",
-  });
-  return `${BOOK_STAY_PATH}?${params.toString()}`;
+  return `/villas/${encodeURIComponent(villaSlug)}`;
 }

@@ -449,12 +449,6 @@ export default function RoomsPage() {
                       </div>
                       <div className="flex gap-3">
                         <Link
-                          href={`/villas/${room.slug}`}
-                          className="inline-block px-5 py-2.5 border border-[#c9a55b] text-[#8b6914] text-xs font-semibold rounded-lg hover:bg-[#faf7f1] transition-colors"
-                        >
-                          View Details
-                        </Link>
-                        <Link
                           href={getVillaBookingHref(room.slug)}
                           className="inline-block px-5 py-2.5 bg-[#c9a55b] text-white text-xs font-semibold rounded-lg hover:bg-[#a98741] transition-colors"
                         >

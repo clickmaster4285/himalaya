@@ -2,7 +2,7 @@ import type { BookingStatus } from "../utils/types";
 import { BookingM, UserM } from "../models/schemas";
 
 /** Mongo filter for bookings that have not been soft-deleted (also matches docs without the field). */
-export const NOT_DELETED = { deletedAt: null } as const;
+export const NOT_DELETED = { isDeleted: { $ne: true } } as const;
 
 export function generateBookingReference() {
   return `HV-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).slice(2, 7).toUpperCase()}`;
@@ -352,7 +352,7 @@ export async function updateBookingById(
 export async function deleteBookingById(id: string, deletedBy: string): Promise<boolean> {
   const result = await BookingM.updateOne(
     { _id: id, ...NOT_DELETED },
-    { $set: { deletedAt: new Date(), deletedBy } },
+    { $set: { isDeleted: true, deletedAt: new Date(), deletedBy } },
   );
   return result.matchedCount > 0;
 }

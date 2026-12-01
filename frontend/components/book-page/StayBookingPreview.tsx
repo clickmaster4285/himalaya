@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import {
   CalendarDays,
   Check,
@@ -23,6 +23,8 @@ interface StayBookingPreviewProps {
   initialAdults?: string;
   initialChildren?: string;
   initialRooms?: string;
+  /** Extra page content shown below the booking panel; hidden during checkout. */
+  extraContent?: ReactNode;
 }
 
 function getLocalDateInputValue(): string {
@@ -57,6 +59,7 @@ export default function StayBookingPreview({
   initialAdults = "1",
   initialChildren = "0",
   initialRooms = "1",
+  extraContent,
 }: StayBookingPreviewProps) {
   const images = room.images.length ? room.images : ["/assets/villas/placeholder.jpg"];
   const [activeImageIndex, setActiveImageIndex] = useState(0);
@@ -204,6 +207,7 @@ export default function StayBookingPreview({
   }
 
   return (
+    <>
     <main className="min-h-[70vh] bg-white">
       <div className="mx-auto max-w-7xl px-4 pb-10 pt-24 sm:px-6 lg:px-8 lg:pb-14 lg:pt-28">
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-sm text-neutral-500">
@@ -483,5 +487,7 @@ export default function StayBookingPreview({
         </div>
       </div>
     </main>
+    {extraContent}
+    </>
   );
 }

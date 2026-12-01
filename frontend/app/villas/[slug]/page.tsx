@@ -1,12 +1,11 @@
 // app/villas/[slug]/page.tsx
 import type { Metadata } from "next";
-import Image from "next/image";
 import { amenityImages, roomsBySlug } from "@/content/villas/villa-content";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import RoomDetailClient from "./VillasClient";
+import StayBookingPreview from "@/components/book-page/StayBookingPreview";
 import VirtualExperienceSection from "@/components/VirtualExperienceSection";
-import { getUsedSectionImages } from "@/components/VillaRoomSeoContent";
+import VillaRoomSeoContent, { getUsedSectionImages } from "@/components/VillaRoomSeoContent";
 import VillaImageGallery from "@/components/VillaImageGallery";
 import VillaAmenitiesSection from "@/components/VillaAmenitiesSection";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
@@ -64,64 +63,39 @@ export default async function RoomDetail({ params }: { params: Promise<{ slug: s
   if (!room) return <CmsRoute path={`/villas/${slug.toLowerCase()}`} />;
 
   const usedInline = getUsedSectionImages(room);
-  const heroImage = room.images[0];
 
   return (
     <div className="min-h-screen bg-white">
-      <Navbar />
+      <Navbar solid />
 
-      {/* Hero — full-bleed image with overlay */}
-      <section className="relative min-h-150 overflow-hidden">
-        <div className="absolute inset-0">
-          <Image
-            src={heroImage || "/assets/villas/placeholder.jpg"}
-            alt={room.name}
-            fill
-            className="object-cover"
-            priority
-          />
-        </div>
-        <div className="absolute inset-0 bg-black/50" />
+      {/* Stay details + booking flow (dates, availability, checkout). */}
+      <StayBookingPreview
+        key={room.slug}
+        room={room}
+        extraContent={
+          <>
+            {/* Room SEO sections + FAQs (with FAQ schema) */}
+            <section className="mx-auto max-w-7xl px-4 pb-6 sm:px-6 lg:px-8">
+              <div className="prose prose-lg max-w-none">
+                <VillaRoomSeoContent room={room} />
+              </div>
+            </section>
 
-        <div className="relative z-10 flex items-center justify-center min-h-150 px-6">
-          <div className="text-center text-white max-w-4xl">
-            <div className="flex items-center justify-center gap-3 text-[#c9a55b] text-[10px] md:text-[11px] font-bold uppercase tracking-[0.2em] mb-6">
-              <span className="h-px w-8 bg-[#c9a55b]"></span>
-              <span>
-                {room.collection} · {room.tag}
-              </span>
-              <span className="h-px w-8 bg-[#c9a55b]"></span>
-            </div>
-            <h1 className="font-display text-4xl md:text-6xl lg:text-7xl leading-tight mb-6">
-              {room.h1 ?? room.name}
-            </h1>
-            <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto">
-              {room.description}
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Main content */}
-      <RoomDetailClient room={room} />
-
-      {/* Leftover images gallery */}
-      <VillaImageGallery
-        images={room.images}
-        roomName={room.name}
-        exclude={[...usedInline, heroImage].filter(Boolean) as string[]}
-        heading="More Views"
-      />
- <VillaAmenitiesSection
-          amenities={room.amenities}
-          imageByAmenity={amenityImages}
-         
-        />
-      <VirtualExperienceSection />
-      <RelatedGuides
-        heading="Before you book"
-        guides={featuredGuides(["stays", "getting-here", "weather-and-seasons"], slug)}
-        hub={{ href: guideHubPath("getting-here"), title: "Getting Here" }}
+            <VillaImageGallery
+              images={room.images}
+              roomName={room.name}
+              exclude={usedInline}
+              heading="More Views"
+            />
+            <VillaAmenitiesSection amenities={room.amenities} imageByAmenity={amenityImages} />
+            <VirtualExperienceSection />
+            <RelatedGuides
+              heading="Before you book"
+              guides={featuredGuides(["stays", "getting-here", "weather-and-seasons"], slug)}
+              hub={{ href: guideHubPath("getting-here"), title: "Getting Here" }}
+            />
+          </>
+        }
       />
       <Footer />
     </div>

@@ -7,6 +7,8 @@ import { ERP_PREVIEW_PATH, erpPreviewFrameAncestors } from "./lib/erp-preview";
 import { deletedPageResponse, getDeletedPaths, shouldCheckDeletedPath } from "./lib/erp-deleted-pages";
 import { normalizeEditPath } from "./lib/erp-edits-shared";
 
+const REMOVED_BOOK_STAY_PARAMS = ["villa", "adults", "children", "rooms"];
+
 export async function proxy(request: NextRequest) {
   const host = request.headers.get("host") ?? "";
   if (host.startsWith("www.")) {
@@ -34,6 +36,13 @@ export async function proxy(request: NextRequest) {
     url.pathname = lower;
     url.search = search;
     return NextResponse.redirect(url, { status: 301 });
+  }
+
+  // The old /book/stay?villa=…&adults=…&children=…&rooms=… URLs were removed
+  // (stays live at /villas/<slug>). The page renders the not-found UI; this
+  // sets a real 404 status, which the page's loading.tsx streaming can't.
+  if (pathname === "/book/stay" && REMOVED_BOOK_STAY_PARAMS.some((key) => request.nextUrl.searchParams.has(key))) {
+    return NextResponse.rewrite(request.nextUrl, { status: 404 });
   }
 
   if (pathname === ERP_PREVIEW_PATH) {

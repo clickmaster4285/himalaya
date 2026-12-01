@@ -46,7 +46,7 @@ export function buildVillaVacationRentalJsonLd(villa: Villa): JsonLdScript {
         "@type": "Offer",
         priceCurrency: "PKR",
         description: villa.price,
-        url: absoluteUrl(`/book/stay?villa=${encodeURIComponent(villa.slug)}`),
+        url: absoluteUrl(`/villas/${encodeURIComponent(villa.slug)}`),
         availability: "https://schema.org/LimitedAvailability",
       },
     },

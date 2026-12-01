@@ -6,7 +6,7 @@ import {
   getBookingManagerSeed,
 } from "./env";
 import { upsertStaffUser } from "../services/user.service";
-import { VillaM } from "../models/schemas";
+import { BookingM, InquiryM, VillaM } from "../models/schemas";
 import { STATIC_VILLAS } from "../data/static-villas";
 
 let bootstrapPromise: Promise<void> | null = null;
@@ -28,6 +28,18 @@ async function runBootstrap() {
     passwordHash: mgrHash,
     role: "BOOKING_MANAGER",
   });
+
+  // Bookings and inquiries created before the isDeleted field existed: deleted
+  // ones (deletedAt set) get true, all others false. Only touches documents
+  // without the field.
+  for (const [name, Model] of [["Booking", BookingM], ["Inquiry", InquiryM]] as const) {
+    try {
+      await Model.updateMany({ isDeleted: { $exists: false }, deletedAt: { $ne: null } }, { $set: { isDeleted: true } });
+      await Model.updateMany({ isDeleted: { $exists: false } }, { $set: { isDeleted: false } });
+    } catch (err) {
+      console.warn(`[bootstrap] ${name} isDeleted backfill skipped:`, err);
+    }
+  }
 
   try {
     for (const v of STATIC_VILLAS) {

@@ -2,61 +2,25 @@ import Image from "next/image";
 import Link from "next/link";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import StayBookingPreview from "@/components/book-page/StayBookingPreview";
+import { getVillaBookingHref } from "@/lib/villa-booking";
 import { roomsBySlug } from "@/content/villas/villa-content";
 import { ArrowRight } from "lucide-react";
+import { notFound } from "next/navigation";
 
-type SearchValue = string | string[] | undefined;
+/** The old /book/stay?villa=…&adults=…&children=…&rooms=… URLs no longer exist; stays live at /villas/<slug>. */
+const REMOVED_PARAMS = ["villa", "adults", "children", "rooms"] as const;
 
-interface BookStayPageProps {
-  searchParams: Promise<{
-    villa?: SearchValue;
-    checkin_date?: SearchValue;
-    checkout_date?: SearchValue;
-    adults?: SearchValue;
-    children?: SearchValue;
-    rooms?: SearchValue;
-  }>;
-}
-
-function firstValue(value: SearchValue): string {
-  return Array.isArray(value) ? value[0] ?? "" : value ?? "";
-}
-
-function validDate(value: string): string {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
-  const [year, month, day] = value.split("-").map(Number);
-  const date = new Date(year!, month! - 1, day!);
-  return date.getFullYear() === year && date.getMonth() === month! - 1 && date.getDate() === day
-    ? value
-    : "";
-}
-
-function validCount(value: string, fallback: number, min: number, max: number): string {
-  const parsed = Number(value);
-  if (!value || !Number.isInteger(parsed)) return String(fallback);
-  return String(Math.min(max, Math.max(min, parsed)));
-}
-
-export default async function BookStayPage({ searchParams }: BookStayPageProps) {
+export default async function BookStayPage({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
   const params = await searchParams;
-  const villaSlug = firstValue(params.villa).trim().toLowerCase();
-  const selectedVilla = roomsBySlug[villaSlug];
+  if (REMOVED_PARAMS.some((key) => key in params)) notFound();
 
   return (
     <div className="min-h-screen bg-white">
       <Navbar solid />
-      {selectedVilla ? (
-        <StayBookingPreview
-          key={selectedVilla.slug}
-          room={selectedVilla}
-          initialCheckIn={validDate(firstValue(params.checkin_date))}
-          initialCheckOut={validDate(firstValue(params.checkout_date))}
-          initialAdults={validCount(firstValue(params.adults), 1, 1, 10)}
-          initialChildren={validCount(firstValue(params.children), 0, 0, 9)}
-          initialRooms={validCount(firstValue(params.rooms), 1, 1, 10)}
-        />
-      ) : (
         <main className="mx-auto max-w-7xl px-4 pb-16 pt-24 sm:px-6 sm:pt-28 lg:px-8">
           <div className="mb-9 flex flex-col gap-5 border-b border-[#e9e1d4] pb-7 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-3xl">
@@ -74,16 +38,11 @@ export default async function BookStayPage({ searchParams }: BookStayPageProps) 
               {Object.values(roomsBySlug).length} stays to explore
             </span>
           </div>
-          {villaSlug && (
-            <p role="status" className="mb-6 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-950">
-              That villa could not be found. Choose one of the available stays below.
-            </p>
-          )}
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {Object.values(roomsBySlug).map((villa) => (
               <Link
                 key={villa.slug}
-                href={`/book/stay?villa=${encodeURIComponent(villa.slug)}&adults=1&children=0&rooms=1`}
+                href={getVillaBookingHref(villa.slug)}
                 className="group flex flex-col overflow-hidden rounded-2xl border border-[#e9e1d4] bg-white shadow-[0_8px_24px_rgba(37,31,20,0.05)] transition duration-300 hover:-translate-y-1 hover:border-[#c9a55b]/70 hover:shadow-[0_18px_38px_rgba(37,31,20,0.12)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8b6914]"
               >
                 <div className="relative aspect-[1.55] overflow-hidden bg-neutral-100">
@@ -120,7 +79,6 @@ export default async function BookStayPage({ searchParams }: BookStayPageProps) 
             ))}
           </div>
         </main>
-      )}
       <Footer />
     </div>
   );

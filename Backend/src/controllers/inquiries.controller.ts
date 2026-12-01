@@ -30,7 +30,7 @@ export async function listInquiries(req: Request, res: Response) {
       return res.status(403).json({ error: "Forbidden." });
     }
 
-    const rows = await InquiryM.find({ deletedAt: null }).sort({ createdAt: -1 }).lean();
+    const rows = await InquiryM.find({ isDeleted: { $ne: true } }).sort({ createdAt: -1 }).lean();
     const inquiries = (rows as Array<Record<string, unknown>>).map((r) => ({
       id: String(r._id),
       fullName: String(r.fullName ?? ""),
@@ -147,7 +147,7 @@ export async function updateInquiry(req: Request, res: Response) {
     if (!id) return res.status(400).json({ error: "Inquiry id is required." });
 
     const status = normalizeInquiryStatus(req.body?.status);
-    const updated = await InquiryM.findOneAndUpdate({ _id: id, deletedAt: null }, { $set: { status } }, { new: true, runValidators: true }).lean<{
+    const updated = await InquiryM.findOneAndUpdate({ _id: id, isDeleted: { $ne: true } }, { $set: { status } }, { new: true, runValidators: true }).lean<{
       _id: unknown;
       status?: unknown;
     } | null>();
@@ -178,8 +178,8 @@ export async function deleteInquiry(req: Request, res: Response) {
 
     // Soft delete: keep the record, hide it from the dashboard.
     const result = await InquiryM.updateOne(
-      { _id: id, deletedAt: null },
-      { $set: { deletedAt: new Date(), deletedBy: me.id } },
+      { _id: id, isDeleted: { $ne: true } },
+      { $set: { isDeleted: true, deletedAt: new Date(), deletedBy: me.id } },
     );
     if (result.matchedCount === 0) {
       return res.status(404).json({ error: "Inquiry not found." });

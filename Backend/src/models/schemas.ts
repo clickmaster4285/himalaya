@@ -32,6 +32,8 @@ const BookingSchema = new mongoose.Schema(
     },
     notes: { type: String, default: null },
     userId: { type: String, default: null, index: true },
+    // Soft delete: false for every booking, true once an admin deletes it.
+    isDeleted: { type: Boolean, default: false, index: true },
     deletedAt: { type: Date, default: null, index: true },
     deletedBy: { type: String, default: null },
     /** Villa stay flow — optional for legacy / non-stay bookings */
@@ -152,6 +154,8 @@ const InquirySchema = new mongoose.Schema(
       trim: true,
       lowercase: true,
     },
+    // Soft delete: false for every inquiry, true once an admin deletes it.
+    isDeleted: { type: Boolean, default: false, index: true },
     deletedAt: { type: Date, default: null, index: true },
     deletedBy: { type: String, default: null },
   },

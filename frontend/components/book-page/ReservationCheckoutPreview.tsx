@@ -178,8 +178,21 @@ export default function ReservationCheckoutPreview({
         totalAmount: data.booking.totalAmount,
       });
       // GA4: fire only after the booking request is saved as pending.
-      const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
-      if (typeof gtag === "function") gtag("event", "booking_request");
+      const analyticsWindow = window as Window & {
+        gtag?: (...args: unknown[]) => void;
+        dataLayer?: Record<string, unknown>[];
+      };
+      console.log("[GA4] Booking request saved as pending:", data.booking.reference);
+      if (typeof analyticsWindow.gtag === "function") {
+        analyticsWindow.gtag("event", "booking_request");
+        console.log("booking_request fired");
+      } else {
+        console.warn("[GA4] gtag not available - booking_request not sent via gtag");
+      }
+      // Also push to GTM's dataLayer (GTM-T4KVZ7PW) so a Custom Event trigger can forward it to GA4.
+      analyticsWindow.dataLayer = analyticsWindow.dataLayer || [];
+      analyticsWindow.dataLayer.push({ event: "booking_request" });
+      console.log("[GA4] dataLayer.push({ event: 'booking_request' }) done");
       if (!clearStayBookingDraft(draftSlug)) {
         setDraftWarning("Your booking was saved, but this browser couldn't clear the saved draft.");
       }

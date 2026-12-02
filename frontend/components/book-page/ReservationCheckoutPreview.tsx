@@ -177,6 +177,9 @@ export default function ReservationCheckoutPreview({
         reference: data.booking.reference,
         totalAmount: data.booking.totalAmount,
       });
+      // GA4: fire only after the booking request is saved as pending.
+      const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+      if (typeof gtag === "function") gtag("event", "booking_request");
       if (!clearStayBookingDraft(draftSlug)) {
         setDraftWarning("Your booking was saved, but this browser couldn't clear the saved draft.");
       }

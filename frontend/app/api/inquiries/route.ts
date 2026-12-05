@@ -26,6 +26,11 @@ export async function POST(req: Request) {
   try {
     const body = await req.json();
 
+    // Honeypot (hidden "website" field on the landing-page forms): bots fill it, people don't.
+    if (pickString(body.website, 200)) {
+      return NextResponse.json({ ok: true });
+    }
+
     const fullName = pickString(body.fullName, 200);
     const email = pickString(body.email, 320).toLowerCase();
     const phone = pickString(body.phone, 40);
@@ -39,8 +44,16 @@ export async function POST(req: Request) {
     if (!fullName) {
       return NextResponse.json({ error: "Full name is required." }, { status: 400 });
     }
-    if (!email || !EMAIL_RE.test(email)) {
-      return NextResponse.json({ error: "A valid email address is required." }, { status: 400 });
+    // Email is optional when a phone number is given (phone-first event landing forms).
+    // Mirrors the Backend rule in inquiries.controller.ts.
+    if (email ? !EMAIL_RE.test(email) : !phone) {
+      return NextResponse.json(
+        { error: phone ? "Please enter a valid email address, or leave it blank." : "Please enter a phone number or email address." },
+        { status: 400 },
+      );
+    }
+    if (phone && !email && phone.replace(/\D/g, "").length < 10) {
+      return NextResponse.json({ error: "Please enter a valid phone number." }, { status: 400 });
     }
 
     const result = await submitInquiryToBackend({

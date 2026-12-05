@@ -51,6 +51,8 @@ const eventDetails: Record<string, {
   introLinks?: { paragraph: number; text: string; href: string }[];
   whyChoose?: { title: string; text: string }[];
   venues?: { name: string; description: string }[];
+  /** Long-form setting/location copy rendered on the Nikkah page. */
+  venueGuide?: { heading: string; paragraphs: string[] }[];
   timeline?: { phase: string; items: string[] }[];
   faqs: Array<{
     question: string;
@@ -65,7 +67,7 @@ const eventDetails: Record<string, {
     features: [
       "Venue rental for your chosen hall or lawn",
       "Basic stage and seating setup",
-      "Sound system for the Nikkah ceremony and speeches",
+      "Sound system for the Nikkah khutbah, vows, and speeches",
       "In-house catering menu options (halal-certified)",
       "Event coordination staff on the day",
       "Standard décor package, with upgrades available",
@@ -92,7 +94,7 @@ const eventDetails: Record<string, {
       },
       {
         title: "Flexible spaces for every part of the day",
-        text: "Many families host the Nikkah ceremony, a separate Walima or reception, and a Mehndi or Baraat, all within the same property — saving on logistics and guest travel.",
+        text: "Many families host the Nikkah, a separate Walima or reception, and a Mehndi or Baraat, all within the same property — saving on logistics and guest travel.",
       },
       {
         title: "Ample parking and guest accommodation",
@@ -114,6 +116,57 @@ const eventDetails: Record<string, {
         name: "Private Hall (Intimate Nikkah)",
         description:
           "For smaller Nikkah ceremonies — close family, a handful of witnesses, and simple refreshments — this space offers a quieter, more personal setting without the cost of a full banquet hall booking.",
+      },
+    ],
+    venueGuide: [
+      {
+        heading: "Your Nikah Ceremony in Murree, Planned with Care",
+        paragraphs: [
+          "A Nikah ceremony is, above all, a moment of faith. Our team prepares a calm, dignified setting for the Qazi, the witnesses, and your closest family, with seating, sound, and lighting arranged so every word of the khutbah is heard. For couples who want a small venue for Nikah with only immediate family, the Private Hall offers a quiet, personal space, while for larger gatherings the whole estate becomes an event space for Nikah and celebration alike.",
+          "As one of the few halal wedding venues in the hills with fully halal-certified in-house kitchens, we understand what Muslim wedding venues need to get right: respect for prayer times, separate seating for men and women where families request it, and menus every guest can trust.",
+        ],
+      },
+      {
+        heading: "A Wedding Venue in Murree Shaped Around Your Family",
+        paragraphs: [
+          "Rather than a conventional shadi hall in Murree, Himalaya Villas & Resorts is a hillside estate in Bhurban that hosts one celebration at a time. Among wedding venues in Bhurban, that exclusivity is what families notice first: no shared lobbies, no overlapping events, and a team focused entirely on your day.",
+          "You get the intimacy of a private villa wedding with the service standards of a five-star property — a luxury wedding experience without the stiffness of a ballroom. Compared with most luxury wedding venues, guests here also have somewhere to stay: our luxury wedding villas sit steps from the lawn and hall, so elders and out-of-town relatives never have to travel between functions.",
+        ],
+      },
+      {
+        heading: "Outdoor Ceremonies Among the Pines",
+        paragraphs: [
+          "For couples who prefer nature wedding venues over hotel banquet rooms, the estate offers landscaped lawns framed by pine forest and the surrounding hills. An outdoor wedding here feels unhurried — a Nikkah in the afternoon light, followed by dinner under string lights as the valley cools.",
+          "Unlike many outdoor wedding venues, we plan every open-air event with a covered indoor backup, which matters in the Murree hills. That planning is why the estate is regularly shortlisted among the most scenic outdoor wedding places near Islamabad, and why our Garden Lawn has become a lawn wedding venue Murree couples book well in advance.",
+          "With uninterrupted ridge views from the stage, it is a wedding venue with mountain view Pakistan families talk about long after the last guest has left — and a rare outdoor wedding venue Pakistan couples can pair with on-site accommodation.",
+        ],
+      },
+      {
+        heading: "Why Families Choose the Hills for Their Wedding",
+        paragraphs: [
+          "For a destination wedding Murree offers something the city cannot: cool evenings, a calm private estate, and a backdrop no décor team can recreate. Few places capture the charm of a hill station wedding Pakistan-style quite like Bhurban, and for couples comparing destination wedding Pakistan options, the short drive from Islamabad keeps travel easy for every generation.",
+          "It is one of the best-loved settings for a mountain wedding Pakistan has to offer, and one of the most romantic wedding venues in the region for an evening Nikkah. Unlike a typical resort wedding Murree hotels arrange alongside other guests, the estate is yours alone — a private villa wedding Murree visitors rarely get to experience, and one of the few truly private wedding venues in the hills.",
+        ],
+      },
+      {
+        heading: "One Estate for the Whole Wedding Week",
+        paragraphs: [
+          "If you are looking for a Murree resort for wedding functions spread across several days, the same property can host your Dholki, Mehndi, Nikkah, Baraat, and Walima. The lawn doubles as a mehndi venue Murree families love for its colour and open space, while the Private Hall suits couples comparing small wedding venues for an intimate Nikkah with close family.",
+        ],
+      },
+      {
+        heading: "Built Around Every Wedding Tradition",
+        paragraphs: [
+          "A Pakistani wedding rarely fits into a single evening, and our spaces are planned with that in mind. Compared with most Pakistani wedding venues, the estate lets you keep the Nikah, the Mehndi, and the reception in one place, with guest rooms on site. It has become a Nikah venue Murree families recommend to one another, and a natural choice for a valima venue Murree guests can reach easily from Islamabad and Rawalpindi.",
+          "Increasingly, we are the venue Nikah couples from the twin cities choose when they want the ceremony and the celebration to feel unhurried, personal, and free of the rush of a city banquet hall.",
+        ],
+      },
+      {
+        heading: "Reception Spaces for Every Guest List",
+        paragraphs: [
+          "Whether you are comparing wedding reception venues or looking for wedding and reception venues that can manage both events on the same day, the Grand Banquet Hall and Garden Lawn are designed to work together. Among wedding ceremony and reception venues in the region, few let you move from a lawn Nikah to an indoor dinner without guests ever leaving the property.",
+          "The Private Hall also serves as a dedicated Nikah event space for smaller gatherings, so the vows can take place in calm surroundings before guests join the wider celebration. If you simply need a Nikah venue with flexible layouts, our coordinator will recommend the combination that suits your numbers.",
+        ],
       },
     ],
     timeline: [
@@ -154,7 +207,7 @@ const eventDetails: Record<string, {
       {
         question: "Can we host the Nikkah and reception on the same day?",
         answer:
-          "Yes, many families combine the Nikkah ceremony and Walima reception in one evening using our banquet hall, with the space reconfigured between the two segments.",
+          "Yes, many families combine the Nikkah and Walima reception in one evening using our banquet hall, with the space reconfigured between the two segments.",
       },
       {
         question: "Do you allow outside caterers or decorators?",
@@ -165,6 +218,16 @@ const eventDetails: Record<string, {
         question: "How far in advance should we book?",
         answer:
           "We recommend booking 3–6 months ahead for wedding season dates, though smaller Nikkah ceremonies can sometimes be arranged with shorter notice depending on availability.",
+      },
+      {
+        question: "We were searching for a Nikah venue Islamabad outdoor — is Bhurban a practical alternative?",
+        answer:
+          "Yes. Bhurban is a short drive from Islamabad, and the estate offers lawn and terrace spaces with cooler weather, wide hill views, and far more privacy than most city venues, plus on-site rooms for guests who prefer to stay overnight.",
+      },
+      {
+        question: "What determines the wedding in Murree price at Himalaya Villas & Resorts?",
+        answer:
+          "Pricing depends on your date, guest count, the spaces you book (hall, lawn, or both), the catering menu, and any décor upgrades. Weekends and peak season book fastest. Share your details through the quote form and our events team will send an itemized quotation.",
       },
       {
         question: "Is accommodation available for out-of-town guests?",
@@ -490,7 +553,7 @@ const eventDetails: Record<string, {
     image: "/assets/engagement-hero-1.jpg",
     category: "Weddings & Ceremonies",
     intro: [
-      "Himalaya Villas & Resorts is a premier engagement ceremony venue in Bhurban, Murree, offering families a private, scenic, and fully managed setting for their ring ceremony. Surrounded by cedar forests and panoramic Himalayan views, our estate creates a beautiful and peaceful atmosphere for celebrating this special family occasion. Whether you are planning an intimate gathering or a larger engagement event, our elegant halls, spacious villas, and outdoor spaces provide flexible options for different guest counts and event styles.",
+      "Himalaya Villas & Resorts is a premier engagement ceremony venue in Bhurban, Murree, offering families a private, scenic, and fully managed setting for their ring ceremony. Surrounded by cedar forests and panoramic Himalayan views, our estate creates a beautiful and peaceful atmosphere for celebrating this special family occasion. Whether you are planning an intimate gathering or a larger celebration, our elegant halls, spacious villas, and outdoor spaces offer the kind of flexibility few engagement party venues can match, with options for different guest counts and event styles.",
       "We make your engagement celebration easy with support for venue setup, seating, decor, accommodation, and event management. Choose a hall or villa based on your guest count, space, and budget. With scenic mountain views, comfortable facilities, and professional service, Himalaya Villas & Resorts is an ideal setting for a memorable ring ceremony in Bhurban, Murree.",
       "What you get with an engagement ceremony at Himalaya Villas:",
     ],
@@ -505,7 +568,7 @@ const eventDetails: Record<string, {
       {
         heading: "Engagement Ceremony Hall and Villa Booking",
         paragraphs: [
-          "Your engagement ceremony isn't limited to just a hall booking—it's a complete experience that includes accommodation for your family and guests. We offer combined bookings where the ceremony hall or lawn is reserved alongside private villas, so out-of-town guests don't need to arrange separate hotels.",
+          "Unlike most engagement halls, your booking here isn't limited to the hall alone—it's a complete experience that includes accommodation for your family and guests. We offer combined bookings where the ceremony hall or lawn is reserved alongside private villas, so out-of-town guests don't need to arrange separate hotels.",
           "This is especially useful for families hosting guests travelling from Islamabad, Rawalpindi, Lahore, or further. Guests can rest, get ready, and freshen up in a private villa just steps from the ceremony venue.",
         ],
         bullets: [
@@ -536,7 +599,7 @@ const eventDetails: Record<string, {
       {
         heading: "Engagement Hall Size and Seating Arrangements",
         paragraphs: [
-          "Our hall is designed with an open floor plan that can be reconfigured for different ceremony styles:",
+          "Our hall works equally well as a banquet hall for engagement dinners or a relaxed space for a smaller ring ceremony, with an open floor plan that can be reconfigured for different ceremony styles:",
         ],
         bullets: [
           "Stage-facing rows—traditional layout with a center aisle for the ring-exchange walk-in",
@@ -635,7 +698,7 @@ const eventDetails: Record<string, {
       {
         heading: "Why Choose Himalaya Villas for Your Engagement Ceremony?",
         paragraphs: [
-          "Himalaya Villas offers a scenic setting, indoor/outdoor spaces, and on-site villas—all in one property in Bhurban, Murree. Our experience hosting nikah, wedding, mehndi, and engagement ceremonies means we handle every detail smoothly, backed by transparent pricing and custom packages.",
+          "Compared with most engagement venues in the region, Himalaya Villas offers a scenic setting, indoor/outdoor spaces, and on-site villas—all in one property in Bhurban, Murree. Our experience hosting nikah, wedding, mehndi, and engagement ceremonies means we handle every detail smoothly, backed by transparent pricing and custom packages.",
           "Contact us via WhatsApp or the inquiry form for availability and a quote.",
         ],
       },
@@ -864,36 +927,98 @@ const eventDetails: Record<string, {
   },
   "corporate-retreat-packages": {
     title: "Corporate Retreat Packages",
-    description: "Strategic offsite planning with accommodation and activities.",
+    h1: "Luxury Corporate Retreat in Bhurban, Murree",
+    description: "Team offsites with private villas, meeting space, and guided activities in the hills.",
     longDescription: "Elevate your team's performance with our comprehensive corporate retreat packages. Combining strategic planning with luxury accommodation and team-building activities in the serene mountain environment.",
     features: [
-      "Luxury villa accommodations",
-      "Conference room facilities",
-      "Team-building activities",
-      "Strategic planning sessions",
-      "Catering for all meals",
-      "Recreational facilities"
+      "Private villa accommodation for your team",
+      "Meeting room with presentation setup",
+      "Guided indoor and outdoor team activities",
+      "Facilitated strategy and planning sessions",
+      "In-house catering for all meals",
+      "Bonfires, forest trails, and recreational time",
     ],
     image: "/assets/retreat1.webp",
     category: "Corporate Events",
-    faqs: [
+    intro: [
+      "Himalaya Villas & Resorts gives your team a private estate in Bhurban for a corporate retreat that balances focused work with real time away from the office. Set among pine forest a short drive from Islamabad, the estate is booked for one group at a time, so your sessions, meals, and evenings stay entirely your own.",
+      "Whether you are planning a two-day company offsite for a leadership group or a longer corporate offsite with the whole department, our team handles accommodation, meeting setup, catering, and activities under a single booking. For organisations comparing the best corporate retreat locations in the north, the combination of privacy, mountain air, and easy access is what sets Bhurban apart.",
+    ],
+    sections: [
       {
-        question: "How many team members can attend corporate retreats?",
-        answer: "Our retreat packages can accommodate teams of 10-50 people. We offer flexible villa arrangements and can scale activities based on team size."
+        heading: "Why the Hills Work for Your Team",
+        paragraphs: [
+          "A corporate retreat Murree hosts feels different from a hotel conference: there are no shared lobbies, no outside guests, and no city noise between sessions. Among corporate retreat venues in the region, the estate stands out for pairing a working meeting space with private villas, so your team can move from a morning workshop to a forest walk without getting back in the car.",
+          "For HR and admin teams shortlisting corporate retreat locations, Bhurban offers cool summers, quiet surroundings, and a setting that encourages people to switch off their screens. It is equally suited to staff retreats that reward a whole department and to executive retreats where a smaller leadership group needs room to think.",
+        ],
       },
       {
-        question: "What types of team-building activities are included?",
-        answer: "We offer strategic planning sessions, outdoor adventures, problem-solving exercises, and team bonding activities. All activities are customized to your team's goals."
+        heading: "Team Building Activities and Programmes",
+        paragraphs: [
+          "Our corporate team building programmes are designed around your goals rather than a fixed script. Popular corporate team building activities include:",
+        ],
+        bullets: [
+          "Guided forest trails and problem-solving challenges",
+          "Bonfire evenings with facilitated team discussions",
+          "Outdoor games and group challenges on the lawn",
+          "Cooking sessions with our in-house chefs",
+          "Workshop and strategy blocks in the meeting room",
+        ],
+        paragraphsAfter: [
+          "Every plan blends company team building activities with free time, because the best team building activities for work retreat schedules leave room for informal conversation as well as structured sessions. Many of our corporate retreat activities run outdoors, which is why companies looking for the kind of team building activities Pakistan offers in a natural setting often choose Bhurban.",
+        ],
+      },
+      {
+        heading: "Retreat Formats We Host",
+        bullets: [
+          "Team building offsite: one or two nights focused on collaboration, activities, and team dinners.",
+          "Leadership and luxury executive retreats: smaller groups, private villas, and facilitated strategy sessions.",
+          "Team bonding retreats: relaxed itineraries built around shared meals, trails, and evening bonfires.",
+          "Corporate team building retreats: a structured programme of challenges and workshops across two or three days.",
+          "Business retreat and planning sessions: focused work blocks with presentation equipment and quiet breakout space.",
+        ],
+      },
+      {
+        heading: "Packages and Event Options",
+        paragraphs: [
+          "We offer corporate event packages that combine accommodation, meeting space, meals, and activities into a single quote, so your finance team receives one clear proposal. Our all inclusive corporate retreats cover everything from arrival tea to the final group dinner, while more flexible bookings let you choose only the elements you need.",
+          "Beyond retreats, the estate is one of the more distinctive corporate event venues near the capital, hosting luxury corporate events such as leadership dinners and award evenings, as well as outdoor corporate events on the lawn when the weather allows.",
+        ],
+      },
+      {
+        heading: "Getting Here from Islamabad and Beyond",
+        paragraphs: [
+          "For teams based in the capital, this is a practical company retreat Islamabad offices can reach by road in under two hours, with no flights or long transfers. Groups from Lahore and Karachi usually fly into Islamabad and continue by road, which makes Bhurban a convenient base for a nationwide corporate retreat Pakistan teams can attend together.",
+          "Whether you call it a corporate trip Murree weekend or a formal team retreat Bhurban programme, our coordinator will build the schedule around your objectives, headcount, and budget.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How many people can join a company retreat at Himalaya Villas?",
+        answer: "Most groups are between 10 and 50 people, with villa arrangements and activities scaled to your headcount. The estate hosts one group at a time.",
+      },
+      {
+        question: "What makes Bhurban one of the better company retreat locations near Islamabad?",
+        answer: "Its cooler climate, forest setting, and short drive from the capital. A corporate offsite Murree-side gives your team a genuine change of scene without losing a full day to travel.",
+      },
+      {
+        question: "Which activities work best for team building Murree programmes?",
+        answer: "Guided trails, outdoor challenges, bonfire sessions, and cooking activities are the most popular. We tailor each team building retreat to your goals, whether that is collaboration, leadership development, or simply rewarding your people.",
+      },
+      {
+        question: "How do you compare with other company retreat venues?",
+        answer: "Most venues offer either good meeting space or a great setting. We combine both, with private villas, in-house catering, and an events team that cares about corporate team bonding as much as logistics.",
+      },
+      {
+        question: "Can you host a senior-level executive retreat Pakistan leadership teams would expect?",
+        answer: "Yes. Smaller leadership groups can book private villas with dedicated meeting space, discreet service, and a tailored agenda for a focused, comfortable offsite.",
       },
       {
         question: "Are meeting facilities equipped with modern technology?",
-        answer: "Yes, our conference rooms feature high-speed internet, presentation equipment, video conferencing capabilities, and comfortable seating arrangements."
+        answer: "Yes, our meeting rooms feature high-speed internet, presentation equipment, video conferencing capabilities, and comfortable seating arrangements.",
       },
-      {
-        question: "Can you customize retreat packages for specific company goals?",
-        answer: "Absolutely! We work with your team to design custom retreat programs that align with your specific business objectives and team development goals."
-      }
-    ]
+    ],
   },
   "product-launches-brand-events": {
     title: "Product Launches & Brand Events",
@@ -942,6 +1067,35 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/award1.webp",
     category: "Corporate Events",
+    intro: [
+      "Recognising your team's achievements deserves an evening that feels special. Himalaya Villas & Resorts hosts award ceremonies and gala nights on a private hillside estate in Bhurban, with a dedicated stage, refined dining, and a coordination team that keeps the programme running to time.",
+      "Whether it is a formal corporate dinner for senior leadership or a celebratory annual company party for the whole team, the estate is booked for one organisation at a time, so the evening belongs entirely to your guests.",
+    ],
+    sections: [
+      {
+        heading: "Evenings We Host",
+        bullets: [
+          "Award ceremonies recognising top performers and long-serving staff",
+          "A company annual dinner to close the year or launch the next one",
+          "A company anniversary event marking a business milestone",
+          "Client appreciation evenings and other corporate hospitality events",
+          "A business dinner event for partners, investors, or visiting delegations",
+        ],
+      },
+      {
+        heading: "A Private Setting for Your Gala",
+        paragraphs: [
+          "As a corporate dinner venue, the estate offers something city hotels rarely can: mountain air, complete privacy, and guest villas for those who would rather stay overnight than drive back late. Unlike most banquet halls for corporate events, the evening can begin with welcome refreshments on the lawn before moving indoors for dinner and the awards.",
+          "For organisations comparing corporate party venues near Islamabad, that combination of privacy, scenery, and in-house service is what makes Bhurban stand out.",
+        ],
+      },
+      {
+        heading: "Dining and Stage Setup",
+        paragraphs: [
+          "Our in-house team can plan a plated corporate banquet with formal service or a buffet with live stations, alongside a stage designed for award presentations, speeches, and entertainment. Every corporate dinner event is coordinated around your running order, from guest arrival and seating to the final presentation of the night.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "What is included in the gala night package?",
@@ -949,7 +1103,7 @@ const eventDetails: Record<string, {
       },
       {
         question: "Can you accommodate award ceremonies of different sizes?",
-        answer: "Yes, we can host intimate ceremonies for 50 guests or large galas for 300+ guests. Our flexible spaces adapt to your specific requirements."
+        answer: "Yes. We host everything from intimate dinners for a small leadership team to larger evenings of around 120 guests, using the indoor hall, the lawn, or both. The exact limit for your date is confirmed in the quote."
       },
       {
         question: "Do you provide trophy and award presentation services?",
@@ -966,19 +1120,62 @@ const eventDetails: Record<string, {
     description: "Professional setup with presentation zones and hospitality.",
     longDescription: "Conduct successful conferences and seminars in our professional facilities. We provide comprehensive setup with presentation zones and exceptional hospitality for business events.",
     features: [
-      "Conference facilities",
-      "Presentation equipment",
-      "Breakout session rooms",
-      "Catering for coffee breaks",
-      "Registration and reception area",
-      "Technical support staff"
+      "Meeting space with presentation equipment",
+      "Breakout areas for group sessions",
+      "Coffee breaks and catered meals",
+      "Registration and welcome area",
+      "Technical support staff",
+      "Villa accommodation for delegates",
     ],
     image: "/assets/conference1.webp",
     category: "Corporate Events",
+    intro: [
+      "Himalaya Villas & Resorts offers a private conference venue in the hills of Bhurban, a short drive from Islamabad. Booked for one organisation at a time, the estate gives your delegates a calm, distraction-free setting, with comfortable villa rooms just steps away from the sessions.",
+      "From leadership meetings and training days to corporate seminars, our team handles room setup, presentation equipment, catering, and accommodation, so you can focus on the agenda rather than the logistics.",
+    ],
+    sections: [
+      {
+        heading: "Flexible Layouts with a Hillside View",
+        paragraphs: [
+          "Our conference hall is arranged to suit your format, whether that is theatre-style rows for a keynote, a boardroom table for a strategy session, or classroom seating for a workshop. Large windows bring in natural light and hillside views, which makes long days noticeably easier for attendees.",
+          "As a conference space, it is designed for focused groups rather than large exhibitions, which is exactly what most corporate conference organisers are looking for: an environment where people listen, contribute, and stay engaged.",
+        ],
+      },
+      {
+        heading: "Meeting Packages Built Around Your Agenda",
+        paragraphs: [
+          "Every corporate meeting package is shaped around your headcount and schedule. A typical package can include:",
+        ],
+        bullets: [
+          "Meeting space hire for half or full days",
+          "Projector, screen, and sound system",
+          "Morning and afternoon coffee breaks",
+          "Buffet or plated lunch and dinner",
+          "Villa accommodation for multi-day programmes",
+        ],
+        paragraphsAfter: [
+          "We host corporate meetings and events of every kind, from quarterly reviews and board meetings to product briefings and client workshops, with each quotation tailored to your requirements.",
+        ],
+      },
+      {
+        heading: "Why Take Your Next Meeting to the Hills",
+        paragraphs: [
+          "Among corporate meeting venues near the capital, few combine a working meeting room with private accommodation and a forest setting. That is why companies comparing corporate meeting locations often shortlist Bhurban for sessions that need both focus and a change of scene.",
+          "Compared with city meeting venues, the estate removes the usual interruptions, and attendees stay together for meals and evenings, which often leads to better conversations than the sessions themselves. It also works well as a business meeting venue for smaller, senior groups who value privacy and discreet service.",
+        ],
+      },
+      {
+        heading: "Location and Access",
+        paragraphs: [
+          "For organisations looking for a conference venue Murree delegates can reach easily, Bhurban is a short drive from Islamabad and Rawalpindi, with on-site parking for attendees. It is equally suited as a seminar venue Murree training teams can use for one-day sessions or multi-day programmes.",
+          "If you need a corporate meeting venue Murree offers with accommodation on site, or a business meeting resort Murree executives can stay at overnight, our events team will prepare a schedule and quotation for your dates.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "What conference facilities are available?",
-        answer: "We offer multiple conference rooms with varying capacities, all equipped with modern technology, comfortable seating, and professional presentation setups."
+        answer: "Our meeting space can be arranged theatre-style, boardroom-style, or classroom-style, with a projector, screen, sound system, and Wi-Fi. Breakout areas are available for group sessions."
       },
       {
         question: "Can you handle multi-day conference arrangements?",
@@ -1074,14 +1271,51 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/celebrations3.jpg",
     category: "Family & Social Celebrations",
+    intro: [
+      "Some birthdays deserve more than a dinner reservation. Himalaya Villas & Resorts hosts milestone celebrations — a 30th, 40th, or 50th, a parent's 60th, or a child's first birthday — on a private hillside estate in Bhurban, where your family and friends have the space entirely to themselves.",
+      "Unlike crowded birthday party places in the city, the estate is booked for one celebration at a time, with a lawn, an indoor hall, and villas for guests who want to stay the night.",
+    ],
+    sections: [
+      {
+        heading: "Celebrations for Every Age",
+        paragraphs: [
+          "We plan themed parties for children and elegant evenings for grown-ups alike. For anyone looking at birthday party venues for adults, the estate offers a refined setting for dinners, live music, and bonfire nights, while families with younger children enjoy open lawns and age-appropriate activities.",
+          "Compared with other birthday venues for adults, the difference is that your guests can stay on: villas sit steps from the party, so nobody has to drive back after a late celebration. It is one reason the estate has become a favourite among birthday party places for adults planning a milestone with close friends.",
+        ],
+      },
+      {
+        heading: "Indoor and Outdoor Spaces",
+        paragraphs: [
+          "Our lawn is one of the most scenic outdoor birthday party venues in the region, with pine trees, mountain views, and room for a stage, games, or a bonfire. When the weather turns, the indoor hall becomes a warm birthday party event space with flexible seating and lighting.",
+          "For smaller gatherings, the Private Hall and villa lounges are ideal small venues for birthday parties, whether that is a family lunch or an intimate dinner for twenty.",
+        ],
+      },
+      {
+        heading: "Packages and Planning",
+        paragraphs: [
+          "We offer birthday party packages with venue, décor, catering, and entertainment combined into a single quote, or you can reserve the event space for birthday party celebrations on its own and bring your preferred vendors. Either way, our coordinator manages the timings so the cake, speeches, and photographs happen exactly when you want them.",
+        ],
+      },
+      {
+        heading: "Why Families Choose Bhurban",
+        paragraphs: [
+          "Families comparing birthday party locations around Islamabad and Rawalpindi often find that a short drive into the hills turns a party into a proper occasion. Among birthday celebration places in the region, few combine scenery, privacy, and on-site rooms the way this estate does, which is why many guests consider it the best venue for birthday party weekends with family.",
+          "If you are looking for a birthday party venue Murree guests will remember, or planning a birthday party in Murree resort style with everyone staying together, booking a private villa for birthday party Murree celebrations keeps the whole weekend relaxed and personal.",
+        ],
+      },
+    ],
     faqs: [
+      {
+        question: "How are you different from other birthday party venues?",
+        answer: "Most venues offer a room for a few hours. Here you get a private estate, in-house catering and décor, and villas on site, so the celebration can continue over a whole weekend.",
+      },
       {
         question: "What birthday themes do you offer?",
         answer: "We offer themes for all ages including princess parties, superhero themes, vintage celebrations, and elegant adult birthday themes. All themes are fully customizable."
       },
       {
         question: "How many guests can attend birthday celebrations?",
-        answer: "Our venues can accommodate 20-100 guests depending on the package. We have both intimate spaces and larger celebration areas available."
+        answer: "Our birthday venues on the estate — the lawn, the indoor hall, and the Private Hall — suit around 20 to 100 guests depending on the package, from intimate gatherings to larger celebrations."
       },
       {
         question: "Do you provide birthday cakes and decorations?",
@@ -1107,6 +1341,28 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/outdoor-celebrations.jpg",
     category: "Family & Social Celebrations",
+    intro: [
+      "Eid is when families come together, and few settings make that easier than a private estate in the hills. Himalaya Villas & Resorts hosts Eid gatherings and family reunions in Bhurban, with spacious villas, family-style catering, and a team that looks after the details so everyone can simply enjoy being together.",
+      "From an intimate Eid party with close relatives to a full weekend reunion across several villas, the estate is booked for one family group at a time.",
+    ],
+    sections: [
+      {
+        heading: "Celebrations Across the Festive Season",
+        bullets: [
+          "Chaand raat party: henna, bangles, music, and festive food on the evening before Eid.",
+          "Eid al Fitr event: a relaxed lunch or dinner after Ramadan, with traditional sweets and favourite family dishes.",
+          "Eid al Adha event: family meals and gatherings planned around your own schedule across the days of Eid.",
+          "Eid dinner party: a formal evening with family-style service for relatives travelling in from other cities.",
+        ],
+      },
+      {
+        heading: "Outdoor Celebrations in the Hills",
+        paragraphs: [
+          "When the weather allows, an outdoor Eid party on our lawn is a family favourite, with mountain views, open space for children to play, and evening lighting for photographs. An Eid garden party works especially well in the warmer months, while an indoor setup keeps winter gatherings warm and comfortable.",
+          "Our team plans Eid events of every size, from a single family lunch to a multi-day reunion, with décor, catering, and activities tailored to every generation.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "How many family members can stay in the villas for Eid?",
@@ -1752,6 +2008,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
             intro: event.intro,
             whyChoose: event.whyChoose,
             venues: event.venues,
+            venueGuide: event.venueGuide,
             timeline: event.timeline,
             features: event.features,
             category: event.category,
@@ -1986,7 +2243,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
               Frequently Asked Questions
             </h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              Get answers to common questions about {event.title}
+              Answers to the questions we are asked most often before an enquiry.
             </p>
           </div>
           
@@ -2004,7 +2261,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
               Related Events
             </h2>
             <p className="text-gray-600">
-              Explore more experiences from our {event.category} collection
+              Explore more experiences from the same collection
             </p>
           </div>
           

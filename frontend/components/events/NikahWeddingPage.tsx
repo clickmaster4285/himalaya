@@ -22,6 +22,7 @@ export type NikahEventData = {
   intro?: string[];
   whyChoose?: { title: string; text: string }[];
   venues?: { name: string; description: string }[];
+  venueGuide?: { heading: string; paragraphs: string[] }[];
   timeline?: { phase: string; items: string[] }[];
   features: string[];
   category: string;
@@ -54,7 +55,7 @@ const galleryImages = [
   },
   {
     src: "/assets/nikah-ceremony-setup.png",
-    alt: "Daytime nikah ceremony setup with guest chairs and floral arch",
+    alt: "Daytime nikah setup with guest chairs and floral arch",
     title: "Ceremony Setup",
     subtitle: "Cross-back chairs on the lawn",
     className: "md:col-span-1 md:row-span-1 min-h-[240px]",
@@ -102,6 +103,7 @@ export default function NikahWeddingPage({
   const whyChoose = event.whyChoose ?? [];
   const venues = event.venues ?? [];
   const timeline = event.timeline ?? [];
+  const venueGuide = event.venueGuide ?? [];
 
   return (
     <div className="min-h-screen bg-[#faf7f1] text-neutral-900">
@@ -253,13 +255,40 @@ export default function NikahWeddingPage({
         </section>
       )}
 
+      {venueGuide.length > 0 && (
+        <section className="border-t border-[#eadfcd] bg-[#faf7f1] py-16 md:py-24">
+          <div className="mx-auto max-w-4xl px-6">
+            <div className="mb-12 text-center">
+              <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">The Setting</p>
+              <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-5xl">
+                Celebrating in the Bhurban Hills
+              </h2>
+            </div>
+            <div className="space-y-12">
+              {venueGuide.map((block) => (
+                <div key={block.heading}>
+                  <h3 className="font-display text-2xl text-neutral-900 md:text-3xl">{block.heading}</h3>
+                  <div className="mt-4 space-y-4">
+                    {block.paragraphs.map((paragraph) => (
+                      <p key={paragraph.slice(0, 40)} className="text-base leading-relaxed text-neutral-600 md:text-lg">
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       <section id="gallery" className="bg-[#f4ecde] py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="mb-12 text-center md:mb-14">
             <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Visual Gallery</p>
             <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-5xl">Every moment, beautifully captured</h2>
             <p className="mx-auto mt-4 max-w-2xl text-base text-neutral-600">
-              From the Nikkah ceremony to the Walima reception — a complete look at how your celebration comes
+              From the Nikkah itself to the Walima reception — a complete look at how your celebration comes
               together at Himalaya Villas &amp; Resorts.
             </p>
           </div>

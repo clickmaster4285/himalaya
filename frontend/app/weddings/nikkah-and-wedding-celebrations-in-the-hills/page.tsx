@@ -1,11 +1,11 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useEffect, useState } from "react";
-import { CheckCircle2, Heart, Sparkles, Users } from "lucide-react";
+import { CheckCircle2, Heart, Sparkles } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import EventQuoteForm from "@/components/EventQuoteForm";
 
 const nikkahEventSchema = {
   "@context": "https://schema.org",
@@ -107,7 +107,7 @@ export default function NikahPage() {
           </h1>
 
           <p className="mt-5 max-w-2xl text-sm md:text-base text-white/90 leading-relaxed">
-            Har 3 second baad hero image change hoti hai, aur aapki provided images bhi is slider me use ki gayi hain for a premium visual experience.
+            Celebrate your Nikah in the pine-covered hills of Bhurban, Murree — a private estate with elegant décor, halal in-house catering, and a dedicated team to look after every detail of your day.
           </p>
 
           <div className="mt-9 flex flex-wrap gap-4">
@@ -131,7 +131,7 @@ export default function NikahPage() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="mb-10 text-center">
             <h2 className="font-display text-3xl md:text-4xl text-neutral-900">Our Services</h2>
-            <p className="mt-3 text-sm md:text-base text-neutral-600">Services section ko clear aur visible design me improve kiya gaya hai.</p>
+            <p className="mt-3 text-sm md:text-base text-neutral-600">Everything you need for a graceful Nikah, from the ceremony itself to the celebration that follows.</p>
           </div>
 
           <div className="grid gap-6 md:grid-cols-3">
@@ -184,7 +184,7 @@ export default function NikahPage() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="mb-10 flex flex-col gap-3 text-center">
             <h2 className="font-display text-3xl md:text-4xl">Nikah Moments Gallery</h2>
-            <p className="text-sm md:text-base text-white/80">Extra section add kiya gaya hai for visual impact.</p>
+            <p className="text-sm md:text-base text-white/80">A glimpse of the stages, settings, and moments we create for our couples.</p>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -205,22 +205,9 @@ export default function NikahPage() {
               <p className="mt-2 text-sm md:text-base text-neutral-600">Share details and our team will contact you shortly.</p>
             </div>
 
-            <form className="grid gap-4 md:grid-cols-2">
-              <input className="rounded-lg border border-neutral-300 px-4 py-3 text-sm outline-none focus:border-[#c9a55b]" placeholder="Full Name" />
-              <input className="rounded-lg border border-neutral-300 px-4 py-3 text-sm outline-none focus:border-[#c9a55b]" placeholder="Phone Number" />
-              <input type="email" className="rounded-lg border border-neutral-300 px-4 py-3 text-sm outline-none focus:border-[#c9a55b]" placeholder="Email Address" />
-              <input type="date" className="rounded-lg border border-neutral-300 px-4 py-3 text-sm outline-none focus:border-[#c9a55b]" />
-              <select className="rounded-lg border border-neutral-300 px-4 py-3 text-sm outline-none focus:border-[#c9a55b] md:col-span-2">
-                <option value="">Select Ceremony Type</option>
-                <option>Traditional Nikah</option>
-                <option>Nikah + Reception</option>
-                <option>Custom Wedding Plan</option>
-              </select>
-              <textarea rows={4} className="rounded-lg border border-neutral-300 px-4 py-3 text-sm outline-none focus:border-[#c9a55b] md:col-span-2" placeholder="Tell us your event requirements..." />
-              <button type="submit" className="md:col-span-2 rounded-lg bg-neutral-900 px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-neutral-700">
-                Send Inquiry
-              </button>
-            </form>
+            <div className="mx-auto max-w-xl">
+              <EventQuoteForm />
+            </div>
           </div>
         </div>
       </section>

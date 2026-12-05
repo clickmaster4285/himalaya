@@ -433,7 +433,7 @@ export default function HimalayaVillasBhurbanMurreeRestHouse() {
           guests: "2 Guests",
           price: "PKR 65,000 - 95,000",
           duration: "2 Nights",
-          features: ["Suite with Views", "Romantic Dinner", "Private Bonfire", "Champagne Welcome"],
+          features: ["Suite with Views", "Romantic Dinner", "Private Bonfire", "Welcome Cake & Flowers"],
           popular: true,
           icon: "🛖"
         },

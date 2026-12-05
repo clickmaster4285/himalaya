@@ -8,7 +8,7 @@ import {
     CheckCircle2, Crown, HelpCircle, Users, Building2, Coffee,
     Sparkles, Star, Heart, Calendar, Clock, MapPin,
     Trees, Utensils, Wifi, Trophy, Briefcase, Mic,
-    PartyPopper, Lightbulb, Speaker, Wine, TrendingUp,
+    PartyPopper, Lightbulb, Speaker, TrendingUp,
     Dumbbell, Car, Sun, Moon, Gamepad, Plane, Award,
     Gift, Target, PenTool, Smile, ThermometerSun
 } from "lucide-react";
@@ -112,7 +112,7 @@ const retreatBenefits = [
     "Dedicated venue coordinator",
     "Artist green room with amenities",
     "Ample on-site parking",
-    "Bar and catering options available",
+    "Refreshment and catering options available",
     "Flexible indoor/outdoor spaces",
     "Perfect for concerts, album launches, and live events",
 ];

@@ -97,7 +97,7 @@ const eventPackages = [
       "LED screens & AV equipment",
       "Photography & videography (full coverage)",
       "Guest accommodation (10 rooms)",
-      "Premium catering & bar",
+      "Premium catering & refreshments",
       "VIP parking",
     ],
   },

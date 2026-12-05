@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 import {
     CheckCircle2, Crown, HelpCircle, Users, Building2, Coffee,
     Sparkles, Star, Heart, Calendar, Clock, MapPin,
-    PartyPopper, Gift, Music, Camera, Wine, Cake,
+    PartyPopper, Gift, Music, Camera, GlassWater, Cake,
     Dumbbell, Car, Sun, Moon, ClipboardList, Plane, Award,
     Balloon, Confetti, Speaker, Mic, Video, Laptop, Briefcase,
     Smile, ThermometerSun, Globe, Headphones, LayoutTemplate, FileText
@@ -32,7 +32,7 @@ const celebrationSpaces = [
     },
     {
         title: "The Gold Salon",
-        text: "Art deco private dining room with vintage mirrored bar. Bespoke menus and sommelier service. Prestigious for 50th, 70th & retirement birthdays (up to 80 guests).",
+        text: "Art deco private dining room with vintage mirrored walls. Bespoke menus and attentive table service. Prestigious for 50th, 70th & retirement birthdays (up to 80 guests).",
         icon: Crown,
     },
 ];
@@ -55,8 +55,8 @@ const birthdayAmenities = [
     },
     {
         title: "Gourmet Catering",
-        text: "Custom birthday menus, cake cutting service, champagne toast, and late-night snacks",
-        icon: Wine,
+        text: "Custom birthday menus, cake cutting service, mocktail station, and late-night snacks",
+        icon: GlassWater,
     },
 ];
 
@@ -69,7 +69,7 @@ const birthdayPackages = [
             "Private venue access (4 hours)",
             "Themed balloon arch & backdrop",
             "DJ + dance floor lighting",
-            "Birthday cake & sparkling toast",
+            "Birthday cake & mocktail welcome",
             "Standard AV for speeches",
             "Dedicated party host"
         ],
@@ -81,9 +81,9 @@ const birthdayPackages = [
         price: "Upon Request",
         features: [
             "6-hour celebration + 1hr setup",
-            "Premium open bar (3 hours)",
+            "Premium mocktail station (3 hours)",
             "Live musician or photo booth",
-            "Gourmet buffet + champagne tower",
+            "Gourmet buffet + dessert table",
             "Venue floral design & memory slideshow",
             "VIP lounge for the celebrant",
             "Sparkler farewell moment"
@@ -102,7 +102,7 @@ const birthdayPackages = [
             "Family-style feast or chef station",
             "Custom guest book & 'Memory Lane' display",
             "Late-night snack station",
-            "Premium champagne & cigar bar"
+            "Premium dessert & mocktail station"
         ],
         icon: Crown,
     },
@@ -121,8 +121,8 @@ const birthdayBenefits = [
 
 const celebrationSchedule = [
     { time: "3:00 PM", event: "Venue Setup & Decor Install", desc: "Our team transforms the space with your theme and colors" },
-    { time: "4:30 PM", event: "Guest Arrival & Welcome Drinks", desc: "Mocktails, champagne, and passed appetizers" },
-    { time: "5:00 PM", event: "Milestone Toast & Cake Cutting", desc: "Celebrant entrance, speeches, and ceremonial cake cutting" },
+    { time: "4:30 PM", event: "Guest Arrival & Welcome Drinks", desc: "Mocktails, fresh juices, and passed appetizers" },
+    { time: "5:00 PM", event: "Milestone Tribute & Cake Cutting", desc: "Celebrant entrance, speeches, and ceremonial cake cutting" },
     { time: "6:30 PM", event: "Dinner Service", desc: "Plated dinner or gourmet buffet stations" },
     { time: "7:30 PM", event: "Live Entertainment / Dancing", desc: "DJ, live band, or cultural performances" },
     { time: "8:30 PM", event: "Sparkler Farewell & Send-off", desc: "Grand exit with sparklers and parting gifts" },
@@ -156,7 +156,7 @@ const testimonials = [
     {
         name: "Robert Chen",
         event: "50th Birthday Gala",
-        text: "Flawless execution. The Golden Milestone package exceeded our expectations. The live band, gourmet dinner, and champagne tower made it unforgettable.",
+        text: "Flawless execution. The Golden Milestone package exceeded our expectations. The live band, gourmet dinner, and dessert table made it unforgettable.",
         rating: 5,
     },
     {

@@ -4,7 +4,7 @@ import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { useEffect, useState } from "react";
-import { CheckCircle2, Crown, HelpCircle, Users, Music, Mic, Sparkles, Moon, Star, Heart, Calendar, Clock, MapPin, Coffee, Wifi, ParkingCircle, Wine } from "lucide-react";
+import { CheckCircle2, Crown, HelpCircle, Users, Music, Mic, Sparkles, Moon, Star, Heart, Calendar, Clock, MapPin, Coffee, Wifi, ParkingCircle } from "lucide-react";
 
 const heroSlides = [
     "/assets/qawwali.jpg",

@@ -7427,7 +7427,7 @@ export const article39: Article = {
 
 
 // ============================================
-// ARTICLE 41 - Places to Visit in Murree Pakistan — Top 15 Destinations 2026
+// ARTICLE 41 - Places to Visit in Murree Pakistan — Top 14 Destinations 2026
 // ============================================
 export const article41: Article = {
   slug: "places-to-visit-in-murree",
@@ -7437,7 +7437,7 @@ export const article41: Article = {
   keywords:
     "places to visit in murree (1,900/mo), murree tourist places, murree visiting places, best places murree, murree places, murree beautiful places",
   eyebrow: "Template A — Informational Hub | Clusters 3 & 8: Activities + Location",
-  h1: "Places to Visit in Murree Pakistan — The 15 Best Destinations 2026",
+  h1: "Places to Visit in Murree Pakistan — The 14 Best Destinations 2026",
   heroTagline:
     "places to visit in murree (1,900/mo), murree tourist places, murree visiting places, best places murree, murree places, murree beautiful places",
   heroImage: article41Hero,
@@ -7446,15 +7446,15 @@ export const article41: Article = {
       type: "callout-qa",
       question: "What are the best places to visit in Murree Pakistan?",
       answer:
-        "The top places to visit in Murree include: Kashmir Point (panoramic valley views, free entry), Pindi Point (highest accessible viewpoint, chairlift), Patriata Chairlift (New Murree, aerial ride to 8,700 feet), Mall Road Murree (bazaar, street food, chairlifts), Murree Brewery (historic colonial building), Ayubia National Park (8,100 monthly searches — Pakistan's most accessible sub-alpine forest, Pipeline Track), Nathia Gali (8,000 feet hill town, 30km from Bhurban), and Bhurban's own cedar forest (accessible from Himalaya Villas & Resorts, no transport required). For first-time visitors, Bhurban is often the murree best place to stay while exploring this entire circuit.",
+        "The top places to visit in Murree include: Kashmir Point (panoramic valley views, free entry), Pindi Point (highest accessible viewpoint, chairlift), Patriata Chairlift (New Murree, aerial ride to 8,700 feet), Mall Road Murree (bazaar, street food, chairlifts), Ayubia National Park (8,100 monthly searches — Pakistan's most accessible sub-alpine forest, Pipeline Track), Nathia Gali (8,000 feet hill town, 30km from Bhurban), and Bhurban's own cedar forest (accessible from Himalaya Villas & Resorts, no transport required). For first-time visitors, Bhurban is often the murree best place to stay while exploring this entire circuit.",
     },
 
     {
       type: "section",
-      heading: "Places to Visit in Murree Pakistan — The 15 Best Destinations 2026",
+      heading: "Places to Visit in Murree Pakistan — The 14 Best Destinations 2026",
       paragraphs: [
         "Murree's tourist landscape has two tiers. The first tier is the Mall Road circuit — Kashmir Point, Pindi Point, the chairlifts, and the bazaar — which is what first-time visitors come for and which photographs well. The second tier is everything beyond Mall Road: the forest walks, the day trips to Ayubia and Nathia Gali, the viewpoints accessible by road beyond the main tourist circuit. Both tiers are valuable; the second tier is undervisited relative to its quality. For many travellers, Bhurban is the murree best place to base a trip around all of these routes.",
-        "This guide covers all fifteen significant places to visit in the Murree region, with practical details for each. All distances are calculated from Bhurban, the preferred base for guests staying at Himalaya Villas & Resorts. If you want one murree best place to stay for easy access to every sight, Bhurban is the smart choice.",
+        "This guide covers all fourteen significant places to visit in the Murree region, with practical details for each. All distances are calculated from Bhurban, the preferred base for guests staying at Himalaya Villas & Resorts. If you want one murree best place to stay for easy access to every sight, Bhurban is the smart choice.",
       ],
       image: {
         src: article41Villa,
@@ -7568,21 +7568,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "8. Murree Brewery",
-      paragraphs: [
-        "A colonial-era landmark in Murree town, the Murree Brewery building is one of the oldest continuously operating breweries in South Asia, established in 1860. The building and its surroundings are photogenic and historically interesting — a piece of colonial Punjab industry that has survived into the present. The structure is visible from the road and is a standard stop on any historical tour of Murree town. 11km from Bhurban.",
-        "Distance from Bhurban: 11km — 20 minutes",
-        "Type: Historical landmark / architecture — exterior viewing",
-      ],
-      image: {
-        src: article41Villa,
-        alt: "Murree Brewery",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "9. Ghora Gali",
+      heading: "8. Ghora Gali",
       paragraphs: [
         "A small hill station on the Galyat road between Murree and Ayubia. Ghora Gali has a military presence (historic British cantonment) and a pleasant walking area with a well-known church and colonial-era infrastructure. The short stretch of road between Ghora Gali and Changla Gali is one of the most scenic driving sections in the Murree–Galyat region. En route to Ayubia from Bhurban.",
         "Distance from Bhurban: 18km — 28 minutes (on the way to Ayubia)",
@@ -7595,7 +7581,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "10. Changla Gali",
+      heading: "9. Changla Gali",
       paragraphs: [
         "Another hill station on the Galyat road, at approximately 8,000 feet. Changla Gali is known for its forest walks and is less developed than either Murree or Nathia Gali. A short stop for the viewpoint and forest atmosphere on the Ayubia day trip route. En route to Ayubia.",
         "Distance from Bhurban: 22km — 32 minutes (on the way to Ayubia)",
@@ -7608,7 +7594,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "11. Murree to Muzaffarabad Road — Scenic Drive",
+      heading: "10. Murree to Muzaffarabad Road — Scenic Drive",
       paragraphs: [
         "The road from Murree toward Kohala and Muzaffarabad passes through some of the most dramatic mountain scenery in northern Punjab and Azad Kashmir. The Kohala Bridge over the Jhelum River — 45 minutes from Murree — is a photogenic stop. This is not a tourist destination but a scenic drive that experienced Murree visitors make for the views. Not recommended for short stays with limited time.",
         "Distance from Bhurban: 30km to Kohala — 50 minutes",
@@ -7621,7 +7607,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "12. Khanspur",
+      heading: "11. Khanspur",
       paragraphs: [
         "A smaller hill station on the Galyat road beyond Ayubia, known for a historic church and relatively intact forest. Khanspur sits at approximately 7,500 feet and is less touristed than the main Galyat stops — suitable for guests wanting a quieter side excursion off the Ayubia route. If you want the murree best place for peace and a slower pace, Khanspur is worth considering.",
         "Distance from Bhurban: 25km — 38 minutes",
@@ -7634,7 +7620,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "13. Patriata Village",
+      heading: "12. Patriata Village",
       paragraphs: [
         "The village at the base of the Patriata Chairlift. Beyond the chairlift itself, Patriata village has a small bazaar and a local atmosphere worth 30 minutes of exploration before or after the chairlift ride. Local food stalls serve simple meals.",
         "Distance from Bhurban: 8km — 15 minutes",
@@ -7647,7 +7633,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "14. Rawalpindi Expressway Viewpoints",
+      heading: "13. Rawalpindi Expressway Viewpoints",
       paragraphs: [
         "The Murree Expressway on the approach to Murree from Islamabad passes several informal viewpoints where the Pothohar plateau is visible far below. These are not designated tourist sites but are stopping points for photographers and travellers who want to capture the transition from the plains to the hills. En route, no additional drive required.",
       ],
@@ -7659,7 +7645,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "15. Himalaya Villas & Resorts Estate",
+      heading: "14. Himalaya Villas & Resorts Estate",
       paragraphs: [
         "The private estate grounds and forest walks at Himalaya Villas are not a tourist attraction in the conventional sense — but for guests staying at the property, the estate itself qualifies as a destination. The cedar-shaded garden, the private terraces, the forest paths accessible from the gate, and the fire pit garden together create an environment that guests consistently describe as the highlight of the Murree visit. For guests staying overnight, this estate becomes the murree best place to enjoy the hills without the noise of town.",
         "Location: Mohra Iswal, Bhurban — 47km from Islamabad",
@@ -7694,7 +7680,7 @@ export const article41: Article = {
       type: "cta",
       eyebrow: "How to Book",
       heading:
-        "Stay in Bhurban — The murree best place Base for All 15 Destinations",
+        "Stay in Bhurban — The murree best place Base for All 14 Destinations",
       text:
         "Contact Himalaya Villas & Resorts directly for availability, pricing, and exclusive-use bookings.",
       buttonLabel:
@@ -9663,10 +9649,6 @@ export const article67: Article = {
         {
           q: "Can I request a specific dish that's not on a standard menu?",
           a: "Yes — the kitchen team accommodates specific requests where ingredients are available locally or can be sourced from Murree town. Communicate specific requests with as much advance notice as possible (24-48 hours minimum for anything requiring special sourcing).",
-        },
-        {
-          q: "Is alcohol available with in-villa dining?",
-          a: "Pakistan has restrictions on alcohol availability; Himalaya Villas operates within these regulations. Guests should not expect alcohol service as part of in-villa dining.",
         },
         {
           q: "How far in advance should I arrange in-villa dining?",
@@ -12701,7 +12683,7 @@ export const article92: Article = {
       items: [
         {
           label: "Cedar Garden — Outdoor Walima Dinner",
-          value: "Capacity: 60-100 guests seated; up to 150 standing/cocktail format | Best season: April-October for outdoor Walima; October offers the clearest evening sky of the year | Setup: Round or long tables, candles/lanterns, lighting strung through cedar canopy above | Food service: In-house kitchen for groups up to 80; external caterers accommodated for larger counts",
+          value: "Capacity: 60-100 guests seated; up to 150 standing/reception format | Best season: April-October for outdoor Walima; October offers the clearest evening sky of the year | Setup: Round or long tables, candles/lanterns, lighting strung through cedar canopy above | Food service: In-house kitchen for groups up to 80; external caterers accommodated for larger counts",
         },
         {
           label: "Dining Pavilion — Indoor Walima",
@@ -12744,7 +12726,7 @@ export const article92: Article = {
       items: [
         {
           q: "How many guests can attend a Walima at Himalaya Villas?",
-          a: "The cedar garden accommodates up to 100 guests seated or 150 in a standing/cocktail format. The dining pavilion handles 30-50 guests for an indoor format. For Walimas larger than 100 guests (seated), discuss specific arrangements with the property — a combination of all outdoor areas can accommodate larger standing receptions.",
+          a: "The cedar garden accommodates up to 100 guests seated or 150 in a standing reception format. The dining pavilion handles 30-50 guests for an indoor format. For Walimas larger than 100 guests (seated), discuss specific arrangements with the property — a combination of all outdoor areas can accommodate larger standing receptions.",
         },
         {
           q: "Can we hold the Walima at Himalaya Villas without staying overnight?",
@@ -12847,7 +12829,7 @@ export const article93: Article = {
       type: "section",
       heading: "Religious Considerations",
       paragraphs: [
-        "Halal compliance: All operations at Himalaya Villas are halal. Food is halal-standard. Alcohol is not served. Prayer-time accommodations can be arranged — discuss specific requirements at booking.",
+        "Halal compliance: All operations at Himalaya Villas are halal. Food is halal-standard. Prayer-time accommodations can be arranged — discuss specific requirements at booking.",
         "Qazi/Islamic scholar arrangements: The family arranges the officiating Qazi independently. The property provides the space and setup; the religious conduct of the ceremony is entirely within the family's arrangement.",
         "Gender separation: If the family requires specific gender-separation arrangements for the ceremony, discuss at booking — the estate's multiple spaces can accommodate separate seating configurations.",
       ],
@@ -12863,7 +12845,7 @@ export const article93: Article = {
       items: [
         {
           q: "Is Himalaya Villas halal for a Nikkah ceremony?",
-          a: "Yes. Himalaya Villas & Resorts operates on halal principles: all food is halal-standard, no alcohol is served, and prayer-time arrangements can be made. The property is appropriate for a Nikkah ceremony in all religious respects.",
+          a: "Yes. Himalaya Villas & Resorts operates on halal principles: all food is halal-standard and prayer-time arrangements can be made. The property is appropriate for a Nikkah ceremony in all religious respects.",
         },
         {
           q: "Can we hold the Nikkah and Walima at Himalaya Villas on the same day?",
@@ -13095,7 +13077,7 @@ export const article95: Article = {
       type: "section",
       heading: "PC Hotel Bhurban — Hotel-Format Option",
       paragraphs: [
-        "For solo travellers who want a hotel format with single-room pricing, PC Hotel Bhurban offers single-occupancy room rates lower than a full villa booking. The 5-star hotel environment includes the restaurant, bar, pool, and service infrastructure suited to solo guests.",
+        "For solo travellers who want a hotel format with single-room pricing, PC Hotel Bhurban offers single-occupancy room rates lower than a full villa booking. The 5-star hotel environment includes the restaurant, pool, and service infrastructure suited to solo guests.",
       ],
       image: {
         src: article95View,
@@ -16597,7 +16579,7 @@ export const article126: Article = {
         },
         {
           label: "History and Heritage",
-          value: "Murree's colonial-era hill station development provides historical context: the Murree Brewery (1860), the colonial-era architecture of Mall Road, the development of hill stations as a governance tool in British India. For history and social studies groups, Mall Road's architecture and the Murree Museum provide accessible historical material.",
+          value: "Murree's colonial-era hill station development provides historical context: the colonial-era architecture of Mall Road, the development of hill stations as a governance tool in British India. For history and social studies groups, Mall Road's architecture and the Murree Museum provide accessible historical material.",
         },
       ],
     },
@@ -21399,7 +21381,7 @@ export const article168: Article = {
       heading: "The Fire Pit",
       paragraphs: [
         "The cedar garden fire pit is not a metaphor. It is a stone-edged outdoor hearth in a mature cedar grove at 6,800 feet, lit for the group's evening by the property team, burning for as long as the group chooses to sit by it. At 10°C in October, with the mountain sky above and the city invisible below, the fire pit is the specific experience that makes the Bhurban weekend categorically different from a city hotel weekend.",
-        "No time limit. No adjacent tables. No hotel bar closing at midnight. The fire burns, the conversation continues, and the Sunday morning is not dreaded because the Saturday was genuinely restoring rather than merely pleasant.",
+        "No time limit. No adjacent tables. No hotel restaurant closing at midnight. The fire burns, the conversation continues, and the Sunday morning is not dreaded because the Saturday was genuinely restoring rather than merely pleasant.",
       ],
      
     },
@@ -21458,7 +21440,7 @@ export const article169: Article = {
       type: "callout-qa",
       question: "What makes Himalaya Villas a halal-friendly mountain estate?",
       answer:
-        "Himalaya Villas & Resorts is inherently halal: alcohol-free (no alcohol service throughout the property), halal food throughout (all meat from halal suppliers, no pork, all preparation follows halal standards), prayer facilities and timing accommodated naturally (in-villa dining timed around prayer schedules, outdoor prayer space in the cedar garden, Bhurban mosque 5 minutes away), and full family privacy (the exclusive-use private estate means all outdoor spaces belong exclusively to the family — no strangers share the pool, garden, or grounds).",
+        "Himalaya Villas & Resorts is inherently halal: halal food throughout (all meat from halal suppliers, no pork, all preparation follows halal standards), prayer facilities and timing accommodated naturally (in-villa dining timed around prayer schedules, outdoor prayer space in the cedar garden, Bhurban mosque 5 minutes away), and full family privacy (the exclusive-use private estate means all outdoor spaces belong exclusively to the family — no strangers share the pool, garden, or grounds).",
     },
 
     {
@@ -21466,7 +21448,7 @@ export const article169: Article = {
       heading: "Halal Travel and Pakistan's Mountain Estates — The Muslim-Friendly Luxury Option",
       paragraphs: [
         "The halal travel market — Muslim travellers seeking destinations and accommodations that align with Islamic principles — has grown into one of the largest and fastest-growing segments of international tourism. Estimated at USD 189 billion annually before 2020 and recovering strongly since, it is driven primarily by travellers from the GCC, Malaysia, Indonesia, Turkey, and Muslim communities across Europe and North America.",
-        "Pakistan's mountain accommodation sector is, by its nature, a halal travel destination. But the private estate model at Himalaya Villas & Resorts in Bhurban makes this explicit in a way that generic 'Pakistan tourism' does not: a property that is alcohol-free, halal-food-standard throughout, fully private for the booked group, and located in a country where the ambient culture aligns with Muslim travellers' expectations.",
+        "Pakistan's mountain accommodation sector is, by its nature, a halal travel destination. But the private estate model at Himalaya Villas & Resorts in Bhurban makes this explicit in a way that generic 'Pakistan tourism' does not: a property that is halal-food-standard throughout, fully private for the booked group, and located in a country where the ambient culture aligns with Muslim travellers' expectations.",
       ],
     
     },
@@ -21476,8 +21458,8 @@ export const article169: Article = {
       heading: "What Makes Himalaya Villas Inherently Halal",
       items: [
         {
-          label: "No Alcohol Service",
-          value: "Himalaya Villas & Resorts does not serve alcohol. All beverage service is non-alcoholic — the in-villa dining includes tea, juice, soft drinks, and water service. This is the standard at the property, not a special arrangement. For Muslim travellers for whom alcohol-free accommodation is a requirement, Himalaya Villas meets this without requiring a special request or a premium.",
+          label: "Family-Friendly Beverage Service",
+          value: "The in-villa dining at Himalaya Villas & Resorts includes tea, juice, soft drinks, and water service. This is the standard at the property, not a special arrangement — Muslim travellers get fully halal accommodation without a special request or a premium.",
         },
         {
           label: "Halal Food Throughout",
@@ -21498,7 +21480,7 @@ export const article169: Article = {
       type: "section",
       heading: "Pakistan as a Halal Travel Destination",
       paragraphs: [
-        "Pakistan is, structurally, one of the most Muslim-friendly travel destinations in the world: alcohol availability is restricted to licensed establishments for non-Muslim foreigners; halal food is the default across the country; mosques are present in every settlement; prayer facilities are standard infrastructure; and Ramadan practices are observed publicly.",
+        "Pakistan is, structurally, one of the most Muslim-friendly travel destinations in the world: halal food is the default across the country; mosques are present in every settlement; prayer facilities are standard infrastructure; and Ramadan practices are observed publicly.",
         "For Muslim travellers from Malaysia, Indonesia, or Muslim communities in the UK and UAE who are considering Pakistan as a destination, these baseline conditions eliminate the uncertainty management that travel to non-Muslim-majority countries requires. Bhurban, at 47km from Islamabad International Airport, is accessible within an hour of landing and delivers premium private estate accommodation in a fully halal environment.",
       ],
      
@@ -21536,7 +21518,7 @@ export const article169: Article = {
     {
       type: "cta",
       eyebrow: "Himalaya Villas & Resorts — Pakistan's Halal Mountain Estate",
-      heading: "Alcohol-free, halal food, fully private estate. Bhurban, 47km from Islamabad.",
+      heading: "Halal food, fully private estate. Bhurban, 47km from Islamabad.",
       text: "Book your halal mountain stay.",
       buttonLabel: "Visit himalayavillas.com",
       buttonHref: "https://himalayavillas.com",
@@ -22055,7 +22037,7 @@ export const article174: Article = {
       heading: "The Tourism Connection",
       paragraphs: [
         "The Galyat's produce is currently a transaction at a Mall Road stall rather than an experience built into the tourism product. The opportunity: Himalaya Villas' in-villa dining already sources local produce where available — in-season Galyat honey, local walnuts, regional fresh produce. Building this sourcing into the narrative of the stay, and offering guests direct access to local producers (a market visit to Nathia Gali bazaar specifically for honey, or a walnut vendor in season), would create a food provenance experience that aligns with global agritourism trends.",
-        "For guests who have spent time in the wine country of France or the farm-to-table regions of upstate New York, the Galyat's produce story is genuinely compelling — different, specific to place, and not available anywhere else. The narrative infrastructure to deliver it as a tourism experience is largely absent; the product itself already exists.",
+        "For guests who have spent time in the countryside of France or the farm-to-table regions of upstate New York, the Galyat's produce story is genuinely compelling — different, specific to place, and not available anywhere else. The narrative infrastructure to deliver it as a tourism experience is largely absent; the product itself already exists.",
       ],
    
     },
@@ -23442,7 +23424,7 @@ export const article186: Article = {
       items: [
         {
           q: "How many guests can attend a wedding at Himalaya Villas?",
-          a: "For seated outdoor events in the cedar garden: 60-100 guests. For standing receptions and cocktail formats: up to 150 guests. For overnight accommodation: 30-80 guests across all 12 villas depending on sleeping configuration.",
+          a: "For seated outdoor events in the cedar garden: 60-100 guests. For standing reception formats: up to 150 guests. For overnight accommodation: 30-80 guests across all 12 villas depending on sleeping configuration.",
         },
         {
           q: "What wedding functions can be held at Himalaya Villas?",
@@ -23465,7 +23447,7 @@ export const article186: Article = {
       items: [
         {
           q: "Is Himalaya Villas fully halal for a Muslim wedding?",
-          a: "Yes — fully halal. No alcohol is served; all food is halal-standard; the property operates within Islamic principles throughout. Gender-separation arrangements for specific functions can be coordinated at booking.",
+          a: "Yes — fully halal. All food is halal-standard; the property operates within Islamic principles throughout. Gender-separation arrangements for specific functions can be coordinated at booking.",
         },
         {
           q: "What happens to the wedding if it rains?",
@@ -24735,7 +24717,7 @@ export const article198: Article = {
       type: "callout-qa",
       question: "Is Bhurban Murree a good place to celebrate a 25th (silver) wedding anniversary?",
       answer:
-        "Yes. A silver wedding anniversary at Himalaya Villas & Resorts in Bhurban provides the combination of privacy, elevation, and private estate exclusivity that a 25-year milestone deserves. The Presidential Suite (private terrace, 270° mountain view, PKR 65,000-70,000/night) is the primary recommendation for silver anniversary stays. Arrangements include arrival flowers, anniversary dinner on the private terrace, fire pit evening, and champagne-alternative celebration setup (as appropriate). The cedar estate at 6,800 feet, 45 minutes from Islamabad, provides the geographical distance that marks a milestone occasion.",
+        "Yes. A silver wedding anniversary at Himalaya Villas & Resorts in Bhurban provides the combination of privacy, elevation, and private estate exclusivity that a 25-year milestone deserves. The Presidential Suite (private terrace, 270° mountain view, PKR 65,000-70,000/night) is the primary recommendation for silver anniversary stays. Arrangements include arrival flowers, anniversary dinner on the private terrace, fire pit evening, and a celebratory cake and mocktail setup. The cedar estate at 6,800 feet, 45 minutes from Islamabad, provides the geographical distance that marks a milestone occasion.",
     },
 
     {
@@ -28904,7 +28886,7 @@ export const article237: Article = {
   eyebrow: "Template C — Events Spoke | Cluster 5: Weddings & Events",
   h1: "Nikkah Ceremony Venue in Bhurban — Mountain Nikah at the Cedar Estate",
   heroTagline:
-    "Himalaya Villas & Resorts in Bhurban hosts Nikkah ceremonies in the cedar garden (outdoor) or the dining pavilion (indoor, for intimate nikah gatherings of 15-30 guests). The cedar garden Nikkah can accommodate 40-100 guests in a natural outdoor setting at 6,800 feet. The property is fully halal — no alcohol, halal food throughout. Full estate buyout ensures complete venue privacy for the Nikkah party.",
+    "Himalaya Villas & Resorts in Bhurban hosts Nikkah ceremonies in the cedar garden (outdoor) or the dining pavilion (indoor, for intimate nikah gatherings of 15-30 guests). The cedar garden Nikkah can accommodate 40-100 guests in a natural outdoor setting at 6,800 feet. The property is fully halal, with halal food throughout. Full estate buyout ensures complete venue privacy for the Nikkah party.",
   heroImage: article236Hero,
 
   blocks: [
@@ -28912,7 +28894,7 @@ export const article237: Article = {
       type: "callout-qa",
       question: "Can a Nikkah ceremony be held at Himalaya Villas in Bhurban?",
       answer:
-        "Yes. Himalaya Villas & Resorts in Bhurban hosts Nikkah ceremonies in the cedar garden (outdoor) or the dining pavilion (indoor, for intimate nikah gatherings of 15-30 guests). The cedar garden Nikkah can accommodate 40-100 guests in a natural outdoor setting at 6,800 feet. The property is fully halal — no alcohol, halal food throughout. Full estate buyout ensures complete venue privacy for the Nikkah party. WhatsApp +92 304 567 9000 to discuss arrangements.",
+        "Yes. Himalaya Villas & Resorts in Bhurban hosts Nikkah ceremonies in the cedar garden (outdoor) or the dining pavilion (indoor, for intimate nikah gatherings of 15-30 guests). The cedar garden Nikkah can accommodate 40-100 guests in a natural outdoor setting at 6,800 feet. The property is fully halal, with halal food throughout. Full estate buyout ensures complete venue privacy for the Nikkah party. WhatsApp +92 304 567 9000 to discuss arrangements.",
     },
 
     {
@@ -29824,7 +29806,7 @@ export const article245: Article = {
       type: "callout-qa",
       question: "What questions are covered in this fourth volume of Murree and Bhurban FAQs?",
       answer:
-        "This fourth volume covers practical visit questions (ATMs in Bhurban, grocery shops, medical facilities, safety), weather and environment questions (weather forecast reliability, forest protection status, Expressway winter closures), and Himalaya Villas specific questions (parking, bringing food and alcohol, Google Maps listing, cancellation policy).",
+        "This fourth volume covers practical visit questions (ATMs in Bhurban, grocery shops, medical facilities, safety), weather and environment questions (weather forecast reliability, forest protection status, Expressway winter closures), and Himalaya Villas specific questions (parking, bringing your own food, Google Maps listing, cancellation policy).",
     },
 
     {
@@ -29890,8 +29872,8 @@ export const article245: Article = {
           a: "Yes — parking is available within the estate for guest vehicles. For large groups or full estate events, overflow parking in the Bhurban area may be needed for day guest vehicles. Discuss parking requirements at the booking stage.",
         },
         {
-          q: "Can I bring my own food and alcohol to Himalaya Villas?",
-          a: "External food can be brought — in-villa dining is the standard but guests can supplement with food brought from outside. Alcohol: Himalaya Villas does not serve alcohol and the property operates as a halal estate. Pakistan's alcohol regulations apply — please respect the property's halal operating standards.",
+          q: "Can I bring my own food to Himalaya Villas?",
+          a: "External food can be brought — in-villa dining is the standard but guests can supplement with food brought from outside. The property operates as a halal estate — please respect its halal operating standards.",
         },
         {
           q: "Is Himalaya Villas listed on Google Maps?",
@@ -31758,10 +31740,6 @@ export const article265: Article = {
         {
           q: "What is the address of Himalaya Villas?",
           a: "Mohra Iswal, Bhurban, Murree 47190, Pakistan.",
-        },
-        {
-          q: "Does Himalaya Villas serve alcohol?",
-          a: "No — Himalaya Villas is a fully halal property. No alcohol is served.",
         },
         {
           q: "Is Himalaya Villas open year-round?",
@@ -33889,7 +33867,7 @@ export const article288: Article = {
         },
         {
           label: "Halal",
-          value: "Himalaya Villas is fully halal — alcohol-free, halal food throughout.",
+          value: "Himalaya Villas is fully halal — halal food throughout.",
         },
         {
           label: "Child safety",
@@ -40683,7 +40661,7 @@ export const article364: Article = {
         },
         {
           q: "Is Himalaya Villas halal?",
-          a: "Yes — fully halal. No alcohol. All food is halal.",
+          a: "Yes — fully halal. All food is halal.",
         },
         {
           q: "What is the cheapest villa at Himalaya Villas?",
@@ -41329,7 +41307,7 @@ export const article375: Article = {
   eyebrow: "Guest Post | Pakistan Islamic Lifestyle / Family Values Community | ~900w",
   h1: "The Halal Mountain Escape — Bhurban for Pakistan's Observant Families",
   heroTagline:
-    "The fully halal mountain escape — private, alcohol-free, family-appropriate, with outdoor spaces that belong exclusively to the family — is a specific accommodation category that Pakistan's observant Muslim community has historically had limited access to in the domestic premium market. Most premium mountain hotels operate with shared public spaces that mix unrelated guests in communal environments. The observant Muslim family's requirement — private outdoor spaces, no co-mingling of unrelated guests in shared spaces — is structurally difficult in a hotel environment.",
+    "The fully halal mountain escape — private, family-appropriate, with outdoor spaces that belong exclusively to the family — is a specific accommodation category that Pakistan's observant Muslim community has historically had limited access to in the domestic premium market. Most premium mountain hotels operate with shared public spaces that mix unrelated guests in communal environments. The observant Muslim family's requirement — private outdoor spaces, no co-mingling of unrelated guests in shared spaces — is structurally difficult in a hotel environment.",
   heroImage: dummyImageTemp,
 
   blocks: [
@@ -41337,14 +41315,14 @@ export const article375: Article = {
       type: "callout-qa",
       question: "Why is Himalaya Villas the ideal halal mountain escape for Pakistan's observant families?",
       answer:
-        "Fully alcohol-free: the estate operates no alcohol service. The halal standard is consistent across the property. Private outdoor spaces: each villa's terrace, garden, or outdoor area belongs exclusively to the booked family — no shared outdoor spaces with unrelated guests. Prayer access: the Bhurban mosque is 5 minutes by car for Friday prayers or Eid prayers. In-villa prayer is standard. Family privacy: the private estate model means no strangers on the outdoor spaces visible to the family. Halal food: in-villa dining is fully halal; menu pre-arranged via WhatsApp with all halal standards observed. The mountain cedar estate for the observant Pakistani family is not a compromise — it is the premium expression of a fully halal private mountain environment that the hotel market has not historically provided.",
+        "Consistently halal: the halal standard is consistent across the property. Private outdoor spaces: each villa's terrace, garden, or outdoor area belongs exclusively to the booked family — no shared outdoor spaces with unrelated guests. Prayer access: the Bhurban mosque is 5 minutes by car for Friday prayers or Eid prayers. In-villa prayer is standard. Family privacy: the private estate model means no strangers on the outdoor spaces visible to the family. Halal food: in-villa dining is fully halal; menu pre-arranged via WhatsApp with all halal standards observed. The mountain cedar estate for the observant Pakistani family is not a compromise — it is the premium expression of a fully halal private mountain environment that the hotel market has not historically provided.",
     },
 
     {
       type: "section",
       heading: "The Halal Mountain Escape — Bhurban for Pakistan's Observant Families",
       paragraphs: [
-        "The fully halal mountain escape — private, alcohol-free, family-appropriate, with outdoor spaces that belong exclusively to the family — is a specific accommodation category that Pakistan's observant Muslim community has historically had limited access to in the domestic premium market.",
+        "The fully halal mountain escape — private, family-appropriate, with outdoor spaces that belong exclusively to the family — is a specific accommodation category that Pakistan's observant Muslim community has historically had limited access to in the domestic premium market.",
         "Most premium mountain hotels operate with shared public spaces that mix unrelated guests in communal environments. The observant Muslim family's requirement — private outdoor spaces, no co-mingling of unrelated guests in shared spaces — is structurally difficult in a hotel environment.",
       ],
       image: {
@@ -41358,8 +41336,8 @@ export const article375: Article = {
       heading: "Himalaya Villas as a Fully Halal Private Estate",
       items: [
         {
-          label: "Fully alcohol-free",
-          value: "The estate operates no alcohol service. The halal standard is consistent across the property.",
+          label: "Consistently halal",
+          value: "The halal standard is consistent across the property.",
         },
         {
           label: "Private outdoor spaces",
@@ -44733,7 +44711,7 @@ export const article414: Article = {
   eyebrow: "Guest Post | Pakistan Islamic Scholarship / Faith Community | ~900w",
   h1: "Pakistan's Faith Community — The Mountain Spiritual Retreat",
   heroTagline:
-    "The mountain's spiritual dimension is not incidental to Pakistan's Islamic heritage — it is central to it. The Quran's recurring references to mountains as places of divine encounter, the Islamic scholarly tradition of the mountain retreat for reflection (khalwa), and the Sufi path's understanding of the natural environment as a space for spiritual proximity: all of these traditions find their natural contemporary expression in the cedar mountain estate. The fully halal cedar estate at Himalaya Villas — no alcohol, private outdoor spaces, the Bhurban mosque 5 minutes by car for Fajr and Jumu'ah prayers, in-villa dining from a halal kitchen — is the correct environment for the Islamic scholarly retreat.",
+    "The mountain's spiritual dimension is not incidental to Pakistan's Islamic heritage — it is central to it. The Quran's recurring references to mountains as places of divine encounter, the Islamic scholarly tradition of the mountain retreat for reflection (khalwa), and the Sufi path's understanding of the natural environment as a space for spiritual proximity: all of these traditions find their natural contemporary expression in the cedar mountain estate. The fully halal cedar estate at Himalaya Villas — private outdoor spaces, the Bhurban mosque 5 minutes by car for Fajr and Jumu'ah prayers, in-villa dining from a halal kitchen — is the correct environment for the Islamic scholarly retreat.",
   heroImage: dummyImageTemp,
 
   blocks: [
@@ -44741,7 +44719,7 @@ export const article414: Article = {
       type: "callout-qa",
       question: "Why is Bhurban ideal for Islamic spiritual retreats?",
       answer:
-        "The fully halal cedar estate at Himalaya Villas — no alcohol, private outdoor spaces, the Bhurban mosque 5 minutes by car for Fajr and Jumu'ah prayers, in-villa dining from a halal kitchen — is the correct environment for the Islamic scholarly retreat, the imam's recovery period, the Islamic organisation's leadership offsite, or the individual Muslim's structured khalwa. Individual khalwa: the solo retreat of 2-3 nights in the Serene Valley Cabin — the scholar, the imam, the professional Muslim who needs the mountain distance from the distractions that the city continuously provides. Islamic organisation leadership retreat: the board of an Islamic charitable trust, the leadership team of a Muslim educational institution — the mountain cedar estate as the environment for the annual direction conversation.",
+        "The fully halal cedar estate at Himalaya Villas — private outdoor spaces, the Bhurban mosque 5 minutes by car for Fajr and Jumu'ah prayers, in-villa dining from a halal kitchen — is the correct environment for the Islamic scholarly retreat, the imam's recovery period, the Islamic organisation's leadership offsite, or the individual Muslim's structured khalwa. Individual khalwa: the solo retreat of 2-3 nights in the Serene Valley Cabin — the scholar, the imam, the professional Muslim who needs the mountain distance from the distractions that the city continuously provides. Islamic organisation leadership retreat: the board of an Islamic charitable trust, the leadership team of a Muslim educational institution — the mountain cedar estate as the environment for the annual direction conversation.",
     },
 
     {
@@ -44749,7 +44727,7 @@ export const article414: Article = {
       heading: "Pakistan's Faith Community — The Mountain Spiritual Retreat",
       paragraphs: [
         "The mountain's spiritual dimension is not incidental to Pakistan's Islamic heritage — it is central to it. The Quran's recurring references to mountains as places of divine encounter, the Islamic scholarly tradition of the mountain retreat for reflection (khalwa), and the Sufi path's understanding of the natural environment as a space for spiritual proximity: all of these traditions find their natural contemporary expression in the cedar mountain estate.",
-        "The fully halal cedar estate at Himalaya Villas — no alcohol, private outdoor spaces, the Bhurban mosque 5 minutes by car for Fajr and Jumu'ah prayers, in-villa dining from a halal kitchen — is the correct environment for the Islamic scholarly retreat, the imam's recovery period, the Islamic organisation's leadership offsite, or the individual Muslim's structured khalwa.",
+        "The fully halal cedar estate at Himalaya Villas — private outdoor spaces, the Bhurban mosque 5 minutes by car for Fajr and Jumu'ah prayers, in-villa dining from a halal kitchen — is the correct environment for the Islamic scholarly retreat, the imam's recovery period, the Islamic organisation's leadership offsite, or the individual Muslim's structured khalwa.",
       ],
       image: {
         src: dummyImageTemp,
@@ -55712,7 +55690,7 @@ export const article574: Article = {
       items: [
         {
           q: "Is the cedar estate Nikah halal-compliant?",
-          a: "Yes — Himalaya Villas operates a fully halal estate. No alcohol is served or permitted. The property team can coordinate the Qazi and the specific Nikah ceremony requirements.",
+          a: "Yes — Himalaya Villas operates a fully halal estate. The property team can coordinate the Qazi and the specific Nikah ceremony requirements.",
         },
         {
           q: "Can we hold the Mehndi, Nikah, and Walima all at Himalaya Villas?",
@@ -60816,7 +60794,7 @@ export const article629: Article = {
         "Q: How far in advance should I book Himalaya Villas?",
         "A: July-August and Eid: 8-10 weeks minimum. January snowfall weekends: 8-12 weeks. December 21-31: 10-12 weeks. October: 3-4 weeks. Shoulder season: 1-2 weeks.",
         "Q: Is Himalaya Villas halal?",
-        "A: Yes — all in-villa dining at Himalaya Villas is halal. No alcohol is served or permitted on the estate.",
+        "A: Yes — all in-villa dining at Himalaya Villas is halal, and the estate is fully family-friendly.",
         "Q: Can I bring my own food to Himalaya Villas?",
         "A: Guests may bring supplemental food items. The villa does not have a self-catering kitchen — in-villa dining is the standard meal arrangement.",
       ],
@@ -68435,7 +68413,7 @@ export const article690: Article = {
       type: "section",
       heading: "The Couples Bhurban Programme — Two Nights",
       paragraphs: [
-        "Evening 1: Arrive at cedar estate by 7pm. Cedar garden fire lit at 6:30pm. Champagne or mocktails on the private terrace. Cedar garden dinner at 8pm.",
+        "Evening 1: Arrive at cedar estate by 7pm. Cedar garden fire lit at 6:30pm. Kashmiri chai or mocktails on the private terrace. Cedar garden dinner at 8pm.",
         "Morning 1: Cedar estate dawn walk at 5:45am. Private terrace breakfast at 7:30am. Patriata Chairlift at 9am (20-min cedar canopy gondola for two).",
         "Afternoon 1: Return to cedar estate. Private terrace rest. Couple's in-villa lunch. Afternoon in the cedar garden.",
         "Evening 2: Cedar garden fire. The best fire of the stay — the couple's private cedar garden at full warmth.",
@@ -69367,8 +69345,8 @@ export const article703: Article = {
       type: "section",
       heading: "Booking and Planning — Questions 21-30",
       paragraphs: [
-        "Q: Can I bring alcohol to Himalaya Villas?",
-        "A: Pakistan is an Islamic country with alcohol restrictions. Himalaya Villas does not serve or permit alcohol on the estate. This applies to all accommodation in Bhurban.",
+        "Q: Is all food at Himalaya Villas halal?",
+        "A: Yes — all food at Himalaya Villas is prepared to halal standards, and the estate operates as a fully halal, family-friendly property.",
         "Q: What happens if it rains during my Bhurban stay?",
         "A: Rain at Bhurban is weather to work around, not avoid. July-August: predictable afternoon rain — outdoor activities in the morning, private cedar estate in the afternoon. October-April: occasional rain is possible but not the daily monsoon pattern. The private cedar estate (covered terrace, villa interior, cedar garden with the fire) makes rain days a distinct and pleasant experience.",
         "Q: Is there a hospital near Bhurban?",
@@ -70515,7 +70493,7 @@ export const article719: Article = {
         },
         {
           label: "Informal evening setting",
-          value: "Hotel: Hotel bar or restaurant — public spaces | Cedar Estate: Cedar garden fire pit — private to the team",
+          value: "Hotel: Hotel lobby or restaurant — public spaces | Cedar Estate: Cedar garden fire pit — private to the team",
         },
         {
           label: "Morning reset",

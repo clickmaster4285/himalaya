@@ -21,7 +21,7 @@ export default function BookingFAQ() {
     },
     {
       question: "Is halal food available?",
-      answer: "Yes, our property is 100% Halal-certified. Every food item served at Himalaya Villas is prepared under strict halal standards. Please note that no alcohol is permitted on the premises to maintain a family-safe environment."
+      answer: "Yes, our property is 100% Halal-certified. Every food item served at Himalaya Villas is prepared under strict halal standards. The estate is a family-safe environment."
     },
     {
       question: "How far is Himalaya Villas from Islamabad?",

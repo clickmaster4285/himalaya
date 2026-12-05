@@ -8,7 +8,7 @@ import {
     CheckCircle2, Crown, HelpCircle, Users, Sparkles, Star,
     Heart, Calendar, Clock, MapPin, Gift, Megaphone,
     Camera, Video, ShoppingBag, Rocket, TrendingUp, Award,
-    PartyPopper, Lightbulb, Speaker, Wine, Globe, Tv,
+    PartyPopper, Lightbulb, Speaker, Globe, Tv,
     Smartphone, Zap, Radio, Disc3, Mic2, Drum, Guitar
 } from "lucide-react";
 
@@ -130,7 +130,7 @@ const eventSchedule = [
     { time: "Hour 1", event: "Media & VIP Arrival", desc: "Check-in, branded welcome, and hospitality" },
     { time: "Hour 2", event: "Main Reveal", desc: "Curtain drop / video launch + keynote presentation" },
     { time: "Hour 3", event: "Hands-On Demos", desc: "Interactive product experience + media interviews" },
-    { time: "Hour 4-6", event: "Networking & Celebration", desc: "Cocktail reception, influencer content creation" },
+    { time: "Hour 4-6", event: "Networking & Celebration", desc: "Networking reception with refreshments, influencer content creation" },
     { time: "Hour 6-8", event: "Close & Load-Out", desc: "Guest departure and venue breakdown" },
 ];
 

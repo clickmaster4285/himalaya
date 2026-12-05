@@ -16,7 +16,7 @@ import {
   Calendar,
   Shield,
   Crown,
-  Wine,
+  GlassWater,
   Car,
   Wifi,
   Bed,
@@ -80,7 +80,7 @@ export default function LuxuryHotelMurreePage() {
         "Two Master Suites",
         "Private Dining Room",
         "Dedicated Staff",
-        "Premium Bar Setup"
+        "Private Dining Setup"
       ],
       icon: <Star className="w-6 h-6" />,
       size: "2000 sq ft",
@@ -98,7 +98,7 @@ export default function LuxuryHotelMurreePage() {
         "360° Views",
         "Outdoor Lounge",
         "Gourmet Kitchen",
-        "Wine Cellar Access",
+        "Private Terrace Dining",
         "Concierge Service"
       ],
       icon: <Sparkles className="w-6 h-6" />,
@@ -184,9 +184,9 @@ export default function LuxuryHotelMurreePage() {
       description: "Personal butler available 24/7 for all your needs and requests."
     },
     {
-      icon: <Wine className="w-8 h-8" />,
-      title: "Premium Bar",
-      description: "Fully stocked premium bar with finest wines and spirits."
+      icon: <GlassWater className="w-8 h-8" />,
+      title: "Beverage Lounge",
+      description: "Signature mocktails, fresh juices, Kashmiri chai, and specialty coffee."
     },
     {
       icon: <Car className="w-8 h-8" />,

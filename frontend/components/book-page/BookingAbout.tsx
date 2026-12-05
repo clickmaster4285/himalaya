@@ -18,7 +18,7 @@ export default function BookingAbout() {
     {
       icon: <ShieldCheck className="w-5 h-5 text-[#c9a55b]" />,
       title: "100% Halal-Certified Property",
-      desc: "Every food item served at Himalaya Villas is prepared under halal standards. No alcohol on premises. Family-safe environment."
+      desc: "Every food item served at Himalaya Villas is prepared under halal standards. Family-safe environment."
     },
     {
       icon: <CalendarRange className="w-5 h-5 text-[#c9a55b]" />,

@@ -139,7 +139,7 @@ const MURREE_HOTELS = [
     price: "₨60,000+",
     desc: "Historic luxury hotel combining colonial charm with modern comforts",
     img: "https://images.unsplash.com/photo-1582719508461-9c81e5d91b9c?w=900&q=80",
-    perks: ["Colonial Architecture", "Heritage Rooms", "British Bar", "Library Lounge"] 
+    perks: ["Colonial Architecture", "Heritage Rooms", "Library Lounge"] 
   },
   { 
     name: "Pine Boutique Hotel", 

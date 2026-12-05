@@ -1,5 +1,5 @@
 /**
- * HIM-CRO-0011: GA4 key events through GTM's dataLayer (GTM-T4KVZ7PW) and gtag, when present.
+ * HIM-CRO-0011: GA4 key events through GTM's dataLayer (GTM-T4KVZ7PW), pushed once each.
  *   whatsapp_click  { unit, link_url, page_path }
  *   call_click      { link_url, page_path }
  *   enquiry_submit  { form, page_path }
@@ -16,9 +16,10 @@ export function pushConversion(event: ConversionEvent, params: Record<string, st
   if (typeof window === "undefined") return;
   const w = window as DataLayerWindow;
   const payload = { page_path: window.location.pathname, ...params };
+  // Push once. Do not also call gtag("event", ...): the gtag stub in SiteAnalytics
+  // pushes onto this same dataLayer, so GTM would receive every event twice.
   w.dataLayer = w.dataLayer || [];
   w.dataLayer.push({ event, ...payload });
-  if (typeof w.gtag === "function") w.gtag("event", event, payload);
 }
 
 /** The unit a WhatsApp link is about: the villa page it sits on, or the villa named in the message. */

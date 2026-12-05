@@ -67,6 +67,8 @@ export default function ReservationCheckoutPreview({
   const [termsAccepted, setTermsAccepted] = useState(false);
   const [draftWarning, setDraftWarning] = useState<string | null>(null);
   const formRef = useRef<HTMLFormElement>(null);
+  const submittingRef = useRef(false);
+  const trackedBookingRef = useRef<string | null>(null);
 
   useEffect(() => {
     if (createdBooking) window.scrollTo(0, 0);
@@ -117,6 +119,9 @@ export default function ReservationCheckoutPreview({
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    // Block a second submit (double click / Enter) before React re-renders the disabled button.
+    if (submittingRef.current || createdBooking) return;
+    submittingRef.current = true;
     setSubmitError(null);
     setIsSubmitting(true);
 
@@ -177,28 +182,22 @@ export default function ReservationCheckoutPreview({
         reference: data.booking.reference,
         totalAmount: data.booking.totalAmount,
       });
-      // GA4: fire only after the booking request is saved as pending.
-      const analyticsWindow = window as Window & {
-        gtag?: (...args: unknown[]) => void;
-        dataLayer?: Record<string, unknown>[];
-      };
-      console.log("[GA4] Booking request saved as pending:", data.booking.reference);
-      if (typeof analyticsWindow.gtag === "function") {
-        analyticsWindow.gtag("event", "booking_request");
-        console.log("booking_request fired");
-      } else {
-        console.warn("[GA4] gtag not available - booking_request not sent via gtag");
+      // GA4 via GTM (GTM-T4KVZ7PW): push exactly once per saved booking.
+      // Do not also call gtag("event", ...) here: the gtag stub pushes onto the
+      // same dataLayer, so GTM would see booking_request twice.
+      if (trackedBookingRef.current !== data.booking.reference) {
+        trackedBookingRef.current = data.booking.reference;
+        const analyticsWindow = window as Window & { dataLayer?: Record<string, unknown>[] };
+        analyticsWindow.dataLayer = analyticsWindow.dataLayer || [];
+        analyticsWindow.dataLayer.push({ event: "booking_request" });
       }
-      // Also push to GTM's dataLayer (GTM-T4KVZ7PW) so a Custom Event trigger can forward it to GA4.
-      analyticsWindow.dataLayer = analyticsWindow.dataLayer || [];
-      analyticsWindow.dataLayer.push({ event: "booking_request" });
-      console.log("[GA4] dataLayer.push({ event: 'booking_request' }) done");
       if (!clearStayBookingDraft(draftSlug)) {
         setDraftWarning("Your booking was saved, but this browser couldn't clear the saved draft.");
       }
     } catch {
       setSubmitError("Could not reach the booking service. Please try again.");
     } finally {
+      submittingRef.current = false;
       setIsSubmitting(false);
     }
   }

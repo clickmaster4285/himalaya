@@ -1429,6 +1429,33 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/services-events-real.jpg",
     category: "Family & Social Celebrations",
+    intro: [
+      "Graduation marks years of hard work, and it deserves a celebration to match. Himalaya Villas & Resorts hosts graduation parties on a private hillside estate in Bhurban, where graduates, families, and friends can celebrate together in calm mountain surroundings.",
+      "Unlike busy party venues in the city, the estate hosts one celebration at a time, so your guests enjoy the lawn, the hall, and the views without sharing them with strangers.",
+    ],
+    sections: [
+      {
+        heading: "Indoor and Outdoor Settings",
+        paragraphs: [
+          "Our pine-lined lawn is a natural outdoor event space for graduation celebrations, with room for a stage, a photo wall, and long tables for family and friends. Families comparing outdoor event venues near Islamabad often choose the estate for its open views and fresh mountain air.",
+          "When the weather turns, the indoor hall becomes a warm, flexible event space with staging, sound, and lighting arranged around the graduate's big moment.",
+        ],
+      },
+      {
+        heading: "Gatherings of Every Size",
+        paragraphs: [
+          "For close family and a few classmates, the Private Hall and villa lounges are among the most comfortable small party venues in the region. For bigger celebrations, the whole estate works as one of the more spacious party event venues near the capital, hosting up to 150 guests.",
+          "Because the estate is booked exclusively, it also serves as one of the most relaxed private party venues for families who want the day to feel personal rather than public.",
+        ],
+      },
+      {
+        heading: "Dinners, Décor, and Planning",
+        paragraphs: [
+          "Many families plan an evening meal to honour the graduate, and the estate is a popular choice among dinner party venues in Bhurban, with family-style service, speeches, and a custom celebration cake.",
+          "As one of the few outdoor party venues in the hills with villas on site, guests can stay the night after a late celebration. Our coordinator manages décor, catering, and timings so the cap toss, photographs, and speeches happen exactly when you want them.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "What graduation party themes do you offer?",

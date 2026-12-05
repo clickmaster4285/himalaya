@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { Calendar, MapPin, Users, Sparkles, Heart } from "lucide-react";
+import { ArrowRight, BedDouble, Calendar, Check, ChefHat, Heart, MapPin, ShieldCheck, Sparkles, Users } from "lucide-react";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { absoluteUrl, getSiteOrigin } from "@/lib/seo/site-config";
@@ -11,6 +11,8 @@ import { SITE_CONTACT } from "@/lib/site-contact";
 import EventQuoteForm from "@/components/EventQuoteForm";
 import EventFAQs from "@/components/EventFAQs";
 import NikahWeddingPage from "@/components/events/NikahWeddingPage";
+import EventLeadForm from "@/components/events/EventLeadForm";
+import EventMobileCtaBar from "@/components/events/EventMobileCtaBar";
 import { RelatedGuides } from "@/components/seo/RelatedGuides";
 import { featuredGuides, guideHubPath } from "@/lib/guides";
 import { isLegacyRedirectSource } from "@/lib/seo/legacy-redirects";
@@ -54,6 +56,30 @@ const eventDetails: Record<string, {
   /** Long-form setting/location copy rendered on the Nikkah page. */
   venueGuide?: { heading: string; paragraphs: string[] }[];
   timeline?: { phase: string; items: string[] }[];
+  /** Heading for the gallery block (defaults to "Gallery"). */
+  galleryHeading?: string;
+  /**
+   * Paid-ads landing layout: split hero with an above-the-fold lead form, a fact strip,
+   * highlight cards and a mobile sticky Call / WhatsApp / Quote bar.
+   */
+  landing?: {
+    /** Written into the inquiry and WhatsApp messages, e.g. "Walima / Valima reception". */
+    eventLabel: string;
+    kicker: string;
+    heroText: string;
+    heroPoints: string[];
+    /** Inquiry `source` + GA4 `form` param prefix, e.g. "valima" → event-hero-valima / event-section-valima. */
+    formKey: string;
+    formHeading: string;
+    formSubheading: string;
+    submitLabel?: string;
+    guestLabel?: string;
+    guestOptions?: string[];
+    facts: { value: string; label: string }[];
+    highlightsKicker: string;
+    highlightsHeading: string;
+    highlights: { title: string; text: string }[];
+  };
   faqs: Array<{
     question: string;
     answer: string;
@@ -337,6 +363,7 @@ const eventDetails: Record<string, {
   },
 "valima-wedding-dinner": {
   title: "Walima (Valima) Wedding in Murree",
+  h1: "Walima (Valima) Wedding Venue in Murree",
   description:
     "Walima wedding in Murree with a view: private mountain venue, indoor & outdoor setups, villa accommodation and custom packages. Check dates & get a quote.",
   metaTitle:  "Walima Wedding in Murree | Mountain Venue & Packages | Himalaya Villas",
@@ -345,14 +372,47 @@ const eventDetails: Record<string, {
   longDescription:
     "A Walima is the wedding reception hosted by the groom's family. It is a time to thank relatives and friends and to celebrate the marriage over a shared meal. Most families in Pakistan hold it at a banquet hall in the city. A growing number now choose the mountains instead, for the cool air, the pine forest and photographs no hall can match. At Himalaya Villas & Resorts, we host Walima and Valima weddings in the Murree Hills as a private, full-stay event. Your family, your guests and your celebration share one property, with no other event running beside you.",
   features: [
-    "Elegant dining hall with premium table settings",
-    "Sophisticated stage design and lighting",
-    "Gourmet multi-course dinner menu",
-    "Professional service staff",
-    "Decor coordination with wedding theme",
-    "Dedicated event management"
+    "Private use of the estate: no other event on your date",
+    "Indoor hall and mountain-view lawn, with an indoor backup for outdoor plans",
+    "Pakistani wedding dinner (karahi, biryani, BBQ, desserts) set in your quote",
+    "Stage, seating and basic décor, with upgrades or your own approved decorator",
+    "Villa rooms on the property for the families and close guests",
+    "One event coordinator from first enquiry to the last guest leaving"
   ],
   image: "/assets/valima-hero-1.jpg",
+  galleryHeading: "Walima at Himalaya Villas",
+  galleryImages: ["/assets/valima-hero-2.jpg", "/assets/nikah-buffet.png", "/assets/nikah-aerial-lawn.png"],
+  landing: {
+    eventLabel: "Walima / Valima reception",
+    kicker: "Walima Venue · Bhurban, Murree",
+    heroText:
+      "Host your Walima on a private estate in the pine forest, with mountain views for the photographs, a Pakistani wedding dinner and villa rooms for the family. Two hours from Islamabad, with no other event on your date.",
+    heroPoints: [
+      "Private estate: no other wedding on your date",
+      "Indoor hall and mountain-view lawn",
+      "Pakistani wedding menu, quoted for your guests",
+      "Villas on site, so no late drive down the hill"
+    ],
+    formKey: "valima",
+    formHeading: "Check Your Walima Date",
+    formSubheading: "Tell us your date and guest count. Our events team replies with availability and a quote, usually the same day.",
+    facts: [
+      { value: "1 event", label: "per day, never shared" },
+      { value: "20 – 120", label: "guests, indoor or lawn" },
+      { value: "12 villas", label: "for the families to stay" },
+      { value: "~2 hrs", label: "by road from Islamabad" }
+    ],
+    highlightsKicker: "Why families choose us",
+    highlightsHeading: "A Walima that feels like a family occasion, not a hall booking",
+    highlights: [
+      { title: "The estate is yours for the day", text: "We host one celebration at a time. Your guests, your stage and your dinner, with no other wedding party arriving next door." },
+      { title: "The mountains do the decorating", text: "Pine forest and open sky give you a backdrop no banquet hall can match, so the stage needs less styling to look beautiful on camera." },
+      { title: "A proper Pakistani wedding dinner", text: "Karahi, biryani, BBQ and desserts, set for your guest count in the quote, with live stations and heated service for cool mountain evenings." },
+      { title: "Family stays on the property", text: "Villa rooms mean the families can get ready on site, elderly relatives can rest before the reception, and nobody drives the hill road at night." },
+      { title: "An indoor plan for every outdoor plan", text: "Mountain weather changes quickly. Every lawn Walima is planned with an indoor or covered backup, and a weather decision deadline agreed with you." },
+      { title: "One coordinator, start to finish", text: "A single point of contact handles the menu, seating, décor, rooms and arrival timing, so the family can be hosts rather than managers." }
+    ]
+  },
   category: "Weddings & Ceremonies",
   capacity: "About 20 to 120 guests. The estate is booked for one group at a time. The indoor and lawn limit is confirmed with the date.",
   location: "Himalaya Villas & Resorts, near Bhurban, Murree Hills",
@@ -434,7 +494,7 @@ const eventDetails: Record<string, {
       heading: "Photography and Video",
       paragraphs: [
         "Mountain light is at its best in the early morning and the hour before sunset. If your ceremony schedule allows, book couple portraits around those times.",
-        "You are welcome to bring your own photographer. We can also suggest experienced wedding photographers who know the property. [Confirm this.] Tell your photographer about the location in advance, since low light under the pines can change the equipment they need."
+        "You are welcome to bring your own photographer. Share the location with them in advance, since low light under the pines can change the equipment they need, and ask our coordinator about the best spots on the estate for couple and family portraits."
       ]
     },
     {
@@ -498,14 +558,14 @@ const eventDetails: Record<string, {
         "They are two spellings of the same word for the wedding reception hosted by the groom's family. Walima is closer to the Arabic pronunciation, while Valima is common in Pakistan and India."
     },
     {
-      question: "What makes your Valima celebrations special?",
+      question: "What makes a Valima at Himalaya Villas different from a city banquet hall?",
       answer:
-        "Our Valima celebrations feature elegant dining setups, refined decor, and impeccable service. We create a sophisticated atmosphere perfect for hosting family and friends after your wedding ceremony."
+        "The estate hosts one celebration at a time, so there is no other wedding party beside yours. You get a mountain and pine-forest backdrop, indoor and lawn options, and villa rooms so the families can stay on the property instead of driving back at night."
     },
     {
-      question: "How do you coordinate the Valima timing with other wedding events?",
+      question: "Can we hold the Nikah and the Walima at the same venue?",
       answer:
-        "Our team works seamlessly with your wedding schedule to ensure smooth transitions. We handle all logistics so you can focus on enjoying your special day with guests."
+        "Yes. Many families hold the Nikah and the Walima here on the same day or on consecutive days, with guests staying in the villas in between. Tell us the order of events when you enquire and the coordinator will plan the room changes and timings around it."
     },
     {
       question: "How many guests can you host for a Walima?",
@@ -518,9 +578,14 @@ const eventDetails: Record<string, {
         "Yes, in suitable weather. We recommend always having an indoor or covered backup, since mountain weather can change within hours."
     },
     {
-      question: "What dining options are available for Valima?",
+      question: "What food is served at a Valima?",
       answer:
-        "We offer multi-course fine dining menus with both traditional Pakistani and international cuisine options. Our chefs can create customized menus based on your preferences and guest dietary needs."
+        "The menu is set in your quote once the guest count is known, usually a Pakistani wedding dinner such as karahi, biryani, BBQ and desserts. Live BBQ stations work well in the mountains, and buffet service is planned with heating so food stays warm in the evening air. Tell us about any dietary needs when you enquire."
+    },
+    {
+      question: "How much does a Walima at Himalaya Villas cost?",
+      answer:
+        "There is no fixed package price. The quote depends on your date, guest count, menu, décor and how many villa rooms the families need. Send your date and numbers through the form or on WhatsApp and we will reply with availability and a written quote."
     },
     {
       question: "Is accommodation available for the families?",
@@ -929,7 +994,7 @@ const eventDetails: Record<string, {
     title: "Corporate Retreat Packages",
     h1: "Luxury Corporate Retreat in Bhurban, Murree",
     description: "Team offsites with private villas, meeting space, and guided activities in the hills.",
-    longDescription: "Elevate your team's performance with our comprehensive corporate retreat packages. Combining strategic planning with luxury accommodation and team-building activities in the serene mountain environment.",
+    longDescription: "Private corporate retreats in Bhurban, Murree: villas, a meeting room, all meals and team activities for one group at a time, under two hours from Islamabad. Get a quote.",
     features: [
       "Private villa accommodation for your team",
       "Meeting room with presentation setup",
@@ -940,6 +1005,47 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/retreat1.webp",
     category: "Corporate Events",
+    galleryHeading: "Retreats at Himalaya Villas",
+    galleryImages: ["/assets/retreat2.webp", "/assets/retreat3.webp", "/assets/retreat.jpg"],
+    landing: {
+      eventLabel: "corporate retreat",
+      kicker: "Corporate Retreats · Bhurban, Murree",
+      heroText:
+        "Take your team out of the office to a private estate in the pine forest. Villas, a meeting room, all meals and team activities in one booking, under two hours from Islamabad.",
+      heroPoints: [
+        "Exclusive use of the estate for your team",
+        "Villas, meeting room and meals in one quote",
+        "Trails, bonfires and lawn team challenges",
+        "Under 2 hours by road from Islamabad",
+      ],
+      formKey: "corporate-retreat",
+      formHeading: "Plan Your Team Retreat",
+      formSubheading: "Share your dates and team size. We will send availability and one clear proposal for your team to approve.",
+      submitLabel: "Check Availability & Price",
+      guestLabel: "Team size",
+      guestOptions: ["Up to 15", "15 – 30", "30 – 50", "50 – 80", "80+", "Not sure yet"],
+      facts: [
+        { value: "1 group", label: "at a time, fully private" },
+        { value: "10 – 50", label: "people, a typical team" },
+        { value: "12 villas", label: "for overnight stays" },
+        { value: "~2 hrs", label: "by road from Islamabad" },
+      ],
+      highlightsKicker: "Why Himalaya Villas",
+      highlightsHeading: "Why teams come to the hills, and come back",
+      highlights: [
+        { title: "No shared lobbies, no outside guests", text: "The estate hosts one group at a time, so your sessions, meals and evenings stay private and free of distractions." },
+        { title: "Work and downtime in one place", text: "Move from a morning workshop to a forest walk without getting back in the car. The meeting room and villas are on the same property." },
+        { title: "Meals handled in-house", text: "Breakfast, working lunches, tea breaks and a team dinner by the bonfire, planned around your agenda and your team's dietary needs." },
+        { title: "Rooms for the whole team", text: "Villa accommodation keeps everyone together overnight, which is where much of the real team bonding happens." },
+        { title: "One proposal for the whole retreat", text: "Accommodation, meeting space, meals and activities are quoted together, so your finance or admin team gets one clear figure to approve." },
+        { title: "Activities built around your goals", text: "Guided trails, problem-solving challenges, bonfire discussions and cooking sessions, mixed with free time for real conversation." },
+      ],
+    },
+    cta: {
+      heading: "Plan Your Team's Retreat in the Hills",
+      body: "Tell us your dates, team size and what you want the retreat to achieve. Our coordinator will put together a schedule and a single proposal covering villas, meeting space, meals and activities.",
+      whatsapp: "+92 304 567 9000",
+    },
     intro: [
       "Himalaya Villas & Resorts gives your team a private estate in Bhurban for a corporate retreat that balances focused work with real time away from the office. Set among pine forest a short drive from Islamabad, the estate is booked for one group at a time, so your sessions, meals, and evenings stay entirely your own.",
       "Whether you are planning a two-day company offsite for a leadership group or a longer corporate offsite with the whole department, our team handles accommodation, meeting setup, catering, and activities under a single booking. For organisations comparing the best corporate retreat locations in the north, the combination of privacy, mountain air, and easy access is what sets Bhurban apart.",
@@ -1015,8 +1121,12 @@ const eventDetails: Record<string, {
         answer: "Yes. Smaller leadership groups can book private villas with dedicated meeting space, discreet service, and a tailored agenda for a focused, comfortable offsite.",
       },
       {
-        question: "Are meeting facilities equipped with modern technology?",
-        answer: "Yes, our meeting rooms feature high-speed internet, presentation equipment, video conferencing capabilities, and comfortable seating arrangements.",
+        question: "What equipment does the meeting room have?",
+        answer: "The meeting room is set up for presentations. Tell us what your sessions need, such as a screen, microphones, video calls or flip charts, and the proposal confirms exactly what is in place for your dates.",
+      },
+      {
+        question: "How is a corporate retreat priced?",
+        answer: "Each retreat is quoted for the group. The proposal covers villas, meeting space, meals and activities based on your dates, team size and programme, so there are no catalogue rates. Send your dates and headcount through the form for availability and a proposal.",
       },
     ],
   },
@@ -1952,8 +2062,8 @@ async function baseMetadata({ params }: { params: Promise<{ slug: string }> }): 
   }
 
   return createPageMetadata({
-    title: event.title,
-    description: event.longDescription,
+    title: event.metaTitle ?? event.title,
+    description: event.metaDescription ?? event.longDescription,
     path: `/events/${slug}`,
     keywords: [event.title, event.category, "Himalaya Villas", "Bhurban", "Murree", "Nikkah venue"],
     ogImage: event.image,
@@ -2049,41 +2159,154 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
     );
   }
 
-  return (
-    <div className="min-h-screen bg-white">
-      <JsonLd items={[{ id: `event-${slug}`, data: jsonLd }]} />
-      
-      <Navbar />
+  const landing = event.landing;
+  const highlightIcons = [ShieldCheck, Sparkles, ChefHat, BedDouble, Calendar, Users];
 
-      {/* Hero Section */}
-      <section className="relative min-h-150 overflow-hidden">
-        <div className="absolute inset-0">
-          <Image
-            src={event.image}
-            alt={event.title}
-            fill
-            className="object-cover"
-            priority
-          />
-        </div>
-        <div className="absolute inset-0 bg-black/50" />
-        
-        <div className="relative z-10 flex items-center justify-center min-h-150 px-6">
-          <div className="text-center text-white max-w-4xl">
-            <div className="flex items-center justify-center gap-3 text-[#c9a55b] text-[10px] md:text-[11px] font-bold uppercase tracking-[0.2em] mb-6">
-              <span className="h-px w-8 bg-[#c9a55b]"></span>
-              <span>{event.category}</span>
-              <span className="h-px w-8 bg-[#c9a55b]"></span>
+  return (
+    <div className={`min-h-screen bg-white ${landing ? "pb-16 lg:pb-0" : ""}`}>
+      <JsonLd items={[{ id: `event-${slug}`, data: jsonLd }]} />
+
+      {landing ? (
+        <>
+          {/* Ad landing hero: headline + proof points + lead form above the fold */}
+          <section className="relative overflow-hidden">
+            <Image src={event.image} alt={event.h1 ?? event.title} fill priority sizes="100vw" className="object-cover object-center" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/30" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/40" />
+            <Navbar />
+
+            <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-6 pb-14 pt-32 md:pt-40 lg:min-h-[92vh] lg:grid-cols-[1.15fr_1fr] lg:gap-14 lg:pb-20">
+              <div>
+                <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-white/95 backdrop-blur-sm">
+                  {event.category.startsWith("Corporate") ? (
+                    <Sparkles className="h-3.5 w-3.5 text-[#c9a55b]" />
+                  ) : (
+                    <Heart className="h-3.5 w-3.5 text-[#c9a55b]" />
+                  )}
+                  {landing.kicker}
+                </p>
+                <h1 className="font-display max-w-2xl text-4xl leading-[1.08] text-white md:text-6xl">
+                  {event.h1 ?? event.title}
+                </h1>
+                <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">{landing.heroText}</p>
+                <ul className="mt-7 grid max-w-xl gap-3 sm:grid-cols-2">
+                  {landing.heroPoints.map((point) => (
+                    <li key={point} className="flex items-start gap-2.5 text-sm text-white/95">
+                      <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#c9a55b]">
+                        <Check className="h-3 w-3 text-[#1b1407]" strokeWidth={3} />
+                      </span>
+                      {point}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <EventLeadForm
+                id="quote"
+                source={`event-hero-${landing.formKey}`}
+                eventLabel={landing.eventLabel}
+                heading={landing.formHeading}
+                subheading={landing.formSubheading}
+                submitLabel={landing.submitLabel}
+                guestLabel={landing.guestLabel}
+                guestOptions={landing.guestOptions}
+              />
             </div>
-            <h1 className="font-display text-4xl md:text-6xl lg:text-7xl leading-tight mb-6">
-              {event.h1 ?? event.title}
-            </h1>
-            <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto">
-              {event.description}
-            </p>
-          </div>
-        </div>
-      </section>
+          </section>
+
+          {/* Fact strip */}
+          <section className="border-b border-[#eadfcd] bg-white">
+            <div className="mx-auto grid max-w-7xl grid-cols-2 gap-y-6 px-6 py-8 md:grid-cols-4 md:py-10">
+              {landing.facts.map((fact, index) => {
+                const Icon = [Heart, Users, BedDouble, MapPin][index] ?? Sparkles;
+                return (
+                  <div key={fact.label} className="flex items-center gap-3 md:justify-center">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f4ecde] text-[#9a7b3a]">
+                      <Icon className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <p className="font-display text-xl leading-none text-neutral-900 md:text-2xl">{fact.value}</p>
+                      <p className="mt-1 text-xs text-neutral-500">{fact.label}</p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+
+          {/* Highlight cards */}
+          <section className="bg-[#faf7f1] py-16 md:py-24">
+            <div className="mx-auto max-w-7xl px-6">
+              <div className="mb-12 max-w-3xl">
+                <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">{landing.highlightsKicker}</p>
+                <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-5xl">{landing.highlightsHeading}</h2>
+              </div>
+              <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {landing.highlights.map((item, index) => {
+                  const Icon = highlightIcons[index % highlightIcons.length];
+                  return (
+                    <div
+                      key={item.title}
+                      className="group relative overflow-hidden rounded-2xl border border-[#eadfcd] bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#c9a55b]/60 hover:shadow-[0_20px_50px_rgba(40,30,15,0.10)] md:p-8"
+                    >
+                      <span className="pointer-events-none absolute right-6 top-4 font-display text-6xl leading-none text-[#f4ecde] transition group-hover:text-[#efe2c9]">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <div className="relative mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[#1c1914] text-[#c9a55b]">
+                        <Icon className="h-5 w-5" />
+                      </div>
+                      <h3 className="relative text-lg font-semibold text-neutral-900 md:text-xl">{item.title}</h3>
+                      <p className="relative mt-3 text-sm leading-relaxed text-neutral-600 md:text-base">{item.text}</p>
+                    </div>
+                  );
+                })}
+              </div>
+              <div className="mt-10 text-center">
+                <a
+                  href="#quote"
+                  className="inline-flex items-center gap-2 rounded-md bg-[#1c1914] px-8 py-3.5 text-xs font-bold uppercase tracking-[0.16em] text-white transition hover:bg-black"
+                >
+                  Check Availability <ArrowRight className="h-4 w-4" />
+                </a>
+              </div>
+            </div>
+          </section>
+        </>
+      ) : (
+        <>
+          <Navbar />
+
+          {/* Hero Section */}
+          <section className="relative min-h-150 overflow-hidden">
+            <div className="absolute inset-0">
+              <Image
+                src={event.image}
+                alt={event.title}
+                fill
+                className="object-cover"
+                priority
+              />
+            </div>
+            <div className="absolute inset-0 bg-black/50" />
+
+            <div className="relative z-10 flex items-center justify-center min-h-150 px-6">
+              <div className="text-center text-white max-w-4xl">
+                <div className="flex items-center justify-center gap-3 text-[#c9a55b] text-[10px] md:text-[11px] font-bold uppercase tracking-[0.2em] mb-6">
+                  <span className="h-px w-8 bg-[#c9a55b]"></span>
+                  <span>{event.category}</span>
+                  <span className="h-px w-8 bg-[#c9a55b]"></span>
+                </div>
+                <h1 className="font-display text-4xl md:text-6xl lg:text-7xl leading-tight mb-6">
+                  {event.h1 ?? event.title}
+                </h1>
+                <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto">
+                  {event.description}
+                </p>
+              </div>
+            </div>
+          </section>
+        </>
+      )}
 
       {/* Main Content */}
       <section className="py-16 md:py-24">
@@ -2133,17 +2356,17 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                 )}
                 
                 <h3 className="font-display text-2xl text-neutral-900 mb-6">
-                  What's Included
+                  What&apos;s Included
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
                   {event.features.map((feature, index) => (
-                    <div key={index} className="flex items-start gap-3">
+                    <div key={index} className="flex items-start gap-3 rounded-2xl border border-[#eadfcd] bg-[#faf7f1] p-4 transition hover:border-[#c9a55b]/60 hover:bg-white hover:shadow-sm">
                       <div className="w-6 h-6 rounded-full bg-[#c9a55b] flex items-center justify-center shrink-0 mt-1">
                         <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
                           <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                         </svg>
                       </div>
-                      <span className="text-gray-700">{feature}</span>
+                      <span className="text-sm text-gray-700 md:text-base">{feature}</span>
                     </div>
                   ))}
                 </div>
@@ -2172,12 +2395,22 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                     <p className="text-gray-600 leading-relaxed mb-4">
                       Send the date, guest count and whether you want the lawn or an indoor setup. The price is quoted for that event. This page does not publish a catalogue rate.
                     </p>
-                    <a
-                      href={enquiryUrl}
-                      className="inline-flex items-center rounded-lg bg-[#c9a55b] px-5 py-3 text-sm font-semibold text-[#1b261b] hover:bg-[#ebd59f]"
-                    >
-                      WhatsApp {SITE_CONTACT.phoneDisplay}
-                    </a>
+                    <div className="flex flex-wrap gap-3">
+                      {landing && (
+                        <a
+                          href="#quote"
+                          className="inline-flex items-center rounded-lg bg-[#1c1914] px-5 py-3 text-sm font-semibold text-white hover:bg-black"
+                        >
+                          Get a Quote
+                        </a>
+                      )}
+                      <a
+                        href={enquiryUrl}
+                        className="inline-flex items-center rounded-lg bg-[#c9a55b] px-5 py-3 text-sm font-semibold text-[#1b261b] hover:bg-[#ebd59f]"
+                      >
+                        WhatsApp {SITE_CONTACT.phoneDisplay}
+                      </a>
+                    </div>
                   </div>
                 </div>
 
@@ -2235,10 +2468,10 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
 
                 {event.galleryImages && event.galleryImages.length > 0 && (
                   <div className="mt-14">
-                    <h3 className="font-display text-2xl text-neutral-900 mb-6">Wedding Gallery</h3>
+                    <h3 className="font-display text-2xl text-neutral-900 mb-6">{event.galleryHeading ?? "Gallery"}</h3>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       {event.galleryImages.map((src, idx) => (
-                        <div key={idx} className="overflow-hidden rounded-3xl bg-gray-100">
+                        <div key={idx} className={`overflow-hidden rounded-3xl bg-gray-100 ${idx === 0 && event.galleryImages!.length % 2 === 1 ? "md:col-span-2" : ""}`}>
                           <Image
                             src={src}
                             alt={`${event.title} gallery ${idx + 1}`}
@@ -2256,11 +2489,50 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
 
             {/* Right Sidebar - Form */}
             <div className="lg:col-span-1">
-              <EventQuoteForm />
+              {landing ? (
+                <div className="lg:sticky lg:top-24">
+                  <EventLeadForm
+                    id="inquiry-form"
+                    source={`event-section-${landing.formKey}`}
+                    eventLabel={landing.eventLabel}
+                    variant="section"
+                    heading="Get Your Quote"
+                    subheading="Date, numbers and anything you have in mind. We reply with availability and one clear quote."
+                    submitLabel={landing.submitLabel}
+                    guestLabel={landing.guestLabel}
+                    guestOptions={landing.guestOptions}
+                  />
+                </div>
+              ) : (
+                <EventQuoteForm />
+              )}
             </div>
           </div>
         </div>
       </section>
+
+      {landing && event.cta && (
+        <section className="bg-[#1c1914] py-16 text-white md:py-24">
+          <div className="mx-auto max-w-3xl px-6 text-center">
+            <h2 className="font-display text-3xl md:text-4xl">{event.cta.heading}</h2>
+            <p className="mt-5 text-base leading-relaxed text-white/80 md:text-lg">{event.cta.body}</p>
+            <div className="mt-8 flex flex-wrap justify-center gap-3">
+              <a
+                href="#quote"
+                className="inline-block rounded-md bg-[#c9a55b] px-8 py-3.5 text-xs font-bold uppercase tracking-[0.16em] text-[#1b1407] transition hover:bg-[#b8934a]"
+              >
+                Check My Date
+              </a>
+              <a
+                href={enquiryUrl}
+                className="inline-block rounded-md border border-white/60 px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-white transition hover:bg-white hover:text-neutral-900"
+              >
+                WhatsApp Us
+              </a>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* FAQ Section */}
       <section className="py-16 md:py-24 bg-gray-50">
@@ -2300,26 +2572,30 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                 <Link
                   key={slug}
                   href={`/events/${slug}`}
-                  className="group block bg-white rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 overflow-hidden"
+                  className="group flex flex-col overflow-hidden rounded-2xl border border-[#eadfcd] bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_rgba(40,30,15,0.12)]"
                 >
-                  <div className="relative h-48">
+                  <div className="relative h-56 overflow-hidden">
                     <Image
                       src={details.image}
                       alt={details.title}
                       fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-300"
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover transition duration-700 group-hover:scale-105"
                     />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+                    <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#9a7b3a] backdrop-blur">
+                      {details.category}
+                    </span>
                   </div>
-                  <div className="p-6">
-                    <h3 className="text-lg font-semibold text-neutral-900 mb-2 group-hover:text-[#c9a55b] transition-colors">
-                      {details.title}
+                  <div className="flex flex-1 flex-col p-6">
+                    <h3 className="font-display text-xl text-neutral-900 transition-colors group-hover:text-[#9a7b3a]">
+                      {details.h1 ?? details.title}
                     </h3>
-                    <p className="text-gray-600 text-sm mb-4">
+                    <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-gray-600">
                       {details.description}
                     </p>
-                    <span className="inline-flex items-center gap-1 text-sm font-semibold text-[#c9a55b] group-hover:gap-2 transition-all">
-                      Learn More
-                      <span aria-hidden="true">→</span>
+                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#9a7b3a] transition-all group-hover:gap-2.5">
+                      Explore <ArrowRight className="h-4 w-4" />
                     </span>
                   </div>
                 </Link>
@@ -2330,6 +2606,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
 
       {eventGuides}
       <Footer />
+      {landing && <EventMobileCtaBar eventLabel={landing.eventLabel} />}
     </div>
   );
 }

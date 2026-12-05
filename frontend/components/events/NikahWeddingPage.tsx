@@ -1,19 +1,24 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
+  ArrowRight,
+  BedDouble,
   Building2,
   CalendarCheck,
   Car,
+  Check,
   ChefHat,
   Heart,
   Leaf,
+  MapPin,
   Sparkles,
   Users,
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import EventQuoteForm from "@/components/EventQuoteForm";
 import EventFAQs from "@/components/EventFAQs";
+import EventLeadForm from "@/components/events/EventLeadForm";
+import EventMobileCtaBar from "@/components/events/EventMobileCtaBar";
 
 export type NikahEventData = {
   title: string;
@@ -37,6 +42,25 @@ export type RelatedNikahEvent = {
 };
 
 const whyChooseIcons = [Users, ChefHat, Sparkles, Building2, Car];
+
+const EVENT_LABEL = "Nikah / wedding reception";
+
+const heroPoints = [
+  "The whole estate for your family: one celebration per day",
+  "Hall, lawn or private room for 20 to 120 guests",
+  "Halal in-house catering, with a menu tasting",
+  "Villa rooms on site, so family can stay the night",
+];
+
+const quickFacts = [
+  { icon: Heart, value: "1 event", label: "per day, never shared" },
+  { icon: Users, value: "20 – 120", label: "guests, hall or lawn" },
+  { icon: BedDouble, value: "12 villas", label: "on the same property" },
+  { icon: MapPin, value: "~2 hrs", label: "by road from Islamabad" },
+];
+
+const venueImages = ["/assets/nikah-night-stage.png", "/assets/nikah-aerial-lawn.png", "/assets/nikah-ceremony-setup.png"];
+const venueTags = ["Indoor · Reception dinner", "Outdoor · Open-air Nikah", "Intimate · Close family"];
 
 const galleryImages = [
   {
@@ -106,8 +130,8 @@ export default function NikahWeddingPage({
   const venueGuide = event.venueGuide ?? [];
 
   return (
-    <div className="min-h-screen bg-[#faf7f1] text-neutral-900">
-      <section className="relative min-h-[88vh] overflow-hidden">
+    <div className="min-h-screen bg-[#faf7f1] pb-16 text-neutral-900 lg:pb-0">
+      <section className="relative overflow-hidden">
         <Image
           src="/assets/nikah-hero-night.png"
           alt="Night nikah stage with peach floral arch, crystal curtain, and gold seating at Himalaya Villas"
@@ -116,68 +140,78 @@ export default function NikahWeddingPage({
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/35 to-black/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/30" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/40" />
         <Navbar />
 
-        <div className="relative z-10 mx-auto flex min-h-[88vh] max-w-7xl flex-col justify-end px-6 pb-16 pt-36 md:pb-24 md:pt-44">
-          <p className="mb-5 inline-flex items-center gap-2 self-start rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-white/95 backdrop-blur-sm">
-            <Heart className="h-3.5 w-3.5 text-[#c9a55b]" />
-            {event.category}
-          </p>
-          <h1 className="font-display max-w-3xl text-4xl leading-[1.08] text-white md:text-6xl lg:text-7xl">
-            Nikkah &amp; Wedding
-            <br />
-            Reception
-          </h1>
-          {intro[0] && (
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/90 md:text-lg">{intro[0]}</p>
-          )}
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href="#inquiry"
-              className="rounded-md bg-[#c9a55b] px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-white transition hover:bg-[#b08d45]"
-            >
-              Request a Quote
-            </a>
-            <a
-              href="#gallery"
-              className="rounded-md border border-white/80 px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-white transition hover:bg-white hover:text-neutral-900"
-            >
-              View Gallery
-            </a>
+        <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-6 pb-14 pt-32 md:pt-40 lg:min-h-[92vh] lg:grid-cols-[1.15fr_1fr] lg:gap-14 lg:pb-20">
+          <div>
+            <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-white/95 backdrop-blur-sm">
+              <Heart className="h-3.5 w-3.5 text-[#c9a55b]" />
+              Nikah Venue · Bhurban, Murree
+            </p>
+            <h1 className="font-display max-w-2xl text-4xl leading-[1.08] text-white md:text-6xl">
+              Nikkah &amp; Wedding Reception in the Murree Hills
+            </h1>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">
+              A private mountain estate for your Nikkah, Walima and the family who travel for it. Calm for the
+              ceremony, beautiful for the photographs, and only two hours from Islamabad.
+            </p>
+            <ul className="mt-7 grid max-w-xl gap-3 sm:grid-cols-2">
+              {heroPoints.map((point) => (
+                <li key={point} className="flex items-start gap-2.5 text-sm text-white/95">
+                  <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#c9a55b]">
+                    <Check className="h-3 w-3 text-[#1b1407]" strokeWidth={3} />
+                  </span>
+                  {point}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-8 hidden flex-wrap gap-3 lg:flex">
+              <a
+                href="#gallery"
+                className="rounded-md border border-white/70 px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-white transition hover:bg-white hover:text-neutral-900"
+              >
+                View Gallery
+              </a>
+            </div>
           </div>
+
+          <EventLeadForm
+            id="quote"
+            source="event-hero-nikah"
+            eventLabel={EVENT_LABEL}
+            heading="Check Your Nikah Date"
+            subheading="Tell us your date and guest count. Our events team replies with availability and a quote, usually the same day."
+          />
         </div>
       </section>
 
-      {intro.length > 1 && (
-        <section className="border-b border-[#eadfcd] bg-white py-12 md:py-16">
-          <div className="mx-auto max-w-3xl px-6 text-center">
-            {intro.slice(1).map((paragraph) => (
+      <section className="border-b border-[#eadfcd] bg-white">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-y-6 px-6 py-8 md:grid-cols-4 md:py-10">
+          {quickFacts.map(({ icon: Icon, value, label }) => (
+            <div key={label} className="flex items-center gap-3 md:justify-center">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f4ecde] text-[#9a7b3a]">
+                <Icon className="h-5 w-5" />
+              </div>
+              <div>
+                <p className="font-display text-xl leading-none text-neutral-900 md:text-2xl">{value}</p>
+                <p className="mt-1 text-xs text-neutral-500">{label}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {intro.length > 0 && (
+        <section className="border-b border-[#eadfcd] bg-[#faf7f1] py-14 md:py-20">
+          <div className="mx-auto max-w-3xl space-y-5 px-6 text-center">
+            <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Your Nikkah, Your Way</p>
+            {intro.map((paragraph) => (
               <p key={paragraph.slice(0, 40)} className="text-base leading-relaxed text-neutral-600 md:text-lg">
                 {paragraph}
               </p>
             ))}
-          </div>
-        </section>
-      )}
-
-      {whyChoose.length > 0 && (
-        <section className="border-b border-[#eadfcd] bg-white">
-          <div className="mx-auto grid max-w-7xl gap-8 px-6 py-10 md:grid-cols-3 md:py-12">
-            {whyChoose.slice(0, 3).map((item, index) => {
-              const Icon = whyChooseIcons[index] ?? Sparkles;
-              return (
-                <div key={item.title} className="flex gap-4">
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f4ecde] text-[#9a7b3a]">
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <p className="font-semibold text-neutral-900">{item.title}</p>
-                    <p className="mt-1 text-sm text-neutral-600">{item.text}</p>
-                  </div>
-                </div>
-              );
-            })}
           </div>
         </section>
       )}
@@ -197,13 +231,18 @@ export default function NikahWeddingPage({
                 return (
                   <div
                     key={item.title}
-                    className="rounded-2xl border border-[#eadfcd] bg-white p-6 shadow-sm md:p-8"
+                    className={`group relative overflow-hidden rounded-2xl border border-[#eadfcd] bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#c9a55b]/60 hover:shadow-[0_20px_50px_rgba(40,30,15,0.10)] md:p-8 ${
+                      index === whyChoose.length - 1 && whyChoose.length % 2 === 1 ? "md:col-span-2" : ""
+                    }`}
                   >
-                    <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-[#f4ecde] text-[#9a7b3a]">
+                    <span className="pointer-events-none absolute right-6 top-4 font-display text-6xl leading-none text-[#f4ecde] transition group-hover:text-[#efe2c9]">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                    <div className="relative mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[#1c1914] text-[#c9a55b]">
                       <Icon className="h-5 w-5" />
                     </div>
-                    <h3 className="text-lg font-semibold text-neutral-900">{item.title}</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-neutral-600 md:text-base">{item.text}</p>
+                    <h3 className="relative text-lg font-semibold text-neutral-900 md:text-xl">{item.title}</h3>
+                    <p className="relative mt-3 text-sm leading-relaxed text-neutral-600 md:text-base">{item.text}</p>
                   </div>
                 );
               })}
@@ -223,30 +262,31 @@ export default function NikahWeddingPage({
               {venues.map((venue, index) => (
                 <article
                   key={venue.name}
-                  className="overflow-hidden rounded-2xl border border-[#eadfcd] bg-[#faf7f1] shadow-sm"
+                  className="group flex flex-col overflow-hidden rounded-2xl border border-[#eadfcd] bg-[#faf7f1] shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_rgba(40,30,15,0.12)]"
                 >
-                  <div className="relative h-48">
+                  <div className="relative h-60 overflow-hidden">
                     <Image
-                      src={
-                        index === 0
-                          ? "/assets/nikah-night-stage.png"
-                          : index === 1
-                            ? "/assets/nikah-aerial-lawn.png"
-                            : "/assets/nikah-ceremony-setup.png"
-                      }
+                      src={venueImages[index] ?? venueImages[0]}
                       alt={venue.name}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-cover"
+                      className="object-cover transition duration-700 group-hover:scale-105"
                     />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+                    <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[#9a7b3a] backdrop-blur">
+                      {index === 1 ? <Leaf className="h-3.5 w-3.5" /> : <Building2 className="h-3.5 w-3.5" />}
+                      {venueTags[index] ?? "Venue"}
+                    </span>
                   </div>
-                  <div className="p-6">
-                    <div className="mb-3 inline-flex items-center gap-2 text-[#9a7b3a]">
-                      {index === 1 ? <Leaf className="h-4 w-4" /> : <Building2 className="h-4 w-4" />}
-                      <span className="text-[10px] font-bold uppercase tracking-[0.2em]">Venue</span>
-                    </div>
+                  <div className="flex flex-1 flex-col p-6">
                     <h3 className="font-display text-xl text-neutral-900 md:text-2xl">{venue.name}</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-neutral-600 md:text-base">{venue.description}</p>
+                    <p className="mt-3 flex-1 text-sm leading-relaxed text-neutral-600 md:text-base">{venue.description}</p>
+                    <a
+                      href="#quote"
+                      className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#9a7b3a] transition group-hover:gap-2.5"
+                    >
+                      Check availability <ArrowRight className="h-4 w-4" />
+                    </a>
                   </div>
                 </article>
               ))}
@@ -327,7 +367,7 @@ export default function NikahWeddingPage({
               </h2>
               <div className="mt-8 grid gap-4 sm:grid-cols-2">
                 {event.features.map((feature) => (
-                  <div key={feature} className="flex items-start gap-3 rounded-2xl border border-[#eadfcd] bg-[#faf7f1] p-4">
+                  <div key={feature} className="flex items-start gap-3 rounded-2xl border border-[#eadfcd] bg-[#faf7f1] p-4 transition hover:border-[#c9a55b]/60 hover:bg-white hover:shadow-sm">
                     <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#c9a55b] text-white">
                       <svg className="h-3 w-3" fill="currentColor" viewBox="0 0 20 20">
                         <path
@@ -341,10 +381,25 @@ export default function NikahWeddingPage({
                   </div>
                 ))}
               </div>
+              <div className="mt-8 rounded-2xl bg-[#1c1914] p-6 text-white md:p-8">
+                <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#c9a55b]">How pricing works</p>
+                <p className="mt-3 text-sm leading-relaxed text-white/80 md:text-base">
+                  There is no fixed catalogue rate. Your quote is built from the date, guest count, menu, décor and how
+                  many villa rooms the family needs, so you only pay for what your celebration uses. Send the form and
+                  we will come back with availability and a written quote.
+                </p>
+              </div>
             </div>
             <div className="lg:col-span-1">
               <div className="lg:sticky lg:top-24">
-                <EventQuoteForm />
+                <EventLeadForm
+                  id="inquiry-form"
+                  source="event-section-nikah"
+                  eventLabel={EVENT_LABEL}
+                  variant="section"
+                  heading="Request Your Nikah Quote"
+                  subheading="One quote for the venue, menu, décor and rooms, based on your date and guest count."
+                />
               </div>
             </div>
           </div>
@@ -402,10 +457,10 @@ export default function NikahWeddingPage({
             quotation for your Nikkah or wedding reception.
           </p>
           <a
-            href="#inquiry"
-            className="mt-8 inline-block rounded-md bg-[#c9a55b] px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.16em] text-white transition hover:bg-[#b08d45]"
+            href="#quote"
+            className="mt-8 inline-block rounded-md bg-[#c9a55b] px-8 py-3.5 text-xs font-bold uppercase tracking-[0.16em] text-[#1b1407] transition hover:bg-[#b8934a]"
           >
-            Contact Events Team
+            Check My Date
           </a>
         </div>
       </section>
@@ -432,22 +487,26 @@ export default function NikahWeddingPage({
                 <Link
                   key={item.slug}
                   href={`/events/${item.slug}`}
-                  className="group overflow-hidden rounded-2xl border border-[#eadfcd] bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                  className="group flex flex-col overflow-hidden rounded-2xl border border-[#eadfcd] bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_rgba(40,30,15,0.12)]"
                 >
-                  <div className="relative h-48">
+                  <div className="relative h-56 overflow-hidden">
                     <Image
                       src={item.image}
                       alt={item.title}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-cover transition duration-500 group-hover:scale-105"
+                      className="object-cover transition duration-700 group-hover:scale-105"
                     />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                   </div>
-                  <div className="p-6">
-                    <h3 className="text-lg font-semibold text-neutral-900 transition group-hover:text-[#9a7b3a]">
+                  <div className="flex flex-1 flex-col p-6">
+                    <h3 className="font-display text-xl text-neutral-900 transition group-hover:text-[#9a7b3a]">
                       {item.title}
                     </h3>
-                    <p className="mt-2 text-sm text-neutral-600">{item.description}</p>
+                    <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-neutral-600">{item.description}</p>
+                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#9a7b3a] transition-all group-hover:gap-2.5">
+                      Explore <ArrowRight className="h-4 w-4" />
+                    </span>
                   </div>
                 </Link>
               ))}
@@ -459,6 +518,7 @@ export default function NikahWeddingPage({
       {children}
 
       <Footer />
+      <EventMobileCtaBar eventLabel={EVENT_LABEL} />
     </div>
   );
 }

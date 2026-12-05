@@ -8,7 +8,7 @@ import {
     CheckCircle2, Crown, HelpCircle, Users, Building2, Coffee,
     Sparkles, Star, Heart, Calendar, Clock, MapPin,
     Trees, Utensils, Wifi, Trophy, Briefcase, Mic,
-    PartyPopper, Lightbulb, Speaker, Wine, TrendingUp,
+    PartyPopper, Lightbulb, Speaker, TrendingUp,
     Dumbbell, Car, Sun, Moon, Gamepad, Plane, Award,
     Gift, Target, PenTool, Smile, ThermometerSun, Footprints,
     Compass, Mountain, Sailboat, Bike, Puzzle,

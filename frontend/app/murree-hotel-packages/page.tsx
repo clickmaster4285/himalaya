@@ -107,7 +107,7 @@ export default function MurreeHotelPackagesPage() {
         "Couples Spa Treatment",
         "Romantic Room Setup",
         "Photography Session",
-        "Champagne & Chocolates"
+        "Welcome Cake & Chocolates"
       ],
       icon: <Heart className="w-6 h-6" />,
       includes: "2 Adults",

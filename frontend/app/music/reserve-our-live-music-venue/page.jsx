@@ -8,7 +8,7 @@ import {
     CheckCircle2, Crown, HelpCircle, Users, Music, Mic,
     Sparkles, Star, Heart, Calendar, Clock, MapPin,
     Guitar, Piano, Headphones, Volume2, ListMusic, Award,
-    Disc3, PartyPopper, Lightbulb, Speaker, Wine, TrendingUp,
+    Disc3, PartyPopper, Lightbulb, Speaker, TrendingUp,
     Drum, Mic2, Zap, Radio, Smartphone, Tv
 } from "lucide-react";
 
@@ -111,7 +111,7 @@ const venueBenefits = [
     "Dedicated venue coordinator",
     "Artist green room with amenities",
     "Ample on-site parking",
-    "Bar and catering options available",
+    "Refreshment and catering options available",
     "Flexible indoor/outdoor spaces",
     "Perfect for concerts, album launches, and live events",
 ];
@@ -148,7 +148,7 @@ const faqs = [
     { q: "Is parking available for guests?", a: "Yes, complimentary on-site parking for up to 50 vehicles with additional street parking nearby." },
     { q: "What are the rental hours?", a: "Standard rentals are 4-8 hours. Full day buyout (10 AM - 11 PM) available for festivals." },
     { q: "Do you provide bands?", a: "We can recommend bands from our roster, or you're welcome to book your own. Backline equipment available for rent." },
-    { q: "Can we serve food and drinks?", a: "Yes, we have a bar area and catering kitchen. You can bring your own caterer or use our preferred vendors." },
+    { q: "Can we serve food and drinks?", a: "Yes, we have a refreshment area and catering kitchen. You can bring your own caterer or use our preferred vendors." },
     { q: "Is the venue wheelchair accessible?", a: "Yes, fully accessible with ramps, elevator, and designated viewing areas." },
 ];
 

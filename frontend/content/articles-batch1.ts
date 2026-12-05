@@ -7427,7 +7427,7 @@ export const article39: Article = {
 
 
 // ============================================
-// ARTICLE 41 - Places to Visit in Murree Pakistan — Top 15 Destinations 2026
+// ARTICLE 41 - Places to Visit in Murree Pakistan — Top 14 Destinations 2026
 // ============================================
 export const article41: Article = {
   slug: "places-to-visit-in-murree",
@@ -7437,7 +7437,7 @@ export const article41: Article = {
   keywords:
     "places to visit in murree (1,900/mo), murree tourist places, murree visiting places, best places murree, murree places, murree beautiful places",
   eyebrow: "Template A — Informational Hub | Clusters 3 & 8: Activities + Location",
-  h1: "Places to Visit in Murree Pakistan — The 15 Best Destinations 2026",
+  h1: "Places to Visit in Murree Pakistan — The 14 Best Destinations 2026",
   heroTagline:
     "places to visit in murree (1,900/mo), murree tourist places, murree visiting places, best places murree, murree places, murree beautiful places",
   heroImage: article41Hero,
@@ -7446,15 +7446,15 @@ export const article41: Article = {
       type: "callout-qa",
       question: "What are the best places to visit in Murree Pakistan?",
       answer:
-        "The top places to visit in Murree include: Kashmir Point (panoramic valley views, free entry), Pindi Point (highest accessible viewpoint, chairlift), Patriata Chairlift (New Murree, aerial ride to 8,700 feet), Mall Road Murree (bazaar, street food, chairlifts), Murree Brewery (historic colonial building), Ayubia National Park (8,100 monthly searches — Pakistan's most accessible sub-alpine forest, Pipeline Track), Nathia Gali (8,000 feet hill town, 30km from Bhurban), and Bhurban's own cedar forest (accessible from Himalaya Villas & Resorts, no transport required). For first-time visitors, Bhurban is often the murree best place to stay while exploring this entire circuit.",
+        "The top places to visit in Murree include: Kashmir Point (panoramic valley views, free entry), Pindi Point (highest accessible viewpoint, chairlift), Patriata Chairlift (New Murree, aerial ride to 8,700 feet), Mall Road Murree (bazaar, street food, chairlifts), Ayubia National Park (8,100 monthly searches — Pakistan's most accessible sub-alpine forest, Pipeline Track), Nathia Gali (8,000 feet hill town, 30km from Bhurban), and Bhurban's own cedar forest (accessible from Himalaya Villas & Resorts, no transport required). For first-time visitors, Bhurban is often the murree best place to stay while exploring this entire circuit.",
     },
 
     {
       type: "section",
-      heading: "Places to Visit in Murree Pakistan — The 15 Best Destinations 2026",
+      heading: "Places to Visit in Murree Pakistan — The 14 Best Destinations 2026",
       paragraphs: [
         "Murree's tourist landscape has two tiers. The first tier is the Mall Road circuit — Kashmir Point, Pindi Point, the chairlifts, and the bazaar — which is what first-time visitors come for and which photographs well. The second tier is everything beyond Mall Road: the forest walks, the day trips to Ayubia and Nathia Gali, the viewpoints accessible by road beyond the main tourist circuit. Both tiers are valuable; the second tier is undervisited relative to its quality. For many travellers, Bhurban is the murree best place to base a trip around all of these routes.",
-        "This guide covers all fifteen significant places to visit in the Murree region, with practical details for each. All distances are calculated from Bhurban, the preferred base for guests staying at Himalaya Villas & Resorts. If you want one murree best place to stay for easy access to every sight, Bhurban is the smart choice.",
+        "This guide covers all fourteen significant places to visit in the Murree region, with practical details for each. All distances are calculated from Bhurban, the preferred base for guests staying at Himalaya Villas & Resorts. If you want one murree best place to stay for easy access to every sight, Bhurban is the smart choice.",
       ],
       image: {
         src: article41Villa,
@@ -7568,21 +7568,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "8. Murree Brewery",
-      paragraphs: [
-        "A colonial-era landmark in Murree town, the Murree Brewery building is one of the oldest continuously operating breweries in South Asia, established in 1860. The building and its surroundings are photogenic and historically interesting — a piece of colonial Punjab industry that has survived into the present. The structure is visible from the road and is a standard stop on any historical tour of Murree town. 11km from Bhurban.",
-        "Distance from Bhurban: 11km — 20 minutes",
-        "Type: Historical landmark / architecture — exterior viewing",
-      ],
-      image: {
-        src: article41Villa,
-        alt: "Murree Brewery",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "9. Ghora Gali",
+      heading: "8. Ghora Gali",
       paragraphs: [
         "A small hill station on the Galyat road between Murree and Ayubia. Ghora Gali has a military presence (historic British cantonment) and a pleasant walking area with a well-known church and colonial-era infrastructure. The short stretch of road between Ghora Gali and Changla Gali is one of the most scenic driving sections in the Murree–Galyat region. En route to Ayubia from Bhurban.",
         "Distance from Bhurban: 18km — 28 minutes (on the way to Ayubia)",
@@ -7595,7 +7581,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "10. Changla Gali",
+      heading: "9. Changla Gali",
       paragraphs: [
         "Another hill station on the Galyat road, at approximately 8,000 feet. Changla Gali is known for its forest walks and is less developed than either Murree or Nathia Gali. A short stop for the viewpoint and forest atmosphere on the Ayubia day trip route. En route to Ayubia.",
         "Distance from Bhurban: 22km — 32 minutes (on the way to Ayubia)",
@@ -7608,7 +7594,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "11. Murree to Muzaffarabad Road — Scenic Drive",
+      heading: "10. Murree to Muzaffarabad Road — Scenic Drive",
       paragraphs: [
         "The road from Murree toward Kohala and Muzaffarabad passes through some of the most dramatic mountain scenery in northern Punjab and Azad Kashmir. The Kohala Bridge over the Jhelum River — 45 minutes from Murree — is a photogenic stop. This is not a tourist destination but a scenic drive that experienced Murree visitors make for the views. Not recommended for short stays with limited time.",
         "Distance from Bhurban: 30km to Kohala — 50 minutes",
@@ -7621,7 +7607,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "12. Khanspur",
+      heading: "11. Khanspur",
       paragraphs: [
         "A smaller hill station on the Galyat road beyond Ayubia, known for a historic church and relatively intact forest. Khanspur sits at approximately 7,500 feet and is less touristed than the main Galyat stops — suitable for guests wanting a quieter side excursion off the Ayubia route. If you want the murree best place for peace and a slower pace, Khanspur is worth considering.",
         "Distance from Bhurban: 25km — 38 minutes",
@@ -7634,7 +7620,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "13. Patriata Village",
+      heading: "12. Patriata Village",
       paragraphs: [
         "The village at the base of the Patriata Chairlift. Beyond the chairlift itself, Patriata village has a small bazaar and a local atmosphere worth 30 minutes of exploration before or after the chairlift ride. Local food stalls serve simple meals.",
         "Distance from Bhurban: 8km — 15 minutes",
@@ -7647,7 +7633,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "14. Rawalpindi Expressway Viewpoints",
+      heading: "13. Rawalpindi Expressway Viewpoints",
       paragraphs: [
         "The Murree Expressway on the approach to Murree from Islamabad passes several informal viewpoints where the Pothohar plateau is visible far below. These are not designated tourist sites but are stopping points for photographers and travellers who want to capture the transition from the plains to the hills. En route, no additional drive required.",
       ],
@@ -7659,7 +7645,7 @@ export const article41: Article = {
 
     {
       type: "section",
-      heading: "15. Himalaya Villas & Resorts Estate",
+      heading: "14. Himalaya Villas & Resorts Estate",
       paragraphs: [
         "The private estate grounds and forest walks at Himalaya Villas are not a tourist attraction in the conventional sense — but for guests staying at the property, the estate itself qualifies as a destination. The cedar-shaded garden, the private terraces, the forest paths accessible from the gate, and the fire pit garden together create an environment that guests consistently describe as the highlight of the Murree visit. For guests staying overnight, this estate becomes the murree best place to enjoy the hills without the noise of town.",
         "Location: Mohra Iswal, Bhurban — 47km from Islamabad",
@@ -7694,7 +7680,7 @@ export const article41: Article = {
       type: "cta",
       eyebrow: "How to Book",
       heading:
-        "Stay in Bhurban — The murree best place Base for All 15 Destinations",
+        "Stay in Bhurban — The murree best place Base for All 14 Destinations",
       text:
         "Contact Himalaya Villas & Resorts directly for availability, pricing, and exclusive-use bookings.",
       buttonLabel:
@@ -12701,7 +12687,7 @@ export const article92: Article = {
       items: [
         {
           label: "Cedar Garden — Outdoor Walima Dinner",
-          value: "Capacity: 60-100 guests seated; up to 150 standing/cocktail format | Best season: April-October for outdoor Walima; October offers the clearest evening sky of the year | Setup: Round or long tables, candles/lanterns, lighting strung through cedar canopy above | Food service: In-house kitchen for groups up to 80; external caterers accommodated for larger counts",
+          value: "Capacity: 60-100 guests seated; up to 150 standing/reception format | Best season: April-October for outdoor Walima; October offers the clearest evening sky of the year | Setup: Round or long tables, candles/lanterns, lighting strung through cedar canopy above | Food service: In-house kitchen for groups up to 80; external caterers accommodated for larger counts",
         },
         {
           label: "Dining Pavilion — Indoor Walima",
@@ -12744,7 +12730,7 @@ export const article92: Article = {
       items: [
         {
           q: "How many guests can attend a Walima at Himalaya Villas?",
-          a: "The cedar garden accommodates up to 100 guests seated or 150 in a standing/cocktail format. The dining pavilion handles 30-50 guests for an indoor format. For Walimas larger than 100 guests (seated), discuss specific arrangements with the property — a combination of all outdoor areas can accommodate larger standing receptions.",
+          a: "The cedar garden accommodates up to 100 guests seated or 150 in a standing reception format. The dining pavilion handles 30-50 guests for an indoor format. For Walimas larger than 100 guests (seated), discuss specific arrangements with the property — a combination of all outdoor areas can accommodate larger standing receptions.",
         },
         {
           q: "Can we hold the Walima at Himalaya Villas without staying overnight?",
@@ -16597,7 +16583,7 @@ export const article126: Article = {
         },
         {
           label: "History and Heritage",
-          value: "Murree's colonial-era hill station development provides historical context: the Murree Brewery (1860), the colonial-era architecture of Mall Road, the development of hill stations as a governance tool in British India. For history and social studies groups, Mall Road's architecture and the Murree Museum provide accessible historical material.",
+          value: "Murree's colonial-era hill station development provides historical context: the colonial-era architecture of Mall Road, the development of hill stations as a governance tool in British India. For history and social studies groups, Mall Road's architecture and the Murree Museum provide accessible historical material.",
         },
       ],
     },
@@ -21399,7 +21385,7 @@ export const article168: Article = {
       heading: "The Fire Pit",
       paragraphs: [
         "The cedar garden fire pit is not a metaphor. It is a stone-edged outdoor hearth in a mature cedar grove at 6,800 feet, lit for the group's evening by the property team, burning for as long as the group chooses to sit by it. At 10°C in October, with the mountain sky above and the city invisible below, the fire pit is the specific experience that makes the Bhurban weekend categorically different from a city hotel weekend.",
-        "No time limit. No adjacent tables. No hotel bar closing at midnight. The fire burns, the conversation continues, and the Sunday morning is not dreaded because the Saturday was genuinely restoring rather than merely pleasant.",
+        "No time limit. No adjacent tables. No hotel restaurant closing at midnight. The fire burns, the conversation continues, and the Sunday morning is not dreaded because the Saturday was genuinely restoring rather than merely pleasant.",
       ],
      
     },
@@ -22055,7 +22041,7 @@ export const article174: Article = {
       heading: "The Tourism Connection",
       paragraphs: [
         "The Galyat's produce is currently a transaction at a Mall Road stall rather than an experience built into the tourism product. The opportunity: Himalaya Villas' in-villa dining already sources local produce where available — in-season Galyat honey, local walnuts, regional fresh produce. Building this sourcing into the narrative of the stay, and offering guests direct access to local producers (a market visit to Nathia Gali bazaar specifically for honey, or a walnut vendor in season), would create a food provenance experience that aligns with global agritourism trends.",
-        "For guests who have spent time in the wine country of France or the farm-to-table regions of upstate New York, the Galyat's produce story is genuinely compelling — different, specific to place, and not available anywhere else. The narrative infrastructure to deliver it as a tourism experience is largely absent; the product itself already exists.",
+        "For guests who have spent time in the countryside of France or the farm-to-table regions of upstate New York, the Galyat's produce story is genuinely compelling — different, specific to place, and not available anywhere else. The narrative infrastructure to deliver it as a tourism experience is largely absent; the product itself already exists.",
       ],
    
     },
@@ -23442,7 +23428,7 @@ export const article186: Article = {
       items: [
         {
           q: "How many guests can attend a wedding at Himalaya Villas?",
-          a: "For seated outdoor events in the cedar garden: 60-100 guests. For standing receptions and cocktail formats: up to 150 guests. For overnight accommodation: 30-80 guests across all 12 villas depending on sleeping configuration.",
+          a: "For seated outdoor events in the cedar garden: 60-100 guests. For standing reception formats: up to 150 guests. For overnight accommodation: 30-80 guests across all 12 villas depending on sleeping configuration.",
         },
         {
           q: "What wedding functions can be held at Himalaya Villas?",
@@ -24735,7 +24721,7 @@ export const article198: Article = {
       type: "callout-qa",
       question: "Is Bhurban Murree a good place to celebrate a 25th (silver) wedding anniversary?",
       answer:
-        "Yes. A silver wedding anniversary at Himalaya Villas & Resorts in Bhurban provides the combination of privacy, elevation, and private estate exclusivity that a 25-year milestone deserves. The Presidential Suite (private terrace, 270° mountain view, PKR 65,000-70,000/night) is the primary recommendation for silver anniversary stays. Arrangements include arrival flowers, anniversary dinner on the private terrace, fire pit evening, and champagne-alternative celebration setup (as appropriate). The cedar estate at 6,800 feet, 45 minutes from Islamabad, provides the geographical distance that marks a milestone occasion.",
+        "Yes. A silver wedding anniversary at Himalaya Villas & Resorts in Bhurban provides the combination of privacy, elevation, and private estate exclusivity that a 25-year milestone deserves. The Presidential Suite (private terrace, 270° mountain view, PKR 65,000-70,000/night) is the primary recommendation for silver anniversary stays. Arrangements include arrival flowers, anniversary dinner on the private terrace, fire pit evening, and a celebratory cake and mocktail setup. The cedar estate at 6,800 feet, 45 minutes from Islamabad, provides the geographical distance that marks a milestone occasion.",
     },
 
     {
@@ -68435,7 +68421,7 @@ export const article690: Article = {
       type: "section",
       heading: "The Couples Bhurban Programme — Two Nights",
       paragraphs: [
-        "Evening 1: Arrive at cedar estate by 7pm. Cedar garden fire lit at 6:30pm. Champagne or mocktails on the private terrace. Cedar garden dinner at 8pm.",
+        "Evening 1: Arrive at cedar estate by 7pm. Cedar garden fire lit at 6:30pm. Kashmiri chai or mocktails on the private terrace. Cedar garden dinner at 8pm.",
         "Morning 1: Cedar estate dawn walk at 5:45am. Private terrace breakfast at 7:30am. Patriata Chairlift at 9am (20-min cedar canopy gondola for two).",
         "Afternoon 1: Return to cedar estate. Private terrace rest. Couple's in-villa lunch. Afternoon in the cedar garden.",
         "Evening 2: Cedar garden fire. The best fire of the stay — the couple's private cedar garden at full warmth.",
@@ -70515,7 +70501,7 @@ export const article719: Article = {
         },
         {
           label: "Informal evening setting",
-          value: "Hotel: Hotel bar or restaurant — public spaces | Cedar Estate: Cedar garden fire pit — private to the team",
+          value: "Hotel: Hotel lobby or restaurant — public spaces | Cedar Estate: Cedar garden fire pit — private to the team",
         },
         {
           label: "Morning reset",

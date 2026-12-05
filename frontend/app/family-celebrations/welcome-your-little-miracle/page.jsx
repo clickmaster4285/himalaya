@@ -8,7 +8,7 @@ import {
     CheckCircle2, Crown, HelpCircle, Users, Building2, Coffee,
     Sparkles, Star, Heart, Calendar, Clock, MapPin,
     Flower2, Gift, Baby, Utensils, Music, Camera,
-    PartyPopper, Lightbulb, Speaker, Wine, TrendingUp,
+    PartyPopper, Lightbulb, Speaker, TrendingUp,
     Dumbbell, Car, Sun, Moon, ClipboardList, Plane, Award,
     Droplets, Cake, Balloon, Cloud, Smile, ThermometerSun, Globe,
     Headphones, LayoutTemplate, FileText, Rabbit, Stethoscope

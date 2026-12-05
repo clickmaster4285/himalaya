@@ -8,7 +8,7 @@ import {
     CheckCircle2, Crown, HelpCircle, Users, Building2, Coffee,
     Sparkles, Star, Heart, Calendar, Clock, MapPin,
     GraduationCap, Gift, Music, Camera, Trophy, Award,
-    PartyPopper, Lightbulb, Speaker, Wine, TrendingUp,
+    PartyPopper, Lightbulb, Speaker, TrendingUp,
     Dumbbell, Car, Sun, Moon, ClipboardList, Plane,
     Film, Headphones, LayoutTemplate, FileText, Mic,
     Video, Laptop, Briefcase, Smile, Globe, Cake
@@ -99,7 +99,7 @@ const gradPackages = [
         features: [
             "Full venue buyout (6+ hours)",
             "Live musician or DJ + MC",
-            "Premium open bar (select hours)",
+            "Premium mocktail bar (select hours)",
             "Custom neon sign with grad's name",
             "Late-night snack station",
             "Professional photographer",
@@ -124,7 +124,7 @@ const celebrationSchedule = [
     { time: "4:00 PM", event: "Venue Setup & Decor", desc: "Backdrop installation, seating arrangement, and grad signage" },
     { time: "5:00 PM", event: "Guest Arrival & Red Carpet", desc: "Photo ops, guest book signing, and mingling" },
     { time: "5:30 PM", event: "Graduate Procession", desc: "Walk down the aisle with diploma and music" },
-    { time: "6:00 PM", event: "Speeches & Toast", desc: "Family, friends, and graduate share memories" },
+    { time: "6:00 PM", event: "Speeches & Tributes", desc: "Family, friends, and graduate share memories" },
     { time: "6:30 PM", event: "Dinner Buffet", desc: "Celebratory meal and cake cutting" },
     { time: "7:30 PM", event: "Dancing & Celebration", desc: "DJ, party games, and social media sharing" },
     { time: "9:00 PM", event: "Sparkler Send-off", desc: "Grand exit with glowing farewell" },

@@ -8,7 +8,7 @@ import {
     CheckCircle2, Crown, HelpCircle, Users, Building2, Coffee,
     Sparkles, Star, Heart, Calendar, Clock, MapPin,
     Presentation, Wifi, Mic, Video, Laptop, Briefcase,
-    PartyPopper, Lightbulb, Speaker, Wine, TrendingUp,
+    PartyPopper, Lightbulb, Speaker, TrendingUp,
     Dumbbell, Car, Sun, Moon, ClipboardList, Plane, Award,
     Gift, Target, PenTool, Smile, ThermometerSun, Globe,
     Headphones, Projector, LayoutTemplate, FileText
@@ -135,7 +135,7 @@ const conferenceSchedule = [
     { time: "1:30 PM", event: "Afternoon Sessions", desc: "Workshops and panel discussions" },
     { time: "3:00 PM", event: "Afternoon Break", desc: "Coffee and refreshments" },
     { time: "3:30 PM", event: "Closing Keynote", desc: "Final main session & Q&A" },
-    { time: "5:00 PM", event: "Networking Reception", desc: "Optional cocktail hour" },
+    { time: "5:00 PM", event: "Networking Reception", desc: "Optional refreshments and networking" },
 ];
 
 const gallery = [

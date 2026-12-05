@@ -8,7 +8,7 @@ import {
     CheckCircle2, Crown, HelpCircle, Users, Building2, Coffee,
     Sparkles, Star, Heart, Calendar, Clock, MapPin,
     Presentation, Wifi, Mic, Video, Laptop, Briefcase,
-    PartyPopper, Lightbulb, Speaker, Wine, TrendingUp,
+    PartyPopper, Lightbulb, Speaker, TrendingUp,
     Dumbbell, Car, Sun, Moon, ClipboardList, Plane, Award,
     Gift, Target, PenTool, Smile, ThermometerSun, Globe,
     Headphones, Projector, LayoutTemplate, FileText,
@@ -123,7 +123,7 @@ const retirementBenefits = [
 const tributeIdeas = [
     { idea: "Legacy Video Montage", desc: "Compilation of career highlights, colleague messages, and family tributes" },
     { idea: "Memory Wall Display", desc: "Photo timeline of the honoree's professional journey" },
-    { idea: "Colleague Toast Session", desc: "Structured time for team members to share stories and appreciation" },
+    { idea: "Colleague Tribute Session", desc: "Structured time for team members to share stories and appreciation" },
     { idea: "Commemorative Gift Presentation", desc: "Custom award or gift from the organization" },
     { idea: "Retirement Time Capsule", desc: "Colleagues contribute messages to be opened at a future date" },
     { idea: "Legacy Panel Discussion", desc: "Honoree shares wisdom with current team members" },
@@ -133,10 +133,10 @@ const retirementSchedule = [
     { time: "6:00 PM", event: "Guest Arrival", desc: "Welcome drinks and registration" },
     { time: "6:30 PM", event: "Opening Remarks", desc: "Host welcomes guests and introduces the honoree" },
     { time: "7:00 PM", event: "Tribute Video", desc: "Career highlights and colleague messages" },
-    { time: "7:30 PM", event: "Speeches & Toasts", desc: "Colleagues, friends, and family share memories" },
+    { time: "7:30 PM", event: "Speeches & Tributes", desc: "Colleagues, friends, and family share memories" },
     { time: "8:00 PM", event: "Dinner Service", desc: "Formal dinner or buffet" },
     { time: "9:00 PM", event: "Award Presentation", desc: "Recognition of service and achievements" },
-    { time: "9:30 PM", event: "Final Toast", desc: "Closing remarks and farewell toast" },
+    { time: "9:30 PM", event: "Final Tribute", desc: "Closing remarks and farewell address" },
     { time: "10:00 PM", event: "Departure", desc: "Farewell and gift distribution" },
 ];
 
@@ -148,7 +148,7 @@ const gallery = [
 ];
 
 const faqs = [
-    { q: "What types of retirement events can you host?", a: "We host retirement dinners, luncheons, afternoon teas, cocktail receptions, and multi-day celebrations. Each event is customized to honor the retiree's career and personality." },
+    { q: "What types of retirement events can you host?", a: "We host retirement dinners, luncheons, afternoon teas, evening receptions, and multi-day celebrations. Each event is customized to honor the retiree's career and personality." },
     { q: "How many guests can attend a retirement celebration?", a: "Retirement events can range from intimate family gatherings of 20 people to larger celebrations of up to 120 guests, depending on the space selected." },
     { q: "Can we include a tribute video or slideshow?", a: "Absolutely. Our AV setup includes large screens and projection capabilities for tribute videos, career highlight slideshows, and photo montages." },
     { q: "Do you provide catering for retirement events?", a: "Yes, all packages include catering from formal sit-down dinners to buffet lunches or high tea. Menu can be customized to the honoree's preferences." },
@@ -507,7 +507,7 @@ export default function RetirementCelebrationsPage() {
                                 <option className="bg-neutral-900">Retirement Dinner</option>
                                 <option className="bg-neutral-900">Afternoon Tea</option>
                                 <option className="bg-neutral-900">Legacy Weekend</option>
-                                <option className="bg-neutral-900">Cocktail Reception</option>
+                                <option className="bg-neutral-900">Evening Reception</option>
                                 <option className="bg-neutral-900">Custom Celebration</option>
                             </select>
                             <input

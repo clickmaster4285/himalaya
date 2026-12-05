@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 import {
     CheckCircle2, Crown, HelpCircle, Users, Sparkles, Star,
     Heart, Calendar, Clock, MapPin, Gift, Award,
-    ChefHat, Utensils, Mic, Wine, Diamond, PartyPopper,
+    ChefHat, Utensils, Mic, GlassWater, Diamond, PartyPopper,
     Speaker, Lightbulb, Music, Camera, Tv, Zap
 } from "lucide-react";
 
@@ -26,7 +26,7 @@ const diningSpaces = [
     {
         title: "The Conservatory",
         text: "Elegant glass-enclosed space with garden views, seating for 120 guests. Ideal for VIP receptions and intimate award ceremonies.",
-        icon: Wine,
+        icon: GlassWater,
     },
     {
         title: "Presidential Suite",
@@ -38,7 +38,7 @@ const diningSpaces = [
 const diningAmenities = [
     {
         title: "Gourmet Catering",
-        text: "Multi-course plated dinners, wine pairings, and custom menu design by executive chefs",
+        text: "Multi-course plated dinners, signature mocktails, and custom menu design by executive chefs",
         icon: ChefHat,
     },
     {
@@ -83,7 +83,7 @@ const diningPackages = [
             "Red carpet photo moment",
             "Live band stage setup",
             "Dedicated event manager",
-            "Champagne toast included"
+            "Welcome mocktails included"
         ],
         icon: Star,
         popular: true,
@@ -94,7 +94,7 @@ const diningPackages = [
         price: "Upon Request",
         features: [
             "Full venue buyout",
-            "5-course gourmet dinner with wine pairings",
+            "5-course gourmet dinner with mocktail and fresh juice pairings",
             "Full production team",
             "Red carpet with paparazzi",
             "Professional emcee",
@@ -126,12 +126,12 @@ const technicalSpecs = [
 ];
 
 const galaSchedule = [
-    { time: "6:00 PM", event: "Red Carpet Arrivals", desc: "Guests arrive, photography, champagne reception" },
+    { time: "6:00 PM", event: "Red Carpet Arrivals", desc: "Guests arrive, photography, welcome mocktails" },
     { time: "7:00 PM", event: "Seated Dinner", desc: "First course served, welcome remarks" },
     { time: "8:00 PM", event: "Award Ceremony", desc: "Presentations, honoree speeches, video tributes" },
-    { time: "9:00 PM", event: "Dessert & Toast", desc: "Champagne toast, celebratory remarks" },
+    { time: "9:00 PM", event: "Dessert & Tributes", desc: "Dessert service, celebratory remarks" },
     { time: "9:30 PM", event: "Live Entertainment", desc: "Band performance or DJ and dancing" },
-    { time: "11:00 PM", event: "Grand Finale", desc: "Last call, guest departures" },
+    { time: "11:00 PM", event: "Grand Finale", desc: "Closing remarks, guest departures" },
 ];
 
 const gallery = [
@@ -143,7 +143,7 @@ const gallery = [
 
 const faqs = [
     { q: "What is the maximum seated capacity for a gala dinner?", a: "Our Grand Ballroom seats up to 350 guests for a plated dinner. The Conservatory seats 120, and we can accommodate up to 500 guests for reception-style events." },
-    { q: "Do you provide catering and bar services?", a: "Yes, we have on-site executive chefs who create custom multi-course menus. We offer full bar service with premium wine pairings, champagne toasts, and signature cocktails." },
+    { q: "Do you provide catering and beverage services?", a: "Yes, we have on-site executive chefs who create custom multi-course menus. We offer full beverage service with signature mocktails, fresh juices, specialty teas, and coffee. All food and drinks are halal." },
     { q: "Can we honor special guests or award recipients?", a: "Absolutely. We provide VIP green rooms, honoree hospitality suites, and can arrange red carpet moments, dedicated seating, and personalized tributes during the ceremony." },
     { q: "Is AV equipment included for presentations?", a: "Yes, all packages include stage, podium, wireless microphones, and projection screens. Premium packages add teleprompters, video playback, and dramatic award lighting." },
     { q: "How far in advance should we book?", a: "We recommend booking 3-6 months in advance for galas, especially during peak season (September-December and April-June). Weekend dates fill quickly." },
@@ -219,7 +219,7 @@ export default function GalaDinnerVenuePage() {
                         Elegance & Excellence
                     </h1>
 
-                    <p className="mt-5 max-w-2xl text-white/90 text-sm md:text-base leading-relaxed drop-shadow-sm">Host your an evening of elegance & excellence with us. Host an unforgettable award gala or formal dinner in our luxurious venue. From red carpet arrivals to champagne toasts, we handle every elegant detail.</p>
+                    <p className="mt-5 max-w-2xl text-white/90 text-sm md:text-base leading-relaxed drop-shadow-sm">Host your an evening of elegance & excellence with us. Host an unforgettable award gala or formal dinner in our luxurious venue. From red carpet arrivals to the final award presentation, we handle every elegant detail.</p>
 
                     <div className="mt-8 flex flex-col sm:flex-row gap-4">
                         <a href="#book" className="inline-block rounded-md bg-[#c9a55b] px-6 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#a98741] transition text-center shadow-md">

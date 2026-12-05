@@ -835,7 +835,7 @@ const eventDetails: Record<string, {
       "Premium sound system",
       "Dynamic stage lighting",
       "Dance floor setup",
-      "Bar and catering services",
+      "Catering and refreshment services",
       "Security and event management"
     ],
     image: "/assets/dj1.jpg",
@@ -855,7 +855,7 @@ const eventDetails: Record<string, {
       },
       {
         question: "Are food and drinks included in the DJ party package?",
-        answer: "Yes, our packages include bar service and catering options. From light snacks to full dinner service, we can customize based on your needs."
+        answer: "Yes, our packages include refreshments and catering options. From light snacks to full dinner service, we can customize based on your needs."
       }
     ]
   },
@@ -869,7 +869,7 @@ const eventDetails: Record<string, {
       "Stage setup and lighting",
       "Performance coordination",
       "Guest accommodation options",
-      "Catering and bar services"
+      "Catering and refreshment services"
     ],
     image: "/assets/band1.jpg",
     category: "Music, Culture & Entertainment",
@@ -1587,7 +1587,7 @@ const eventDetails: Record<string, {
     features: [
       "Private chef services",
       "Customized menus",
-      "Wine pairing options",
+      "Mocktail and beverage pairings",
       "Intimate dining settings",
       "Tableside service",
       "Dietary accommodations"
@@ -1609,7 +1609,7 @@ const eventDetails: Record<string, {
       },
       {
         question: "What is included in the private chef dining experience?",
-        answer: "The experience includes custom menu planning, ingredient sourcing, cooking demonstration, table setting, and service. Wine pairing is available upon request."
+        answer: "The experience includes custom menu planning, ingredient sourcing, cooking demonstration, table setting, and service. Mocktail and beverage pairings are available upon request."
       }
     ]
   },
@@ -1894,7 +1894,7 @@ const eventDetails: Record<string, {
     faqs: [
       {
         question: "What is included in the luxury honeymoon package?",
-        answer: "Our package includes private villa, couples spa treatments, romantic dinners, sunset activities, champagne, and personalized butler service."
+        answer: "Our package includes private villa, couples spa treatments, romantic dinners, sunset activities, a welcome cake and mocktails, and personalized butler service."
       },
       {
         question: "Can honeymoon packages be customized?",

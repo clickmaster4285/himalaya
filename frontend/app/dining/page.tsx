@@ -19,7 +19,7 @@ import {
   Mail, 
   Coffee,
   ChefHat,
-  Wine,
+  GlassWater,
   Cake,
   Fish,
   Salad,
@@ -111,10 +111,10 @@ export default function DiningPage() {
     {
       id: "beverages",
       name: "Beverages",
-      icon: <Wine className="w-5 h-5" />,
+      icon: <GlassWater className="w-5 h-5" />,
       items: [
-        "Premium Wine Selection",
-        "Craft Cocktails",
+        "Signature Mocktails",
+        "Kashmiri Chai & Specialty Teas",
         "Fresh Juices",
         "Mountain Spring Water"
       ]
@@ -359,11 +359,11 @@ export default function DiningPage() {
                 
                 <div className="flex items-center gap-3">
                   <div className="bg-[#c9a55b] text-white p-2 rounded-lg">
-                    <Wine className="w-5 h-5" />
+                    <GlassWater className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-neutral-900">Wine Pairing</h3>
-                    <p className="text-sm text-neutral-600">Expert sommelier recommendations</p>
+                    <h3 className="font-bold text-neutral-900">Beverage Pairing</h3>
+                    <p className="text-sm text-neutral-600">Mocktails, fresh juices, and teas matched to your menu</p>
                   </div>
                 </div>
               </div>

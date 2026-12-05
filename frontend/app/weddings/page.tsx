@@ -305,7 +305,7 @@ export default function WeddingsPage() {
           An <span className="text-[#c9a55b]">Elegant Affair</span> Awaits
         </h2>
         <p className="mt-8 text-base md:text-lg text-neutral-600 leading-relaxed max-w-3xl mx-auto">
-          From the first mehndi to the final walima toast, we craft weddings that feel deeply personal and look
+          From the first mehndi to the final walima dinner, we craft weddings that feel deeply personal and look
           breathtakingly beautiful. Royal halls, exquisite décor, premium catering — every detail orchestrated so you
           can simply enjoy the moment.
         </p>

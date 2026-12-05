@@ -8,7 +8,7 @@ import {
     CheckCircle2, Crown, HelpCircle, Users, Music, Mic,
     Sparkles, Star, Heart, Calendar, Clock, MapPin,
     Guitar, Piano, Headphones, Volume2, ListMusic, Award,
-    Disc3, PartyPopper, Lightbulb, Speaker, Wine, TrendingUp
+    Disc3, PartyPopper, Lightbulb, Speaker, TrendingUp
 } from "lucide-react";
 
 const heroSlides = [
@@ -82,7 +82,7 @@ const venuePackages = [
             "Full club lighting + lasers",
             "LED dance floor",
             "VIP booth access",
-            "Security & bar staff"
+            "Security & hospitality staff"
         ],
         icon: Star,
         popular: true,
@@ -110,7 +110,7 @@ const venueBenefits = [
     "Dedicated venue coordinator",
     "DJ booth with pro equipment",
     "Ample on-site parking",
-    "Full bar and catering options",
+    "Full refreshment and catering options",
     "VIP area and bottle service available",
     "Perfect for club nights, festivals, and private parties",
 ];
@@ -494,7 +494,7 @@ export default function DJVenuePage() {
                             <textarea
                                 rows={4}
                                 className="col-span-1 sm:col-span-2 rounded-lg border border-[#e8dfcf] bg-white/80 px-3 sm:px-4 py-2.5 sm:py-3 text-xs sm:text-sm outline-none focus:border-[#c9a55b] transition placeholder:text-neutral-500 focus:bg-white resize-vertical text-neutral-900"
-                                placeholder="Tell us about your event, preferred date flexibility, music style, technical requirements, bar needs, and any special requests..."
+                                placeholder="Tell us about your event, preferred date flexibility, music style, technical requirements, catering needs, and any special requests..."
                             />
                             <button
                                 type="submit"

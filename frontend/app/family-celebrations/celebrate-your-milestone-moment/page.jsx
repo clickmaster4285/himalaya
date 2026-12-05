@@ -81,7 +81,7 @@ const birthdayPackages = [
         price: "Upon Request",
         features: [
             "6-hour celebration + 1hr setup",
-            "Premium mocktail bar (3 hours)",
+            "Premium mocktail station (3 hours)",
             "Live musician or photo booth",
             "Gourmet buffet + dessert table",
             "Venue floral design & memory slideshow",
@@ -102,7 +102,7 @@ const birthdayPackages = [
             "Family-style feast or chef station",
             "Custom guest book & 'Memory Lane' display",
             "Late-night snack station",
-            "Premium dessert & mocktail bar"
+            "Premium dessert & mocktail station"
         ],
         icon: Crown,
     },

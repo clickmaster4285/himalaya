@@ -99,7 +99,7 @@ const gradPackages = [
         features: [
             "Full venue buyout (6+ hours)",
             "Live musician or DJ + MC",
-            "Premium mocktail bar (select hours)",
+            "Premium mocktail station (select hours)",
             "Custom neon sign with grad's name",
             "Late-night snack station",
             "Professional photographer",

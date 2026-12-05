@@ -84,7 +84,7 @@ const babyPackages = [
             "Full garden patio access (4 hours)",
             "Gender reveal moment coordination",
             "Confetti cannons & reveal props",
-            "Grazing table & mocktail bar",
+            "Grazing table & mocktail station",
             "Floral arch for photos",
             "On-site coordinator for the reveal",
             "Take-home favors for guests"

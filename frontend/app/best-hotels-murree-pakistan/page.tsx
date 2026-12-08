@@ -333,7 +333,7 @@ export default function BestHotelsMurreePage() {
           </div>
 
           <div className="mt-16 flex flex-wrap justify-center gap-8">
-            <Link href="/corporate-hotels-murree-bhurban" className="text-white/90 hover:text-[#c9a55b] font-medium transition flex items-center gap-2">
+            <Link href="/events/conferences-seminars" className="text-white/90 hover:text-[#c9a55b] font-medium transition flex items-center gap-2">
               → Corporate Retreat Enquiry
             </Link>
           </div>

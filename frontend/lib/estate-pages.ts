@@ -19,14 +19,14 @@ export const ESTATE_PAGE_GROUPS: { title: string; links: { href: string; label: 
   {
     title: "Company events",
     links: [
-      { href: "/corporate-retreats", label: "Corporate retreats" },
+      { href: "/events/corporate-retreat-packages", label: "Corporate retreats" },
       { href: "/corporate/plan-your-next-corporate-retreat", label: "Plan a corporate retreat" },
       { href: "/corporate/build-stronger-teams-together", label: "Team building" },
       { href: "/corporate/professional-conference-venue", label: "Conference venue" },
       { href: "/corporate/make-a-statement-with-your-launch", label: "Product launches" },
       { href: "/corporate/an-evening-of-elegance-excellence", label: "Award dinners" },
       { href: "/corporate/connect-showcase-at-our-expo-venue", label: "Exhibitions" },
-      { href: "/corporate-hotels-murree-bhurban", label: "Corporate stays in Murree and Bhurban" },
+      { href: "/events/conferences-seminars", label: "Corporate stays in Murree and Bhurban" },
       { href: "/book/meetings", label: "Book a meeting" },
     ],
   },

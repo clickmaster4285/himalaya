@@ -25,6 +25,12 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
   { source: "/events/digital-detox-experiences", destination: "/events/yoga-meditation-retreats", permanent: true },
   { source: "/events/health-fitness-camps", destination: "/events/spa-relaxation-escapes", permanent: true },
   { source: "/events/holistic-healing-programs", destination: "/events/spa-relaxation-escapes", permanent: true },
+  // Standalone pages and posts consolidated into their event pages / canonical post.
+  { source: "/corporate-retreats", destination: "/events/corporate-retreat-packages", permanent: true },
+  { source: "/corporate-hotels-murree-bhurban", destination: "/events/conferences-seminars", permanent: true },
+  { source: "/birthday-party-venue-near-islamabad-mountains", destination: "/events/milestone-birthdays", permanent: true },
+  { source: "/eid-at-bhurban-cedar-estate", destination: "/events/eid-gatherings-family-reunions", permanent: true },
+  { source: "/blogs/himalaya-banquet-hall-bhurban-murree", destination: "/blogs/banquet-hall-in-murree-bhurban", permanent: true },
 ];
 
 /** 301 (not 308) for these two hub duplicates, as the register asked. */

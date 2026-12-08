@@ -25220,7 +25220,7 @@ export const article201: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/events", label: "All events at Himalaya Villas" },
-        { href: "/birthday-party-venue-near-islamabad-mountains", label: "Birthday events" },
+        { href: "/events/milestone-birthdays", label: "Birthday events" },
         { href: "/wedding-venues-bhurban-murree", label: "Full events guide" },
         { href: "/villas", label: "Browse estate options" },
       ],
@@ -25442,7 +25442,7 @@ export const article203: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/birthday-party-venue-near-islamabad-mountains", label: "Birthday party guide" },
+        { href: "/events/milestone-birthdays", label: "Birthday party guide" },
         { href: "/events", label: "All events at Himalaya Villas" },
         { href: "/friends-trip-bhurban-murree", label: "Friends group trips" },
         { href: "/villas", label: "Browse estate options" },
@@ -70139,7 +70139,7 @@ export const article712: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/eid-at-bhurban-cedar-estate", label: "Eid guide" },
+        { href: "/events/eid-gatherings-family-reunions", label: "Eid guide" },
         { href: "/bhurban-murree-trip-planning-timeline", label: "Booking timeline" },
         { href: "/private-events-bhurban-cedar-estate", label: "Events guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },

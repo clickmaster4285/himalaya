@@ -381,7 +381,7 @@ export default function WeddingVenuePage() {
                 </p>
 
                 <div className="mt-12 flex flex-wrap justify-center gap-6">
-                    <Link href="/corporate-hotels-murree-bhurban" className="text-[#c9a55b] font-medium hover:underline flex items-center gap-2">
+                    <Link href="/events/conferences-seminars" className="text-[#c9a55b] font-medium hover:underline flex items-center gap-2">
                         → Corporate event enquiries
                     </Link>
                 </div>

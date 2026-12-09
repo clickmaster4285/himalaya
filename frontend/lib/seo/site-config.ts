@@ -28,5 +28,5 @@ export function orgSameAsFromEnv(): string[] | undefined {
 export const BRAND = {
   name: "Himalaya Villas and Resort",
   titleSuffix: " | Himalaya Villas and Resort",
-  alternateNames: ["Himalaya Villas", "Himalaya Premium Villas"],
+  alternateNames: ["Himalaya Villas", "Himalaya Villas Bhurban"],
 } as const;

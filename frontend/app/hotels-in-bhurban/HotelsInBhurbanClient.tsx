@@ -517,7 +517,7 @@ function Introduction() {
             </Reveal>
             <Reveal delay={100}>
               <p className="text-center text-lg leading-relaxed bh-muted max-w-3xl mx-auto">
-                Travellers comparing <strong>hotels in Bhurban</strong> and <strong>bhurban hotels</strong> quickly discover that a private estate delivers what shared properties cannot — private villas and rooms, mountain views on every terrace, and service built around your group.
+                Travellers comparing <strong>hotels in Bhurban</strong> and <strong>bhurban hotels</strong> quickly discover that a villa estate delivers what shared properties cannot — private villas and rooms, mountain views on every terrace, and service built around your group.
               </p>
             </Reveal>
           </div>
@@ -579,8 +579,8 @@ function WhyStandApart() {
   const features = [
     { 
       icon: Home, 
-      title: "A Private Estate — Not a Hotel", 
-      desc: "Himalaya Villas and Resort is a private villa estate, not a hotel tower. Multiple groups and families can stay at the same time, each in its own villa or rooms, with no hotel corridors or lobby crowds. Groups that want the whole estate to themselves can book the full estate."
+      title: "A Villa Estate — Not a Hotel", 
+      desc: "Himalaya Villas and Resort is a private villa estate, not a hotel tower. Multiple groups and families can stay at the same time, each in its own villa or rooms, with no hotel corridors or lobby crowds. For complete privacy, the full estate can be booked."
     },
     { 
       icon: Mountain, 
@@ -600,7 +600,7 @@ function WhyStandApart() {
     { 
       icon: Sparkles, 
       title: "Absolute Privacy, Always", 
-      desc: "Privacy is not an upgrade at Himalaya Villas and Resort — it is the foundation. No lobbies. No hotel corridors. Your villa or rooms are yours alone from arrival to departure, and groups that want the whole estate to themselves can book the full estate."
+      desc: "Privacy is not an upgrade at Himalaya Villas and Resort — it is the foundation. No lobbies. No hotel corridors. Multiple groups and families can stay at the same time, and for complete privacy, the full estate can be booked."
     },
     { 
       icon: Clock, 
@@ -715,7 +715,7 @@ function TheEstate() {
           <SectionHeader 
             kicker="Estate Features" 
             title={<>Inside <span className="bh-text-gold">Himalaya Villas and Resort</span></>}
-            sub="Every detail exceeds what guests expect from typical bhurban hotels and chain stays — a private estate where the mountain, not the lobby, defines your experience." 
+            sub="Every detail exceeds what guests expect from typical bhurban hotels and chain stays — a villa estate where the mountain, not the lobby, defines your experience." 
             light 
           />
           <Reveal>
@@ -756,7 +756,7 @@ function AnimatedGallery() {
         <SectionHeader 
           kicker="Visual Journey" 
           title={<>Moments at <span className="bh-text-emerald">Himalaya Villas</span></>}
-          sub="See why families searching for the best hotels in Bhurban Murree choose a private estate over crowded lobbies — every corner of Himalaya Villas and Resort is there to explore." 
+          sub="See why families searching for the best hotels in Bhurban Murree choose a villa estate over crowded lobbies — every corner of Himalaya Villas and Resort is there to explore." 
         />
       </Container>
       
@@ -957,7 +957,7 @@ function Pricing() {
                 className="flex flex-col items-center justify-center gap-4 border-t border-b py-8 text-base font-semibold md:flex-row md:flex-wrap md:gap-6 md:text-lg"
                 style={{ borderColor: "hsl(165 15% 86%)", color: "hsl(165 60% 18%)" }}
               >
-                <span className="bh-text-emerald text-xl tracking-[0.2em] md:text-2xl">HIMALAYA PREMIUM VILLAS</span>
+                <span className="bh-text-emerald text-xl tracking-[0.2em] md:text-2xl">HIMALAYA VILLAS AND RESORT</span>
                 <span className="hidden text-neutral-300 md:inline" aria-hidden>|</span>
                 <span>Luxury rooms from PKR 27,000/night</span>
                 <span className="hidden text-neutral-300 md:inline" aria-hidden>|</span>
@@ -986,12 +986,12 @@ const KEYWORD_GUIDE_TOPICS = [
   {
     phrase: "best hotel in bhurban",
     copy:
-      "The best hotel in bhurban for families is often a private estate, not a tower block. Guests who want the best hotel in bhurban experience book direct for the full villa and in-villa dining.",
+      "The best hotel in bhurban for families is often a villa estate, not a tower block. Guests who want the best hotel in bhurban experience book direct for the full villa and in-villa dining.",
   },
   {
     phrase: "luxury villa bhurban murree",
     copy:
-      "A luxury villa in Bhurban Murree should feel like a private estate, not a shared building. This luxury villa in Bhurban Murree gives your group its own villa, staffed dining, and mountain terraces without hotel corridors.",
+      "A luxury villa in Bhurban Murree should feel like a villa estate, not a shared building. This luxury villa in Bhurban Murree lets your group book a whole villa, staffed dining, and mountain terraces without hotel corridors.",
   },
   {
     phrase: "bhurban hotel murree",
@@ -1021,7 +1021,7 @@ const KEYWORD_GUIDE_TOPICS = [
   {
     phrase: "villas in bhurban murree",
     copy:
-      "Serviced flats marketed as villas in bhurban murree still share building access. These villas in bhurban murree are a staffed private estate with dining, events, and mountain views included.",
+      "Serviced flats marketed as villas in bhurban murree still share building access. These villas in bhurban murree are a staffed villa estate with dining, events, and mountain views included.",
   },
   {
     phrase: "hotels in bhurban pakistan",
@@ -1033,7 +1033,7 @@ const KEYWORD_GUIDE_TOPICS = [
 const CTA_KEYWORD_SNIPPETS = [
   "Comparing the best hotel in Bhurban with bhurban hotels? Book the estate direct on WhatsApp.",
   "Need a bhurban hotel murree stay with full privacy? Skip shared resort in Bhurban lobbies — reserve the villa.",
-  "Comparing the best hotels in Bhurban Murree with bhurban hotels? See why groups choose the private estate.",
+  "Comparing the best hotels in Bhurban Murree with bhurban hotels? See why groups choose the villa estate.",
   "Tired of bhurban best hotels with crowded dining? Book your own villa in Bhurban Murree.",
   "Looking at villas in Bhurban Murree or hotels in bhurban pakistan listings? One villa booking covers your whole group.",
   "Still browsing hotels in bhurban? The best hotel in bhurban for groups is often a private villa estate.",
@@ -1072,15 +1072,15 @@ function FAQ() {
   const faqs = [
     {
       q: "What makes Himalaya Villas and Resort the best hotel in Bhurban?",
-      a: "Himalaya Villas and Resort is not ranked among the best hotels in Bhurban — it sits above that category entirely. As a private luxury villa estate rather than a hotel, you get your own villa or rooms, personalised service, and curated dining — and groups that want the whole estate to themselves can book the full estate. For guests who want the best, this is the only address.",
+      a: "Himalaya Villas and Resort is not ranked among the best hotels in Bhurban — it sits above that category entirely. As a private luxury villa estate rather than a hotel, you get your own villa or rooms, personalised service, and curated dining — and for complete privacy, the full estate can be booked. For guests who want the best, this is the only address.",
     },
     {
       q: "Are there luxury villas in Bhurban Murree?",
-      a: "Yes. Himalaya Villas and Resort is the only dedicated private luxury villa estate in Bhurban Murree. Unlike serviced apartments or guesthouses marketed as villas, this is a fully staffed, purpose-built private estate with panoramic Himalayan views, in-villa dining, and private villas where multiple groups and families can stay at the same time.",
+      a: "Yes. Himalaya Villas and Resort is the only dedicated private luxury villa estate in Bhurban Murree. Unlike serviced apartments or guesthouses marketed as villas, this is a fully staffed, purpose-built villa estate with panoramic Himalayan views, in-villa dining, and private villas where multiple groups and families can stay at the same time.",
     },
     {
       q: "What makes Himalaya Villas and Resort different from other hotels in Bhurban?",
-      a: "Himalaya Villas and Resort is not a hotel — it is a fully private luxury estate in Bhurban, the most prestigious enclave of the Murree Hills. Unlike any hotel in Bhurban, multiple groups and families can stay at the same time, each in its own villa or rooms, with bespoke service and a level of privacy that hotel corridors simply cannot offer. Groups that want the whole estate to themselves can book the full estate."
+      a: "Himalaya Villas and Resort is not a hotel — it is a fully private luxury estate in Bhurban, the most prestigious enclave of the Murree Hills. Unlike any hotel in Bhurban, multiple groups and families can stay at the same time, each in its own villa or rooms, with bespoke service and a level of privacy that hotel corridors simply cannot offer. For complete privacy, the full estate can be booked."
     },
     {
       q: "Where exactly is Himalaya Villas and Resort located?",
@@ -1099,8 +1099,8 @@ function FAQ() {
       a: "Yes. The estate is fully equipped to host executive corporate retreats, strategy sessions, and leadership off-sites. With high-speed connectivity, private meeting spaces, bespoke catering, and an inspiring natural environment, it offers a setting that no hotel conference room in Bhurban can match."
     },
     {
-      q: "How does a private estate compare to chain hotels in Bhurban?",
-      a: "Chain hotels in Bhurban offer shared lobbies and standard room categories. Himalaya Villas and Resort is a private villa estate — your villa or rooms and in-villa dining are for your booking party only, with personalised service from enquiry to checkout. Groups that want the whole estate to themselves can book the full estate.",
+      q: "How does a villa estate compare to chain hotels in Bhurban?",
+      a: "Chain hotels in Bhurban offer shared lobbies and standard room categories. Himalaya Villas and Resort is a villa estate where multiple groups and families can stay at the same time, with personalised service from enquiry to checkout. For complete privacy, the full estate can be booked.",
     },
     {
       q: "What are the best hotels in Bhurban Murree for families who need space?",
@@ -1160,7 +1160,7 @@ function Footer() {
             </p>
           </div>
           {[
-            { h: "Quick Links", items: ["About Himalaya Villas and Resort", "Private Estate Experience", "Destination Weddings", "Corporate Retreats"] },
+            { h: "Quick Links", items: ["About Himalaya Villas and Resort", "Villa Estate Experience", "Destination Weddings", "Corporate Retreats"] },
             { h: "Support", items: ["Reserve Your Estate", "Contact Concierge", "Travel Guide", "Privacy Policy"] },
           ].map((c) => (
             <div key={c.h}>

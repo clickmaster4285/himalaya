@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { SITE_CONTACT, telHref } from "@/lib/site-contact";
+import CallOrWhatsApp from "@/components/CallOrWhatsApp";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -327,9 +327,7 @@ export default function SuitesPage() {
               >
                 Book Now
               </Link>
-              <a href={telHref()} className="inline-block px-8 py-3 border border-white/70 text-white text-sm font-semibold rounded-lg hover:bg-white/10 transition-colors" aria-label="Call Himalaya Villas on {SITE_CONTACT.phoneDisplay}">
-                Call {SITE_CONTACT.phoneDisplay}
-              </a>
+              <CallOrWhatsApp variant="hero" />
               <Link
                 href="/accommodations"
                 className="inline-block px-8 py-3 border border-white/70 text-white text-sm font-semibold rounded-lg hover:bg-white/10 transition-colors"
@@ -488,9 +486,7 @@ export default function SuitesPage() {
                         >
                           Book Now
                         </Link>
-                        <a href={telHref()} className="inline-block px-5 py-2.5 border border-[#c9a55b] text-[#8b6914] text-xs font-semibold rounded-lg hover:bg-[#c9a55b]/10 transition-colors" aria-label="Call Himalaya Villas on {SITE_CONTACT.phoneDisplay}">
-                          Call {SITE_CONTACT.phoneDisplay}
-                        </a>
+                        <CallOrWhatsApp unitName={suite.name} />
                       </div>
                     </div>
                   </div>

@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { SITE_CONTACT, telHref } from "@/lib/site-contact";
+import CallOrWhatsApp from "@/components/CallOrWhatsApp";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -404,9 +404,7 @@ visiting Murree. Browse our{" "}
                         >
                           Book Now
                         </Link>
-                        <a href={telHref()} className="inline-block px-5 py-2.5 border border-[#c9a55b] text-[#8b6914] text-xs font-semibold rounded-lg hover:bg-[#c9a55b]/10 transition-colors" aria-label="Call Himalaya Villas on {SITE_CONTACT.phoneDisplay}">
-                          Call {SITE_CONTACT.phoneDisplay}
-                        </a>
+                        <CallOrWhatsApp unitName={apt.name} />
                       </div>
                     </div>
                   </div>

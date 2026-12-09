@@ -2631,7 +2631,9 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                   </a>
                 </div>
               ) : (
-                <EventQuoteForm />
+                <div className="lg:sticky lg:top-24">
+                  <EventQuoteForm />
+                </div>
               )}
             </div>
           </div>

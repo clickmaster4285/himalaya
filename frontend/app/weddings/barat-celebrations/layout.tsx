@@ -3,7 +3,7 @@ import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const baseMetadata: Metadata = createPageMetadata({
-  title: "Barat Celebrations | Himalaya Villas & Resort",
+  title: "Barat Celebrations | Himalaya Villas and Resort",
   description: "Host grand barat celebrations in the hills. We manage premium barat celebrations with stunning stage decor and VIP hospitality flows.",
   path: "/weddings/barat-celebrations",
 });

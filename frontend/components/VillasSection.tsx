@@ -98,7 +98,7 @@ const VillasSection = ({ initialVillas = [] }: VillasSectionProps) => {
               transition={{ duration: 0.6, delay: 0.15 }}
               className="mt-3 max-w-2xl font-body text-sm text-muted-foreground md:text-base"
             >
-              Presidential Suite and Family Residence — flagship privacy and space for those who expect the mountain at
+              Himalaya Luxury Villa and Rakaposhi Villa — 4 and 5 bedrooms of privacy and space for those who expect the mountain at
               its best.
             </motion.p>
           </div>

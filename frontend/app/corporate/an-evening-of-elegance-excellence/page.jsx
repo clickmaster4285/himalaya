@@ -29,8 +29,8 @@ const diningSpaces = [
         icon: GlassWater,
     },
     {
-        title: "Presidential Suite",
-        text: "Private 50-seat dining room with dedicated butler service, perfect for honoree dinners and exclusive pre-gala receptions.",
+        title: "Conference Hall",
+        text: "Our conference hall at PKR 30,000 per day, perfect for honoree dinners and pre-gala receptions.",
         icon: Diamond,
     },
 ];
@@ -508,7 +508,7 @@ export default function GalaDinnerVenuePage() {
                                 <option value="" className="bg-neutral-900">Select Venue Space</option>
                                 <option className="bg-neutral-900">Grand Ballroom (up to 350 seated)</option>
                                 <option className="bg-neutral-900">The Conservatory (up to 120 seated)</option>
-                                <option className="bg-neutral-900">Presidential Suite (up to 50 seated)</option>
+                                <option className="bg-neutral-900">Conference Hall</option>
                                 <option className="bg-neutral-900">Full Venue Buyout</option>
                             </select>
                             <select className="col-span-1 rounded-lg border border-white/30 bg-white/10 px-3 sm:px-4 py-2.5 sm:py-3 text-xs sm:text-sm outline-none focus:border-[#c9a55b] transition focus:bg-white/15">

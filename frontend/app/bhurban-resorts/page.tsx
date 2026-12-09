@@ -11,7 +11,7 @@ import { withEditedPageSeo } from "@/lib/erp-edits";
 const baseMetadata: Metadata = createPageMetadata({
   title: "Bhurban Resorts: The Complete 2026 Guide to Every Resort Tier & Rate",
   description:
-    "Every resort tier in Bhurban compared — from Pearl Continental to cottage resorts and the ridge's only single-group private estate. Real 2026 rates, honest trade-offs, and how to choose.",
+    "Every resort tier in Bhurban compared — from Pearl Continental to cottage resorts and the ridge's private villa estate. Real 2026 rates, honest trade-offs, and how to choose.",
   path: "/bhurban-resorts",
   keywords: [
     "bhurban resorts",
@@ -38,7 +38,7 @@ const faqSchema = {
       "name": "Which is the best resort in Bhurban?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on the trip. For full-service facilities, dining, and events at scale, Pearl Continental Bhurban is the ridge's five-star anchor. For privacy and groups, Himalaya Villas is Bhurban's only single-group private estate — twelve villas and all grounds reserved exclusively for one booking at a time."
+        "text": "It depends on the trip. For full-service facilities, dining, and events at scale, Pearl Continental Bhurban is the ridge's five-star anchor. For privacy and groups, Himalaya Villas is Bhurban's private villa estate — 22 rooms across 3 villas and 4 apartments, where multiple groups and families can stay at the same time, and groups that want the whole estate to themselves can book the full estate."
       }
     },
     {
@@ -46,7 +46,7 @@ const faqSchema = {
       "name": "How much do Bhurban resorts cost per night in 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cottage resorts and lodges run PKR 8,000–18,000 per room on off-peak weekdays, select-service resorts PKR 15,000–25,000, and five-star rooms PKR 30,000–50,000, all rising 60–120 percent on peak dates. Exclusive-use private estate bookings start around PKR 45,000 for the whole property."
+        "text": "Hotel and resort rates in Bhurban vary by tier, room type and season, and rise sharply on peak dates such as Eid, snowfall weekends and summer holidays, so check current rates directly with each property. At the private estate, whole units are priced per night: the Himalaya Apartment PKR 60,000, Rakaposhi Villa PKR 70,000 and Himalaya Luxury Villa PKR 99,000, and the full estate books at PKR 229,000."
       }
     },
     {
@@ -54,7 +54,7 @@ const faqSchema = {
       "name": "Are there private resorts in Bhurban?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — one. Himalaya Villas at Mohra Iswal near Kashmiri Bazar is a gated twelve-villa estate that books to a single group at a time, giving that group exclusive use of every villa, the café, bonfire terrace, BBQ areas, play area, and private hiking trails for the length of the stay."
+        "text": "Yes — one. Himalaya Villas at Mohra Iswal near Kashmiri Bazar is a gated estate of 22 rooms across 3 villas and 4 apartments, where multiple groups and families can stay at the same time. Groups that want exclusive use of every villa, the café, bonfire terrace, BBQ areas, play area, and private hiking trails can book the full estate for the length of the stay."
       }
     },
     {
@@ -70,7 +70,7 @@ const faqSchema = {
       "name": "Which Bhurban resort is best for a large family or group?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Groups of six or more should compare multi-room hotel bookings against exclusive use of Himalaya Villas' private estate. Four to five rooms at the five-star tier cost PKR 180,000–375,000 per night on season weekends; the whole twelve-villa estate books within and often below that range, with a villa per family."
+        "text": "Groups of six or more should compare multi-room hotel bookings against Himalaya Villas' private estate. Four or five separate rooms at a five-star hotel on a season weekend add up quickly; the full estate books at PKR 229,000 per night, with a villa or apartment per family — and smaller groups can take a whole villa or apartment from PKR 60,000."
       }
     },
     {
@@ -78,7 +78,7 @@ const faqSchema = {
       "name": "Can you hold a wedding or private event at a Bhurban resort?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pearl Continental Bhurban offers the ridge's largest formal banquet and conference facilities. For private family functions — mehndis, milestone birthdays, reunions — where guests are the entire booking, Himalaya Villas hosts events with exclusive use of the whole estate and no outside guests present."
+        "text": "Pearl Continental Bhurban offers the ridge's largest formal banquet and conference facilities. For private family functions — mehndis, milestone birthdays, reunions — where guests are the entire booking, Himalaya Villas hosts events on its private estate, and groups that want exclusive use with no outside guests present can book the full estate."
       }
     },
     {
@@ -86,7 +86,7 @@ const faqSchema = {
       "name": "How far is Bhurban from Islamabad, and is the road good?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bhurban is roughly 60–70 km from Islamabad — about two to two and a half hours via the Murree Expressway in normal conditions. The main Bhurban road is paved and drivable year-round; individual resort access tracks vary, so confirm your specific property's approach in rain or snow."
+        "text": "Bhurban is roughly 60–70 km from Islamabad — about 1 hour 20 minutes via the Murree Expressway in normal conditions. The main Bhurban road is paved and drivable year-round; individual resort access tracks vary, so confirm your specific property's approach in rain or snow."
       }
     },
     {
@@ -94,7 +94,7 @@ const faqSchema = {
       "name": "When should I book a Bhurban resort for Eid or summer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Book three to four weeks ahead for five-star and select-service rooms on Eid weeks and summer weekends, and earlier for exclusive-use properties — a single-group estate sells exactly one booking per night, so its peak calendar closes before the room-based resorts fill."
+        "text": "Book three to four weeks ahead for five-star and select-service rooms on Eid weeks and summer weekends, and earlier for the private estate — with 22 rooms and only one full-estate booking to sell per night, its peak calendar closes before the larger room-based resorts fill."
       }
     }
   ]
@@ -105,7 +105,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Bhurban Resorts: The Complete 2026 Guide to Choosing the Right One",
-  "description": "Every resort tier in Bhurban compared — from Pearl Continental to cottage resorts and the ridge's only single-group private estate. Real 2026 rates, honest trade-offs, and how to choose.",
+  "description": "Every resort tier in Bhurban compared — from Pearl Continental to cottage resorts and the ridge's private villa estate. Real 2026 rates, honest trade-offs, and how to choose.",
   "author": {
     "@type": "Person",
     "name": "Himalaya Villas Travel Team"
@@ -150,7 +150,7 @@ export default function BhurbanResortsPage() {
             <p className="mt-3 sm:mt-4 md:mt-5 text-white/90 text-sm sm:text-base md:text-lg tracking-wide max-w-3xl mx-auto">
               Every resort tier compared — from Pearl Continental to cottage resorts
               <br className="hidden sm:block" />
-              and the ridge's only single-group private estate
+              and the ridge's private villa estate
             </p>
           </div>
         </div>
@@ -164,10 +164,10 @@ export default function BhurbanResortsPage() {
               Bhurban is where the Murree Hills go upmarket. While Mall Road trades in volume — hundreds of hotels stacked along a bazaar — this pine-covered ridge nine kilometres east of Murree town built its reputation on the opposite idea: fewer properties, more ground, and guests who come for two or three nights rather than one. It is the closest thing Pakistan has to a dedicated mountain resort district.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              But "resort" covers three very different products in Bhurban, and travellers who don't know the difference routinely book the wrong one. There is the full-service hotel-resort, built around one large building and a facilities list. There is the cottage-and-lodge tier, selling smaller buildings and lower rates on the same ridge. And there is the newest and rarest model — the private estate resort, where the booking unit is not a room but the entire property.
+              But "resort" covers three very different products in Bhurban, and travellers who don't know the difference routinely book the wrong one. There is the full-service hotel-resort, built around one large building and a facilities list. There is the cottage-and-lodge tier, selling smaller buildings and lower rates on the same ridge. And there is the newest and rarest model — the private estate resort, where you book rooms, a whole villa, or the entire property on a gated estate rather than a room in a hotel building.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              This guide profiles all three tiers honestly: what each one is genuinely good at, what it costs in 2026, and which kind of trip each one serves best. By the end, choosing a Bhurban resort should take you ten minutes, not ten browser tabs.
+              This guide profiles all three tiers honestly: what each one is genuinely good at, how it prices its stays, and which kind of trip each one serves best. By the end, choosing a Bhurban resort should take you ten minutes, not ten browser tabs.
             </p>
           </div>
 
@@ -200,7 +200,7 @@ export default function BhurbanResortsPage() {
                 Full-service hotel-resort
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                One large building, hundreds of rooms, and everything under its roof: restaurants, banquet halls, a spa, conference space. You share all of it with every other guest in the building. <span className="font-medium">Best at:</span> facilities, weddings, corporate events, and single-room stays where service depth matters.
+                One large building, hundreds of rooms, and everything under its roof: restaurants, banquet halls, conference space. You share all of it with every other guest in the building. <span className="font-medium">Best at:</span> facilities, weddings, corporate events, and single-room stays where service depth matters.
               </p>
             </div>
 
@@ -218,7 +218,7 @@ export default function BhurbanResortsPage() {
                 Private estate resort
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                The whole property — villas, grounds, and amenities — is shared across the estate, and multiple groups and families can stay at the same time. There is exactly one operating example of this model in Bhurban, covered in the final section. <span className="font-medium">Best at:</span> gatherings, occasions, and total privacy.
+                Villas and apartments on one private gated estate, with grounds and amenities shared across it: multiple groups and families can stay at the same time, and groups that want the whole estate to themselves can book the full estate. There is exactly one operating example of this model in Bhurban, covered in the final section. <span className="font-medium">Best at:</span> gatherings, occasions, and villa-level privacy.
               </p>
             </div>
           </div>
@@ -282,7 +282,7 @@ export default function BhurbanResortsPage() {
                 Private Estate Resorts
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                The newest tier, and in Bhurban it currently has a single occupant: Himalaya Villas at Mohra Iswal, near Kashmiri Bazar — a gated cedar estate of twelve villas where multiple groups and families can stay at the same time. It belongs in this landscape survey as a category of its own, because nothing else on the ridge — at any price — offers exclusive use of an entire resort property. The final section of this guide covers when that model is worth it and when it isn't.
+                The newest tier, and in Bhurban it currently has a single occupant: Himalaya Villas at Mohra Iswal, near Kashmiri Bazar — a gated cedar estate of 3 villas and 4 apartments (22 rooms) where multiple groups and families can stay at the same time. It belongs in this landscape survey as a category of its own, because nothing else on the ridge — at any price — combines private villas on a gated estate with the option of booking the entire resort property. The final section of this guide covers when that model is worth it and when it isn't.
               </p>
             </div>
           </div>
@@ -293,54 +293,15 @@ export default function BhurbanResortsPage() {
       <section className="bg-white py-12 sm:py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl text-neutral-900 mb-6">
-            Bhurban Resort Prices: What Each Tier Costs in 2026
+            Bhurban Resort Prices: How the Tiers Compare
           </h2>
           <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed mb-8">
-            Bhurban pricing is steadier than Mall Road's — properties here depend less on walk-in panic buying — but the calendar still moves rates hard. Ranges below reflect actual booked rates across the tiers.
+            Bhurban pricing is steadier than Mall Road's — properties here depend less on walk-in panic buying — but the calendar still moves rates hard. Five-star hotel-resorts, select-service resorts (the Hotel One tier) and cottage resorts and lodges all price by the room and rise on Eid, snowfall weekends and summer holidays, so ask each property for a written quote for your exact dates.
           </p>
-
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm sm:text-base md:text-lg border-collapse">
-              <thead>
-                <tr className="bg-[#c9a55b] text-white">
-                  <th className="px-4 py-3 text-left font-medium">Tier</th>
-                  <th className="px-4 py-3 text-left font-medium">Off-peak weekday</th>
-                  <th className="px-4 py-3 text-left font-medium">Season weekend</th>
-                  <th className="px-4 py-3 text-left font-medium">Peak (Eid / snowfall / summer holidays)</th>
-                </tr>
-              </thead>
-              <tbody className="bg-white divide-y divide-[#eadfce]">
-                <tr>
-                  <td className="px-4 py-3 font-medium text-neutral-800">Five-star hotel-resort — standard/deluxe rooms</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 30,000–50,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 45,000–75,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 65,000–110,000+</td>
-                </tr>
-                <tr className="bg-[#F6F1EA]">
-                  <td className="px-4 py-3 font-medium text-neutral-800">Select-service resorts (Hotel One tier)</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 15,000–25,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 22,000–38,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 35,000–60,000</td>
-                </tr>
-                <tr>
-                  <td className="px-4 py-3 font-medium text-neutral-800">Cottage resorts, lodges &amp; suites</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 8,000–18,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 15,000–30,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 28,000–50,000</td>
-                </tr>
-                <tr className="bg-[#F6F1EA]">
-                  <td className="px-4 py-3 font-medium text-neutral-800">Private estate — exclusive use, entire property</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 45,000–80,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 70,000–120,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 100,000–180,000+</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
 
           <div className="mt-6 p-6 bg-[#F6F1EA] border border-[#eadfce] rounded-lg">
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              <strong>Read the last row carefully, because it changes the comparison everyone gets wrong.</strong> Estate pricing is for the whole property, not per room. A group taking four or five rooms at the five-star tier on a season weekend is committing PKR 180,000 to 375,000 per night for rooms in a shared building; the same budget books an entire private estate with a villa per family. Per person, the exclusive-use model in Bhurban frequently costs less than the five-star model — a fact its category name, "luxury," tends to hide.
+              <strong>The private estate changes the comparison everyone gets wrong.</strong> Estate pricing is per whole villa or apartment, not per room — PKR 60,000 for the two-bedroom Himalaya Apartment, PKR 70,000 for the five-room Rakaposhi Villa, PKR 99,000 for the four-bedroom Himalaya Luxury Villa — and the full estate is PKR 229,000 per night. A group taking four or five rooms at the five-star tier on a season weekend is paying for rooms in a shared building; the full estate gives the group the whole private property, with a villa or apartment per family. Per person, the estate model in Bhurban frequently costs less than the five-star model — a fact its category name, "luxury," tends to hide.
             </p>
           </div>
         </div>
@@ -389,7 +350,7 @@ export default function BhurbanResortsPage() {
                 A wedding or large event
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                Five-star banquet facilities remain unmatched on the ridge for formal events at scale. For mehndis, dholkis, and private family functions where the guest list is the whole booking, the estate model hosts the event without an audience.
+                Five-star banquet facilities remain unmatched on the ridge for formal events at scale. For mehndis, dholkis, and private family functions where the guest list is the whole booking, a full-estate booking hosts the event without an audience.
               </p>
             </div>
 
@@ -398,7 +359,7 @@ export default function BhurbanResortsPage() {
                 Multiple families or a large group
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                This is the estate model's home ground: one booking, a villa per family, shared grounds no stranger enters. The rate table above explains why it usually wins on cost as well as experience.
+                This is the estate model's home ground: one booking, a villa per family, shared grounds no stranger enters. The pricing comparison above explains why it often wins on value as well as experience.
               </p>
             </div>
           </div>
@@ -422,7 +383,7 @@ export default function BhurbanResortsPage() {
               <strong>One Bhurban-specific check:</strong> access roads. Several properties sit below or above the main road on steep private tracks that a loaded sedan struggles with in rain and cannot climb in snow. Ask directly what vehicle reaches the property gate in the conditions you're travelling in — and if the answer is vague, the property is telling you to bring a 4x4 or book elsewhere.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              For peak dates — both Eids, summer weekends, and any forecast snowfall — book the five-star tier three to four weeks out and the estate tier earlier still: single-group properties have exactly one booking to sell per night, and their peak calendar closes first.
+              For peak dates — both Eids, summer weekends, and any forecast snowfall — book the five-star tier three to four weeks out and the estate tier earlier still: with 22 rooms and only one full-estate booking to sell per night, its peak calendar closes first.
             </p>
           </div>
         </div>
@@ -439,14 +400,14 @@ export default function BhurbanResortsPage() {
               Every property in this guide shares one assumption: that you will share the resort. The dining room, the grounds, the viewpoints, the bonfire — all of it is common space, and the price of the facilities list is the crowd using it. For most solo trips and couples' weekends, that trade is fine. But Bhurban's most common booking is not a solo trip — it is a family, or several, travelling together for something that matters. And for that booking, the shared-resort model is the wrong tool, however many stars it carries.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              Himalaya Villas is the ridge's answer to that problem, and it is currently the only one. The estate — twelve private cedar villas at Mohra Iswal near Kashmiri Bazar, minutes from the five-star anchor — operates on a simple model: twelve private villas where multiple groups and families can stay at the same time. When your booking is confirmed, the villas, café, bonfire terrace, BBQ pavilions, children's play area, and private hiking trails close to everyone else. There is no other guest to meet on the trail, no stranger at the next table, no wedding party in the corridor — because there is no corridor, and no other party.
+              Himalaya Villas is the ridge's answer to that problem. The estate — 22 rooms across 3 private cedar villas and 4 apartments at Mohra Iswal near Kashmiri Bazar, minutes from the five-star anchor — operates on a simple model: private villas and apartments where multiple groups and families can stay at the same time, each in its own space rather than along a hotel corridor. Groups that want the whole estate to themselves can book the full estate, and then the villas, café, bonfire terrace, BBQ pavilions, children's play area, and private hiking trails close to everyone else — no other guest on the trail, no stranger at the next table.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              What makes it the best resort in Bhurban for its purpose is not the amenity list — the five-star anchor's list is longer — but the fact that every amenity it has is exclusively yours. A bonfire terrace shared with two hundred guests and a bonfire terrace reserved for your family are different products entirely, and only one of them exists anywhere else on this ridge. The same logic runs through the practical layer: residential-grade heating and hot water in every villa, food timed to your family rather than a buffet schedule, and a booking process that is one WhatsApp conversation with a written record.
+              What makes it the best resort in Bhurban for its purpose is not the amenity list — the five-star anchor's list is longer — but the fact that every amenity it has is shared by a few families on one private estate rather than a hotel's worth of guests — or, with a full-estate booking, by your group alone. A bonfire terrace shared with two hundred guests and a bonfire terrace on a private villa estate are different products entirely, and only one of them exists anywhere else on this ridge. The same logic runs through the practical layer: residential-grade heating and hot water in every villa, food timed to your family rather than a buffet schedule, and a booking process that is one WhatsApp conversation with a written record.
             </p>
             <div className="bg-white p-6 rounded-lg border border-[#eadfce]">
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                <strong>The honest boundary:</strong> it is built for groups. A couple wanting a one-night stay with room service and a spa should book the five-star anchor and will be happier for it. But if your Bhurban trip involves six people or more — a family gathering, a friends' reunion, a private celebration, a leadership offsite — run the arithmetic from the rate table before booking rooms in a shared building. Then message Himalaya Villas on WhatsApp at +92 304 567 9000 with your dates and group size; the team replies with open villa-weeks, whole-estate rates, and photographs of the exact villas your group would occupy.
+                <strong>The honest boundary:</strong> it is built for groups. A couple wanting a one-night stay with full hotel room service should book the five-star anchor and will be happier for it. But if your Bhurban trip involves six people or more — a family gathering, a friends' reunion, a private celebration, a leadership offsite — run the arithmetic from the rate table before booking rooms in a shared building. Then message Himalaya Villas on WhatsApp at +92 304 567 9000 with your dates and group size; the team replies with open villa-weeks, whole-estate rates, and photographs of the exact villas your group would occupy.
               </p>
             </div>
           </div>
@@ -486,7 +447,7 @@ export default function BhurbanResortsPage() {
                 Which is the best resort in Bhurban?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                It depends on the trip. For full-service facilities, dining, and events at scale, Pearl Continental Bhurban is the ridge's five-star anchor. For privacy and groups, Himalaya Villas is Bhurban's only single-group private estate — twelve villas and all grounds reserved exclusively for one booking at a time.
+                It depends on the trip. For full-service facilities, dining, and events at scale, Pearl Continental Bhurban is the ridge's five-star anchor. For privacy and groups, Himalaya Villas is Bhurban's private villa estate — 22 rooms across 3 villas and 4 apartments, where multiple groups and families can stay at the same time, and groups that want the whole estate to themselves can book the full estate.
               </p>
             </div>
 
@@ -495,7 +456,7 @@ export default function BhurbanResortsPage() {
                 How much do Bhurban resorts cost per night in 2026?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Cottage resorts and lodges run PKR 8,000–18,000 per room on off-peak weekdays, select-service resorts PKR 15,000–25,000, and five-star rooms PKR 30,000–50,000, all rising 60–120 percent on peak dates. Exclusive-use private estate bookings start around PKR 45,000 for the whole property.
+                Hotel and resort rates in Bhurban vary by tier, room type and season, and rise sharply on peak dates such as Eid, snowfall weekends and summer holidays, so check current rates directly with each property. At the private estate, whole units are priced per night: the Himalaya Apartment PKR 60,000, Rakaposhi Villa PKR 70,000 and Himalaya Luxury Villa PKR 99,000, and the full estate books at PKR 229,000.
               </p>
             </div>
 
@@ -504,7 +465,7 @@ export default function BhurbanResortsPage() {
                 Are there private resorts in Bhurban?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Yes — one. Himalaya Villas at Mohra Iswal near Kashmiri Bazar is a gated twelve-villa estate that books to a single group at a time, giving that group exclusive use of every villa, the café, bonfire terrace, BBQ areas, play area, and private hiking trails for the length of the stay.
+                Yes — one. Himalaya Villas at Mohra Iswal near Kashmiri Bazar is a gated estate of 22 rooms across 3 villas and 4 apartments, where multiple groups and families can stay at the same time. Groups that want exclusive use of every villa, the café, bonfire terrace, BBQ areas, play area, and private hiking trails can book the full estate for the length of the stay.
               </p>
             </div>
 
@@ -522,7 +483,7 @@ export default function BhurbanResortsPage() {
                 Which Bhurban resort is best for a large family or group?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Groups of six or more should compare multi-room hotel bookings against exclusive use of Himalaya Villas' private estate. Four to five rooms at the five-star tier cost PKR 180,000–375,000 per night on season weekends; the whole twelve-villa estate books within and often below that range, with a villa per family.
+                Groups of six or more should compare multi-room hotel bookings against Himalaya Villas' private estate. Four or five separate rooms at a five-star hotel on a season weekend add up quickly; the full estate books at PKR 229,000 per night, with a villa or apartment per family — and smaller groups can take a whole villa or apartment from PKR 60,000.
               </p>
             </div>
 
@@ -531,7 +492,7 @@ export default function BhurbanResortsPage() {
                 Can you hold a wedding or private event at a Bhurban resort?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Pearl Continental Bhurban offers the ridge's largest formal banquet and conference facilities. For private family functions — mehndis, milestone birthdays, reunions — where guests are the entire booking, Himalaya Villas hosts events with exclusive use of the whole estate and no outside guests present.
+                Pearl Continental Bhurban offers the ridge's largest formal banquet and conference facilities. For private family functions — mehndis, milestone birthdays, reunions — where guests are the entire booking, Himalaya Villas hosts events on its private estate, and groups that want exclusive use with no outside guests present can book the full estate.
               </p>
             </div>
 
@@ -540,7 +501,7 @@ export default function BhurbanResortsPage() {
                 How far is Bhurban from Islamabad, and is the road good?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Bhurban is roughly 60–70 km from Islamabad — about two to two and a half hours via the Murree Expressway in normal conditions. The main Bhurban road is paved and drivable year-round; individual resort access tracks vary, so confirm your specific property's approach in rain or snow.
+                Bhurban is roughly 60–70 km from Islamabad — about 1 hour 20 minutes via the Murree Expressway in normal conditions. The main Bhurban road is paved and drivable year-round; individual resort access tracks vary, so confirm your specific property's approach in rain or snow.
               </p>
             </div>
 
@@ -549,7 +510,7 @@ export default function BhurbanResortsPage() {
                 When should I book a Bhurban resort for Eid or summer?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Book three to four weeks ahead for five-star and select-service rooms on Eid weeks and summer weekends, and earlier for exclusive-use properties — a single-group estate sells exactly one booking per night, so its peak calendar closes before the room-based resorts fill.
+                Book three to four weeks ahead for five-star and select-service rooms on Eid weeks and summer weekends, and earlier for the private estate — with 22 rooms and only one full-estate booking to sell per night, its peak calendar closes before the larger room-based resorts fill.
               </p>
             </div>
           </div>

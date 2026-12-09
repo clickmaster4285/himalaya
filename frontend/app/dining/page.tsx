@@ -36,7 +36,7 @@ export default function DiningPage() {
       id: "romantic",
       name: "Romantic Sunset Dinner",
       description: "Intimate dining experience with private chef, candlelight setup, and mountain sunset views.",
-      price: "PKR 35,000",
+      price: "Priced on request",
       image: "/assets/blog-bhurban-terrace-dining-dusk.png",
       duration: "3 hours",
       capacity: "2 People",
@@ -46,7 +46,7 @@ export default function DiningPage() {
       id: "family",
       name: "Family Feast",
       description: "Multi-course family dining with kid-friendly options and comfortable private setting.",
-      price: "PKR 25,000",
+      price: "Priced on request",
       image: "/assets/team-dinner1.webp",
       duration: "2-3 hours",
       capacity: "4-8 People",
@@ -56,7 +56,7 @@ export default function DiningPage() {
       id: "corporate",
       name: "Executive Lunch",
       description: "Professional dining setup for business meetings with premium presentation and service.",
-      price: "PKR 45,000",
+      price: "Priced on request",
       image: "/assets/blog-bhurban-pc-fine-dining-interior.png",
       duration: "2 hours",
       capacity: "6-12 People",
@@ -66,7 +66,7 @@ export default function DiningPage() {
       id: "celebration",
       name: "Celebration Banquet",
       description: "Grand dining experience for special occasions with custom menus and premium service.",
-      price: "PKR 75,000",
+      price: "Priced on request",
       image: "/assets/wedding-reception-murree.png",
       duration: "4-5 hours",
       capacity: "10-30 People",
@@ -155,7 +155,7 @@ export default function DiningPage() {
             data: {
               "@context": "https://schema.org",
               "@type": "Service",
-              name: "Private dining at Himalaya Villas & Resorts",
+              name: "Private dining at Himalaya Villas and Resort",
               serviceType: "Curated in-villa dining and event catering",
               areaServed: "Bhurban, Murree, Pakistan",
             },
@@ -214,8 +214,8 @@ export default function DiningPage() {
             <div className="text-sm">Gourmet Dishes</div>
           </div>
           <div>
-            <div className="text-3xl font-bold text-[#c9a55b] mb-2">4.9/5</div>
-            <div className="text-sm">Dining Rating</div>
+            <div className="text-3xl font-bold text-[#c9a55b] mb-2">4.8/5</div>
+            <div className="text-sm">Google Rating</div>
           </div>
           <div>
             <div className="text-3xl font-bold text-[#c9a55b] mb-2">100%</div>
@@ -247,7 +247,7 @@ export default function DiningPage() {
                     className="object-cover"
                   />
                   <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-semibold">
-                    PKR {exp.price}
+                    {exp.price}
                   </div>
                 </div>
                 <div className="p-6">

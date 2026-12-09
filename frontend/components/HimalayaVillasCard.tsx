@@ -36,7 +36,7 @@ export default function HimalayaVillasCard({ className = "" }: HimalayaVillasCar
               </span>
               <span className="flex items-center gap-1">
                 <Car className="w-4 h-4 text-[#c9a55b]" />
-                45 min from Islamabad
+                1h 20m from Islamabad
               </span>
               <span className="flex items-center gap-1">
                 <Star className="w-4 h-4 text-[#c9a55b]" />
@@ -66,7 +66,7 @@ export default function HimalayaVillasCard({ className = "" }: HimalayaVillasCar
             <section className="mb-8">
               <h3 className="text-xl font-bold text-[#1b261b] mb-4">Private Mountain Luxury Experience</h3>
               <p className="text-gray-700 mb-4 leading-relaxed">
-                Himalaya Villas is not a rest house in the conventional sense. It is a private luxury villa compound set within the pine-covered heights of Bhurban, Murree Hills - where every detail, from the panoramic mountain views to the personalized butler service, has been designed for guests who expect more than a room and a bed.
+                Himalaya Villas is not a rest house in the conventional sense. It is a private luxury villa compound set within the pine-covered heights of Bhurban, Murree Hills - where every detail, from the panoramic mountain views to the personalized service, has been designed for guests who expect more than a room and a bed.
               </p>
               <p className="text-gray-700 leading-relaxed">
                 For families traveling from Islamabad, Rawalpindi, or Lahore - and for corporate teams seeking a high-altitude retreat that matches the caliber of their ambitions - Himalaya Villas represents a category of its own: the luxury private rest house that Bhurban has been missing.
@@ -100,7 +100,7 @@ export default function HimalayaVillasCard({ className = "" }: HimalayaVillasCar
                   </div>
                   <div>
                     <h4 className="font-semibold text-[#1b261b]">Complete Privacy</h4>
-                    <p className="text-gray-600 text-sm">Private villa exclusivity - no shared spaces with other guests</p>
+                    <p className="text-gray-600 text-sm">Your own private villa - no shared rooms or corridors with other guests</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
@@ -139,15 +139,15 @@ export default function HimalayaVillasCard({ className = "" }: HimalayaVillasCar
               <div className="space-y-4">
                 <div className="border border-gray-200 rounded-lg p-4">
                   <h4 className="font-semibold text-[#c9a55b]">Family Mountain Escape</h4>
-                  <p className="text-gray-600 text-sm">Families (4-8 guests) | 2-3 nights | PKR 80,000-150,000/stay</p>
+                  <p className="text-gray-600 text-sm">Families | Himalaya Apartment (2 bedrooms) PKR 60,000, Rakaposhi Villa (5 rooms) PKR 70,000, Himalaya Luxury Villa (4 bedrooms) PKR 99,000 per night</p>
                 </div>
                 <div className="border border-gray-200 rounded-lg p-4">
                   <h4 className="font-semibold text-[#c9a55b]">Honeymoon & Couples Sanctuary</h4>
-                  <p className="text-gray-600 text-sm">Couples | 2 nights | PKR 65,000-95,000/stay</p>
+                  <p className="text-gray-600 text-sm">Couples | Luxury room PKR 27,000 per night, breakfast for two included</p>
                 </div>
                 <div className="border border-gray-200 rounded-lg p-4">
                   <h4 className="font-semibold text-[#c9a55b]">Corporate Retreat Package</h4>
-                  <p className="text-gray-600 text-sm">Teams (10-50 guests) | 2 nights+ | PKR 180,000+ (10 pax)</p>
+                  <p className="text-gray-600 text-sm">Teams | Full estate (22 rooms, 60 to 70 guests) PKR 229,000 per night; conference hall PKR 30,000 per day</p>
                 </div>
               </div>
             </section>

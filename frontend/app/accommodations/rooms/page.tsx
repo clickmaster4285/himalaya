@@ -88,7 +88,7 @@ const rooms: Room[] = [
     bathroom: "Private, with hot water",
     amenities: ROOM_AMENITIES,
     view: "Villa garden & mountains",
-    rate: "16,500",
+    rate: "16,000",
   },
   {
     slug: "luxury-single",

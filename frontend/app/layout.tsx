@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     apple: "/favicon.ico",
   },
   description:
-    "Himalaya Villas & Resorts is a private villa estate in Bhurban, Murree Hills: twelve villas for family stays, weddings and company offsites, where multiple groups and families can stay at the same time.",
+    "Himalaya Villas and Resort is a private villa estate in Bhurban, Murree Hills: 22 rooms across 3 villas and 4 apartments for family stays, weddings and company offsites, where multiple groups and families can stay at the same time.",
   openGraph: {
     title: `${BRAND.name} | Private Villa Estate in Bhurban`,
     description:

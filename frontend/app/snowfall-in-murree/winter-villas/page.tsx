@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const baseMetadata: Metadata = {
-  title: "Winter Villas in Bhurban | Himalaya Villas & Resort",
+  title: "Winter Villas in Bhurban | Himalaya Villas and Resort",
   description:
     "Explore our luxury winter snowfall villas in Bhurban & Murree Hills — private fireplaces, panoramic ridge views, and exclusive winter packages.",
   openGraph: {
@@ -56,7 +56,7 @@ export const villas: Villa[] = VILLA_CATALOG_LISTINGS.filter((v) =>
   guests: `Up to ${v.guests} guests`,
   bedrooms: `${v.bedrooms} bedroom${v.bedrooms > 1 ? "s" : ""}`,
   price: `PKR ${v.price}`,
-  rating: 4.9,
+  rating: 4.8,
   features: ["Central heating", "Complimentary breakfast", "Mountain views"],
   accent: accentBySlug[v.slug] ?? v.collection,
 }));

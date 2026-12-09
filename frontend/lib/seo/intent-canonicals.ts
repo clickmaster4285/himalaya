@@ -3,7 +3,7 @@
  * Every other URL in a family is a permanent redirect. Do not noindex these instead.
  */
 export const CONTENT_REVIEW = {
-  author: "Himalaya Villas & Resorts",
+  author: "Himalaya Villas and Resort",
   reviewer: "Himalaya Villas editorial team",
   lastReviewedLabel: "6 November 2026",
   lastReviewedIso: "2026-11-06",

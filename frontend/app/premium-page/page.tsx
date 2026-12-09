@@ -29,9 +29,9 @@ const premiumServiceSchema = {
   "serviceType": "Premium Luxury Accommodation",
   "offers": {
     "@type": "Offer",
-    "price": "95000",
+    "price": "45000",
     "priceCurrency": "PKR",
-    "description": "Premium luxury villa experience starting from PKR 95,000"
+    "description": "Rakaposhi Executive Suite PKR 45,000, Himalaya Luxury Villa PKR 99,000, full estate PKR 229,000 per night"
   },
   "areaServed": {
     "@type": "Place",
@@ -155,39 +155,37 @@ const PremiumLandingPage = () => {
       price: "PKR 45,000",
       period: "per night",
       features: [
-        "Premium Villa Suite",
+        "Rakaposhi Executive Suite",
+        "1 Bedroom + Living Area",
         "Mountain View",
-        "Breakfast Included",
-        "Wi-Fi & Amenities",
-        "Concierge Service"
+        "Breakfast for Two Included"
       ],
       highlighted: false
     },
     {
       name: "Luxury Retreat",
-      price: "PKR 85,000",
+      price: "PKR 99,000",
       period: "per night",
       features: [
-        "Grand Villa Suite",
-        "Panoramic Views",
-        "All Meals Included",
-        "Spa Access",
-        "Butler Service",
-        "Airport Transfer"
+        "Himalaya Luxury Villa",
+        "4 Bedrooms",
+        "Private Gardens",
+        "Breakfast for Two per Room",
+        "Outdoor Cinema",
+        "Bonfire Terrace"
       ],
       highlighted: true
     },
     {
-      name: "Royal Experience",
-      price: "PKR 150,000",
+      name: "Full Estate Experience",
+      price: "PKR 229,000",
       period: "per night",
       features: [
-        "Entire Villa Estate",
-        "Private Chef",
-        "All-Inclusive Package",
-        "Helicopter Transfer",
-        "Personal Staff",
-        "Custom Experiences"
+        "Full Estate, All 22 Rooms",
+        "3 Villas and 4 Apartments",
+        "60 to 70 Overnight Guests",
+        "The Estate to Yourselves",
+        "Breakfast for Two per Room"
       ],
       highlighted: false
     }
@@ -592,7 +590,7 @@ const PremiumLandingPage = () => {
                     <option value="">Select Package</option>
                     <option value="mountain">Mountain Escape</option>
                     <option value="luxury">Luxury Retreat</option>
-                    <option value="royal">Royal Experience</option>
+                    <option value="royal">Full Estate Experience</option>
                   </select>
                   <textarea
                     placeholder="Your Message"

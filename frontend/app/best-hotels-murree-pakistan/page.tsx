@@ -10,8 +10,8 @@ import { withEditedPageSeo } from "@/lib/erp-edits";
 const baseMetadata: Metadata = {
   title: "Best Hotels in Murree, Pakistan | Himalaya Villas",
   description:
-    "Looking for the best hotels in Murree Pakistan? Discover why discerning guests choose Himalaya Villas in Bhurban — private villas, panoramic views, in-villa dining. 1 hour from Islamabad.",
-  authors: [{ name: "Himalaya Villas & Resorts" }],
+    "Looking for the best hotels in Murree Pakistan? Discover why discerning guests choose Himalaya Villas in Bhurban — private villas, panoramic views, in-villa dining. About 1 hour 20 minutes from Islamabad.",
+  authors: [{ name: "Himalaya Villas and Resort" }],
   alternates: {
     canonical: "https://himalayavillas.com/hotels-in-bhurban",
   },
@@ -35,7 +35,7 @@ const faqSchema = {
       "name": "What is the best hotel in Murree for families?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For families requiring private space and in-villa dining, Himalaya Villas in Bhurban is consistently the recommended choice. The villa model provides exclusive occupation — no shared facilities — for families of 4 to 10 within a single booking."
+        "text": "For families requiring private space and in-villa dining, Himalaya Villas in Bhurban is consistently the recommended choice. The villa model gives each family its own villa — no shared corridors or hotel lobby — for families of 4 to 10 within a single booking."
       }
     },
     {
@@ -159,7 +159,7 @@ export default function BestHotelsMurreePage() {
                 {[
                   { label: "Property Type", hv: "Private Villa", b1: "Chain Hotel", b2: "Heritage Hotel", b3: "Standard Hotel" },
                   { label: "Location", hv: "Bhurban Ridge", b1: "Bhurban", b2: "Bhurban", b3: "Murree Town" },
-                  { label: "Rate Range", hv: "PKR 40–95K/night", b1: "PKR 45–80K/night", b2: "PKR 35–55K/night", b3: "PKR 8–20K/night" },
+                  { label: "Rate Range", hv: "PKR 16,000–229,000/night", b1: "Varies — check with hotel", b2: "Varies — check with hotel", b3: "Varies — check with hotel" },
                   { label: "Privacy", hv: "Fully Private", b1: "Shared Facilities", b2: "Shared Facilities", b3: "Shared" },
                   { label: "Mountain View", hv: "Every Villa", b1: "Select Rooms", b2: "Select Rooms", b3: "Variable" },
                   { label: "In-Villa Dining", hv: "Included", b1: "Restaurant Only", b2: "Restaurant Only", b3: "None" },
@@ -208,7 +208,7 @@ export default function BestHotelsMurreePage() {
             <div>
               <h3 className="text-2xl font-bold text-neutral-900 mb-4">Pearl Continental Bhurban</h3>
               <p className="text-neutral-600 leading-relaxed mb-4">
-                Pakistan's most established luxury chain property in Bhurban. Pearl Continental Bhurban offers a full-service hotel experience — multiple dining outlets, conference facilities, a swimming pool, and a spa. Its greatest strength is brand recognition and loyalty programme integration. Its limitation, from the perspective of a discerning traveller, is precisely what all large chain hotels share: shared facilities, standardised service, and an institutional atmosphere that is difficult to escape regardless of room category. A 5-star chain hotel in Bhurban is still a 5-star chain hotel.
+                Pakistan's most established luxury chain property in Bhurban. Pearl Continental Bhurban offers a full-service hotel experience — multiple dining outlets and conference facilities. Its greatest strength is brand recognition and loyalty programme integration. Its limitation, from the perspective of a discerning traveller, is precisely what all large chain hotels share: shared facilities, standardised service, and an institutional atmosphere that is difficult to escape regardless of room category. A 5-star chain hotel in Bhurban is still a 5-star chain hotel.
               </p>
               <div className="bg-neutral-50 p-4 rounded-xl border border-neutral-100">
                 <span className="font-bold text-neutral-900 text-sm uppercase tracking-wider">Best for:</span>
@@ -291,7 +291,7 @@ export default function BestHotelsMurreePage() {
                   "You are a corporate group or executive team that needs genuine psychological distance from the office environment",
                   "You measure the quality of a stay by how it makes you feel, not by the star rating on the door",
                   "You want in-villa dining — meals prepared for your group, served at your terrace, at a time that suits your schedule",
-                  "You are based in Islamabad or Rawalpindi and want a 1-hour escape that feels genuinely different from the city"
+                  "You are based in Islamabad or Rawalpindi and want a short escape, about 1 hour 20 minutes away, that feels genuinely different from the city"
                 ].map((item, i) => (
                   <li key={i} className="flex gap-3 items-start">
                     <Check className="w-6 h-6 flex-shrink-0 text-neutral-900 mt-0.5" />
@@ -376,8 +376,8 @@ export default function BestHotelsMurreePage() {
               },
               {
                 icon: <Building className="w-8 h-8 text-[#c9a55b]" />,
-                title: "Complete Privacy — No Shared Facilities",
-                desc: "The defining characteristic of villa accommodation over hotel accommodation is this: when you close the villa door, the property is yours. No lobby, no lift, no corridor, no other guests at breakfast. For guests who pay at the level of Himalaya Villas, privacy is not a luxury feature — it is the expected standard."
+                title: "Complete Privacy — Your Own Villa",
+                desc: "The defining characteristic of villa accommodation over hotel accommodation is this: when you close the villa door, the villa is yours. No lobby, no lift, no corridor, no hotel breakfast queue. For guests who pay at the level of Himalaya Villas, privacy is not a luxury feature — it is the expected standard."
               }
             ].map((feature, i) => (
               <div key={i} className={`bg-white p-8 rounded-2xl border border-[#eadfce] shadow-sm hover:shadow-md transition ${i === 4 ? "lg:col-span-2" : ""}`}>
@@ -397,7 +397,7 @@ export default function BestHotelsMurreePage() {
             Himalaya Villas — <span className="text-[#c9a55b] italic">Pricing Reference</span>
           </h2>
           <p className="mt-6 text-neutral-600 max-w-3xl mx-auto">
-            Transparency on pricing is part of how we position the Himalaya Villas experience. Below are indicative rates across property types and seasons. All rates are per villa per night, not per person — which makes the per-head calculation significantly more competitive than chain hotels for groups.
+            Transparency on pricing is part of how we position the Himalaya Villas experience. Below are our nightly rates by room, villa and estate. All rates are per room or per villa per night, not per person, with breakfast for two included with every room and extra guests at PKR 1,200 each — which makes the per-head calculation significantly more competitive than chain hotels for groups.
           </p>
         </div>
 
@@ -413,11 +413,12 @@ export default function BestHotelsMurreePage() {
             </thead>
             <tbody className="text-sm md:text-base">
               {[
-                { name: "Standard Villa", inc: "Accommodation + Breakfast + Concierge", price: "PKR 40,000–55,000 / night", for: "Couples, small groups" },
-                { name: "Premium Villa", inc: "All meals in-villa + Activities + Transfers", price: "PKR 60,000–80,000 / night", for: "Families, longer stays" },
-                { name: "Honeymoon Sanctuary", inc: "Suite + Romantic setup + Spa + Late checkout", price: "PKR 65,000–95,000 / night", for: "Couples, honeymoon" },
-                { name: "Family Retreat", inc: "Multi-room villa + All meals + Kids activities", price: "PKR 75,000–120,000 / night", for: "Families (4–10 pax)" },
-                { name: "Corporate Package", inc: "Group villas + Meeting space + F&B + Activities", price: "PKR 180,000+ / group", for: "Corporate (10+ pax)" },
+                { name: "Executive Room", inc: "Rakaposhi Single Executive Room + Breakfast for two", price: "PKR 16,000 / night", for: "Solo travellers, budget stays" },
+                { name: "Luxury Room", inc: "Room + Breakfast for two", price: "PKR 27,000 / night", for: "Couples, honeymoon" },
+                { name: "Himalaya Apartment", inc: "2 bedrooms + Breakfast for two per room", price: "PKR 60,000 / night", for: "Small families" },
+                { name: "Rakaposhi Villa", inc: "5 executive rooms + Breakfast for two per room", price: "PKR 70,000 / night", for: "Larger families, groups" },
+                { name: "Himalaya Luxury Villa", inc: "4 bedrooms + Private gardens + Breakfast for two per room", price: "PKR 99,000 / night", for: "Large families, VIP stays" },
+                { name: "Full Estate", inc: "All 22 rooms (60 to 70 guests) + Breakfast for two per room", price: "PKR 229,000 / night", for: "Corporate groups, celebrations" },
               ].map((row, i) => (
                 <tr key={i} className="border-b border-neutral-100 last:border-0 hover:bg-neutral-50/50 transition">
                   <td className="p-5 font-bold text-neutral-900">{row.name}</td>
@@ -461,7 +462,7 @@ export default function BestHotelsMurreePage() {
               <div className="p-10 md:p-12">
                 <h3 className="text-2xl font-bold text-neutral-900 mb-4">Families from Islamabad, Lahore, and Karachi</h3>
                 <p className="text-neutral-700 leading-relaxed">
-                  Families booking Himalaya Villas are typically travelling with 2–4 children, have stayed at chain hotels in the past, and are specifically looking to remove the constraints of shared hotel infrastructure from a family holiday. The villa model — exclusive space, in-villa meals, private garden — eliminates the logistics friction that makes hotel stays with young children exhausting rather than restful. A family of 6 paying PKR 80,000 per night for a villa is paying less per person than 3 chain hotel rooms at comparable standard, without the shared facilities compromise.
+                  Families booking Himalaya Villas are typically travelling with 2–4 children, have stayed at chain hotels in the past, and are specifically looking to remove the constraints of shared hotel infrastructure from a family holiday. The villa model — exclusive space, in-villa meals, private garden — eliminates the logistics friction that makes hotel stays with young children exhausting rather than restful. A family of 6 paying PKR 70,000 per night for the Rakaposhi Villa is paying less per person than 3 chain hotel rooms at comparable standard, without the shared facilities compromise.
                 </p>
               </div>
               <div className="h-64 md:h-full relative w-full hidden md:block">
@@ -518,7 +519,7 @@ export default function BestHotelsMurreePage() {
           {[
             {
               q: "What is the best hotel in Murree for families?",
-              a: "For families requiring private space, in-villa dining, and an environment where children can move freely without disturbing other guests, Himalaya Villas in Bhurban is consistently the recommended choice. The villa model provides exclusive occupation of the property — no shared lobby, no shared dining room, and full flexibility on meal timing. Families of 4 to 10 are accommodated within a single villa booking. Alternative chain options include Pearl Continental Bhurban for families who require formal hotel infrastructure."
+              a: "For families requiring private space, in-villa dining, and an environment where children can move freely without disturbing other guests, Himalaya Villas in Bhurban is consistently the recommended choice. The villa model gives each family its own villa — no shared lobby, no hotel dining room, and full flexibility on meal timing. Families of 4 to 10 are accommodated within a single villa booking. Alternative chain options include Pearl Continental Bhurban for families who require formal hotel infrastructure."
             },
             {
               q: "What is the difference between Murree and Bhurban for hotels?",
@@ -526,11 +527,11 @@ export default function BestHotelsMurreePage() {
             },
             {
               q: "How much does a hotel in Murree cost per night?",
-              a: "Luxury hotel and villa rates in Bhurban range from PKR 35,000 to PKR 95,000+ per night depending on property, room type, and season. Pearl Continental Bhurban runs PKR 45,000–80,000; Cecil by PC runs PKR 35,000–55,000; Himalaya Villas runs PKR 40,000–95,000 per villa per night — which for groups of 4 or more represents a lower per-person cost than comparable hotel rooms. Budget Murree town properties run PKR 8,000–20,000 per room."
+              a: "Luxury hotel and villa rates in Bhurban vary by property, room type, and season — Pearl Continental Bhurban and Cecil by PC rates should be checked directly with each hotel. Himalaya Villas runs from PKR 27,000 for a luxury room to PKR 70,000–99,000 for a whole villa and PKR 229,000 for the full estate per night — which for groups of 4 or more often works out to a lower per-person cost than comparable hotel rooms. Budget Murree town properties are cheaper per room but share facilities."
             },
             {
               q: "Can I book a private villa in Murree instead of a hotel?",
-              a: "Yes. Himalaya Villas in Bhurban is the leading private villa accommodation option in the Murree-Bhurban area. Each villa is exclusively occupied by the booking party — no shared facilities with other guests. The property offers in-villa dining, private terrace access, and a concierge service built around each stay. Bookings are accepted directly via WhatsApp for the best rate and personalised pre-arrival arrangements."
+              a: "Yes. Himalaya Villas in Bhurban is the leading private villa accommodation option in the Murree-Bhurban area. Each villa is exclusively occupied by the booking party — no shared rooms or corridors with other guests. The property offers in-villa dining, private terrace access, and a concierge service built around each stay. Bookings are accepted directly via WhatsApp for the best rate and personalised pre-arrival arrangements."
             },
             {
               q: "Which hotels in Murree offer mountain views?",
@@ -538,7 +539,7 @@ export default function BestHotelsMurreePage() {
             },
             {
               q: "What is the best time to visit Murree and book a hotel?",
-              a: "The Murree-Bhurban area is compelling year-round. April–June offers spring temperatures (12–22°C), clear mountain views, and moderate visitor numbers — the optimal balance for most travellers. July–August is peak season: school holiday families, Eid visitors, PKR rates at their highest. October–November offers post-monsoon clarity and autumn colour with minimal crowds. December–February delivers snowfall, heating-dependent accommodation, and a completely different aesthetic. Book at least 2–4 weeks in advance for peak weekends; 6–8 weeks for Eid periods."
+              a: "The Murree-Bhurban area is compelling year-round. April–June offers spring temperatures (12–22°C), clear mountain views, and moderate visitor numbers — the optimal balance for most travellers. July–August is peak season: school holiday families, Eid visitors, rates at their highest. October–November offers post-monsoon clarity and autumn colour with minimal crowds. December–February delivers snowfall, heating-dependent accommodation, and a completely different aesthetic. Book at least 2–4 weeks in advance for peak weekends; 6–8 weeks for Eid periods."
             },
             {
               q: "Are there 5-star hotels in Murree Pakistan?",
@@ -550,7 +551,7 @@ export default function BestHotelsMurreePage() {
             },
             {
               q: "Is Himalaya Villas suitable for a corporate retreat near Islamabad?",
-              a: "Yes. Himalaya Villas is 60–90 minutes from Islamabad by private vehicle and provides the private outdoor space, forest environment, and complete separation from the urban context that makes a corporate retreat genuinely effective. The property accommodates groups of 10 to 30 across multiple villas, with in-villa meeting arrangements, outdoor working areas, and full F&B service. Corporate packages are available — submit an enquiry via WhatsApp with your group size and dates for a tailored proposal."
+              a: "Yes. Himalaya Villas is about 1 hour 20 minutes from Islamabad by private vehicle and provides the private outdoor space, forest environment, and complete separation from the urban context that makes a corporate retreat genuinely effective. The property accommodates 60 to 70 overnight guests across 22 rooms in its villas and apartments, with in-villa meeting arrangements, outdoor working areas, and full F&B service. Corporate packages are available — submit an enquiry via WhatsApp with your group size and dates for a tailored proposal."
             },
             {
               q: "What makes Bhurban better than staying in Murree town for hotels?",

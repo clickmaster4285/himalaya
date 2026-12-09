@@ -30,7 +30,7 @@ export type InquiryExportRow = {
 };
 
 const LOGO_PATH = "/assets/himalaya-logo.png";
-const BRAND = "Himalaya Villas & Resorts";
+const BRAND = "Himalaya Villas and Resort";
 const TABLE_HEAD = ["#", "Date", "Name", "Email", "Phone", "Source", "Check-in", "Check-out", "Guests", "Message"];
 
 function formatSource(source: string | null) {

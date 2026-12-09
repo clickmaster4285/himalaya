@@ -4,7 +4,7 @@ import React from "react";
 
 export default function BookingLocation() {
   const distances = [
-    { label: "Islamabad (F-7 / Blue Area)", distance: "60 km - ~1.5 hrs" },
+    { label: "Islamabad (F-7 / Blue Area)", distance: "60 km - ~1 hr 20 min" },
     { label: "Rawalpindi (Saddar)", distance: "58 km - ~1.5 hrs" },
     { label: "Murree Town Centre", distance: "8 km - ~15 min" },
     { label: "Lahore (via Motorway)", distance: "~390 km - ~4 hrs" },

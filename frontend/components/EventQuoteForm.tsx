@@ -202,6 +202,8 @@ const EventQuoteForm = () => {
               <option value="nikah">Nikah / Wedding</option>
               <option value="corporate">Corporate Event</option>
               <option value="social">Social Celebration</option>
+              <option value="birthday">Birthday</option>
+              <option value="eid-family-gathering">Eid / family gathering</option>
             </select>
             {errors.eventType && (
               <p className="mt-1 text-xs text-red-600">{errors.eventType}</p>

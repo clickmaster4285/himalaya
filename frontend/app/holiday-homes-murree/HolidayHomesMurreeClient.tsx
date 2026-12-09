@@ -23,7 +23,6 @@ import {
   BREADCRUMB_SCHEMA,
   FAQ_SCHEMA,
   FAQS,
-  RATE_ROWS,
   SEASON_ROWS,
   TERMINOLOGY_ROWS,
   VETTING_POINTS,
@@ -594,7 +593,7 @@ export default function HolidayHomesMurreeClient() {
               },
               {
                 title: "Kuldana, Sunny Bank and Jhika Gali",
-                body: "The practical middle. Residential pockets near enough to Murree town for a school-run-length drive, generally cheaper, generally less scenic. This is where most of the sub-25,000-rupee stock sits, and where quality varies most wildly from house to house.",
+                body: "The practical middle. Residential pockets near enough to Murree town for a school-run-length drive, generally cheaper, generally less scenic. This is where most of the lower-priced stock sits, and where quality varies most wildly from house to house.",
               },
               {
                 title: "Towards the Galyat — Ayubia, Nathia Gali, Thandiani",
@@ -661,44 +660,18 @@ export default function HolidayHomesMurreeClient() {
         <Section
           id="rates"
           eyebrow="2026 pricing"
-          title="What a Holiday Home in Murree Actually Costs"
+          title="What Drives Holiday Home Prices in Murree"
         >
           <Reveal>
             <p className="mb-6 text-[17px] leading-relaxed hh-muted">
               Nightly rates in Murree swing more than in almost any other Pakistani
               destination — the same house can triple in price between March and
-              Eid. Rates below are indicative market ranges for the{" "}
-              <strong>whole property per night</strong>, not per room, as observed
-              across direct bookings and listing platforms through 2025 and the
-              first half of 2026.
+              Eid. Holiday homes are priced for the{" "}
+              <strong>whole property per night</strong>, not per room, and the
+              rate depends on the property&apos;s size, the area and your dates,
+              so always get a written quote from the owner.
             </p>
           </Reveal>
-          <TableWrap>
-            <table className="hh-table">
-              <thead>
-                <tr>
-                  <th scope="col">Property size</th>
-                  <th scope="col">Off-peak weekday</th>
-                  <th scope="col">In-season weekend</th>
-                  <th scope="col">Peak — Eid, snowfall, mid-summer</th>
-                </tr>
-              </thead>
-              <tbody>
-                {RATE_ROWS.map((row) => (
-                  <tr key={row.size}>
-                    <td className="font-medium">{row.size}</td>
-                    <td>{row.offPeak}</td>
-                    <td>{row.season}</td>
-                    <td>{row.peak}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </TableWrap>
-          <p className="mt-3 text-sm italic hh-muted">
-            Indicative ranges for the whole property per night. Last reviewed{" "}
-            {AUTHOR.lastReviewed}.
-          </p>
           <Reveal delay={100}>
             <div className="mt-8">
               <h3 className="mb-4 text-xl font-bold">What moves the price</h3>
@@ -706,8 +679,8 @@ export default function HolidayHomesMurreeClient() {
                 <li>
                   <strong className="text-gray-900">The calendar</strong> — Eid-ul-Fitr,
                   Eid-ul-Azha, the first heavy snowfall and the July–August school
-                  holidays are the four spikes. A house at 30,000 in March is often
-                  80,000 across an Eid weekend.
+                  holidays are the four spikes. The same house can cost several
+                  times more across an Eid weekend than in March.
                 </li>
                 <li>
                   <strong className="text-gray-900">Whether the snow has arrived</strong> —
@@ -909,18 +882,20 @@ export default function HolidayHomesMurreeClient() {
                   Himalaya Villas, in Mohra Iswal near Kashmiri Bazar in Bhurban, is
                   built around that specific problem. The estate comprises{" "}
                   <Link href="/villas" className="text-amber-200 underline underline-offset-4 hover:text-amber-100">
-                    twelve private cedar villas
+                    three private cedar villas
                   </Link>{" "}
-                  on one hillside, and it books to a single group at a time. There is no
-                  shared occupancy — when a group takes the estate, the café, the
-                  bonfire terrace, the barbecue area, the children&apos;s play area and
-                  the trail access belong to that group for the duration.
+                  and four apartments — 22 rooms — on one hillside. Multiple groups and
+                  families can stay at the same time, each in its own rooms, villa or
+                  apartment, sharing the café, the bonfire terrace, the barbecue area,
+                  the children&apos;s play area and the trail access. Groups that want
+                  the whole estate to themselves can book the full estate, and those
+                  facilities then belong to that group for the duration.
                 </p>
                 <p>
                   That structure carries an obvious constraint worth stating plainly:
-                  even though multiple groups and families can stay at the same time, the calendar is genuinely
-                  limited, and Eid and snowfall weekends are usually committed months in
-                  advance.
+                  with 22 rooms on the estate, the calendar is genuinely limited —
+                  full-estate dates especially — and Eid and snowfall weekends are
+                  usually committed months in advance.
                 </p>
                 <p>
                   On the infrastructure questions set out earlier — heating, water

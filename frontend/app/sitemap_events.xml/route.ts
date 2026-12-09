@@ -40,7 +40,6 @@ function getEventSlugs(): string[] {
     "workshops-creative-sessions",
     "photography-content-packages",
     "yoga-meditation-retreats",
-    "spa-relaxation-escapes",
     "luxury-honeymoon-packages"
   ];
 }

@@ -48,7 +48,7 @@ export default function AdventureGamesPage() {
       description: "Expert-led treks through Himalayan trails with stunning views and local wildlife spotting.",
       duration: "3-4 hours",
       difficulty: "Moderate",
-      price: "8,000",
+      price: "Priced on request",
       image: "/assets/murree-forest-pines.jpg",
       category: "trekking",
       icon: <Mountain className="w-6 h-6" />
@@ -59,7 +59,7 @@ export default function AdventureGamesPage() {
       description: "Cozy bonfire evenings with storytelling, music, and guided stargazing in the clear mountain sky.",
       duration: "2-3 hours",
       difficulty: "Easy",
-      price: "5,000",
+      price: "Priced on request",
       image: "/assets/journal-bonfire.jpg",
       category: "night",
       icon: <Flame className="w-6 h-6" />
@@ -70,7 +70,7 @@ export default function AdventureGamesPage() {
       description: "Team-building outdoor games, treasure hunts, and adventure challenges in pine forests.",
       duration: "2-3 hours",
       difficulty: "Easy",
-      price: "6,000",
+      price: "Priced on request",
       image: "/assets/blog-bhurban-forest-nature-walk.png",
       category: "games",
       icon: <Users className="w-6 h-6" />
@@ -81,7 +81,7 @@ export default function AdventureGamesPage() {
       description: "Guided photography tours capturing mountain landscapes, wildlife, and scenic viewpoints.",
       duration: "2-3 hours",
       difficulty: "Easy",
-      price: "4,000",
+      price: "Priced on request",
       image: "/assets/gallery-sunlight.jpg",
       category: "nature",
       icon: <Camera className="w-6 h-6" />
@@ -92,7 +92,7 @@ export default function AdventureGamesPage() {
       description: "Safe rock climbing experiences with professional equipment and certified instructors.",
       duration: "4-5 hours",
       difficulty: "Advanced",
-      price: "12,000",
+      price: "Priced on request",
       image: "/assets/murree-mountain-hero.jpg",
       category: "extreme",
       icon: <Mountain className="w-6 h-6" />
@@ -103,7 +103,7 @@ export default function AdventureGamesPage() {
       description: "Exciting biking trails through varied terrain with bikes and safety gear provided.",
       duration: "3-4 hours",
       difficulty: "Moderate",
-      price: "7,000",
+      price: "Priced on request",
       image: "/assets/murree-sunrise-mountains.jpg",
       category: "sports",
       icon: <Compass className="w-6 h-6" />
@@ -253,7 +253,7 @@ export default function AdventureGamesPage() {
                     className="object-cover"
                   />
                   <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-semibold">
-                    PKR {activity.price}
+                    {activity.price}
                   </div>
                 </div>
                 <div className="p-6">
@@ -345,7 +345,7 @@ export default function AdventureGamesPage() {
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white rounded-xl p-8 border-2 border-neutral-200">
               <h3 className="text-2xl font-bold text-neutral-900 mb-4">Solo Explorer</h3>
-              <div className="text-3xl font-bold text-[#c9a55b] mb-6">PKR 15,000</div>
+              <div className="text-3xl font-bold text-[#c9a55b] mb-6">Priced on request</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-5 h-5 text-green-500" />
@@ -370,7 +370,7 @@ export default function AdventureGamesPage() {
                 MOST POPULAR
               </div>
               <h3 className="text-2xl font-bold mb-4">Group Adventure</h3>
-              <div className="text-3xl font-bold mb-6">PKR 35,000</div>
+              <div className="text-3xl font-bold mb-6">Priced on request</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-5 h-5 text-white" />
@@ -396,7 +396,7 @@ export default function AdventureGamesPage() {
             
             <div className="bg-white rounded-xl p-8 border-2 border-neutral-200">
               <h3 className="text-2xl font-bold text-neutral-900 mb-4">Family Package</h3>
-              <div className="text-3xl font-bold text-[#c9a55b] mb-6">PKR 45,000</div>
+              <div className="text-3xl font-bold text-[#c9a55b] mb-6">Priced on request</div>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-5 h-5 text-green-500" />

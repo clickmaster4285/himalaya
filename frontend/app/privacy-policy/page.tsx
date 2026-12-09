@@ -8,15 +8,15 @@ import { withEditedPageSeo } from "@/lib/erp-edits";
 const privacySchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Privacy Policy | Himalaya Villas & Resort",
-  "description": "Privacy Policy for Himalaya Villas & Resorts - Learn how we protect your personal information.",
+  "name": "Privacy Policy | Himalaya Villas and Resort",
+  "description": "Privacy Policy for Himalaya Villas and Resort - Learn how we protect your personal information.",
   "url": "https://himalayavillas.com/privacy-policy",
   "dateModified": "2024-01-01"
 };
 
 const baseMetadata: Metadata = createPageMetadata({
-  title: "Privacy Policy | Himalaya Villas & Resort",
-  description: "Privacy Policy for Himalaya Villas & Resorts. How the estate handles personal information.",
+  title: "Privacy Policy | Himalaya Villas and Resort",
+  description: "Privacy Policy for Himalaya Villas and Resort. How the estate handles personal information.",
   path: "/privacy-policy",
   appendSiteBrand: false,
 });
@@ -41,7 +41,7 @@ export default function PrivacyPolicyPage() {
                 Introduction
               </h2>
               <p>
-                At Himalaya Villas & Resorts, we value your privacy and are committed to protecting your personal information. 
+                At Himalaya Villas and Resort, we value your privacy and are committed to protecting your personal information. 
                 This Privacy Policy outlines how we collect, use, disclose, and safeguard your data when you visit our website 
                 or use our services.
               </p>

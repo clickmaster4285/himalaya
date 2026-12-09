@@ -61,7 +61,7 @@ const faqs = [
   },
   {
     q: "How far is Himalaya Villas from Islamabad?",
-    a: "The property is around a 1.5 to 2-hour drive from Islamabad, depending on traffic on the Kashmir Highway and Murree Expressway.",
+    a: "The property is about a 1 hour 20 minute drive from Islamabad, depending on traffic on the Kashmir Highway and Murree Expressway.",
   },
 ];
 
@@ -74,7 +74,7 @@ export default function VillasPageContent() {
         </h2>
         <p className="mt-6 max-w-4xl text-[15px] leading-8 text-neutral-700">
           If you&apos;re comparing hotel rooms in Murree against something more private, a villa changes the
-          equation. Himalaya Villas &amp; Resorts sits in Bhurban — 8 km above Murree town, on a ridge that
+          equation. Himalaya Villas and Resort sits in Bhurban — 8 km above Murree town, on a ridge that
           catches unobstructed views of the Himalayan foothills. Instead of a hotel room off a shared corridor,
           you get a private villa unit with its own terrace, living space, and — depending on the option you
           pick — an entire building to yourself.

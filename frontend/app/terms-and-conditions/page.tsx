@@ -8,15 +8,15 @@ import { withEditedPageSeo } from "@/lib/erp-edits";
 const termsSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Terms & Conditions | Himalaya Villas & Resort",
-  "description": "Terms and Conditions for Himalaya Villas & Resorts - Understand our booking terms and guest policies.",
+  "name": "Terms & Conditions | Himalaya Villas and Resort",
+  "description": "Terms and Conditions for Himalaya Villas and Resort - Understand our booking terms and guest policies.",
   "url": "https://himalayavillas.com/terms-and-conditions",
   "dateModified": "2024-01-01"
 };
 
 const baseMetadata: Metadata = createPageMetadata({
-  title: "Terms and Conditions | Himalaya Villas & Resort",
-  description: "Terms and Conditions for Himalaya Villas & Resorts. Booking terms and guest policies.",
+  title: "Terms and Conditions | Himalaya Villas and Resort",
+  description: "Terms and Conditions for Himalaya Villas and Resort. Booking terms and guest policies.",
   path: "/terms-and-conditions",
   appendSiteBrand: false,
 });
@@ -41,7 +41,7 @@ export default function TermsAndConditionsPage() {
                 Acceptance of Terms
               </h2>
               <p>
-                By accessing and using the Himalaya Villas & Resorts website or making a reservation, you agree to be 
+                By accessing and using the Himalaya Villas and Resort website or making a reservation, you agree to be 
                 bound by these Terms and Conditions. If you do not agree to these terms, please do not use our services.
               </p>
             </section>
@@ -89,7 +89,7 @@ export default function TermsAndConditionsPage() {
                 Liability
               </h2>
               <p>
-                Himalaya Villas & Resorts shall not be liable for any injury, loss, or damage to guests or their property 
+                Himalaya Villas and Resort shall not be liable for any injury, loss, or damage to guests or their property 
                 during their stay. Guests are advised to secure their valuables. The resort is not responsible for any 
                 items left behind.
               </p>

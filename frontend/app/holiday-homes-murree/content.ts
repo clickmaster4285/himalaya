@@ -44,33 +44,6 @@ export const TERMINOLOGY_ROWS = [
   },
 ] as const;
 
-export const RATE_ROWS = [
-  {
-    size: "1–2 bedroom cottage",
-    offPeak: "PKR 12,000 – 20,000",
-    season: "PKR 20,000 – 35,000",
-    peak: "PKR 35,000 – 55,000",
-  },
-  {
-    size: "3 bedroom house",
-    offPeak: "PKR 22,000 – 38,000",
-    season: "PKR 38,000 – 60,000",
-    peak: "PKR 60,000 – 95,000",
-  },
-  {
-    size: "4–5 bedroom villa",
-    offPeak: "PKR 45,000 – 75,000",
-    season: "PKR 75,000 – 120,000",
-    peak: "PKR 120,000 – 190,000",
-  },
-  {
-    size: "Private estate, multiple villas",
-    offPeak: "On request",
-    season: "On request",
-    peak: "On request",
-  },
-] as const;
-
 export const BOOKING_CHANNELS = [
   {
     channel: "Direct with the owner (usually WhatsApp)",
@@ -168,7 +141,7 @@ export const FAQS = [
   },
   {
     q: "Are there affordable holiday home rentals in Murree with mountain views?",
-    a: "Yes. One and two-bedroom cottages with valley views run from about PKR 12,000 to 20,000 per night midweek off-peak. The best value is March to April and midweek in October. Rates in these bands rise sharply on weekends, over Eid and after the first heavy snowfall.",
+    a: "Yes. One and two-bedroom cottages with valley views are the most affordable whole-property option, especially midweek off-peak. The best value is March to April and midweek in October. Rates in these bands rise sharply on weekends, over Eid and after the first heavy snowfall.",
   },
   {
     q: "Which websites are recommended for holiday home rentals in Murree?",
@@ -180,7 +153,7 @@ export const FAQS = [
   },
   {
     q: "What is the average weekly rental cost for a three-bedroom holiday home in Murree?",
-    a: "A three-bedroom house runs roughly PKR 22,000 to 38,000 per night off-peak, so a week falls between PKR 154,000 and 266,000. In-season weekly rates reach PKR 420,000, and peak Eid or snowfall weeks higher. Most owners discount thirty to forty per cent on stays of three nights or more.",
+    a: "Weekly rates for a three-bedroom house vary widely with the area, the season and the owner, and peak Eid or snowfall weeks cost considerably more than off-peak weeks. Ask each owner for a written weekly quote; most discount thirty to forty per cent on stays of three nights or more.",
   },
   {
     q: "How do you book a luxury holiday home in Murree online?",

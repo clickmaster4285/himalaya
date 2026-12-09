@@ -7,7 +7,7 @@ export default function VillaConfigurations() {
     {
       title: "VILLA - 1",
       bookingName: "Suite 1",
-      price: "34,789/- Rs",
+      price: "35,000/- Rs",
       features: [
         "2 LUXURY BEDROOMS (ATTACHED BATHROOMS)",
         "LARGE SHARED LIVING ROOM",
@@ -18,7 +18,7 @@ export default function VillaConfigurations() {
     {
       title: "VILLA - 2",
       bookingName: "Suite 2",
-      price: "50,000/- Rs",
+      price: "35,000/- Rs",
       features: [
         "1 EXECUTIVE BEDROOM",
         "1 LUXURY BEDROOM (ATTACHED BATHROOMS)",
@@ -30,7 +30,7 @@ export default function VillaConfigurations() {
     {
       title: "VILLA - 3"  ,
       bookingName: "Complete Villa",
-      price: "69,597/- Rs",
+      price: "99,000/- Rs",
       features: [
         "1 EXECUTIVE BEDROOM",
         "3 LUXURY BEDROOMS (ATTACHED BATHROOMS)",

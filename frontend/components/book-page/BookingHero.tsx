@@ -21,7 +21,7 @@ export default function BookingHero() {
           </h1>
 
           <p className="mt-8 text-[14px] md:text-[15px] text-white/80 leading-relaxed font-light">
-            Pakistan's most exclusive private mountain estate. Twelve luxury villas perched
+            Pakistan's most exclusive private mountain estate. 22 rooms across 3 villas and 4 apartments, perched
             above the pine forests of Bhurban — 60 kilometres from Islamabad, a world
             apart from everything else. Book hotels in Murree the way they were meant to
             be experienced.
@@ -38,12 +38,12 @@ export default function BookingHero() {
               <p className="text-[10px] text-white/60 uppercase tracking-widest font-semibold">FROM ISLAMABAD</p>
             </div>
             <div>
-              <p className="text-[#c9a55b] font-display text-2xl md:text-3xl mb-1">12</p>
+              <p className="text-[#c9a55b] font-display text-2xl md:text-3xl mb-1">3</p>
               <p className="text-[10px] text-white/60 uppercase tracking-widest font-semibold">PRIVATE VILLAS</p>
             </div>
             <div>
-              <p className="text-[#c9a55b] font-display text-2xl md:text-3xl mb-1">Own</p>
-              <p className="text-[10px] text-white/60 uppercase tracking-widest font-semibold">VILLA FOR EACH GROUP</p>
+              <p className="text-[#c9a55b] font-display text-2xl md:text-3xl mb-1">22</p>
+              <p className="text-[10px] text-white/60 uppercase tracking-widest font-semibold">ROOMS</p>
             </div>
           </div>
 
@@ -123,8 +123,12 @@ export default function BookingHero() {
                 <div className="relative">
                   <select className="w-full h-11 px-4 appearance-none border border-[#dfd5c5] bg-white text-[13px] text-neutral-800 focus:outline-none focus:border-[#c9a55b] transition-colors">
                     <option>Any</option>
-                    <option>Honeymoon Villa</option>
-                    <option>Family Villa</option>
+                    <option>Luxury Room</option>
+                    <option>Luxury Suite</option>
+                    <option>Himalaya Apartment</option>
+                    <option>Rakaposhi Villa</option>
+                    <option>Himalaya Luxury Villa</option>
+                    <option>Full Estate</option>
                   </select>
                   <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400 pointer-events-none" />
                 </div>

@@ -120,23 +120,20 @@ const MURREE_HOTELS = [
   { 
     name: "Pearl Continental Hotel Murree", 
     tag: "5 STAR LUXURY", 
-    price: "₨80,000+",
     desc: "Premier luxury hotel with panoramic mountain views and world-class amenities",
     img: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=80",
-    perks: ["Mountain Views", "Fine Dining", "Spa & Wellness", "Conference Facilities"] 
+    perks: ["Mountain Views", "Fine Dining", "Conference Facilities"] 
   },
   { 
     name: "Shangrila Resort Hotel Murree", 
     tag: "5 STAR RESORT", 
-    price: "₨70,000+",
     desc: "Elegant resort offering luxury accommodations in the heart of Murree",
     img: "https://images.unsplash.com/photo-1455587734955-081b22074882?w=900&q=80",
-    perks: ["Garden Views", "Multi-Cuisine Restaurant", "Indoor Pool", "Event Spaces"] 
+    perks: ["Garden Views", "Multi-Cuisine Restaurant", "Event Spaces"] 
   },
   { 
     name: "Lockwood Hotel Murree", 
     tag: "HERITAGE LUXURY", 
-    price: "₨60,000+",
     desc: "Historic luxury hotel combining colonial charm with modern comforts",
     img: "https://images.unsplash.com/photo-1582719508461-9c81e5d91b9c?w=900&q=80",
     perks: ["Colonial Architecture", "Heritage Rooms", "Library Lounge"] 
@@ -144,7 +141,6 @@ const MURREE_HOTELS = [
   { 
     name: "Pine Boutique Hotel", 
     tag: "BOUTIQUE LUXURY", 
-    price: "₨50,000+",
     desc: "Intimate boutique hotel with personalized service and elegant design",
     img: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=900&q=80",
     perks: ["Boutique Design", "Personalized Service", "Rooftop Restaurant", "Mountain Terrace"] 
@@ -152,7 +148,6 @@ const MURREE_HOTELS = [
   { 
     name: "Grand Taj Hotel Murree", 
     tag: "5 STAR COMFORT", 
-    price: "₨45,000+",
     desc: "Modern luxury hotel with exceptional comfort and hospitality",
     img: "https://images.unsplash.com/photo-1611892440504-42a792e24a32?w=900&q=80",
     perks: ["Modern Rooms", "Business Center", "Family Suites", "Kids Play Area"] 
@@ -160,7 +155,6 @@ const MURREE_HOTELS = [
   { 
     name: "Metropolitan Hotel Murree", 
     tag: "URBAN LUXURY", 
-    price: "₨40,000+",
     desc: "Contemporary luxury hotel in the center of Murree Mall Road",
     img: "https://images.unsplash.com/photo-1551882239-ba6f5b0d8aa0?w=900&q=80",
     perks: ["Mall Road Location", "City Views", "Shopping Access", "Nightlife"] 
@@ -391,9 +385,6 @@ function FeaturedHotels() {
                   </div>
                 </div>
                 <div className="p-7">
-                  <div className="mb-3 flex items-center justify-between">
-                    <span className="text-xl font-bold" style={{ color: "hsl(38 88% 35%)" }}>{h.price}</span>
-                  </div>
                   <h3 className="mb-2 text-2xl font-bold" style={{ color: "hsl(165 60% 18%)" }}>{h.name}</h3>
                   <p className="murree-muted mb-4">{h.desc}</p>
                   <ul className="mb-6 space-y-2">
@@ -419,7 +410,6 @@ function FeaturedHotels() {
 /* ----------------------------- 3. Luxury Amenities ----------------------------- */
 function Amenities() {
   const items = [
-    { icon: Sparkles, title: "Spa & Wellness", desc: "Rejuvenating spa treatments and wellness facilities" },
     { icon: Utensils, title: "Fine Dining", desc: "Multi-cuisine restaurants with gourmet experiences" },
     { icon: Dumbbell, title: "Fitness Center", desc: "State-of-the-art gym and fitness facilities" },
     { icon: Car, title: "Valet Parking", desc: "Complimentary valet parking service" },
@@ -497,26 +487,25 @@ function Testimonials() {
 /* ----------------------------- 5. Pricing ----------------------------- */
 function Pricing() {
   const rows = [
-    { tag: "STANDARD", name: "Standard Luxury Rooms", price: "40,000 – 60,000", best: "Couples, short stays", bg: "hsl(160 60% 92%)", fg: "hsl(160 60% 25%)" },
-    { tag: "DELUXE", name: "Deluxe Suites", price: "60,000 – 80,000", best: "Families, comfort seekers", bg: "hsl(200 80% 92%)", fg: "hsl(200 80% 30%)" },
-    { tag: "EXECUTIVE", name: "Executive Floors", price: "80,000 – 120,000", best: "Business travelers", bg: "hsl(40 90% 90%)", fg: "hsl(38 88% 35%)" },
-    { tag: "PRESIDENTIAL", name: "Presidential Suites", price: "150,000 – 300,000+", best: "VIP guests, luxury", bg: "hsl(340 80% 94%)", fg: "hsl(340 70% 40%)" },
+    { tag: "STANDARD", name: "Standard Luxury Rooms", best: "Couples, short stays", bg: "hsl(160 60% 92%)", fg: "hsl(160 60% 25%)" },
+    { tag: "DELUXE", name: "Deluxe Suites", best: "Families, comfort seekers", bg: "hsl(200 80% 92%)", fg: "hsl(200 80% 30%)" },
+    { tag: "EXECUTIVE", name: "Executive Floors", best: "Business travelers", bg: "hsl(40 90% 90%)", fg: "hsl(38 88% 35%)" },
+    { tag: "TOP-TIER", name: "Top-Tier Suites", best: "VIP guests, luxury", bg: "hsl(340 80% 94%)", fg: "hsl(340 70% 40%)" },
   ];
   return (
     <Section id="booking">
       <ParallaxBg src="https://images.unsplash.com/photo-1519904981063-b0cf448d479e?w=1920&q=80" speed={0.3} opacity={0.1} />
       <div className="relative" style={{ zIndex: 1 }}>
         <Container>
-          <SectionHeader kicker="Rates" title={<>Luxury <span className="murree-text-gold">Pricing</span></>}
-            sub="Transparent pricing for premium accommodations in Murree" />
+          <SectionHeader kicker="Rates" title={<>Luxury <span className="murree-text-gold">Room Categories</span></>}
+            sub="How premium room categories in Murree compare, and who each one suits" />
           <Reveal>
             <div className="murree-card murree-border murree-shadow-lux overflow-hidden">
               <table className="w-full">
                 <thead className="murree-grad-emerald" style={{ color: "hsl(40 38% 97%)" }}>
                   <tr>
                     <th className="p-5 text-left text-lg">Room Category</th>
-                    <th className="p-5 text-left text-lg">Price (PKR/night)</th>
-                    <th className="hidden p-5 text-left text-lg md:table-cell">Best For</th>
+                    <th className="p-5 text-left text-lg">Best For</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -527,8 +516,7 @@ function Pricing() {
                           style={{ background: r.bg, color: r.fg }}>{r.tag}</span>
                         <span className="font-semibold" style={{ color: "hsl(165 60% 18%)" }}>{r.name}</span>
                       </td>
-                      <td className="p-5">{r.price}</td>
-                      <td className="murree-muted hidden p-5 md:table-cell">{r.best}</td>
+                      <td className="murree-muted p-5">{r.best}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -536,7 +524,7 @@ function Pricing() {
             </div>
           </Reveal>
           <p className="murree-muted mt-6 text-center text-sm italic">
-            *Prices vary depending on season, weekends, and holidays. Contact hotels for special packages.
+            *Rates vary by hotel, season, weekends, and holidays. Contact each hotel directly for current rates.
           </p>
         </Container>
       </div>

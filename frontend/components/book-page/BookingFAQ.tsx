@@ -25,7 +25,7 @@ export default function BookingFAQ() {
     },
     {
       question: "How far is Himalaya Villas from Islamabad?",
-      answer: "We are located approximately 60 kilometers from Islamabad, which is about a 1.5-hour drive via the Murree Expressway."
+      answer: "We are located approximately 60 kilometers from Islamabad, which is about a 1 hour 20 minute drive via the Murree Expressway."
     },
     {
       question: "When is the best time to book?",

@@ -134,37 +134,10 @@ const CHECKLIST = [
   },
 ];
 
-const RATE_ROWS = [
-  {
-    tier: "Budget guesthouses — Mall Road back streets, Lower Topa",
-    offPeak: "PKR 4,000–8,000",
-    season: "PKR 8,000–15,000",
-    peak: "PKR 15,000–25,000",
-  },
-  {
-    tier: "Mid-range hotels — Jhika Gali, Kuldana, upper Mall Road",
-    offPeak: "PKR 10,000–18,000",
-    season: "PKR 18,000–30,000",
-    peak: "PKR 30,000–50,000",
-  },
-  {
-    tier: "Premium hotels — Bhurban, top Mall Road properties",
-    offPeak: "PKR 25,000–45,000",
-    season: "PKR 40,000–70,000",
-    peak: "PKR 60,000–100,000+",
-  },
-  {
-    tier: "Private luxury villas — Bhurban estates (whole-villa rates)",
-    offPeak: "PKR 45,000–80,000",
-    season: "PKR 70,000–120,000",
-    peak: "PKR 100,000–180,000+",
-  },
-];
-
 const FAQS = [
   {
     q: "How much does a hotel room cost in Murree per night?",
-    a: "In 2026, budget hotel rooms in Murree run PKR 4,000–8,000 on off-peak weekdays, mid-range rooms PKR 10,000–18,000, and premium rooms in Bhurban PKR 25,000–45,000. On peak dates — Eid weekends, snowfall weekends, and summer holidays — these rates rise 60 to 150 percent, with premium rooms crossing PKR 100,000 per night.",
+    a: "Rates depend on the tier (budget guesthouses, mid-range hotels, premium hotels in Bhurban, private villas), the area and the date. On peak dates — Eid weekends, snowfall weekends, and summer holidays — rates rise sharply, so always confirm the total price with the property. At Himalaya Villas in Bhurban, an Executive Room is PKR 16,000 per night and a Luxury Room PKR 27,000, with breakfast for two included.",
   },
   {
     q: "Which area of Murree is best for booking a hotel room?",
@@ -184,11 +157,11 @@ const FAQS = [
   },
   {
     q: "What is the best hotel room option for a large family in Murree?",
-    a: "For groups of six or more, compare multi-room hotel bookings against a whole private villa. Two to three premium hotel rooms on a peak weekend can cost PKR 120,000–200,000 per night while still splitting the family across a shared building; a private villa at a similar total keeps everyone under one roof with private living space.",
+    a: "For groups of six or more, compare multi-room hotel bookings against a whole private villa. Two to three premium hotel rooms on a peak weekend add up quickly while still splitting the family across a shared building; a whole private villa keeps everyone under one roof with private living space.",
   },
   {
     q: "Are there private villas in Murree instead of hotel rooms?",
-    a: "Yes — mainly in Bhurban. The area hosts private villa estates alongside its hotels, including villa estates such as Himalaya Villas, where multiple groups and families can stay at the same time, each in a private villa rather than a room in a shared building.",
+    a: "Yes — mainly in Bhurban. The area hosts private villa estates alongside its hotels, including villa estates such as Himalaya Villas, where multiple groups and families can stay at the same time, each in its own villa, apartment or rooms rather than a hotel room in a shared building.",
   },
   {
     q: "Is it safe to pay a hotel booking advance on WhatsApp in Murree?",
@@ -802,8 +775,8 @@ export default function HotelRoomsInMurreeClient() {
                   Everything here is written for travellers coming up from{" "}
                   <strong>Islamabad, Rawalpindi, Lahore, and Karachi</strong>,
                   and for overseas Pakistanis planning a mountain trip from
-                  abroad. Rates are quoted in PKR and reflect what properties
-                  actually charge, not what rate cards claim. For a broader view
+                  abroad. It focuses on what actually drives prices rather than
+                  what rate cards claim. For a broader view
                   of the market, see our{" "}
                   best hotels in Murree Pakistan{" "}
                   guide.
@@ -932,51 +905,23 @@ export default function HotelRoomsInMurreeClient() {
         <Section
           id="rates"
           eyebrow="2026 Pricing"
-          title="Hotel Room Rates in Murree: What Rooms Actually Cost in 2026"
+          title="Hotel Room Rates in Murree: What Drives the Price in 2026"
         >
           <Reveal>
             <p className="mb-4 text-[17px] leading-relaxed hrm-muted">
               Rates in Murree move more with the calendar than with the room. The
               same deluxe room can triple in price between a February weekday and
-              an Eid weekend. The table below reflects realistic booked rates —
-              not rack rates — across the market&apos;s main tiers.
+              an Eid weekend. Budget guesthouses, mid-range hotels, premium
+              hotels and private villas each price differently, so ask every
+              property for the final rate for your exact dates.
             </p>
             <p className="mb-8 text-sm hrm-muted">
-              Treat these as planning ranges. Individual properties move above
-              and below them constantly, and the far right column is where
-              negotiation and advance booking make the biggest difference. For
+              Individual properties move their rates constantly, and peak dates
+              are where negotiation and advance booking make the biggest
+              difference. For
               premium options, see{" "}
               luxury hotels in Murree.
             </p>
-          </Reveal>
-          <Reveal>
-            <div className="overflow-x-auto rounded-xl border border-gray-200 bg-white">
-              <table className="w-full min-w-[640px] text-left text-sm">
-                <thead>
-                  <tr className="hrm-grad-emerald text-white">
-                    <th className="px-4 py-3 font-semibold">Tier &amp; typical location</th>
-                    <th className="px-4 py-3 font-semibold">Off-peak weekday</th>
-                    <th className="px-4 py-3 font-semibold">Season weekend</th>
-                    <th className="px-4 py-3 font-semibold">Peak (Eid / snow / summer)</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {RATE_ROWS.map((row, idx) => (
-                    <tr
-                      key={row.tier}
-                      className={idx % 2 === 0 ? "bg-gray-50" : "bg-white"}
-                    >
-                      <td className="px-4 py-3 font-medium text-gray-900">
-                        {row.tier}
-                      </td>
-                      <td className="px-4 py-3 hrm-muted">{row.offPeak}</td>
-                      <td className="px-4 py-3 hrm-muted">{row.season}</td>
-                      <td className="px-4 py-3 hrm-muted">{row.peak}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
           </Reveal>
           <Reveal delay={150}>
             <div className="mt-8 space-y-4 text-[15px] leading-relaxed hrm-muted">
@@ -1138,9 +1083,8 @@ export default function HotelRoomsInMurreeClient() {
                 family of eight needs two to three hotel rooms, which means
                 splitting across floors, coordinating meal times in a shared
                 dining room, and paying two to three room rates plus service
-                charges. On a peak weekend in the premium tier, that arithmetic
-                reaches PKR 120,000 to 200,000 per night for accommodation that
-                still isn&apos;t private.
+                charges. On a peak weekend in the premium tier, that adds up
+                quickly for accommodation that still isn&apos;t private.
               </p>
               <p>
                 This is the point in planning where it is worth comparing{" "}
@@ -1201,12 +1145,13 @@ export default function HotelRoomsInMurreeClient() {
                 <p>
                   This is the gap the private estate model fills, and in Murree it
                   is concentrated in Bhurban. Himalaya Villas, a cedar estate of
-                  twelve private villas near Kashmiri Bazar in Bhurban, operates on
-                  a model no hotel in Murree offers: the estate hosts one group at
-                  a time. When you book, the villas, the café, the bonfire terrace,
-                  the BBQ areas, the children&apos;s play area, and the hiking
-                  trails are yours alone — there are no other guests to share them
-                  with, because none are admitted.
+                  22 rooms across 3 private villas and 4 apartments near Kashmiri
+                  Bazar in Bhurban, operates on a different model from a hotel:
+                  multiple groups and families can stay at the same time, each in
+                  its own rooms, villa or apartment, with the café, the bonfire
+                  terrace, the BBQ areas, the children&apos;s play area, and the
+                  hiking trails shared across the estate. Groups that want the
+                  whole estate to themselves can book the full estate.
                 </p>
                 <p>
                   In practical terms, that means the questions this guide teaches
@@ -1222,8 +1167,8 @@ export default function HotelRoomsInMurreeClient() {
                   couple on a one-night Mall Road visit will be better served by a
                   well-chosen hotel room, and this guide is built to help them
                   choose it. But if your Murree plan involves your whole family,
-                  your whole friend group, or an occasion worth protecting from
-                  strangers, compare the whole-estate rate against the multi-room
+                  your whole friend group, or an occasion worth keeping private,
+                  compare the villa and full-estate rates against the multi-room
                   hotel arithmetic before you book.
                 </p>
               </div>

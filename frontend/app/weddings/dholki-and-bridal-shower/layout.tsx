@@ -3,7 +3,7 @@ import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const baseMetadata: Metadata = createPageMetadata({
-  title: "Dholki and Bridal Shower | Himalaya Villas & Resort",
+  title: "Dholki and Bridal Shower | Himalaya Villas and Resort",
   description: "Celebrate intimate dholki and bridal shower events. Our dholki and bridal shower setups bring traditional charm and modern elegance.",
   path: "/weddings/dholki-and-bridal-shower",
 });

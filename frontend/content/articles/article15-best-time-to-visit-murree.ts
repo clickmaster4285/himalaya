@@ -21,7 +21,7 @@ export const article15: Article = {
       type: "section",
       heading: "Best Time to Visit Murree: A Complete Seasonal Guide",
       paragraphs: [
-        "Murree is Pakistan's most visited hill station, and for good reason. It sits at roughly 7,500 feet in the Galyat region of Punjab, just a two-hour drive from Islamabad, and it offers something different every few months — spring blossoms, a cool summer escape, golden autumn light, and heavy winter snowfall. That variety is exactly why \"best time to visit Murree\" doesn't have one single answer. It depends on what you're actually looking for.",
+        "Murree is Pakistan's most visited hill station, and for good reason. It sits at roughly 7,500 feet in the Galyat region of Punjab, about 1 hour 20 minutes from Islamabad, and it offers something different every few months — spring blossoms, a cool summer escape, golden autumn light, and heavy winter snowfall. That variety is exactly why \"best time to visit Murree\" doesn't have one single answer. It depends on what you're actually looking for.",
         "If you want comfortable weather for sightseeing, aim for April to June or September to October. If snow is the goal, December to February is your window. If you're traveling with family and don't mind crowds, June to August works well but expect traffic. And if you'd rather skip the rush entirely, the shoulder months of spring and autumn are quieter and often cheaper too.",
         "Below, we've broken this down by season, by month, and by traveler type — family trips, snow chasers, budget travelers, and couples looking for a quiet escape — so you can pick the timing that actually fits your trip, not just a generic recommendation.",
       ],
@@ -93,7 +93,7 @@ export const article15: Article = {
       type: "section",
       heading: "Best Time to Visit Murree for Snowfall",
       paragraphs: [
-        "Snow is one of the biggest reasons people visit Murree in winter, and it's also one of the most common questions we get at Himalaya Villas & Resorts. Here's the honest answer: snowfall typically starts in late December and continues through February, with January usually being the most reliable month for consistent snow.",
+        "Snow is one of the biggest reasons people visit Murree in winter, and it's also one of the most common questions we get at Himalaya Villas and Resort. Here's the honest answer: snowfall typically starts in late December and continues through February, with January usually being the most reliable month for consistent snow.",
         "That said, snowfall is weather-dependent and varies from year to year. Some winters bring heavy, frequent snow; others are milder with only a few snow days. If snow is the entire reason for your trip, a few practical tips help:",
         "Check short-term weather forecasts before you travel, not just the general season.",
         "Have a backup plan in case roads are temporarily closed after heavy snowfall.",
@@ -131,7 +131,7 @@ export const article15: Article = {
         "Accommodation prices in Murree follow demand closely. Summer weekends and heavy snowfall periods in winter are when rates peak, sometimes significantly. If you're traveling on a budget, the shoulder seasons are your best bet:",
         "March–April, right after winter but before the summer rush",
         "October–November, after the summer crowds thin out but before winter snow demand kicks in",
-        "During these windows, hotels — including here at Himalaya Villas & Resorts — typically offer more competitive rates and better room availability, without sacrificing much in terms of weather or views.",
+        "During these windows, hotels — including here at Himalaya Villas and Resort — typically offer more competitive rates and better room availability, without sacrificing much in terms of weather or views.",
       ],
     },
     {
@@ -178,7 +178,7 @@ export const article15: Article = {
       heading: "Final Thoughts",
       paragraphs: [
         "There's no single \"best\" month to visit Murree — there's a best month for you, depending on whether you're chasing snow, comfortable weather, quiet scenery, or a lively family getaway. April through June and September through October give you the most reliable, comfortable conditions for sightseeing. Summer is ideal if a cool escape and family-friendly energy matter more than avoiding crowds. And December through February is your window if snow is non-negotiable.",
-        "Whichever season you choose, planning around weather, crowd levels, and road conditions will make the trip smoother. If you're looking for a comfortable base to explore Murree in any season, the team at Himalaya Villas & Resorts is happy to help you plan your stay around the weather and experience you're after — whether that's a peaceful autumn getaway, a snowy winter escape, or a classic summer family trip.",
+        "Whichever season you choose, planning around weather, crowd levels, and road conditions will make the trip smoother. If you're looking for a comfortable base to explore Murree in any season, the team at Himalaya Villas and Resort is happy to help you plan your stay around the weather and experience you're after — whether that's a peaceful autumn getaway, a snowy winter escape, or a classic summer family trip.",
       ],
     },
     {
@@ -222,7 +222,7 @@ export const article15: Article = {
     {
       type: "cta",
       eyebrow: "Plan Your Stay",
-      heading: "Book Your Ideal Season at Himalaya Villas & Resorts",
+      heading: "Book Your Ideal Season at Himalaya Villas and Resort",
       text: "Contact us directly for availability, pricing, and help planning your Murree trip around the season that fits you best.",
       buttonLabel: "Book Your Stay",
       buttonHref: "https://wa.me/923045679000",

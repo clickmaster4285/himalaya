@@ -10,7 +10,7 @@ import { withEditedPageSeo } from "@/lib/erp-edits";
 
 // --- Metadata & SEO Specification ---
 const baseMetadata: Metadata = createPageMetadata({
-  // Title shortened to avoid truncation with site suffix: " | Himalaya Villas & Resort"
+  // Title shortened to avoid truncation with site suffix: " | Himalaya Villas and Resort"
   title: "Live Music Venue in Murree & Bhurban (2026 Guide)",
   description:
     "Where you can actually host live music in the Murree hills — venue types, noise curfews, power, acoustics, real 2026 costs, and the one booking model with no curfew at all.",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "Can I host a private music night with no curfew near Islamabad?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Only on a property with no other paying guests. Exclusive-use properties have no internal curfew to enforce — just the external consideration of neighbours and the hour. At Himalaya Villas in Bhurban, multiple groups and families can stay at the same time, so music should also respect other guests.",
+        text: "Only on a property with no other paying guests. Exclusive-use bookings have no internal curfew to enforce — just the external consideration of neighbours and the hour. At Himalaya Villas in Bhurban, multiple groups and families can stay at the same time; groups that want the estate to themselves for a music night can book the full estate.",
       },
     },
     {
@@ -66,7 +66,7 @@ const faqSchema = {
       name: "What does a live band cost for an event in Murree?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Indicatively, a solo vocalist runs PKR 40,000–90,000, an acoustic duo or trio PKR 90,000–200,000, a qawwali party PKR 150,000–400,000, and a full band PKR 250,000–700,000, plus a 20–40% uplift for Murree travel. Sound hire with an engineer adds PKR 60,000–150,000.",
+        text: "Fees vary widely with the performer's reputation and the line-up — a solo vocalist, an acoustic duo or trio, a qawwali party or a full band — and most Islamabad and Lahore suppliers add a travel uplift for Murree. Sound hire with an engineer is quoted separately, so get live quotes for your date.",
       },
     },
     {
@@ -98,7 +98,7 @@ const faqSchema = {
       name: "How many guests can a private estate in Bhurban host for a music evening?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Estate scale in Bhurban is modest. Himalaya Villas runs eleven keys across three buildings at up to three persons per room, which suits a gathering of roughly twenty to thirty guests plus musicians. Wedding-scale functions of several hundred need a marquee and lawn instead.",
+        text: "Estate scale in Bhurban is modest. Himalaya Villas has 22 rooms across 3 villas and 4 apartments, at up to three guests per room, which sleeps about 60 to 70 overnight guests, musicians included. Wedding-scale functions of several hundred need a marquee and lawn instead.",
       },
     },
     {
@@ -644,21 +644,20 @@ export default function LiveMusicVenuePage() {
       <section className="bg-[#F6F1EA] py-12 sm:py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl text-neutral-900 mb-6">
-            What live music actually costs in Pakistan in 2026
+            What drives the cost of live music in Pakistan in 2026
           </h2>
           <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed mb-8">
             Musician fees vary enormously with reputation, and hill-station
             travel adds a meaningful uplift because performers are giving up a
             night and absorbing a two-to-three-hour drive each way from
-            Islamabad or considerably more from Lahore. The ranges below are
-            indicative market rates for a private engagement in the Murree
-            corridor and should be verified against live quotes; they are
-            offered as a budgeting frame, not a price list.
+            Islamabad or considerably more from Lahore. The elements below are
+            what a private engagement in the Murree corridor typically
+            involves; get live quotes for each one before you commit.
           </p>
 
           <p className="text-sm sm:text-base font-medium text-neutral-800 mb-4">
-            Indicative 2026 costs for a private live-music event in the
-            Murree–Bhurban corridor (PKR)
+            What a private live-music event in the Murree–Bhurban corridor
+            typically involves
           </p>
 
           <div className="overflow-x-auto">
@@ -666,9 +665,6 @@ export default function LiveMusicVenuePage() {
               <thead>
                 <tr className="bg-[#c9a55b] text-white">
                   <th className="px-4 py-3 text-left font-medium">Element</th>
-                  <th className="px-4 py-3 text-left font-medium">
-                    Typical range
-                  </th>
                   <th className="px-4 py-3 text-left font-medium">Notes</th>
                 </tr>
               </thead>
@@ -676,9 +672,6 @@ export default function LiveMusicVenuePage() {
                 <tr>
                   <td className="px-4 py-3 font-medium text-neutral-800">
                     Solo vocalist with guitar or keyboard
-                  </td>
-                  <td className="px-4 py-3 text-neutral-700">
-                    PKR 40,000 – 90,000
                   </td>
                   <td className="px-4 py-3 text-neutral-700">
                     Two to three sets; usually brings own small amp
@@ -689,18 +682,12 @@ export default function LiveMusicVenuePage() {
                     Acoustic duo or trio
                   </td>
                   <td className="px-4 py-3 text-neutral-700">
-                    PKR 90,000 – 200,000
-                  </td>
-                  <td className="px-4 py-3 text-neutral-700">
                     The sweet spot for 20–40 guests on a terrace
                   </td>
                 </tr>
                 <tr>
                   <td className="px-4 py-3 font-medium text-neutral-800">
                     Qawwali party (6–9 performers)
-                  </td>
-                  <td className="px-4 py-3 text-neutral-700">
-                    PKR 150,000 – 400,000
                   </td>
                   <td className="px-4 py-3 text-neutral-700">
                     Named parties command well above this range
@@ -711,18 +698,12 @@ export default function LiveMusicVenuePage() {
                     Full band with backline
                   </td>
                   <td className="px-4 py-3 text-neutral-700">
-                    PKR 250,000 – 700,000
-                  </td>
-                  <td className="px-4 py-3 text-neutral-700">
                     Requires generator headroom and a proper load-in path
                   </td>
                 </tr>
                 <tr>
                   <td className="px-4 py-3 font-medium text-neutral-800">
                     Dhol player
-                  </td>
-                  <td className="px-4 py-3 text-neutral-700">
-                    PKR 25,000 – 60,000
                   </td>
                   <td className="px-4 py-3 text-neutral-700">
                     Per performer; commonly booked in pairs for entrances
@@ -733,18 +714,12 @@ export default function LiveMusicVenuePage() {
                     Sound system hire, 2–4 kW with engineer
                   </td>
                   <td className="px-4 py-3 text-neutral-700">
-                    PKR 60,000 – 150,000
-                  </td>
-                  <td className="px-4 py-3 text-neutral-700">
                     Includes setup, soundcheck and teardown
                   </td>
                 </tr>
                 <tr>
                   <td className="px-4 py-3 font-medium text-neutral-800">
                     Sound plus event lighting package
-                  </td>
-                  <td className="px-4 py-3 text-neutral-700">
-                    PKR 120,000 – 280,000
                   </td>
                   <td className="px-4 py-3 text-neutral-700">
                     Uplighters and stage wash; ask about weather covers
@@ -755,9 +730,6 @@ export default function LiveMusicVenuePage() {
                     Generator 25–40 kVA with fuel and operator
                   </td>
                   <td className="px-4 py-3 text-neutral-700">
-                    PKR 30,000 – 70,000
-                  </td>
-                  <td className="px-4 py-3 text-neutral-700">
                     Per night; confirm auto transfer switch
                   </td>
                 </tr>
@@ -765,9 +737,8 @@ export default function LiveMusicVenuePage() {
                   <td className="px-4 py-3 font-medium text-neutral-800">
                     Murree travel and overnight uplift
                   </td>
-                  <td className="px-4 py-3 text-neutral-700">20% – 40%</td>
                   <td className="px-4 py-3 text-neutral-700">
-                    Applied by most Islamabad and Lahore suppliers
+                    Added by most Islamabad and Lahore suppliers
                   </td>
                 </tr>
               </tbody>
@@ -1042,15 +1013,18 @@ export default function LiveMusicVenuePage() {
       <section className="bg-[#F6F1EA] py-12 sm:py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl text-neutral-900 mb-6">
-            Himalaya Villas — The Exclusive-Use Estate in Bhurban
+            Himalaya Villas — A Villa Estate in Bhurban You Can Book Whole
           </h2>
           <div className="space-y-4">
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
               Himalaya Villas, at Mohra Iswal near Kashmiri Bazar in Bhurban, is
-              one such property. It is a private cedar estate of three buildings
-              — Rakaposhi Villa with five executive rooms, Himalaya Luxury
-              Villas with four bedrooms, and Himalaya Apartments with two —
-              eleven keys in total, and multiple groups and families can stay at the same time.
+              a property that can work this way. It is a private cedar estate of
+              22 rooms across 3 villas, 3 apartments and a separate apartment —
+              including Rakaposhi Villa with five executive rooms, Himalaya
+              Luxury Villa with four bedrooms, and the two-bedroom Himalaya
+              Apartment. Multiple groups and families can stay at the same time;
+              groups that want the whole estate to themselves can book the full
+              estate.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
               For music specifically, the relevant features are ordinary rather
@@ -1059,10 +1033,11 @@ export default function LiveMusicVenuePage() {
               behind the performance area absorbing reflections instead of a
               valley returning them. A café and BBQ facilities on site, so
               catering and the performance occupy the same footprint rather than
-              requiring a marquee build. Room capacity across eleven keys at up
-              to three persons per room, which comfortably absorbs a group of
-              twenty to thirty plus the musicians. And no internal curfew
-              imposed by other guests, because there are none — only the genuine
+              requiring a marquee build. Room capacity across 22 rooms at up
+              to three guests per room, about 60 to 70 overnight guests, which
+              comfortably absorbs your group plus the musicians. And, on a
+              full-estate booking, no internal curfew imposed by other guests,
+              because there are none — only the genuine
               external consideration of the hour and the neighbours, which the
               estate's separation from other households makes manageable rather
               than fraught.
@@ -1163,10 +1138,11 @@ export default function LiveMusicVenuePage() {
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                 Only on a property with no other paying guests. Exclusive-use
-                estates in Bhurban, such as Himalaya Villas, admit one group at
-                a time, so there is no internal curfew to enforce — just the
-                external consideration of neighbours and the hour, which
-                distance from other households largely resolves.
+                bookings have no internal curfew to enforce — just the external
+                consideration of neighbours and the hour. At Himalaya Villas in
+                Bhurban, multiple groups and families can stay at the same
+                time; groups that want the estate to themselves for a music
+                night can book the full estate.
               </p>
             </div>
 
@@ -1175,11 +1151,11 @@ export default function LiveMusicVenuePage() {
                 What does a live band cost for an event in Murree?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Indicatively, a solo vocalist runs PKR 40,000–90,000, an
-                acoustic duo or trio PKR 90,000–200,000, a qawwali party PKR
-                150,000–400,000, and a full band PKR 250,000–700,000, plus a
-                20–40% uplift for Murree travel. Sound hire with an engineer
-                adds PKR 60,000–150,000.
+                Fees vary widely with the performer&apos;s reputation and the
+                line-up — a solo vocalist, an acoustic duo or trio, a qawwali
+                party or a full band — and most Islamabad and Lahore suppliers
+                add a travel uplift for Murree. Sound hire with an engineer is
+                quoted separately, so get live quotes for your date.
               </p>
             </div>
 
@@ -1231,10 +1207,10 @@ export default function LiveMusicVenuePage() {
                 evening?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Estate scale in Bhurban is modest. Himalaya Villas runs eleven
-                keys across three buildings at up to three persons per room,
-                which suits a gathering of roughly twenty to thirty guests plus
-                musicians. Wedding-scale functions of several hundred need a
+                Estate scale in Bhurban is modest. Himalaya Villas has 22 rooms
+                across 3 villas and 4 apartments, at up to three guests per
+                room, which sleeps about 60 to 70 overnight guests, musicians
+                included. Wedding-scale functions of several hundred need a
                 marquee and lawn instead.
               </p>
             </div>

@@ -26,7 +26,7 @@ export function orgSameAsFromEnv(): string[] | undefined {
  * The other names the business has used are declared once, as aliases, in the Organization node.
  */
 export const BRAND = {
-  name: "Himalaya Villas & Resorts",
-  titleSuffix: " | Himalaya Villas & Resort",
+  name: "Himalaya Villas and Resort",
+  titleSuffix: " | Himalaya Villas and Resort",
   alternateNames: ["Himalaya Villas", "Himalaya Premium Villas"],
 } as const;

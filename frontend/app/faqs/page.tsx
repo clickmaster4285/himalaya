@@ -5,8 +5,8 @@ import FaqsClient from "./FaqsClient";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const baseMetadata: Metadata = createPageMetadata({
-  title: "FAQ — Himalaya Villas & Resorts, Bhurban Murree",
-  description: "Answers abouts reservations, villas, dining, private events and getting to Himalaya Villas & Resorts in Bhurban, Murree.",
+  title: "FAQ — Himalaya Villas and Resort, Bhurban Murree",
+  description: "Answers abouts reservations, villas, dining, private events and getting to Himalaya Villas and Resort in Bhurban, Murree.",
   path: "/faqs",
   keywords: [
     "Murree luxury accommodation",

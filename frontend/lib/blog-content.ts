@@ -232,7 +232,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   "seasons-in-the-hills": {
     intro: [
       "Murree-Bhurban is one of the few destinations in Pakistan where every season brings a completely different experience. Perched in the Galyat hills at an elevation of roughly 7,000–7,500 feet, Bhurban stays noticeably cooler than Islamabad and Rawalpindi year-round, which is exactly what makes it worth visiting in every month.",
-      "At Himalaya Villas & Resorts, we've watched these seasons shape our guests' stays for years, and this guide walks you through what to expect, month by month, so you can plan your visit around the season that suits you best."
+      "At Himalaya Villas and Resort, we've watched these seasons shape our guests' stays for years, and this guide walks you through what to expect, month by month, so you can plan your visit around the season that suits you best."
     ],
     sections: [
       {
@@ -242,7 +242,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Daytime temperatures: low teens to low twenties (Celsius) — Mornings and evenings: noticeably cooler, light jacket recommended — Forest cover: fresh green growth across pine and oak trees — Trails: wildflowers visible along hillside paths",
           "Why Spring Works for Families and Couples — Spring is one of the quieter periods in Murree-Bhurban, making it a comfortable choice for both families and couples looking for a relaxed getaway.",
           "Fewer crowds on Mall Road and at viewpoints like Kashmir Point — More reasonable accommodation rates compared to peak summer — Easier parking and shorter waits at popular spots",
-          "At Himalaya Villas & Resorts, outdoor spaces are especially pleasant this time of year — ideal for morning walks or breakfast with a view before the day's plans begin",
+          "At Himalaya Villas and Resort, outdoor spaces are especially pleasant this time of year — ideal for morning walks or breakfast with a view before the day's plans begin",
           "What to Do in Spring — Spring is one of the best seasons for outdoor activities in the Galyat region, thanks to dry trails and clear skies.",
           "Hiking trails around Bhurban and the wider Galyat region, at their best with dry ground and light forest cover — Photography, with clear skies and blossoming trees creating strong natural light — Morning walks in cooler temperatures before the day warms up — Short day trips to nearby viewpoints while crowds are still low"
         ],
@@ -256,7 +256,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Monsoon Season: What to Expect — July and August bring the monsoon, changing the character of the hills for a few weeks each year.",
           "Hills turn a deep, lush green during this period — More frequent rainfall, with occasional heavy downpours — Roads can occasionally be affected — worth checking conditions before day trips to spots like Patriata or Ayubia National Park — Evenings turn cool and atmospheric, well suited to staying in and enjoying the mountain views from your room or villa",
           "Booking Ahead for Summer — Because summer is peak season, availability tightens up quickly across the region.",
-          "Weekends fill up fast at properties across Murree-Bhurban — July and August weekends are the busiest of the year — At Himalaya Villas & Resorts, we recommend booking a few weeks in advance for summer stays — Weekday visits offer more flexibility if you're looking to avoid the rush"
+          "Weekends fill up fast at properties across Murree-Bhurban — July and August weekends are the busiest of the year — At Himalaya Villas and Resort, we recommend booking a few weeks in advance for summer stays — Weekday visits offer more flexibility if you're looking to avoid the rush"
         ],
         image: "/assets/murree-valley-view.jpg",
       },
@@ -268,7 +268,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Fewer Crowds, Better Views — With summer tourists gone and winter snow still weeks away, autumn brings a quieter, more scenic side of Murree-Bhurban.",
           "Some of the clearest mountain views of the year — No competition for parking at popular spots — Shorter waits at restaurants and viewpoints — A peaceful, relaxed pace ideal for guests avoiding peak-season crowds",
           "Ideal for Outdoor Activities — Dry trails and mild weather make autumn one of the best windows for spending time outdoors.",
-          "Hiking trails at their driest and most walkable — Day trips to Ayubia National Park with clear, cool conditions — Time outdoors at Himalaya Villas & Resorts without summer crowds or monsoon rain — Comfortable temperatures for both morning and afternoon activities"
+          "Hiking trails at their driest and most walkable — Day trips to Ayubia National Park with clear, cool conditions — Time outdoors at Himalaya Villas and Resort without summer crowds or monsoon rain — Comfortable temperatures for both morning and afternoon activities"
         ],
         image: "/assets/gallery-sunlight.jpg",
       },
@@ -279,7 +279,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Temperatures drop below freezing overnight — Snowfall is usually heaviest in January and February — Pine forests and rooftops blanketed in snow — For many visitors, this is the season that defines Murree-Bhurban as a hill station",
           "Planning a Winter Visit — Snow is beautiful, but it does affect travel, so a little extra planning goes a long way.",
           "Roads into Bhurban can occasionally be temporarily closed during heavy snowfall — Vehicles without snow tyres or chains can struggle on steeper sections — Build some flexibility into your travel dates — Check road conditions before setting out from Islamabad or Rawalpindi",
-          "Cosy Stays at Himalaya Villas & Resorts — Winter is when our villas come into their own, offering an atmosphere that's hard to find anywhere near the capital.",
+          "Cosy Stays at Himalaya Villas and Resort — Winter is when our villas come into their own, offering an atmosphere that's hard to find anywhere near the capital.",
           "Warm interiors set against snow-covered mountain views — A quieter, more intimate season compared to summer — Many guests choose winter specifically for the snow experience — Simple pleasures like hot tea, bonfires, and quiet walks in the snow"
         ],
         image: "/assets/villa-winter.jpg",
@@ -305,17 +305,17 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Travel Tips for Visiting Murree-Bhurban",
         paragraphs: [
-          "Bhurban is roughly 60–70 kilometres from Islamabad, generally a 1.5 to 2-hour drive via the Murree Motorway under normal conditions. During peak summer weekends and winter snowfall, travel times can increase significantly, so it's worth leaving earlier than usual and checking current road conditions, particularly in December and January."
+          "Bhurban is roughly 60–70 kilometres from Islamabad, generally about a 1 hour 20 minute drive via the Murree Motorway under normal conditions. During peak summer weekends and winter snowfall, travel times can increase significantly, so it's worth leaving earlier than usual and checking current road conditions, particularly in December and January."
         ],
       },
       {
         heading: "Why Season Matters When Booking Your Stay",
         paragraphs: [
-          "Choosing when to visit Murree-Bhurban shapes almost everything about your trip — the views from your room, the activities available nearby, and even the crowd levels on the roads. At Himalaya Villas & Resorts, our team regularly helps guests choose the right time of year based on what they're hoping to experience, whether that's a quiet spring getaway, a summer escape with the family, autumn photography, or a winter stay built around the snow."
+          "Choosing when to visit Murree-Bhurban shapes almost everything about your trip — the views from your room, the activities available nearby, and even the crowd levels on the roads. At Himalaya Villas and Resort, our team regularly helps guests choose the right time of year based on what they're hoping to experience, whether that's a quiet spring getaway, a summer escape with the family, autumn photography, or a winter stay built around the snow."
         ],
         image: "/assets/villa-terrace.jpg",
         links: [
-          { paragraph: 0, text: "Himalaya Villas & Resorts", href: "/villas" }
+          { paragraph: 0, text: "Himalaya Villas and Resort", href: "/villas" }
         ]
       },
     ],
@@ -363,18 +363,18 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "The Best Areas to Stay in Murree",
         paragraphs: [
-          "Bhurban, located approximately 11 kilometres from Murree proper, is the most exclusive area in the entire Murree Hills region. Home to the Pearl Continental Bhurban and newer luxury properties like Himalaya Villas & Resorts, it offers a secluded mountain experience that is simply not available on the busy Mall Road. The pine forests are denser, the views are broader, and the atmosphere is quieter — ideal for families who want space, and for couples who value privacy.",
+          "Bhurban, located approximately 11 kilometres from Murree proper, is the most exclusive area in the entire Murree Hills region. Home to the Pearl Continental Bhurban and newer luxury properties like Himalaya Villas and Resort, it offers a secluded mountain experience that is simply not available on the busy Mall Road. The pine forests are denser, the views are broader, and the atmosphere is quieter — ideal for families who want space, and for couples who value privacy.",
           "Mall Road is Murree's most famous street and the social centre of the hill station. Hotels here benefit from walking access to shops, restaurants, and the famous Pindi Point chairlift. This is a good choice for travellers who want to be in the middle of everything and do not mind the crowding and noise that comes with a popular tourist area. Kashmir Point is slightly more elevated and quieter than Mall Road, with some excellent mid-range options.",
           "Patriata is known for the Pakistan Tourism Development Corporation's chairlift and cable car — one of the few such installations in Pakistan. Hotels in Patriata are generally mid-range to budget, and the area attracts visitors who want the outdoors experience over resort amenities.",
         ],
         image: "/assets/blog-bhurban-murree-activity-guide.png",
       },
       {
-        heading: "Best Luxury Hotel in Murree: Himalaya Villas & Resorts, Bhurban",
+        heading: "Best Luxury Hotel in Murree: Himalaya Villas and Resort, Bhurban",
         paragraphs: [
-          "For travellers unwilling to compromise on privacy, mountain setting, or the quality of service, Himalaya Villas & Resorts in Bhurban stands in a class of its own among Murree-area properties. Set within the pine forests of Bhurban, the property offers private villa-style accommodation with panoramic Himalayan views, butler-level service, and personalised concierge for families, couples, and corporate groups.",
-          "Unlike the large chain hotels that prioritise volume, Himalaya Villas & Resorts deliberately limits its guest numbers to ensure every family or group receives genuine personalised attention. This is the property that Pakistan's most discerning travellers choose when they want an experience rather than just a room.",
-          "Villa-style private accommodation in Bhurban — Panoramic mountain views from rooms and terraces — Personalised concierge and butler service — Halal dining and in-villa dining options — Family suites, honeymoon suites, and corporate retreat packages",
+          "For travellers unwilling to compromise on privacy, mountain setting, or the quality of service, Himalaya Villas and Resort in Bhurban stands in a class of its own among Murree-area properties. Set within the pine forests of Bhurban, the property offers private villa-style accommodation with panoramic Himalayan views and personalised concierge for families, couples, and corporate groups.",
+          "Unlike the large chain hotels that prioritise volume, Himalaya Villas and Resort deliberately limits its guest numbers to ensure every family or group receives genuine personalised attention. This is the property that Pakistan's most discerning travellers choose when they want an experience rather than just a room.",
+          "Villa-style private accommodation in Bhurban — Panoramic mountain views from rooms and terraces — Personalised concierge service — Halal dining and in-villa dining options — Family suites, honeymoon suites, and corporate retreat packages",
         ],
         image: "/assets/blog-villas-bhurban-murree-luxury-featured.png",
       },
@@ -397,7 +397,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         heading: "Hotels in Murree: Rates & What to Expect in 2026",
         paragraphs: [
           "Murree hotel rates in 2026 follow a clear pattern driven by demand. Understanding the rate bands helps you plan and book strategically.",
-          "Peak Season (June–August, Eid periods): Rates across all categories rise significantly. Luxury properties in Bhurban charge PKR 45,000–95,000 per night. Mid-range Mall Road hotels range from PKR 12,000–35,000. Budget options from PKR 4,000–12,000. Availability becomes scarce 2–4 weeks before peak dates.",
+          "Peak Season (June–August, Eid periods): Rates across all categories rise significantly, from luxury properties in Bhurban to mid-range Mall Road hotels and budget options. Availability becomes scarce 2–4 weeks before peak dates.",
           "Shoulder Season (April–May, September–October): Rates drop 20–30% from peak. The weather remains pleasant, crowds are lower, and availability is easier. This is the best time to visit Murree if you want value and comfort.",
           "Off Season (November–March): Significant discounts available across all categories. Winter is particularly beautiful in Bhurban — snowfall transforms the pine forests. Heating and all-weather infrastructure become important criteria for hotel selection at this time.",
         ],
@@ -407,19 +407,19 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     faqs: [
       {
         q: "What are the best hotels in Murree with mountain views?",
-        a: "The best mountain views in the Murree area are found in Bhurban, which sits on a higher ridge than Mall Road. Himalaya Villas & Resorts offers unobstructed panoramic Himalayan views from its private villa terraces. Pearl Continental Bhurban also has notable views. On Mall Road, views tend to be partially obscured by neighbouring buildings.",
+        a: "The best mountain views in the Murree area are found in Bhurban, which sits on a higher ridge than Mall Road. Himalaya Villas and Resort offers unobstructed panoramic Himalayan views from its private villa terraces. Pearl Continental Bhurban also has notable views. On Mall Road, views tend to be partially obscured by neighbouring buildings.",
       },
       {
         q: "What are the check-in and check-out times for Murree hotels?",
-        a: "Most hotels in Murree follow a standard check-in time of 2:00 PM and check-out at 12:00 noon. Premium properties like Himalaya Villas & Resorts offer flexible early check-in and late check-out for guests who request it in advance. During peak season, strict adherence to check-out times is common due to high occupancy.",
+        a: "Most hotels in Murree follow a standard check-in time of 2:00 PM and check-out at 12:00 noon. Premium properties like Himalaya Villas and Resort offer flexible early check-in and late check-out for guests who request it in advance. During peak season, strict adherence to check-out times is common due to high occupancy.",
       },
       {
         q: "Which hotels in Murree offer indoor heating facilities?",
-        a: "This is a critical question for winter and early spring visits. Himalaya Villas & Resorts in Bhurban provides central heating in all villas — an important distinction from budget properties that rely on individual room heaters. Always confirm heating arrangements when booking during November to March.",
+        a: "This is a critical question for winter and early spring visits. Himalaya Villas and Resort in Bhurban provides central heating in all villas — an important distinction from budget properties that rely on individual room heaters. Always confirm heating arrangements when booking during November to March.",
       },
       {
         q: "Are there hotels in Murree with scenic balconies or terraces?",
-        a: "Yes. Himalaya Villas & Resorts is specifically designed around private outdoor terraces as a core feature — each villa has its own terrace with direct mountain views. At Mall Road properties, balcony availability and quality varies significantly by room type and building position.",
+        a: "Yes. Himalaya Villas and Resort is specifically designed around private outdoor terraces as a core feature — each villa has its own terrace with direct mountain views. At Mall Road properties, balcony availability and quality varies significantly by room type and building position.",
       },
       {
         q: "How far is Bhurban from Murree Mall Road?",
@@ -434,7 +434,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   "hotels-in-bhurban-murree-why-bhurban-is-best": {
     intro: [
       "Anyone who has visited central Murree during peak season knows the problem — cars stuck in long lines, no place to park, and Mall Road so crowded that walking is hard. Bhurban is different. It is close to Murree, so you don't feel far away. But it is also quiet, with clean mountain air, which is what most people really want from a trip to Murree.",
-      "This is exactly why places like Himalaya Villas & Resorts choose Bhurban — it gives guests peace and privacy while still keeping Murree's main spots close by. This guide explains what makes Bhurban special, what to look for in a hotel there, and how to plan a stay that feels calm and relaxing."
+      "This is exactly why places like Himalaya Villas and Resort choose Bhurban — it gives guests peace and privacy while still keeping Murree's main spots close by. This guide explains what makes Bhurban special, what to look for in a hotel there, and how to plan a stay that feels calm and relaxing."
     ],
     sections: [
       {
@@ -537,15 +537,15 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         image: "/assets/gallery-exterior.jpg",
       },
       {
-        heading: "Why Choose Himalaya Villas & Resorts in Bhurban?",
+        heading: "Why Choose Himalaya Villas and Resort in Bhurban?",
         paragraphs: [
-          "Himalaya Villas & Resorts is built around exactly this idea — private villa stays instead of standard hotel rooms. Rather than competing on lobby size or buffet spreads, the focus stays on what actually affects a Bhurban stay:",
+          "Himalaya Villas and Resort is built around exactly this idea — private villa stays instead of standard hotel rooms. Rather than competing on lobby size or buffet spreads, the focus stays on what actually affects a Bhurban stay:",
           "Reliable heating suited to Bhurban's cooler climate, not just a token heater — Consistent upkeep and maintenance rather than one-time first-impression polish — A location that keeps you close to Bhurban's quiet, scenic surroundings while still leaving Murree's main attractions within easy reach",
-          "If you're planning a 2026 trip and want space, privacy, and an actual view rather than a standard hotel room, Himalaya Villas & Resorts is worth checking for availability on your travel dates."
+          "If you're planning a 2026 trip and want space, privacy, and an actual view rather than a standard hotel room, Himalaya Villas and Resort is worth checking for availability on your travel dates."
         ],
         image: "/assets/why-villa-private.jpg",
         links: [
-          { paragraph: 0, text: "Himalaya Villas & Resorts", href: "/" }
+          { paragraph: 0, text: "Himalaya Villas and Resort", href: "/" }
         ]
       },
       {
@@ -601,39 +601,39 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         heading: "What Does 'Luxury' Actually Mean in the Murree Context?",
         paragraphs: [
           "The word luxury is used liberally in Pakistani hospitality marketing, which makes it largely meaningless without definition. For this guide, we define a luxury property as one that delivers on four distinct dimensions: Space and privacy — genuine villa-style accommodation or suites with meaningful square footage — Service quality — responsive, personalised, and available without asking twice — Setting — a location that adds to the experience rather than merely supporting it — Culinary standards — proper dining with quality ingredients and professional preparation.",
-          "By these measures, the luxury tier in Murree is genuinely thin — which is why Himalaya Villas & Resorts has established itself so quickly as the destination of choice for Pakistan's most discerning travellers.",
+          "By these measures, the luxury tier in Murree is genuinely thin — which is why Himalaya Villas and Resort has established itself so quickly as the destination of choice for Pakistan's most discerning travellers.",
         ],
         image: "/assets/why-villa-lounge.jpg",
       },
       {
-        heading: "Himalaya Villas & Resorts, Bhurban — Pakistan's Finest Mountain Villa Experience",
+        heading: "Himalaya Villas and Resort, Bhurban — Pakistan's Finest Mountain Villa Experience",
         paragraphs: [
-          "Among the properties that operate in the luxury space in the Murree Hills, Himalaya Villas & Resorts in Bhurban stands apart in a specific and important way: it is not a hotel with luxury-grade rooms. It is a private villa property that provides a genuinely different experience from any hotel-format property in the region.",
-          "The distinction matters. In a hotel, you share corridors, lobbies, lifts, and restaurant space with strangers. You compete for check-in attention and dining reservations. You are one of hundreds of guests. At Himalaya Villas & Resorts, you are one of a deliberately limited number of guests. Your villa is your private space. Your service team knows your name before you arrive. Your dinner can be served on your terrace if you prefer.",
+          "Among the properties that operate in the luxury space in the Murree Hills, Himalaya Villas and Resort in Bhurban stands apart in a specific and important way: it is not a hotel with luxury-grade rooms. It is a private villa property that provides a genuinely different experience from any hotel-format property in the region.",
+          "The distinction matters. In a hotel, you share corridors, lobbies, lifts, and restaurant space with strangers. You compete for check-in attention and dining reservations. You are one of hundreds of guests. At Himalaya Villas and Resort, you are one of a deliberately limited number of guests. Your villa is your private space. Your service team knows your name before you arrive. Your dinner can be served on your terrace if you prefer.",
         ],
         image: "/assets/villa-honeymoon-real.jpg",
       },
       {
         heading: "Property Highlights",
         paragraphs: [
-          "Private villa units with dedicated mountain terraces — Panoramic views of the Himalayan range and pine forest valleys — Spa and wellness services on request within the villa — Butler service and personal concierge for every booking — Premium halal dining with in-villa and communal dining options — Central heating and air conditioning for year-round comfort — Bespoke packages: honeymoon, family escape, corporate retreat, seasonal — WhatsApp-accessible booking and concierge service",
-          "Himalaya Villas & Resorts — where the mountain becomes personal. Enquire via WhatsApp or visit himalayavillas.com for rates and availability.",
+          "Private villa units with dedicated mountain terraces — Panoramic views of the Himalayan range and pine forest valleys — Personal concierge for every booking — Premium halal dining with in-villa and communal dining options — Central heating and air conditioning for year-round comfort — Bespoke packages: honeymoon, family escape, corporate retreat, seasonal — WhatsApp-accessible booking and concierge service",
+          "Himalaya Villas and Resort — where the mountain becomes personal. Enquire via WhatsApp or visit himalayavillas.com for rates and availability.",
         ],
         image: "/assets/why-villa-view.jpg",
       },
       {
         heading: "Pearl Continental Bhurban — The Established Luxury Standard",
         paragraphs: [
-          "Pearl Continental Bhurban has been the benchmark for Murree-area luxury for decades. As a full-service five-star hotel, it offers all the infrastructure of a large luxury chain: multiple restaurants, a full-scale spa, a large outdoor pool, conference facilities, and international service standards. For travellers who want the reassurance of a globally recognised brand name, PC Bhurban remains a credible choice.",
-          "The tradeoff is scale — at peak season, PC Bhurban can feel more like a large commercial hotel than an intimate mountain retreat. For travellers prioritising scale of facilities over intimacy, it serves well. For those who want a more personal experience, Himalaya Villas & Resorts is the natural choice.",
+          "Pearl Continental Bhurban has been the benchmark for Murree-area luxury for decades. As a full-service five-star hotel, it offers all the infrastructure of a large luxury chain: multiple restaurants, conference facilities, and international service standards. For travellers who want the reassurance of a globally recognised brand name, PC Bhurban remains a credible choice.",
+          "The tradeoff is scale — at peak season, PC Bhurban can feel more like a large commercial hotel than an intimate mountain retreat. For travellers prioritising scale of facilities over intimacy, it serves well. For those who want a more personal experience, Himalaya Villas and Resort is the natural choice.",
         ],
         image: "/assets/villa-exterior.jpg",
       },
       {
         heading: "Luxury Hotels in Murree: Amenities That Matter Most",
         paragraphs: [
-          "Mountain stays have a natural affinity with wellness. The combination of clean air, natural scenery, and physical relaxation creates the ideal context for spa services. Premium properties in Bhurban, including Himalaya Villas & Resorts, offer in-villa massage and wellness services on request — a significant upgrade from shared hotel spa facilities. When researching luxury hotels in Murree, always confirm whether spa services are available privately or only in shared spaces.",
-          "Dining quality varies enormously across the Murree-Bhurban market. Pakistan's high-net-worth traveller expects proper halal compliance, professional preparation, and menu diversity. Himalaya Villas & Resorts delivers across all three — with in-villa dining available for guests who want to dine privately on their mountain terrace.",
+          "Mountain stays are about rest. Clean air, natural scenery, and quiet outdoor space are the main draw, and Himalaya Villas and Resort is built around exactly that: private villas, mountain views, and gardens rather than crowded shared facilities. When researching luxury hotels in Murree, always confirm which spaces are private and which are shared.",
+          "Dining quality varies enormously across the Murree-Bhurban market. Pakistan's high-net-worth traveller expects proper halal compliance, professional preparation, and menu diversity. Himalaya Villas and Resort delivers across all three — with in-villa dining available for guests who want to dine privately on their mountain terrace.",
           "A mountain property that does not prioritise outdoor space is missing the fundamental point. The best luxury properties in Bhurban are designed around their outdoor spaces — terraces, garden areas, and viewpoints that bring guests into direct contact with the Himalayan landscape. This is a feature that differentiates Bhurban properties from Mall Road hotels almost entirely.",
         ],
         image: "/assets/amenities-interior-real.jpg",
@@ -642,9 +642,9 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         heading: "Luxury Hotels in Murree: Rates & What to Budget",
         paragraphs: [
           "For travellers planning a luxury stay in Murree or Bhurban in 2026, the following rate ranges apply:",
-          "Ultra-Premium (Himalaya Villas & Resorts): PKR 65,000–120,000 per night depending on villa type, season, and package inclusions. Corporate and group bookings available by negotiation with dedicated account management.",
-          "Premium (Pearl Continental Bhurban): PKR 45,000–85,000 per night for standard rooms and suites.",
-          "Upper Mid-Range (Mall Road premium properties): PKR 20,000–45,000 per night. Amenity standards vary significantly within this band.",
+          "Ultra-Premium (Himalaya Villas and Resort): from PKR 27,000 for a luxury room to PKR 99,000 for the four-bedroom Himalaya Luxury Villa, with the full estate at PKR 229,000 per night. Corporate and group bookings available by negotiation with dedicated account management.",
+          "Premium (Pearl Continental Bhurban): standard rooms and suites; rates vary by room and season, so check with the hotel directly.",
+          "Upper Mid-Range (Mall Road premium properties): amenity standards and rates vary significantly within this band.",
           "Note that peak season rates (June–August, Eid holidays) are typically 30–50% higher than shoulder season. Advance booking of 3–6 weeks is standard for luxury properties; last-minute availability is rare during summer.",
         ],
         image: "/assets/why-villa-garden.jpg",
@@ -652,24 +652,20 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     ],
     faqs: [
       {
-        q: "What are the best luxury hotels in Murree with spa services?",
-        a: "Himalaya Villas & Resorts in Bhurban offers in-villa spa and wellness services on request — massage, aromatherapy, and beauty treatments delivered privately in your villa. Pearl Continental Bhurban has a formal spa facility within the hotel. Both are in the Bhurban area, which is universally preferred over Mall Road for luxury-grade stays.",
-      },
-      {
         q: "Do luxury hotels in Murree offer honeymoon packages?",
-        a: "Yes. Himalaya Villas & Resorts has a dedicated Honeymoon Sanctuary package that includes a private suite, romantic terrace dinner, flower arrangement, spa for two, late checkout, and personalised concierge throughout the stay. Honeymoon packages should be booked at least 2 weeks in advance to ensure villa selection and special arrangements.",
+        a: "Yes. Himalaya Villas and Resort has a dedicated Honeymoon Sanctuary package that includes a private suite, romantic terrace dinner, flower arrangement, late checkout, and personalised concierge throughout the stay. Honeymoon packages should be booked at least 2 weeks in advance to ensure villa selection and special arrangements.",
       },
       {
         q: "Are there luxury hotels in Murree for families with children?",
-        a: "Himalaya Villas & Resorts is particularly well-suited to families — the private villa layout provides real space for children without disturbing other guests. Family packages include all-meal plans, children's activity coordination, and multiple-bedroom villa configurations. For large families or groups, multiple villas can be reserved together.",
+        a: "Himalaya Villas and Resort is particularly well-suited to families — the private villa layout provides real space for children without disturbing other guests. Family packages include all-meal plans, children's activity coordination, and multiple-bedroom villa configurations. For large families or groups, multiple villas can be reserved together.",
       },
       {
         q: "Which hotels in Murree offer 24-hour room service?",
-        a: "Himalaya Villas & Resorts provides 24-hour concierge and dining support for guests. Requests for meals outside standard dining hours are accommodated with advance notice of a few hours. This is part of the personalised service model that distinguishes the property from standard hotel operations.",
+        a: "Himalaya Villas and Resort's team supports guests with dining requests throughout the stay. Requests for meals outside standard dining hours are accommodated with advance notice of a few hours. This is part of the personalised service model that distinguishes the property from standard hotel operations.",
       },
       {
         q: "What hotels in Murree have conference and event facilities?",
-        a: "Himalaya Villas & Resorts accommodates corporate retreats and private events with dedicated meeting spaces, full-board catering, team activity coordination, and private dining for groups. Events are managed by a dedicated coordinator assigned to the booking from enquiry through to checkout.",
+        a: "Himalaya Villas and Resort accommodates corporate retreats and private events with dedicated meeting spaces, full-board catering, team activity coordination, and private dining for groups. Events are managed by a dedicated coordinator assigned to the booking from enquiry through to checkout.",
       },
     ],
   },
@@ -890,25 +886,25 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   intro: [
     "Murree is Pakistan's most visited hill station, and if you're searching for the best hotels in Murree, you'll find a wide range of choices — from basic guesthouses near Mall Road to full luxury resorts in the quieter hills of Bhurban.",
     "Travelers looking for the best hotels in Murree often assume the answer is simply 'which hotel has the best reviews,' but the real question is which property actually matches how you want to spend your trip.",
-    "This guide walks through what to look for when choosing a hotel in Murree — location, pricing, amenities, and who each type of property suits best — and highlights Himalaya Villas & Resorts, a private luxury villa estate in Bhurban, as one of the standout options for travelers who want more than a standard hotel room.",
+    "This guide walks through what to look for when choosing a hotel in Murree — location, pricing, amenities, and who each type of property suits best — and highlights Himalaya Villas and Resort, a private luxury villa estate in Bhurban, as one of the standout options for travelers who want more than a standard hotel room.",
   ],
   sections: [
     {
-      heading: "Best Luxury Hotel in Murree (Bhurban) - Himalaya Villas & Resorts",
+      heading: "Best Luxury Hotel in Murree (Bhurban) - Himalaya Villas and Resort",
       paragraphs: [
-        "If you want mountain views, privacy, and a resort-style stay without sharing a large hotel building with hundreds of other guests, Himalaya Villas & Resorts in Bhurban is one of the most distinctive options in the area.",
+        "If you want mountain views, privacy, and a resort-style stay without sharing a large hotel building with hundreds of other guests, Himalaya Villas and Resort in Bhurban is one of the most distinctive options in the area.",
         "Instead of standard hotel floors, the property is organized into three collections, so you can book anything from a single luxury room to an entire villa for your group.",
         "Himalaya Apartments — warm, homely apartments for couples and small families, with mountain-facing windows and quiet nights.",
         "Single Luxury Room: PKR 27,000",
         "Complete Apartment (two bedrooms with shared living area): PKR 60,000",
         "Rakaposhi Villa — the signature villa, with executive rooms and a full-villa option for groups.",
-        "Single Executive Room: PKR 16,500",
-        "Executive Suite (two rooms + private TV lounge): PKR 30,000",
+        "Single Executive Room: PKR 16,000",
+        "Executive Suite (two rooms + private TV lounge): PKR 45,000",
         "Complete Villa (five executive rooms): PKR 70,000",
         "Himalaya Luxury Villas — the flagship residences, from a cozy attic room to a full four-bedroom villa.",
         "Attic Room: PKR 27,000",
         "Single Luxury Room: PKR 27,000",
-        "Luxury Suite (bedroom + private sitting area): PKR 50,000",
+        "Luxury Suite (bedroom + private sitting area): PKR 35,000",
         "Complete Villa (four bedrooms with private garden): PKR 99,000",
         "All rates are per night and include complimentary breakfast for two guests per room. Rooms accommodate up to three people, with an extra mattress available for an additional charge.",
         "Beyond the rooms, the property is built around privacy and stillness — cedar forests, private terraces, panoramic Himalayan views, and curated dining with private chefs for guests who want their meals tailored to the occasion. It's also set up to host destination weddings and private celebrations, with large outdoor lawns and event coordination available on request.",
@@ -918,18 +914,18 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "Best Hotels Near Mall Road, Murree",
       paragraphs: [
-        "Mall Road is the commercial center of Murree town — restaurants, shops, and the main promenade are all here, and staying nearby means everything is walkable. Rates for hotels in this part of town generally run in the PKR 14,000–20,000 range for 3-star options, rising during peak weekends.",
+        "Mall Road is the commercial center of Murree town — restaurants, shops, and the main promenade are all here, and staying nearby means everything is walkable. Rates for 3-star hotels in this part of town vary by property and rise during peak weekends.",
         "If walkability and being in the middle of the action matters most to you, this is the area to focus on. Keep in mind that Mall Road gets heavily congested during peak season and snowfall weekends, so ask specifically whether your hotel has private parking — not every property in this stretch does.",
-        "If you'd rather trade proximity to the shops for quiet, space, and mountain views, Himalaya Villas & Resorts in Bhurban is a short drive away and offers a very different pace of stay.",
+        "If you'd rather trade proximity to the shops for quiet, space, and mountain views, Himalaya Villas and Resort in Bhurban is a short drive away and offers a very different pace of stay.",
       ],
       image: "/assets/blog-bhurban-mall-road-night.png",
     },
     {
       heading: "Best Budget and Affordable Hotels in Murree",
       paragraphs: [
-        "Not every trip needs to be a resort stay. Basic guesthouses and budget hotels around Murree town start as low as PKR 10,000–15,000 per night, including tax in some cases. Expect simpler rooms without private terraces, mountain-view suites, or spa facilities.",
+        "Not every trip needs to be a resort stay. Basic guesthouses and budget hotels around Murree town are the cheapest option. Expect simpler rooms without private terraces or mountain-view suites.",
         "If you're booking budget, confirm directly with the hotel: whether hot water is available around the clock (a common gap in cheaper properties during winter), whether parking is on-site or on the street, and whether the quoted rate already includes tax.",
-        "For travelers who want to stay in a comparable budget bracket for a single room while still getting mountain views, breakfast, and a private terrace, Himalaya Villas & Resorts' Single Executive Room at PKR 16,500 sits close to this range while offering a noticeably different experience.",
+        "For travelers who want to stay in a comparable budget bracket for a single room while still getting mountain views, breakfast, and a private terrace, Himalaya Villas and Resort' Single Executive Room at PKR 16,000 per night offers a noticeably different experience.",
       ],
       image: "/assets/blog-bhurban-forest-nature-walk.png",
     },
@@ -937,7 +933,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "Best Hotels in Murree for Families",
       paragraphs: [
         "Families generally want three things: enough space that everyone isn't stacked into one room, a calm environment away from crowded streets, and ideally a garden or lawn for kids to run around.",
-        "Himalaya Villas & Resorts is built specifically with this in mind. The Complete Apartment (two bedrooms with a shared living area) and the Complete Villa options — five rooms in Rakaposhi Villa or four bedrooms with a private garden in the Luxury Villas — give families real separation between bedrooms rather than adjoining hotel rooms, plus a private outdoor space instead of a shared hotel lawn.",
+        "Himalaya Villas and Resort is built specifically with this in mind. The Complete Apartment (two bedrooms with a shared living area) and the Complete Villa options — five rooms in Rakaposhi Villa or four bedrooms with a private garden in the Luxury Villas — give families real separation between bedrooms rather than adjoining hotel rooms, plus a private outdoor space instead of a shared hotel lawn.",
         "Outside of villa-style stays, standard family-oriented hotels in Murree tend to focus on spacious rooms and calmer settings a short distance from the main town center — worth prioritizing if you're traveling with young children who need a quieter environment.",
       ],
       image: "/assets/gallery-family.jpg",
@@ -946,7 +942,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "Best Hotels in Murree for Couples",
       paragraphs: [
         "For couples, privacy and atmosphere usually matter more than square footage.",
-        "Himalaya Villas & Resorts is positioned specifically for this. Private terraces, mountain-facing single rooms, and suite options with a separate sitting area under a chandelier give couples a setting that's quieter and more intimate than a standard hotel floor. The estate also offers curated dining — private chefs and customized menus — for couples who want a terrace dinner or a long lunch with the Murree hills in view, rather than a standard hotel restaurant.",
+        "Himalaya Villas and Resort is positioned specifically for this. Private terraces, mountain-facing single rooms, and suite options with a separate sitting area under a chandelier give couples a setting that's quieter and more intimate than a standard hotel floor. The estate also offers curated dining — private chefs and customized menus — for couples who want a terrace dinner or a long lunch with the Murree hills in view, rather than a standard hotel restaurant.",
         "If privacy is your main priority, look specifically for a private terrace or balcony rather than an interior-facing room — this is one of the biggest differences between an average stay and a memorable one in Murree.",
       ],
       image: "/assets/gallery-couple.jpg",
@@ -955,9 +951,8 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "Understanding Murree Hotel Rates and Prices",
       paragraphs: [
         "Murree hotel prices are seasonal, and the difference between peak and off-peak can be significant.",
-        "Budget hotels: roughly PKR 10,000–20,000 per night in the off-season, rising during peak weekends.",
-        "Mid-range hotels: commonly PKR 20,000–35,000 per night.",
-        "Villa-style and luxury stays, like Himalaya Villas & Resorts, range from PKR 16,500 for a single executive room up to PKR 99,000 for a complete four-bedroom villa, depending on the collection and season.",
+        "Budget and mid-range hotels: rates vary by property and rise during peak weekends, so check current rates directly with each hotel.",
+        "Villa-style and luxury stays, like Himalaya Villas and Resort, range from PKR 16,000 for a single executive room up to PKR 99,000 for a complete four-bedroom villa, depending on the collection and season.",
         "Two seasons drive most of Murree's pricing behavior: Peak season — summer (roughly May–July) and snowfall season (late December through February). Hotels and villas fill up fast, and rates rise accordingly. If you're planning a snowfall trip specifically, book at least 2–3 weeks ahead.",
         "Off-peak season — March–May and September–November. This is when you'll typically find the best combination of price and availability.",
       ],
@@ -967,11 +962,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "What to Check Before Booking Any Hotel in Murree",
       paragraphs: [
         "A handful of practical details separate a good stay from a frustrating one:",
-        "Parking. Murree's roads get congested during peak season, especially near the town center. On-site parking saves real time and stress — always confirm it rather than assume it's included. Himalaya Villas & Resorts, being a private gated estate in Bhurban, offers on-site parking as standard.",
+        "Parking. Murree's roads get congested during peak season, especially near the town center. On-site parking saves real time and stress — always confirm it rather than assume it's included. Himalaya Villas and Resort, being a private gated estate in Bhurban, offers on-site parking as standard.",
         "Wi-Fi and connectivity. Signal quality in the hills can be inconsistent, particularly further from town. If you need reliable connectivity, ask specifically.",
-        "Breakfast inclusion. Many properties, including Himalaya Villas & Resorts, include breakfast for two guests per room as standard — check how many guests that covers if you're traveling as a larger group, since extra guests may be charged separately.",
+        "Breakfast inclusion. Many properties, including Himalaya Villas and Resort, include breakfast for two guests per room as standard — check how many guests that covers if you're traveling as a larger group, since extra guests may be charged separately.",
         "Cancellation policy. Peak-season bookings can be hard to modify without a fee. Read the terms before confirming.",
-        "Room capacity and extra guests. Most Murree rooms cap at 2–3 people and charge for an extra mattress — at Himalaya Villas & Resorts, rooms allow up to 3 persons with an additional mattress available for an extra charge. Confirm capacity before booking if you're traveling with kids.",
+        "Room capacity and extra guests. Most Murree rooms cap at 2–3 people and charge for an extra mattress — at Himalaya Villas and Resort, rooms allow up to 3 persons with an additional mattress available for an extra charge. Confirm capacity before booking if you're traveling with kids.",
         "Guest reviews. Because Murree has such a wide spread of quality within the same price bracket, recent reviews matter more here than in most destinations.",
       ],
       image: "/assets/gallery-review.jpg",
@@ -980,7 +975,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "Mall Road vs Bhurban: Which Location Should You Choose?",
       paragraphs: [
         "Central Murree (near Mall Road) puts you within walking distance of shopping, restaurants, and the main viewpoints — ideal for an active, walkable trip, though it comes with more crowds, especially on weekends.",
-        "Bhurban, about 8–10 km from central Murree, is quieter and home to the area's resort-style and villa properties, including Himalaya Villas & Resorts. You'll need a car to reach Mall Road attractions, but you get more space, better views, and a calmer environment — a trade-off that suits couples, families wanting a relaxed pace, and anyone prioritizing mountain scenery and privacy over proximity to shops.",
+        "Bhurban, about 8–10 km from central Murree, is quieter and home to the area's resort-style and villa properties, including Himalaya Villas and Resort. You'll need a car to reach Mall Road attractions, but you get more space, better views, and a calmer environment — a trade-off that suits couples, families wanting a relaxed pace, and anyone prioritizing mountain scenery and privacy over proximity to shops.",
       ],
       image: "/assets/blog-bhurban-patriata-chairlift.png",
     },
@@ -988,7 +983,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "Conclusion",
       paragraphs: [
         "Murree offers everything from basic budget rooms to full luxury villas, and the right choice depends on what your trip actually needs. If you want walkability and to be close to the shops, central Murree works well.",
-        "If you're after privacy, space, and mountain views — especially for a couple's getaway, a family trip, or a wedding — Himalaya Villas & Resorts in Bhurban offers a genuinely different kind of stay: private terraces, whole-villa booking options, and curated dining, all set among the cedar forests overlooking the Himalayan foothills. Whichever direction you go, book ahead for peak season and snowfall dates, and confirm parking, breakfast inclusions, and cancellation terms directly before you commit.",
+        "If you're after privacy, space, and mountain views — especially for a couple's getaway, a family trip, or a wedding — Himalaya Villas and Resort in Bhurban offers a genuinely different kind of stay: private terraces, whole-villa booking options, and curated dining, all set among the cedar forests overlooking the Himalayan foothills. Whichever direction you go, book ahead for peak season and snowfall dates, and confirm parking, breakfast inclusions, and cancellation terms directly before you commit.",
       ],
       image: "/assets/gallery-exterior.jpg",
     },
@@ -996,19 +991,19 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   faqs: [
     {
       q: "What is the best hotel in Murree for a private, luxury stay?",
-      a: "Himalaya Villas & Resorts in Bhurban stands out for travelers who want privacy — the property offers private villas and rooms rather than standard shared hotel floors, along with panoramic mountain views and curated dining.",
+      a: "Himalaya Villas and Resort in Bhurban stands out for travelers who want privacy — the property offers private villas and rooms rather than standard shared hotel floors, along with panoramic mountain views and curated dining.",
     },
     {
       q: "How much does a hotel in Murree cost per night?",
-      a: "Budget hotels start around PKR 10,000–15,000 per night. Mid-range hotels typically run PKR 20,000–35,000. At Himalaya Villas & Resorts, rates range from PKR 16,500 for a single executive room to PKR 99,000 for a complete four-bedroom villa, depending on season.",
+      a: "Budget and mid-range hotel rates vary by property and season, so check with each hotel directly. At Himalaya Villas and Resort, rates range from PKR 16,000 for a single executive room to PKR 99,000 for a complete four-bedroom villa, depending on season.",
     },
     {
       q: "What are the best hotels in Murree for a family?",
-      a: "Look for properties with multi-bedroom layouts and private outdoor space rather than single adjoining rooms. Himalaya Villas & Resorts' Complete Apartment and Complete Villa options are built specifically for this, giving families real separation between rooms plus a private garden or lawn.",
+      a: "Look for properties with multi-bedroom layouts and private outdoor space rather than single adjoining rooms. Himalaya Villas and Resort' Complete Apartment and Complete Villa options are built specifically for this, giving families real separation between rooms plus a private garden or lawn.",
     },
     {
       q: "Are there hotels in Murree with free parking and Wi-Fi?",
-      a: "Most mid-range and luxury properties advertise both, but quality varies — always confirm on-site parking specifically. Himalaya Villas & Resorts, as a private gated estate, includes on-site parking and Wi-Fi as standard.",
+      a: "Most mid-range and luxury properties advertise both, but quality varies — always confirm on-site parking specifically. Himalaya Villas and Resort, as a private gated estate, includes on-site parking and Wi-Fi as standard.",
     },
     {
       q: "When is the best time to book a hotel in Murree for lower rates?",
@@ -1020,10 +1015,10 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     },
     {
       q: "Is it better to stay in Murree town or Bhurban?",
-      a: "Murree town suits travelers who want walkable access to shops and attractions. Bhurban — home to properties like Himalaya Villas & Resorts — suits those who prioritize quiet, privacy, and mountain views, with a short drive to reach the main town.",
+      a: "Murree town suits travelers who want walkable access to shops and attractions. Bhurban — home to properties like Himalaya Villas and Resort — suits those who prioritize quiet, privacy, and mountain views, with a short drive to reach the main town.",
     },
     {
-      q: "Does Himalaya Villas & Resorts host weddings and events?",
+      q: "Does Himalaya Villas and Resort host weddings and events?",
       a: "Yes. The estate has large lawns and open terraces designed for destination weddings, celebrations, and corporate retreats, with end-to-end event coordination including decor and catering available on request.",
     },
   ],
@@ -1034,7 +1029,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   
 "banquet-hall-in-murree-bhurban": {
   intro: [
-    "Looking for a banquet hall in Murree-Bhurban that combines mountain scenery with a professional event setup? Himalaya Villas & Resorts offers a dedicated banquet hall in Bhurban designed for weddings, engagements, corporate functions, and family celebrations, all set against the pine-covered hills of the Murree region."
+    "Looking for a banquet hall in Murree-Bhurban that combines mountain scenery with a professional event setup? Himalaya Villas and Resort offers a dedicated banquet hall in Bhurban designed for weddings, engagements, corporate functions, and family celebrations, all set against the pine-covered hills of the Murree region."
   ],
   sections: [
     {
@@ -1111,13 +1106,13 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "Banquet Halls With Accommodation in Murree-Bhurban",
       paragraphs: [
-        "Guest Rooms and Private Villas — One advantage of hosting an event at Himalaya Villas & Resorts is that guest rooms and villas are available on-site, so out-of-town guests don't need to book separate hotels.",
+        "Guest Rooms and Private Villas — One advantage of hosting an event at Himalaya Villas and Resort is that guest rooms and villas are available on-site, so out-of-town guests don't need to book separate hotels.",
         "Accommodation for Families — Villas suit families or wedding parties who want private space beyond a standard hotel room.",
         "Stay and Event Packages — Combining the hall booking with on-site accommodation can simplify logistics for multi-day events like weddings."
       ],
       image: "/assets/villa-exterior.jpg",
       links: [
-        { paragraph: 0, text: "Himalaya Villas & Resorts", href: "/villas" }
+        { paragraph: 0, text: "Himalaya Villas and Resort", href: "/villas" }
       ]
     },
     {
@@ -1136,7 +1131,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Hall Rental and Event Packages — Hall-only rental and all-inclusive packages (hall, catering, and décor) are usually priced differently — worth clarifying when requesting a quote.",
         "Catering and Decoration Costs — Catering is typically billed per head, while decoration costs vary based on theme complexity.",
         "Additional Services and Charges — Sound systems, extended hours, and extra staff may carry additional charges beyond the base package.",
-        "For exact current rates, contact Himalaya Villas & Resorts directly, since pricing can change by season."
+        "For exact current rates, contact Himalaya Villas and Resort directly, since pricing can change by season."
       ],
       image: "/assets/why-villa-garden.jpg",
     },
@@ -1184,13 +1179,13 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ]
     },
     {
-      heading: "Why Choose Himalaya Villas & Resorts for Your Event?",
+      heading: "Why Choose Himalaya Villas and Resort for Your Event?",
       paragraphs: [
-        "Himalaya Villas & Resorts brings together a banquet hall, on-site villas, and a Bhurban location in one venue — reducing the coordination usually needed between a separate hall, hotel, and catering vendor. For hosts who want their guests to enjoy the mountain setting beyond just the event itself, having accommodation on the same property is a practical advantage."
+        "Himalaya Villas and Resort brings together a banquet hall, on-site villas, and a Bhurban location in one venue — reducing the coordination usually needed between a separate hall, hotel, and catering vendor. For hosts who want their guests to enjoy the mountain setting beyond just the event itself, having accommodation on the same property is a practical advantage."
       ],
       image: "/assets/himalaya-villas-function-hall.png",
       links: [
-        { paragraph: 0, text: "Himalaya Villas & Resorts", href: "/" }
+        { paragraph: 0, text: "Himalaya Villas and Resort", href: "/" }
       ]
     },
     {
@@ -1206,7 +1201,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   ],
   faqs: [
     {
-      q: "Does Himalaya Villas & Resorts offer both indoor and outdoor event spaces?",
+      q: "Does Himalaya Villas and Resort offer both indoor and outdoor event spaces?",
       a: "Yes, the property offers an indoor banquet hall along with outdoor areas that can be used depending on the event and weather conditions."
     },
     {
@@ -1267,9 +1262,9 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       image: "/assets/villa-honeymoon-real.jpg",
     },
     {
-      heading: "Himalaya Villas & Resorts — Private Wedding Reception Setup",
+      heading: "Himalaya Villas and Resort — Private Wedding Reception Setup",
       paragraphs: [
-        "Himalaya Villas & Resorts in Bhurban offers a fully private and highly customizable wedding reception experience designed for families who prioritize exclusivity, elegance, and seamless event management.",
+        "Himalaya Villas and Resort in Bhurban offers a fully private and highly customizable wedding reception experience designed for families who prioritize exclusivity, elegance, and seamless event management.",
         "The venue provides villa-based accommodation alongside reception setups, allowing guests to stay on-site and enjoy a complete destination wedding experience without travel between venues.",
         "Unlike traditional banquet halls, this setup gives families control over timing, space usage, and guest flow, making it easier to manage multi-day events and diverse cultural requirements.",
         "Services include professional event planning support, premium catering arrangements, décor customization, seating layouts, lighting setups, and full on-ground coordination for smooth execution from start to finish."
@@ -1299,7 +1294,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "Wedding Reception Costs in Murree (2026 Guide)",
       paragraphs: [
         "The cost of wedding receptions in Murree and Bhurban depends on multiple factors including venue type, guest count, décor complexity, catering selection, and duration of the event.",
-        "Small to mid-sized receptions typically start from PKR 200,000–500,000 depending on the level of customization and services included.",
+        "Small to mid-sized receptions are priced according to the level of customization and services included, so ask each venue for a written quote.",
         "Luxury destination weddings in Bhurban can range significantly higher, especially when accommodation, multi-day arrangements, and premium décor setups are included.",
         "Due to high seasonal demand, particularly in spring and summer wedding months, early booking is strongly recommended to secure preferred dates and better pricing options."
       ],
@@ -1310,7 +1305,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   faqs: [
     {
       q: "What are the best wedding reception venues in Bhurban?",
-      a: "Himalaya Villas & Resorts is among the top choices for private wedding receptions in Bhurban due to its villa-style setup, privacy-focused environment, and scenic mountain views that enhance the overall celebration experience."
+      a: "Himalaya Villas and Resort is among the top choices for private wedding receptions in Bhurban due to its villa-style setup, privacy-focused environment, and scenic mountain views that enhance the overall celebration experience."
     },
     {
       q: "Can I host a destination wedding in Murree or Bhurban?",
@@ -1318,7 +1313,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     },
     {
       q: "How much does a wedding reception cost in Bhurban?",
-      a: "Costs vary based on guest count, venue type, and services, but typically range from PKR 200,000 to several lakhs for premium and fully customized luxury wedding setups."
+      a: "Costs vary based on guest count, venue type, and services, and are quoted per event. At Himalaya Villas and Resort, wedding arrangements are priced on request — ask on WhatsApp."
     },
     {
       q: "Do Bhurban venues provide accommodation for guests?",
@@ -1338,7 +1333,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "Why Murree Attracts So Many Visitors Every Year",
       paragraphs: [
-        "Murree sits at around 7,500 feet, tucked into the Galyat hills, and it's close enough to Islamabad and Rawalpindi that people treat it almost like a weekend backyard. On a good day, the drive takes under two hours. On a bad day — Eid weekend, first snowfall, a public holiday — it can take four times that.",
+        "Murree sits at around 7,500 feet, tucked into the Galyat hills, and it's close enough to Islamabad and Rawalpindi that people treat it almost like a weekend backyard. On a good day, the drive to Bhurban takes about 1 hour 20 minutes. On a bad day — Eid weekend, first snowfall, a public holiday — it can take four times that.",
         "That closeness is both the appeal and the problem. Because it's so easy to reach, Murree gets crowded fast, especially around Mall Road. The town itself is small, so a resort's exact location changes the entire experience — five minutes can be the difference between hearing traffic all night and actually sleeping.",
         "A few things that specifically drive the crowds year after year:",
         "The short travel time from twin cities means even a single free day is enough to justify a trip — Cooler weather in summer makes it an easy escape from Islamabad's and Rawalpindi's heat — Snowfall in winter turns it into one of the most searched destinations in Pakistan almost overnight — It's become a default \"quick getaway\" for office weekends, family outings, and college trips alike"
@@ -1395,7 +1390,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "Rooms vs. Villas — What's Actually the Difference",
       paragraphs: [
         "Murree accommodation generally breaks down into standard hotel rooms, deluxe rooms with a bit more space and furnishing, and private villas. Villas are essentially self-contained units — separate bedrooms, a living area, sometimes a small kitchen — which make a real difference if you're not travelling solo.",
-        "Himalaya Villas & Resorts works specifically on this villa model rather than standard hotel rooms. The idea is straightforward: give guests their own private space instead of squeezing them into a room that opens onto a shared hallway with strangers."
+        "Himalaya Villas and Resort works specifically on this villa model rather than standard hotel rooms. The idea is straightforward: give guests their own private space instead of squeezing them into a room that opens onto a shared hallway with strangers."
       ],
       image: "/assets/why-villa-private.jpg",
     },
@@ -1427,9 +1422,9 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       image: "/assets/gallery-balcony.jpg",
     },
     {
-      heading: "Why People Choose Himalaya Villas & Resorts",
+      heading: "Why People Choose Himalaya Villas and Resort",
       paragraphs: [
-        "Himalaya Villas & Resorts isn't trying to be everything to everyone — it's built around one idea: private villa stays instead of standard hotel rooms. For families who don't want to split up, couples who want actual privacy, or small groups travelling together, that layout just works better than a row of hotel doors along a corridor.",
+        "Himalaya Villas and Resort isn't trying to be everything to everyone — it's built around one idea: private villa stays instead of standard hotel rooms. For families who don't want to split up, couples who want actual privacy, or small groups travelling together, that layout just works better than a row of hotel doors along a corridor.",
         "The focus stays on the details that actually affect a hill-station stay:",
         "Proper heating during winter: not a single heater is expected to warm an entire villa — Consistent upkeep and housekeeping, rather than a one-time first-impression polish — A location that keeps Murree's main spots within reach without putting you right in the middle of the crowd",
         "If a villa-style stay fits what you're looking for in 2026, it's worth getting in touch directly to check availability for your dates."
@@ -1470,7 +1465,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
 
 "himalaya-villas-function-hall-bhurban-murree": {
   intro: [
-    "Himalaya Villas & Resorts Function Hall in Bhurban Murree is a premium event space designed for weddings, corporate gatherings, and private celebrations. It is built for clients who want a luxury, private, and fully managed event experience in the mountains.",
+    "Himalaya Villas and Resort Function Hall in Bhurban Murree is a premium event space designed for weddings, corporate gatherings, and private celebrations. It is built for clients who want a luxury, private, and fully managed event experience in the mountains.",
     "Set in a scenic mountain environment surrounded by pine forests and natural landscapes, it offers a combination of indoor elegance and outdoor beauty that enhances every type of celebration.",
     "Unlike traditional city venues, this function hall provides a destination-style experience where guests enjoy privacy, cooler weather, and a calm environment that makes events more memorable and visually stunning."
   ],
@@ -1479,7 +1474,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "A Premium Function Hall in Bhurban",
       paragraphs: [
-        "The function hall at Himalaya Villas & Resorts is designed for high-end events with a strong focus on privacy, comfort, and scenic surroundings. It provides a controlled environment where every detail of the event can be managed professionally.",
+        "The function hall at Himalaya Villas and Resort is designed for high-end events with a strong focus on privacy, comfort, and scenic surroundings. It provides a controlled environment where every detail of the event can be managed professionally.",
         "It is suitable for small, medium, and semi-large gatherings including weddings, receptions, engagement ceremonies, and corporate events, making it a versatile venue for different client needs.",
         "The layout is flexible and can be adjusted based on event type, allowing planners to create both formal seating arrangements and more creative, theme-based setups depending on requirements."
       ],
@@ -1506,7 +1501,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       paragraphs: [
         "Bhurban is one of Pakistan’s most sought-after event destinations due to its peaceful environment, cool mountain climate, and natural scenic beauty that enhances every celebration.",
         "Its location away from city congestion provides privacy and exclusivity, making it ideal for luxury weddings and high-end private gatherings.",
-        "Guests also benefit from nearby accommodation options within Himalaya Villas & Resorts, allowing them to stay close to the event venue and enjoy a complete destination experience without travel inconvenience."
+        "Guests also benefit from nearby accommodation options within Himalaya Villas and Resort, allowing them to stay close to the event venue and enjoy a complete destination experience without travel inconvenience."
       ],
       image: "/assets/why-villa-view.jpg",
     },
@@ -1514,12 +1509,12 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
 
   faqs: [
     {
-      q: "What is Himalaya Villas & Resorts Function Hall used for?",
+      q: "What is Himalaya Villas and Resort Function Hall used for?",
       a: "It is used for weddings, receptions, mehndi events, corporate gatherings, engagement ceremonies, and private celebrations in a premium mountain setting."
     },
     {
       q: "Is accommodation available at the venue?",
-      a: "Yes, guests can stay at Himalaya Villas & Resorts along with attending events, making it ideal for destination weddings and multi-day functions."
+      a: "Yes, guests can stay at Himalaya Villas and Resort along with attending events, making it ideal for destination weddings and multi-day functions."
     },
     {
       q: "How many guests can the function hall accommodate?",
@@ -1603,7 +1598,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
 
 "events-venue-himalaya-villas-murree-bhurban": {
   intro: [
-    "Himalaya Villas & Resorts Events Venue in Murree & Bhurban is a premium destination for weddings, corporate events, and private celebrations. It is designed for clients who want a luxury mountain setting combined with privacy, exclusivity, and professionally managed event execution.",
+    "Himalaya Villas and Resort Events Venue in Murree & Bhurban is a premium destination for weddings, corporate events, and private celebrations. It is designed for clients who want a luxury mountain setting combined with privacy, exclusivity, and professionally managed event execution.",
     "Surrounded by pine forests and panoramic mountain views, the venue offers a rare combination of natural beauty and high-end hospitality. It is suitable for both intimate gatherings and large-scale celebrations, making it one of the most flexible event spaces in the Bhurban region.",
     "Unlike conventional city banquet halls, this venue provides a complete destination experience where guests can stay on-site, celebrate events, and enjoy the peaceful environment of Bhurban without interruptions or logistical stress."
   ],
@@ -1612,7 +1607,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "Premium Event Venue in Bhurban",
       paragraphs: [
-        "The events venue at Himalaya Villas & Resorts is designed with versatility in mind, allowing it to host a wide range of gatherings including weddings, receptions, corporate retreats, and private celebrations. The layout can be adapted for both formal seating arrangements and open-style event setups depending on the occasion.",
+        "The events venue at Himalaya Villas and Resort is designed with versatility in mind, allowing it to host a wide range of gatherings including weddings, receptions, corporate retreats, and private celebrations. The layout can be adapted for both formal seating arrangements and open-style event setups depending on the occasion.",
         "Its location in Bhurban provides a naturally elevated and private environment, away from the congestion of Murree town. This makes it especially suitable for guests who value exclusivity and a distraction-free celebration experience.",
         "The venue is structured to support both indoor and semi-outdoor configurations, allowing event planners to design experiences that match seasonal conditions, guest size, and cultural requirements while maintaining comfort and elegance throughout the event."
       ],
@@ -1636,9 +1631,9 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       image: "/assets/amenities-interior-real.jpg",
     },
     {
-      heading: "Why Choose Himalaya Villas & Resorts for Events",
+      heading: "Why Choose Himalaya Villas and Resort for Events",
       paragraphs: [
-        "Himalaya Villas & Resorts stands out because it combines luxury accommodation with a fully equipped event venue, allowing guests to stay on-site and participate in multi-day celebrations without travel inconvenience.",
+        "Himalaya Villas and Resort stands out because it combines luxury accommodation with a fully equipped event venue, allowing guests to stay on-site and participate in multi-day celebrations without travel inconvenience.",
         "This integrated setup is especially valuable for destination weddings where Mehndi, Barat, and reception events are spread across multiple days. Guests can remain within the same property throughout the entire celebration.",
         "In addition to convenience, the venue offers privacy, scenic views, and personalized service, making it one of the most complete event solutions in Bhurban for both families and corporate clients."
       ],
@@ -1649,11 +1644,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   faqs: [
     {
       q: "What types of events can be hosted here?",
-      a: "Weddings, corporate events, private parties, engagements, receptions, and multi-day destination celebrations can all be hosted at Himalaya Villas & Resorts Events Venue."
+      a: "Weddings, corporate events, private parties, engagements, receptions, and multi-day destination celebrations can all be hosted at Himalaya Villas and Resort Events Venue."
     },
     {
       q: "Is accommodation available with the event venue?",
-      a: "Yes, guests can stay at Himalaya Villas & Resorts while attending events, making it ideal for destination weddings and multi-day functions without the need for external hotel arrangements."
+      a: "Yes, guests can stay at Himalaya Villas and Resort while attending events, making it ideal for destination weddings and multi-day functions without the need for external hotel arrangements."
     },
     {
       q: "Can the venue handle corporate retreats?",
@@ -1670,32 +1665,32 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
 
   "why-people-choose-himalaya-villas-resorts-in-murree": {
     intro: [
-      "Murree has no shortage of hotels. Mall Road alone is lined with them, and Bhurban has its share of established names too. So when a private villa property like Himalaya Villas & Resorts keeps showing up in family trip recommendations, wedding planning groups, and repeat-guest reviews, it's worth asking what's actually different about it.",
+      "Murree has no shortage of hotels. Mall Road alone is lined with them, and Bhurban has its share of established names too. So when a private villa property like Himalaya Villas and Resort keeps showing up in family trip recommendations, wedding planning groups, and repeat-guest reviews, it's worth asking what's actually different about it.",
       "The short answer: it isn't really competing as a hotel. It's built around a different idea — private villas where multiple groups and families can stay at the same time, set inside a pine and cedar forest above Bhurban. That single design choice explains most of why guests keep choosing it over a standard hotel room.",
-      "This guide breaks down what Himalaya Villas & Resorts actually offers, who it suits best, what past guests say, and what to check before you book — based on the property's own details, verified listings, and guest reviews.",
+      "This guide breaks down what Himalaya Villas and Resort actually offers, who it suits best, what past guests say, and what to check before you book — based on the property's own details, verified listings, and guest reviews.",
     ],
     sections: [
       {
-        heading: "Himalaya Villas & Resorts Bhurban — What Makes This Murree Villa Stay Different",
+        heading: "Himalaya Villas and Resort Bhurban — What Makes This Murree Villa Stay Different",
         paragraphs: [
-          "Murree has no shortage of hotels — but a private villa estate where multiple groups and families can stay at the same time is a fundamentally different category of stay. That's the core idea behind Himalaya Villas & Resorts in Bhurban.",
+          "Murree has no shortage of hotels — but a private villa estate where multiple groups and families can stay at the same time is a fundamentally different category of stay. That's the core idea behind Himalaya Villas and Resort in Bhurban.",
         ],
         image: "/assets/why-villa-private.jpg",
       },
       {
-        heading: "Where Himalaya Villas & Resorts Is Located",
+        heading: "Where Himalaya Villas and Resort Is Located",
         paragraphs: [
           "The property sits in Mohra Iswal, near Kashmiri Bazar, in Bhurban — one of the more forested and elevated pockets of the Murree hills, roughly 6,800 feet above sea level. Bhurban itself sits a short drive from Murree's Mall Road, but the character is completely different: fewer crowds, denser pine cover, and quieter roads.",
-          "For context, Bhurban is also home to PC Hotel Bhurban, the area's established international-brand hotel. Himalaya Villas & Resorts sits in the same general belt of forest but operates on a private-estate model rather than a hotel-room model — more on that distinction below.",
-          "If you're driving from Islamabad, the resort is roughly 55–60 miles away, which typically takes about 2 to 2.5 hours depending on traffic through Murree's hill roads.",
+          "For context, Bhurban is also home to PC Hotel Bhurban, the area's established international-brand hotel. Himalaya Villas and Resort sits in the same general belt of forest but operates on a private-estate model rather than a hotel-room model — more on that distinction below.",
+          "If you're driving from Islamabad, the resort typically takes about 1 hour 20 minutes, depending on traffic through Murree's hill roads.",
         ],
         image: "/assets/gallery-exterior.jpg",
       },
       {
         heading: "What Makes It Different From a Regular Hotel",
         paragraphs: [
-          "A standard hotel sells you a room. You share the lobby, the restaurant, the parking, and often the corridor with other guests. Himalaya Villas & Resorts works differently — when you book, you're booking an entire villa (or, for larger groups, the full multi-villa estate), and for the duration of your stay, that space belongs only to your group.",
-          "That includes: private bedrooms with en-suite bathrooms; a private terrace or balcony with valley and pine-forest views; shared common areas (living room, dining space) used only by your party; and access to outdoor amenities — bonfire terrace, BBQ pavilion, garden or forest trail areas — without other guests around.",
+          "A standard hotel sells you a room. You share the lobby, the restaurant, the parking, and often the corridor with other guests. Himalaya Villas and Resort works differently — when you book, you're booking an entire villa (or, for larger groups, the full multi-villa estate), and for the duration of your stay, that space belongs only to your group.",
+          "That includes: private bedrooms with en-suite bathrooms; a private terrace or balcony with valley and pine-forest views; shared common areas (living room, dining space) used only by your party; and access to the estate's outdoor amenities — bonfire terrace, BBQ pavilion, garden or forest trail areas — shared with the other families staying, or with no one else if you book the full estate.",
           "For a family reunion, a group of friends, or a small wedding party, this matters more than it sounds. You're not managing noise from neighboring rooms, competing for breakfast seating, or explaining to toddlers why they can't run around the lobby. The villa is the whole stay.",
           "It's worth being clear-eyed about the trade-off too: a private villa estate isn't the same as an internationally star-rated hotel, and it doesn't carry a hotel star classification. What it offers instead is privacy, space, and a self-contained experience — which is exactly why many guests compare it favorably to a hotel room rather than trying to fit it into the same category.",
         ],
@@ -1711,11 +1706,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         image: "/assets/villa-presidential-real.jpg",
       },
       {
-        heading: "Who Himalaya Villas & Resorts Actually Suits",
+        heading: "Who Himalaya Villas and Resort Actually Suits",
         paragraphs: [
           "Families and multi-generational groups — private bedrooms, shared living space, and no need to coordinate around other hotel guests make this a natural fit for families traveling with kids or elderly relatives. The four-bedroom villa configurations in particular are designed around this.",
           "Wedding parties and small events — the property markets itself directly as a wedding venue, with the pine-forest backdrop and private outdoor space (bonfire terrace, BBQ pavilion) giving it a setting that's hard to replicate in a hotel banquet hall.",
-          "Groups of friends or corporate retreats — booking an entire villa estate for one group works well for company offsites or friend groups who want to actually spend time together rather than scatter across separate hotel floors.",
+          "Groups of friends or corporate retreats — booking the full estate for one group works well for company offsites or friend groups who want to actually spend time together rather than scatter across separate hotel floors.",
           "Couples looking for a quieter, more private escape — the flagship villa with its private terrace and is aimed at guests who want something closer to a private retreat than a standard hotel room.",
           "Who it's less suited to: solo travelers on a tight budget, or guests who specifically want hotel amenities like a 24-hour front desk, an on-site gym, or a large multi-restaurant setup. Those are hotel-category features, and a private villa estate isn't built around them.",
         ],
@@ -1723,7 +1718,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Things to Know Before You Book",
         paragraphs: [
-          "Damage deposit: A refundable cash deposit (commonly cited around PKR 10,000) is required on arrival and reimbursed at check-out, subject to a property inspection. Bring cash for this.",
+          "Damage deposit: A refundable cash deposit is required on arrival and reimbursed at check-out, subject to a property inspection. Confirm the amount when you book and bring cash for this.",
           "Advance booking matters: Multiple guest reviews specifically recommend booking early, especially for weekends and peak season (summer weekends and snowfall periods in winter), since villas can fill up fast.",
           "Language: Reception staff primarily communicate in Urdu — English is generally understood for basic hospitality communication, but confirm ahead if this matters to your group.",
           "Loyalty programs: As a private villa estate rather than a hotel chain, it doesn't participate in hotel loyalty or points programs (like Marriott Bonvoy).",
@@ -1733,7 +1728,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Bhurban vs. Mall Road: Why Location Changes the Experience",
         paragraphs: [
-          "Mall Road is Murree's commercial center — shops, street food, crowds, and the classic hill-station bustle. Bhurban, where Himalaya Villas & Resorts is based, is a forested ridge a short drive away, known for quieter roads, pine and cedar cover, and panoramic views rather than foot traffic.",
+          "Mall Road is Murree's commercial center — shops, street food, crowds, and the classic hill-station bustle. Bhurban, where Himalaya Villas and Resort is based, is a forested ridge a short drive away, known for quieter roads, pine and cedar cover, and panoramic views rather than foot traffic.",
           "Most guests who choose Bhurban over Mall Road are prioritizing the natural setting and a slower pace over walkability to shops. If your trip is about relaxing, hosting an event, or spending real time as a group rather than browsing markets, Bhurban's setting tends to suit that better — and it's still a short drive from Mall Road if you want a market day out.",
         ],
         image: "/assets/gallery-balcony.jpg",
@@ -1752,7 +1747,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Conclusion",
         paragraphs: [
-          "People choose Himalaya Villas & Resorts over a standard Murree hotel mainly because of one structural difference: privacy through exclusivity. You're not booking a room in a shared building — you're booking a forested villa (or estate) that belongs entirely to your group for the length of your stay, with the space, service, and setting to match.",
+          "People choose Himalaya Villas and Resort over a standard Murree hotel mainly because of one structural difference: privacy through exclusivity. You're not booking a room in a shared building — you're booking a forested villa (or estate) that belongs entirely to your group for the length of your stay, with the space, service, and setting to match.",
           "It won't suit every traveler — solo budget trips or guests wanting classic hotel infrastructure should look elsewhere. But for families, wedding parties, and groups who want to actually spend their trip together rather than split across hotel floors, it's a genuinely different category of stay in the Murree hills, backed by consistent guest feedback on the setting, food, and staff attentiveness.",
           "If you're planning a stay, the practical advice from past guests is simple: book early, bring cash for the deposit, and confirm your group size and villa configuration directly with the property before you travel.",
         ],
@@ -1761,7 +1756,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     faqs: [
       {
         q: "How far is it from Islamabad?",
-        a: "Around 55–60 miles, typically a 2 to 2.5-hour drive depending on traffic and road conditions through the Murree hills.",
+        a: "Typically about a 1 hour 20 minute drive, depending on traffic and road conditions through the Murree hills.",
       },
       {
         q: "Is it good for families with children?",
@@ -1780,13 +1775,13 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   "villas-in-murree-pakistan-booking-guide": {
     intro: [
       "If you've been searching for villas in Murree, Pakistan, you already know the struggle: hundreds of listings, vague photos, and no real way to tell which property actually delivers privacy, comfort, and mountain views versus which one is just a crowded guesthouse with a fancy name. This guide cuts through that confusion and walks you through everything you need to know before booking a villa in Murree — pricing, seasons, what to look for, and how the booking process actually works.",
-      "We manage Himalaya Villas & Resorts in Bhurban, Murree, so everything here comes from direct, on-ground experience — not guesswork pulled from a travel aggregator. Let's get into it.",
+      "We manage Himalaya Villas and Resort in Bhurban, Murree, so everything here comes from direct, on-ground experience — not guesswork pulled from a travel aggregator. Let's get into it.",
     ],
     sections: [
       {
         heading: "Why Murree Is Pakistan's Go-To Villa Destination",
         paragraphs: [
-          "Murree sits in the Galyat region of the Pir Panjal range, roughly 1,700 meters above sea level and about a 1.5 to 2-hour drive from Islamabad. That short distance from the capital is exactly why it's become the country's most visited hill station — people can leave the heat and dust of the plains behind and be sitting on a mountain terrace by lunchtime.",
+          "Murree sits in the Galyat region of the Pir Panjal range, roughly 1,700 meters above sea level and about 1 hour 20 minutes from Islamabad by road to Bhurban. That short distance from the capital is exactly why it's become the country's most visited hill station — people can leave the heat and dust of the plains behind and be sitting on a mountain terrace by lunchtime.",
           "What makes Murree different from other hill destinations is the mix of accessibility and scenery. You get pine and cedar forests, cool weather almost year-round, and panoramic views of the Himalayan foothills, without needing a full day of travel to reach it. Bhurban, a few kilometers from Murree's Mall Road, is especially popular for villa stays because it offers the same mountain views with far less crowding and traffic than the main town.",
           "For families, couples, and event planners, a private villa in Murree solves a problem that standard hotel rooms can't: space, privacy, and the ability to control your own environment during a trip.",
         ],
@@ -1796,16 +1791,16 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         heading: 'What Actually Defines a "Villa" in Murree',
         paragraphs: [
           'The word "villa" gets used loosely across booking sites in Pakistan, so it\'s worth being precise. A genuine villa stay should give you: a private or semi-private structure, not just a room off a shared hotel corridor; dedicated outdoor space — a terrace, balcony, or garden; the option to book multiple rooms or an entire property together; and consistent hospitality standards (housekeeping, breakfast, security) similar to a resort.',
-          "At Himalaya Villas & Resorts, this is built into how the property is structured. Instead of one large hotel block, the estate is organized into distinct villa collections — Himalaya Apartments, Rakaposhi Villa, and Himalaya Luxury Villas — each designed for a different kind of stay, from a quiet couple's getaway to a full group booking for a wedding or family reunion.",
+          "At Himalaya Villas and Resort, this is built into how the property is structured. Instead of one large hotel block, the estate is organized into distinct villa collections — Himalaya Apartments, Rakaposhi Villa, and Himalaya Luxury Villas — each designed for a different kind of stay, from a quiet couple's getaway to a full group booking for a wedding or family reunion.",
         ],
       },
       {
-        heading: "Types of Villas and Rooms Available at Himalaya Villas & Resorts",
+        heading: "Types of Villas and Rooms Available at Himalaya Villas and Resort",
         paragraphs: [
           "Understanding the accommodation categories will save you time when you're ready to book. Here's how the property is laid out.",
           "Himalaya Apartments — built for couples and small families who want a warm, homely stay with mountain-facing windows. Single Luxury Room: PKR 27,000/night. Complete Apartment (2 bedrooms + living area): PKR 60,000/night.",
-          "Rakaposhi Villa — the signature villa collection, offering both individual rooms and a full-villa buyout option for larger groups. Single Executive Room: PKR 16,500/night. Executive Suite (2 rooms + private TV lounge): PKR 30,000/night. Complete Villa (5 executive rooms): PKR 70,000/night. The Rakaposhi Executive Room is the most budget-friendly option on the property. At PKR 16,500 per night, it still includes a private terrace, mountain views, and breakfast — a genuinely useful option if you're comparing cheap hotels in Murree against a full luxury stay and don't want to compromise on quality.",
-          "Himalaya Luxury Villas — the flagship residences, ranging from a cozy attic room to a full four-bedroom villa for celebrations. Attic Room: PKR 27,000/night. Single Luxury Room: PKR 27,000/night. Luxury Suite (1 & 2): PKR 50,000/night. Complete Villa (4 bedrooms, private garden): PKR 99,000/night.",
+          "Rakaposhi Villa — the signature villa collection, offering both individual rooms and a full-villa buyout option for larger groups. Single Executive Room: PKR 16,000/night. Executive Suite (2 rooms + private TV lounge): PKR 45,000/night. Complete Villa (5 executive rooms): PKR 70,000/night. The Rakaposhi Executive Room is the most budget-friendly option on the property. At PKR 16,000 per night, it still includes a private terrace, mountain views, and breakfast — a genuinely useful option if you're comparing cheap hotels in Murree against a full luxury stay and don't want to compromise on quality.",
+          "Himalaya Luxury Villas — the flagship residences, ranging from a cozy attic room to a full four-bedroom villa for celebrations. Attic Room: PKR 27,000/night. Single Luxury Room: PKR 27,000/night. Luxury Suite (1 & 2): PKR 35,000/night. Complete Villa (4 bedrooms, private garden): PKR 99,000/night.",
           "All rates include complimentary breakfast for two guests per room, with a maximum of three persons per room (an extra mattress can be added for an additional charge). If you're planning a group trip, booking a Complete Villa — either the 5-room Rakaposhi or the 4-bedroom Luxury Villa — usually works out more practical and more private than booking several separate rooms at a hotel.",
         ],
         image: "/assets/villa-presidential-real.jpg",
@@ -1822,15 +1817,15 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         image: "/assets/blog-bhurban-sunset-mountains.png",
       },
       {
-        heading: "How to Book a Villa at Himalaya Villas & Resorts — Step by Step",
+        heading: "How to Book a Villa at Himalaya Villas and Resort — Step by Step",
         paragraphs: [
           "Booking doesn't need to be complicated. Here's the process we recommend to guests.",
           "Step 1: Decide What You Actually Need — Before looking at specific villas, figure out your group size and purpose. A couple's weekend trip needs a very different setup than a 15-person family wedding. This single decision narrows your options faster than browsing every listing.",
           "Step 2: Choose the Right Collection — Couples or small families → Himalaya Apartments. Groups wanting flexibility between single rooms and a full villa → Rakaposhi Villa. Larger celebrations, weddings, or a premium full-villa experience → Himalaya Luxury Villas.",
           "Step 3: Check Real-Time Availability — Since villa inventory is limited compared to a large hotel, availability shifts quickly during peak weekends. Reach out early rather than assuming rooms will be open.",
           "Step 4: Confirm Dates and Guest Count — Be specific about check-in and check-out dates and total number of guests, especially if you need extra mattresses. This avoids last-minute surprises at check-in.",
-          "Step 5: Book Directly — You can check availability and book directly through Himalaya Villas & Resorts' website or via WhatsApp. Direct booking is the most reliable way to confirm pricing, ask questions about your specific villa, and get real-time answers from the concierge team, which is available 24/7.",
-          "Step 6: Plan Your Arrival — Himalaya Villas & Resorts is located in Bhurban, a short scenic drive from Murree's Mall Road. This gives you quick access to Murree's markets, viewpoints, and street food, while still returning to a quiet, private estate rather than a crowded hotel strip. If you're driving from Islamabad, expect roughly 1.5 to 2 hours depending on traffic and weather.",
+          "Step 5: Book Directly — You can check availability and book directly through Himalaya Villas and Resort' website or via WhatsApp. Direct booking is the most reliable way to confirm pricing, ask questions about your specific villa, and get real-time answers from the concierge team, which is available 24/7.",
+          "Step 6: Plan Your Arrival — Himalaya Villas and Resort is located in Bhurban, a short scenic drive from Murree's Mall Road. This gives you quick access to Murree's markets, viewpoints, and street food, while still returning to a quiet, private estate rather than a crowded hotel strip. If you're driving from Islamabad, expect about 1 hour 20 minutes depending on traffic and weather.",
         ],
       },
       {
@@ -1847,7 +1842,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Villas for Weddings and Events in Murree",
         paragraphs: [
-          "Murree's cedar forests and mountain backdrops have made it one of Pakistan's most requested destination wedding locations. At Himalaya Villas & Resorts, the estate includes expansive lawns and open terraces designed specifically for outdoor celebrations, with an in-house team that handles décor, catering, and full event coordination from planning through the final toast.",
+          "Murree's cedar forests and mountain backdrops have made it one of Pakistan's most requested destination wedding locations. At Himalaya Villas and Resort, the estate includes expansive lawns and open terraces designed specifically for outdoor celebrations, with an in-house team that handles décor, catering, and full event coordination from planning through the final toast.",
           "If you're organizing a wedding, engagement, or corporate offsite, it's worth reaching out well in advance — often 2–3 months ahead for peak wedding season (spring and autumn) — since event dates require more setup time than a standard overnight stay.",
         ],
         image: "/assets/himalaya-banquet.png",
@@ -1859,7 +1854,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Families generally do best in the Himalaya Apartments or a Complete Villa, where there's a shared living area, complimentary breakfast for the group, and a gated, secure property for kids to move around safely.",
           "Couples tend to prefer a single luxury room or suite with a private terrace — quiet, mountain-facing, and away from group activity.",
           "Corporate groups benefit from booking a full villa buyout, which keeps the team together, provides a distraction-free environment for meetings, and avoids the noise of a shared commercial hotel.",
-          "Budget-conscious travelers shouldn't assume villas are out of reach. The Rakaposhi Single Executive Room at PKR 16,500/night is a realistic option even if your search started with \"cheap hotels in Murree\" — it still includes a private terrace, mountain views, and breakfast.",
+          "Budget-conscious travelers shouldn't assume villas are out of reach. The Rakaposhi Single Executive Room at PKR 16,000/night is a realistic option even if your search started with \"cheap hotels in Murree\" — it still includes a private terrace, mountain views, and breakfast.",
         ],
       },
       {
@@ -1876,18 +1871,18 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Conclusion",
         paragraphs: [
-          "Choosing a villa in Murree comes down to matching the property to your actual travel purpose — whether that's a quiet couple's retreat, a family holiday, or a full-scale wedding celebration. Himalaya Villas & Resorts in Bhurban offers all three, structured across Himalaya Apartments, Rakaposhi Villa, and Himalaya Luxury Villas, with transparent pricing and direct booking support so you know exactly what you're getting before you arrive.",
-          "If you're planning a trip to Murree and want a private, mountain-view villa rather than a standard hotel room, check availability at Himalaya Villas & Resorts or reach the team directly on WhatsApp to confirm your dates.",
+          "Choosing a villa in Murree comes down to matching the property to your actual travel purpose — whether that's a quiet couple's retreat, a family holiday, or a full-scale wedding celebration. Himalaya Villas and Resort in Bhurban offers all three, structured across Himalaya Apartments, Rakaposhi Villa, and Himalaya Luxury Villas, with transparent pricing and direct booking support so you know exactly what you're getting before you arrive.",
+          "If you're planning a trip to Murree and want a private, mountain-view villa rather than a standard hotel room, check availability at Himalaya Villas and Resort or reach the team directly on WhatsApp to confirm your dates.",
         ],
       },
     ],
     faqs: [
       {
         q: "What is the price range for villas in Murree?",
-        a: "At Himalaya Villas & Resorts, individual rooms start at PKR 16,500/night (Rakaposhi Single Executive Room), while a full villa buyout ranges from PKR 70,000/night (5-room Rakaposhi Villa) to PKR 99,000/night (4-bedroom Luxury Villa with private garden). All rates include breakfast for two guests per room.",
+        a: "At Himalaya Villas and Resort, individual rooms start at PKR 16,000/night (Rakaposhi Single Executive Room), while a full villa buyout ranges from PKR 70,000/night (5-room Rakaposhi Villa) to PKR 99,000/night (4-bedroom Luxury Villa with private garden). All rates include breakfast for two guests per room.",
       },
       {
-        q: "Is Himalaya Villas & Resorts suitable for a family trip?",
+        q: "Is Himalaya Villas and Resort suitable for a family trip?",
         a: "Yes. The Himalaya Apartments collection is specifically designed for families, with a shared living area, mountain-facing windows, and a gated, secure property. Larger families can also book a Complete Villa for more space and privacy.",
       },
       {
@@ -1895,7 +1890,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         a: "Yes. Both the Rakaposhi Villa (5 executive rooms) and Himalaya Luxury Villas (4-bedroom villa with private garden) can be booked in full, which works well for weddings, family reunions, and group celebrations.",
       },
       {
-        q: "How far is Himalaya Villas & Resorts from Murree Mall Road?",
+        q: "How far is Himalaya Villas and Resort from Murree Mall Road?",
         a: "The property is located in Bhurban, a short scenic drive from Murree's main Mall Road — close enough for easy access to markets and viewpoints, but far enough to avoid the crowding and traffic of the main town.",
       },
       {
@@ -1907,19 +1902,19 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         a: "Yes. All room and villa rates include complimentary breakfast for two guests per room, with additional charges applying for extra mattresses beyond the standard occupancy.",
       },
       {
-        q: "Are villas at Himalaya Villas & Resorts suitable for weddings?",
+        q: "Are villas at Himalaya Villas and Resort suitable for weddings?",
         a: "Yes. The estate includes large outdoor lawns and terraces designed for destination weddings, along with dedicated event coordination covering décor, catering, and full-day planning support.",
       },
       {
         q: "How do I book a villa directly?",
-        a: "You can check availability and book directly through the Himalaya Villas & Resorts website or via WhatsApp, where the concierge team is available 24/7 to confirm dates, guest count, and pricing.",
+        a: "You can check availability and book directly through the Himalaya Villas and Resort website or via WhatsApp, where the concierge team is available 24/7 to confirm dates, guest count, and pricing.",
       },
     ],
   },
   "best-family-hotels-in-murree": {
     intro: [
       "If you're planning a family trip to Murree, you've probably noticed the same problem everyone runs into: most hotel rooms simply aren't built for families. You end up booking two or three rooms, paying for each one separately, and still ending up with kids sleeping on a rollaway bed while you juggle keys, room service timings, and a shared hallway with strangers.",
-      "Himalaya Villas & Resorts takes a different approach. Instead of a room, your family gets an entire private villa — with its own bedrooms, living space, and terrace — set inside a pine forest in Bhurban, about 6,800 feet above sea level. This guide walks through what that actually means for a family stay, what it costs, who it suits, and what to expect before you book.",
+      "Himalaya Villas and Resort takes a different approach. Instead of a room, your family gets an entire private villa — with its own bedrooms, living space, and terrace — set inside a pine forest in Bhurban, about 6,800 feet above sea level. This guide walks through what that actually means for a family stay, what it costs, who it suits, and what to expect before you book.",
     ],
     sections: [
       {
@@ -1936,16 +1931,16 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         paragraphs: [
           "Himalaya Villas sits in Bhurban, a quieter, higher-altitude area a short drive from central Murree. This matters more than people expect. Mall Road in peak season gets crowded, noisy, and hard to park in — not ideal when you're managing young children or elderly parents.",
           "Bhurban, by contrast, is known for pine forests, cooler temperatures, and panoramic views of the surrounding valleys. In winter, the villa balconies look out over snow-capped peaks. In summer, the same view turns green, with mist rolling through the trees in the early morning — genuinely one of the more memorable parts of staying here.",
-          "If you're travelling from Islamabad, Bhurban is roughly an hour to 90 minutes away depending on traffic, making it an easy weekend escape without a long, winding drive through the busiest part of Murree town.",
+          "If you're travelling from Islamabad, Bhurban is about 1 hour 20 minutes away depending on traffic, making it an easy weekend escape without a long, winding drive through the busiest part of Murree town.",
         ],
         image: "/assets/gallery-reflection.jpg",
       },
   {
   heading: "Affordable Hotel Options in Murree for Families",
   paragraphs: [
-    "An affordable family stay combines spacious rooms, a safe environment and fair pricing. Himalaya Villas & Resorts offers villa-style accommodation where the whole family can stay together comfortably.",
+    "An affordable family stay combines spacious rooms, a safe environment and fair pricing. Himalaya Villas and Resort offers villa-style accommodation where the whole family can stay together comfortably.",
     "Shared living spaces give children room to play and elders room to relax. Staying together in one villa can also be better value than booking several separate hotel rooms. Rates change with season and group size, so it helps to confirm details in advance.",
-    "Contact Himalaya Villas & Resorts for current family rates and available options.",
+    "Contact Himalaya Villas and Resort for current family rates and available options.",
   ],
 
 },
@@ -1954,7 +1949,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         paragraphs: [
           "The view is nice, but families need practicality. Here's what's included at Himalaya Villas that specifically supports a family stay:",
           "Private outdoor space — each villa has its own terrace or balcony, so kids have room to be kids without disturbing other guests. In-villa dining — meals can be served directly in your villa or on the terrace, which is a genuine advantage with young children who don't always want to sit through a formal restaurant meal. All food served is halal, spanning Pakistani and continental options.",
-          "On-site activities — for families with older children or teenagers, the property offers light adventure activities, including a zipline and a rock wall. Personalised attendant service — rather than calling a front desk and waiting, each stay comes with a dedicated attendant for housekeeping, dining requests, and local arrangements. Parking — on-site parking is available, which removes one of the more common frustrations of a Murree trip.",
+          "On-site activities — for families with older children or teenagers, the property offers light outdoor activities, including a full outdoor movie setup. Personalised attendant service — rather than calling a front desk and waiting, each stay comes with a dedicated attendant for housekeeping, dining requests, and local arrangements. Parking — on-site parking is available, which removes one of the more common frustrations of a Murree trip.",
         ],
         image: "/assets/amenities-interior-real.jpg",
       },
@@ -1962,8 +1957,8 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         heading: "What Does a Family Stay at Himalaya Villas Cost?",
         paragraphs: [
           "Pricing at Himalaya Villas is per villa, per night — not per room and not per person. This is a meaningful difference for families, because a single villa rate covers everyone travelling together, rather than multiplying costs across multiple hotel rooms.",
-          "Complete Apartment (2 bedrooms): starting around PKR 45,000 per night — best for small families, or two couples travelling together.",
-          "Full Villa (4 bedrooms): roughly PKR 60,000–95,000 per night — best for larger or extended families, groups of 6–8.",
+          "Complete Apartment (2 bedrooms): PKR 60,000 per night — best for small families, or two couples travelling together.",
+          "Full Villa (4 bedrooms): PKR 99,000 per night — best for larger or extended families, groups of 6–8.",
           "Rates are seasonal. Peak periods — summer school holidays, Eid, and the last week of December — carry higher rates, while shoulder-season stays are noticeably more affordable. Because a villa is shared by the whole family, the effective cost per person is often lower than booking two or three separate hotel rooms for the same group.",
           "Direct bookings through the property typically get priority allocation and the best available rate compared to third-party booking sites. Rates are indicative and change with availability, so it's worth confirming exact pricing for your travel dates before finalising plans — especially around peak weekends when demand in Bhurban rises sharply.",
           "If you're comparing costs across a few nights, it's worth doing the math on a per-person basis rather than just looking at the nightly villa rate — for a family of six, it usually works out more reasonably than it first appears.",
@@ -2029,7 +2024,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       },
       {
         q: "How much does a family villa cost per night?",
-        a: "Rates typically range from around PKR 45,000 for a two-bedroom apartment up to roughly PKR 60,000–95,000 for a full four-bedroom villa, depending on season and configuration. Rates are per villa, not per room or per person, so the cost is shared across the whole family.",
+        a: "Rates range from PKR 60,000 for a two-bedroom apartment up to PKR 99,000 for a full four-bedroom villa with private gardens. Rates are per villa, not per room or per person, so the cost is shared across the whole family.",
       },
       {
         q: "Do Himalaya Villas have parking?",
@@ -2054,7 +2049,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Space. A family apartment typically separates sleeping areas from a living space, so parents and children aren't stacked into one room for the entire trip.",
           "A kitchen. Even a basic kitchenette lets you make tea, warm milk for toddlers, or prepare a simple meal instead of relying on restaurant timings every day.",
           "Privacy. Families with young children, elderly parents, or teenagers usually prefer a self-contained unit with its own bathroom and door, rather than a corridor-facing hotel room.",
-          "At Himalaya Villas & Resorts in Bhurban, this is exactly the gap our apartment category is built for. The Himalaya Apartments collection includes a Single Luxury Room at PKR 27,000 per night for smaller families, and a Complete Apartment with two bedrooms and a shared living area at PKR 60,000 per night for families who need more room to spread out. Both are set within a gated, private estate rather than a shared hotel corridor.",
+          "At Himalaya Villas and Resort in Bhurban, this is exactly the gap our apartment category is built for. The Himalaya Apartments collection includes a Single Luxury Room at PKR 27,000 per night for smaller families, and a Complete Apartment with two bedrooms and a shared living area at PKR 60,000 per night for families who need more room to spread out. Both are set within a gated, private estate rather than a shared hotel corridor.",
         ],
         image: "/assets/amenities-interior-real.jpg",
       },
@@ -2064,7 +2059,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Location is the single biggest factor families underestimate. Two areas dominate the search:",
           "Mall Road, Murree. Central, walkable, close to markets and food. The trade-off is traffic, noise, and very limited parking during peak season — a real problem if you're travelling with children or elderly family members.",
           "Bhurban. A quieter area a short drive from Mall Road, known for pine and cedar forests, mountain views, and calmer roads. Families who want their children to actually sleep at night, and who don't want to fight for a parking spot every evening, tend to prefer this side of Murree.",
-          "Himalaya Villas & Resorts sits in Bhurban, close enough to Mall Road for an easy day trip, but away from the congestion. If your priority is \"near everything,\" Mall Road wins. If your priority is \"peaceful, safe, and still convenient,\" Bhurban is usually the better call — which is also why it shows up repeatedly in local recommendations for families and couples.",
+          "Himalaya Villas and Resort sits in Bhurban, close enough to Mall Road for an easy day trip, but away from the congestion. If your priority is \"near everything,\" Mall Road wins. If your priority is \"peaceful, safe, and still convenient,\" Bhurban is usually the better call — which is also why it shows up repeatedly in local recommendations for families and couples.",
         ],
         image: "/assets/blog-bhurban-sunset-mountains.png",
       },
@@ -2075,7 +2070,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Couple or small family (2–3 people): A single luxury apartment room is usually enough — one bedroom, mountain-facing windows, and an attached bathroom.",
           "Family of 4–5: Look for a two-bedroom apartment with a shared living area, so children and parents each get their own space without needing a second full unit.",
           "Larger families or two families travelling together: A multi-room villa option, rather than a single apartment, generally works out more practical and often more cost-effective per person.",
-          "At Himalaya Villas & Resorts, the Single Luxury Room apartment suits couples or a parent with one or two children, while the Complete Apartment (two bedrooms plus a living area) is built specifically for families who need separate sleeping spaces under one roof. Every room allows a maximum of three persons, with the option of one extra mattress for an additional charge — worth checking before you book if you're travelling with more than three people per room.",
+          "At Himalaya Villas and Resort, the Single Luxury Room apartment suits couples or a parent with one or two children, while the Complete Apartment (two bedrooms plus a living area) is built specifically for families who need separate sleeping spaces under one roof. Every room allows a maximum of three persons, with the option of one extra mattress for an additional charge — worth checking before you book if you're travelling with more than three people per room.",
         ],
         image: "/assets/villa-presidential-real.jpg",
       },
@@ -2088,7 +2083,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Kitchen and Furnishing — Confirm whether the kitchen is fully equipped or just a kettle and a fridge. For families with toddlers, even a basic kitchen setup makes a noticeable difference.",
           "Parking and Road Access — Ask specifically about on-site parking and whether the access road is paved and manageable in a family car, particularly in winter or after rain. Steep, unpaved approach roads are a common complaint in reviews of Murree accommodation, and they matter far more with children or elderly travellers in the car.",
           "Security — A gated, private property is safer for families than a building with open, shared access. This is worth confirming, not assuming.",
-          "Himalaya Villas & Resorts is a gated private estate with on-site parking, and the property includes backup power and heating arrangements for the winter season — the exact checklist items families should be verifying wherever they book.",
+          "Himalaya Villas and Resort is a gated private estate with on-site parking, and the property includes backup power and heating arrangements for the winter season — the exact checklist items families should be verifying wherever they book.",
         ],
         image: "/assets/gallery-interior.jpg",
       },
@@ -2112,10 +2107,10 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         heading: "How Much Do Family Apartments in Murree Cost",
         paragraphs: [
           "Prices vary by season, location, and property type. As a general guide, family-sized apartments in Murree tend to fall in a wide range depending on facilities, privacy, and proximity to Mall Road, with prices rising noticeably during summer and snow season.",
-          "At Himalaya Villas & Resorts, current apartment rates are:",
+          "At Himalaya Villas and Resort, current apartment rates are:",
           "Single Luxury Room — PKR 27,000 per night",
           "Complete Apartment (2 bedrooms + living area) — PKR 60,000 per night",
-          "Both rates include complimentary breakfast for two guests per room. If your family needs more flexibility, the resort also offers executive rooms starting from PKR 16,500 per night and larger multi-bedroom villa options for bigger groups — worth comparing if your family size sits between the two apartment categories.",
+          "Both rates include complimentary breakfast for two guests per room. If your family needs more flexibility, the resort also offers executive rooms starting from PKR 16,000 per night and larger multi-bedroom villa options for bigger groups — worth comparing if your family size sits between the two apartment categories.",
           "Always confirm whether the quoted price is per night, per room, or per person, and whether breakfast, taxes, and extra-guest charges are included — this is where many families get caught off guard after booking.",
         ],
         image: "/assets/why-villa-view.jpg",
@@ -2142,7 +2137,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         heading: "Final Thoughts",
         paragraphs: [
           "Choosing the right family apartment in Murree isn't about finding the cheapest listing — it's about matching location, size, heating, parking, and privacy to how your family actually travels. A quieter, gated property in Bhurban with dependable heating and on-site parking will usually serve a family better than a cheaper room right on a congested strip.",
-          "Himalaya Villas & Resorts offers exactly that combination — private, gated apartments in Bhurban, a short drive from Murree Mall Road, with breakfast included and 24/7 concierge support for booking and planning your stay.",
+          "Himalaya Villas and Resort offers exactly that combination — private, gated apartments in Bhurban, a short drive from Murree Mall Road, with breakfast included and 24/7 concierge support for booking and planning your stay.",
         ],
       },
     ],
@@ -2153,11 +2148,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       },
       {
         q: "What is the average price for a family apartment in Murree?",
-        a: "Rates vary by property and season. At Himalaya Villas & Resorts, apartment rates start from PKR 27,000 per night for a single luxury room and PKR 60,000 per night for a two-bedroom complete apartment, both including breakfast for two.",
+        a: "Rates vary by property and season. At Himalaya Villas and Resort, apartment rates start from PKR 27,000 per night for a single luxury room and PKR 60,000 per night for a two-bedroom complete apartment, both including breakfast for two.",
       },
       {
         q: "How many guests are allowed per apartment?",
-        a: "Most family apartments allow a set number of guests per room, with an extra mattress available for an additional charge. At Himalaya Villas & Resorts, the limit is three persons per room, with one extra mattress option available.",
+        a: "Most family apartments allow a set number of guests per room, with an extra mattress available for an additional charge. At Himalaya Villas and Resort, the limit is three persons per room, with one extra mattress option available.",
       },
       {
         q: "Do I need to book in advance?",
@@ -2168,7 +2163,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   "hotels-in-murree-for-events-booking-guide": {
     intro: [
       "Murree hosts more weddings, corporate offsites, and family gatherings every year than most people realise — but not every hotel here is actually built for events. Some properties are great for an overnight stay and completely unworkable for a 100-guest wedding or a two-day corporate retreat.",
-      "This guide breaks down what actually matters when booking a hotel in Murree for an event, what it typically costs, and where Himalaya Villas & Resorts in Bhurban fits into that picture.",
+      "This guide breaks down what actually matters when booking a hotel in Murree for an event, what it typically costs, and where Himalaya Villas and Resort in Bhurban fits into that picture.",
     ],
     sections: [
       {
@@ -2193,23 +2188,23 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         image: "/assets/gallery-interior.jpg",
       },
       {
-        heading: "Himalaya Villas & Resorts as an Event Venue",
+        heading: "Himalaya Villas and Resort as an Event Venue",
         paragraphs: [
-          "Himalaya Villas & Resorts sits in Bhurban, a short scenic drive from Murree's Mall Road — close enough that guests can still visit the markets and viewpoints but far enough that the event itself stays private, on a gated estate surrounded by cedar forest.",
+          "Himalaya Villas and Resort sits in Bhurban, a short scenic drive from Murree's Mall Road — close enough that guests can still visit the markets and viewpoints but far enough that the event itself stays private, on a gated estate surrounded by cedar forest.",
           "The property is organised into three accommodation collections, which is what makes it practical for events with mixed guest numbers:",
           "Himalaya Apartments — Best for Small Families and Close Guests",
           "Single Luxury Room — PKR 27,000/night",
           "Complete Apartment (2 bedrooms + living area) — PKR 60,000/night",
           "Good for close relatives or a small bridal party who want a private, homely space rather than standard hotel rooms.",
           "Rakaposhi Villa — Best Value for Larger Groups",
-          "Single Executive Room — PKR 16,500/night",
-          "Executive Suite (2 rooms + private TV lounge) — PKR 30,000/night",
+          "Single Executive Room — PKR 16,000/night",
+          "Executive Suite (2 rooms + private TV lounge) — PKR 45,000/night",
           "Complete Villa (5 executive rooms) — PKR 70,000/night",
           "This is often the most practical option for events on a budget — booking the complete Rakaposhi Villa at PKR 70,000/night houses an entire wedding party or a corporate team of 10–15 people under one roof, at a lower per-head cost than booking multiple individual hotel rooms across Murree.",
           "Himalaya Luxury Villas — Flagship Option for the Main Event",
           "Attic Room — PKR 27,000/night",
           "Single Luxury Room — PKR 27,000/night",
-          "Luxury Suite (1 & 2) — PKR 50,000/night",
+          "Luxury Suite (1 & 2) — PKR 35,000/night",
           "Complete Villa (4 bedrooms, private garden) — PKR 99,000/night",
           "The Complete Luxury Villa, with its private garden and four bedrooms, is typically booked by the couple or the host family for a wedding, while extended guests are accommodated across the apartments and the Rakaposhi collections.",
           "All rates are per night and include complimentary breakfast for two guests per room. Maximum 3 persons per room, with the option of an extra mattress for an additional charge.",
@@ -2262,8 +2257,8 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         a: "There's no single fixed \"event package\" price — the cost depends on how many rooms or villas you need. As a reference, the Complete Rakaposhi Villa (5 rooms) is PKR 70,000/night, and the Complete Luxury Villa (4 bedrooms, private garden) is PKR 99,000/night, with additional rooms and suites bookable across the Apartments collection depending on the total guest count.",
       },
       {
-        q: "Is there accommodation for wedding guests at Himalaya Villas & Resorts?",
-        a: "Yes. Guests can be booked across the Himalaya Apartments, Rakaposhi Villa, and Himalaya Luxury Villas, from single rooms starting at PKR 16,500/night to a full four-bedroom villa – so the whole wedding party can stay on one property.",
+        q: "Is there accommodation for wedding guests at Himalaya Villas and Resort?",
+        a: "Yes. Guests can be booked across the Himalaya Apartments, Rakaposhi Villa, and Himalaya Luxury Villas, from single rooms starting at PKR 16,000/night to a full four-bedroom villa – so the whole wedding party can stay on one property.",
       },
       {
         q: "Is it suitable for corporate retreats?",
@@ -2294,7 +2289,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   "budget-friendly-trip-to-murree": {
     intro: [
       "Murree remains Pakistan's most visited hill station, and for good reason — cool weather, pine-covered ridges, and a short drive from Islamabad and Rawalpindi make it an easy escape. The good news for budget travelers: a memorable Murree trip doesn't require a five-star bill. With smart planning around transport, food, and where you stay, you can enjoy Murree and nearby Bhurban comfortably without overspending.",
-      "This guide breaks down real costs, free and low-cost things to do, and practical 1, 2, and 3-day itineraries — plus where a mid-range stay at Himalaya Villas & Resorts in Bhurban fits into a budget-conscious plan.",
+      "This guide breaks down real costs, free and low-cost things to do, and practical 1, 2, and 3-day itineraries — plus where a mid-range stay at Himalaya Villas and Resort in Bhurban fits into a budget-conscious plan.",
     ],
     sections: [
       {
@@ -2326,11 +2321,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         paragraphs: [
           "Accommodation is where most travelers either save the most or overspend the most. Staying directly on Mall Road means you're walking distance from everything, but rates there tend to run higher during peak season and weekends. Staying slightly outside the main strip — in areas like Bhurban — often gets you better value, more parking, and a quieter stay, with only a short drive back into Murree town.",
           "This is exactly the trade-off worth understanding: convenience vs. cost. Mall Road accommodation saves you a commute but usually costs more. A short drive away, like Bhurban, typically means lower nightly rates and more space for the same money — the small trade-off being a 15–20 minute drive back to Mall Road for shopping or food.",
-          "A Realistic Mid-Budget Option: Himalaya Villas & Resorts",
-          "Himalaya Villas & Resorts is a private villa estate in Bhurban, a short scenic drive from Murree Mall Road. While the resort is positioned as a luxury property, its entry-level accommodation makes it a realistic option for travelers who want more comfort than a basic guesthouse without paying full luxury-hotel rates.",
-          "The Rakaposhi Single Executive Room, priced at PKR 16,500 per night, is the most accessible option — a private room with a king bed, mountain views, and complimentary breakfast for two included in the rate. For travelers comparing cheap hotels in Murree against something with real privacy and a proper mountain setting, this room bridges that gap.",
+          "A Realistic Mid-Budget Option: Himalaya Villas and Resort",
+          "Himalaya Villas and Resort is a private villa estate in Bhurban, a short scenic drive from Murree Mall Road. While the resort is positioned as a luxury property, its entry-level accommodation makes it a realistic option for travelers who want more comfort than a basic guesthouse without paying full luxury-hotel rates.",
+          "The Rakaposhi Single Executive Room, priced at PKR 16,000 per night, is the most accessible option — a private room with a king bed, mountain views, and complimentary breakfast for two included in the rate. For travelers comparing cheap hotels in Murree against something with real privacy and a proper mountain setting, this room bridges that gap.",
           "For small families or groups who want to split costs, the Himalaya Apartments – Single Luxury Room (PKR 27,000/night) or the Complete Apartment with 2 bedrooms and a living area (PKR 60,000/night, sleeps a family across two rooms) can work out to a reasonable per-person cost when the bill is divided among 3–4 travelers. For larger groups or multi-family trips, the Complete Rakaposhi Villa (5 executive rooms, PKR 70,000/night) or the 4-bedroom Luxury Villa with private garden (PKR 99,000/night) spreads the cost further while giving everyone their own room.",
-          "A practical budget tip: all rates at Himalaya Villas & Resorts include complimentary breakfast for two guests per room, which quietly saves on your daily food budget — one less meal to plan for each day.",
+          "A practical budget tip: all rates at Himalaya Villas and Resort include complimentary breakfast for two guests per room, which quietly saves on your daily food budget — one less meal to plan for each day.",
         ],
         image: "/assets/amenities-interior-real.jpg",
       },
@@ -2360,7 +2355,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Eating in Murree on a Budget",
         paragraphs: [
-          "Local restaurants just off the main Mall Road strip tend to charge less than the cafes directly facing the tourist crowd. Street food — corn on the cob, roasted chestnuts, and local snacks — is both affordable and part of the Murree experience. If you're staying at a property like Himalaya Villas & Resorts where breakfast is already included, you effectively cut one meal a day from your food budget, leaving lunch and dinner to plan for.",
+          "Local restaurants just off the main Mall Road strip tend to charge less than the cafes directly facing the tourist crowd. Street food — corn on the cob, roasted chestnuts, and local snacks — is both affordable and part of the Murree experience. If you're staying at a property like Himalaya Villas and Resort where breakfast is already included, you effectively cut one meal a day from your food budget, leaving lunch and dinner to plan for.",
         ],
       },
       {
@@ -2391,7 +2386,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Budget Murree Trip for Couples",
         paragraphs: [
-          "Couples looking for privacy without a high price tag often do well with a single executive room rather than a shared apartment. The Rakaposhi Single Executive Room at Himalaya Villas & Resorts, for example, includes breakfast for two — covering one meal already — while still offering a private terrace and mountain views rather than a standard commercial hotel room.",
+          "Couples looking for privacy without a high price tag often do well with a single executive room rather than a shared apartment. The Rakaposhi Single Executive Room at Himalaya Villas and Resort, for example, includes breakfast for two — covering one meal already — while still offering a private terrace and mountain views rather than a standard commercial hotel room.",
         ],
         image: "/assets/why-villa-view.jpg",
       },
@@ -2419,7 +2414,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Stick to free viewpoints (Kashmir Point, Pindi Point) and treat the chairlift as an optional extra",
           "Visit on weekdays to avoid peak crowds and pricing",
           "Eat at local restaurants just off the main tourist strip",
-          "Planning a budget-friendly trip to Murree is really about three decisions: how you get there, where you stay, and how you spend your time once you arrive. Public transport keeps travel costs low, free viewpoints like Kashmir Point and Pindi Point fill most of your itinerary at no cost, and choosing accommodation like an executive room at Himalaya Villas & Resorts in Bhurban gives you a genuine mountain retreat — private terrace, breakfast included, gated privacy — without the price tag of a full luxury stay.",
+          "Planning a budget-friendly trip to Murree is really about three decisions: how you get there, where you stay, and how you spend your time once you arrive. Public transport keeps travel costs low, free viewpoints like Kashmir Point and Pindi Point fill most of your itinerary at no cost, and choosing accommodation like an executive room at Himalaya Villas and Resort in Bhurban gives you a genuine mountain retreat — private terrace, breakfast included, gated privacy — without the price tag of a full luxury stay.",
         ],
       },
     ],
@@ -2438,7 +2433,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       },
       {
         q: "Where should budget-conscious travelers stay near Murree?",
-        a: "Areas just outside the main Mall Road strip, such as Bhurban, often offer better value. Himalaya Villas & Resorts' Rakaposhi Single Executive Room, for instance, is priced at PKR 16,500 per night with breakfast for two included — a practical middle ground between a basic guesthouse and a full luxury hotel.",
+        a: "Areas just outside the main Mall Road strip, such as Bhurban, often offer better value. Himalaya Villas and Resort' Rakaposhi Single Executive Room, for instance, is priced at PKR 16,000 per night with breakfast for two included — a practical middle ground between a basic guesthouse and a full luxury hotel.",
       },
       {
         q: "Is Bhurban a good alternative to staying on Mall Road?",
@@ -2449,17 +2444,17 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   "hotel-room-rent-in-murree": {
     intro: [
       "If you're searching for hotel room rent in Murree, you've probably noticed that prices swing wildly depending on the season, the area, and the type of property you book. A basic room on a busy weekend can cost almost as much as a spacious apartment during the week.",
-      "This guide breaks down real, current room rates at Himalaya Villas & Resorts in Bhurban, just minutes from Murree Mall Road, so you know exactly what you're paying for before you book.",
-      "Himalaya Villas & Resorts isn't a standard commercial hotel with rows of identical rooms. It's a private luxury estate set in the cedar forests of Bhurban, built around villas, apartments, and executive suites rather than crowded hotel corridors. That distinction matters when you're comparing hotel room rent in Murree, because it changes what you actually get for your money.",
+      "This guide breaks down real, current room rates at Himalaya Villas and Resort in Bhurban, just minutes from Murree Mall Road, so you know exactly what you're paying for before you book.",
+      "Himalaya Villas and Resort isn't a standard commercial hotel with rows of identical rooms. It's a private luxury estate set in the cedar forests of Bhurban, built around villas, apartments, and executive suites rather than crowded hotel corridors. That distinction matters when you're comparing hotel room rent in Murree, because it changes what you actually get for your money.",
     ],
     sections: [
       {
-        heading: "Average Hotel Room Rent in Murree at Himalaya Villas & Resorts",
+        heading: "Average Hotel Room Rent in Murree at Himalaya Villas and Resort",
         paragraphs: [
           "All room rates below are per night and include complimentary breakfast for two guests per room. Each room also allows up to 3 persons, with the option of an extra mattress for an additional charge.",
           "Rakaposhi Villa (Executive Collection)",
-          "Single Executive Room — PKR 16,500/night",
-          "Executive Suite (2 rooms + private TV lounge) — PKR 30,000/night",
+          "Single Executive Room — PKR 16,000/night",
+          "Executive Suite (2 rooms + private TV lounge) — PKR 45,000/night",
           "Complete Villa (5 executive rooms) — PKR 70,000/night",
           "Himalaya Apartments",
           "Single Luxury Room — PKR 27,000/night",
@@ -2467,28 +2462,28 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Himalaya Luxury Villas",
           "Attic Room — PKR 27,000/night",
           "Single Luxury Room — PKR 27,000/night",
-          "Luxury Suite (1 & 2) — PKR 50,000/night",
+          "Luxury Suite (1 & 2) — PKR 35,000/night",
           "Complete Villa (4 bedrooms, private garden) — PKR 99,000/night",
-          "If you're comparing this against cheap hotels in Murree, the Rakaposhi Single Executive Room at PKR 16,500/night is the most accessible entry point. It still includes a private terrace, mountain views, and breakfast, so you're getting a genuinely upscale stay without paying for a full villa.",
+          "If you're comparing this against cheap hotels in Murree, the Rakaposhi Single Executive Room at PKR 16,000/night is the most accessible entry point. It still includes a private terrace, mountain views, and breakfast, so you're getting a genuinely upscale stay without paying for a full villa.",
         ],
         image: "/assets/villa-presidential-real.jpg",
       },
       {
         heading: "Cheapest Room Option in Murree Area (Bhurban)",
         paragraphs: [
-          "For travellers specifically searching for a low price hotel in Murree without dropping down to a bare-bones room, the Single Executive Room in Rakaposhi Villa is the starting rate at Himalaya Villas & Resorts — PKR 16,500 per night. It comes with a king bed, warm ambient lighting, mountain views, and breakfast for two included. This is positioned as an alternative for guests who started their search looking for a 3-star or 4-star hotel in Murree but want the privacy and setting of a villa instead.",
+          "For travellers specifically searching for a low price hotel in Murree without dropping down to a bare-bones room, the Single Executive Room in Rakaposhi Villa is the starting rate at Himalaya Villas and Resort — PKR 16,000 per night. It comes with a king bed, warm ambient lighting, mountain views, and breakfast for two included. This is positioned as an alternative for guests who started their search looking for a 3-star or 4-star hotel in Murree but want the privacy and setting of a villa instead.",
         ],
       },
       {
         heading: "Murree Hotel Rent Per Day vs Per Night",
         paragraphs: [
-          "Room rent at Himalaya Villas & Resorts is charged per night rather than a flat daily rate, which is standard for hotel and resort bookings. If you're planning a multi-night stay, our concierge team can help you plan the right room combination — for example, booking the Complete Apartment for a family of four instead of two separate single rooms, which often works out more practical for groups.",
+          "Room rent at Himalaya Villas and Resort is charged per night rather than a flat daily rate, which is standard for hotel and resort bookings. If you're planning a multi-night stay, our concierge team can help you plan the right room combination — for example, booking the Complete Apartment for a family of four instead of two separate single rooms, which often works out more practical for groups.",
         ],
       },
       {
         heading: "Hotel Room Rent in Murree Mall Road — And Why Bhurban Is Worth Considering",
         paragraphs: [
-          "A lot of searches for hotel room rent in Murree focus specifically on Mall Road, since that's where most of the markets, viewpoints, and street food are concentrated. Himalaya Villas & Resorts is located in Bhurban, a short scenic drive from Murree Mall Road, which gives guests quick access to the main tourist strip while avoiding the parking hassle and noise that comes with staying directly on it.",
+          "A lot of searches for hotel room rent in Murree focus specifically on Mall Road, since that's where most of the markets, viewpoints, and street food are concentrated. Himalaya Villas and Resort is located in Bhurban, a short scenic drive from Murree Mall Road, which gives guests quick access to the main tourist strip while avoiding the parking hassle and noise that comes with staying directly on it.",
           "For families and couples who want to walk to Mall Road in the evening but retreat to a quiet, private property at night, Bhurban is often the more practical choice. You get proximity without the congestion, and a gated estate rather than a shared hotel corridor.",
         ],
         image: "/assets/blog-bhurban-sunset-mountains.png",
@@ -2496,7 +2491,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Best Hotel in Murree for Families",
         paragraphs: [
-          "Family travel is one of the biggest reasons people search for hotel room rent in Murree, and it shapes which rooms actually make sense to book. At Himalaya Villas & Resorts, the Complete Apartment (2 bedrooms + living area) and the Complete Villa options are built for exactly this — separate sleeping spaces, a shared living area, and enough room that a family doesn't feel like they're stacked on top of each other.",
+          "Family travel is one of the biggest reasons people search for hotel room rent in Murree, and it shapes which rooms actually make sense to book. At Himalaya Villas and Resort, the Complete Apartment (2 bedrooms + living area) and the Complete Villa options are built for exactly this — separate sleeping spaces, a shared living area, and enough room that a family doesn't feel like they're stacked on top of each other.",
           "Every room includes complimentary breakfast for two guests, and additional mattresses can be arranged for children or extra family members. The property is gated and private, which matters for parents who want their kids to be able to move around the grounds safely rather than staying confined to a single hotel room.",
         ],
         image: "/assets/blog-family-tour-featured-banner.png",
@@ -2506,14 +2501,14 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   paragraphs: [
     "Room rates in Murree change with the season, weekday versus weekend, room type and public holidays. Prices are usually highest during winter snowfall, Eid and long weekends.",
     "When comparing hotels, look at what is included, such as breakfast, heating, parking and room size, not only the price. Read recent guest reviews to judge real value for money.",
-    "Villa stays can be better value for families and groups because everyone shares one private space. For current Himalaya Villas & Resorts rates, check our pricing page or contact us directly.",
+    "Villa stays can be better value for families and groups because everyone shares one private space. For current Himalaya Villas and Resort rates, check our pricing page or contact us directly.",
   ],
 
 },
       {
         heading: "Monthly and Extended-Stay Bookings",
         paragraphs: [
-          "If you're looking into hotel room rent in Murree on a monthly basis — for example, for a longer family stay, a remote work retreat, or an extended corporate booking — it's best to contact the Himalaya Villas & Resorts team directly via WhatsApp. Extended stays can often be arranged with adjusted nightly rates depending on the season and the villa or apartment selected.",
+          "If you're looking into hotel room rent in Murree on a monthly basis — for example, for a longer family stay, a remote work retreat, or an extended corporate booking — it's best to contact the Himalaya Villas and Resort team directly via WhatsApp. Extended stays can often be arranged with adjusted nightly rates depending on the season and the villa or apartment selected.",
         ],
       },
       {
@@ -2523,14 +2518,14 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Season. Summer vacation months and snowfall periods see the highest demand across the region, and rates typically rise accordingly. Booking during shoulder seasons — spring or early autumn — usually gets you better value in the same room.",
           "Day of the week. Weekend stays are generally in higher demand than weekday stays, which can affect pricing and availability, especially for larger villas.",
           "Room type. A single executive room and a full four-bedroom villa serve very different purposes, and the price difference reflects space, privacy, and exclusivity rather than just square footage.",
-          "Location within the region. Staying directly on Mall Road versus a short drive away in Bhurban comes with a trade-off between walkability and privacy. Bhurban properties like Himalaya Villas & Resorts often offer more space and quiet for a comparable or better price than a cramped room right on the main strip.",
+          "Location within the region. Staying directly on Mall Road versus a short drive away in Bhurban comes with a trade-off between walkability and privacy. Bhurban properties like Himalaya Villas and Resort often offer more space and quiet for a comparable or better price than a cramped room right on the main strip.",
           "Group size. Booking a single room for one couple costs less than booking a full villa for an event, but the per-person value often improves significantly when a group splits a larger villa.",
         ],
       },
       {
         heading: "Amenities That Affect Value, Not Just Price",
         paragraphs: [
-          "When comparing hotel room rent in Murree, price alone doesn't tell the full story. At Himalaya Villas & Resorts, every room rate includes:",
+          "When comparing hotel room rent in Murree, price alone doesn't tell the full story. At Himalaya Villas and Resort, every room rate includes:",
           "Complimentary breakfast for two guests per room",
           "Panoramic Himalayan mountain views",
           "Private terraces (villa and suite categories)",
@@ -2550,7 +2545,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         ],
       },
       {
-        heading: "How to Book a Room at Himalaya Villas & Resorts",
+        heading: "How to Book a Room at Himalaya Villas and Resort",
         paragraphs: [
           "Booking is handled directly through the resort's concierge team, available via WhatsApp. You can check availability, ask about current rates for specific dates, and confirm room details before paying anything. This direct-booking approach also means you're getting rates straight from the property rather than a third-party markup.",
           "To book, simply message the team with your preferred check-in and check-out dates, number of guests, and the room or villa you're interested in. The team is available to help you choose the right option, whether that's a single executive room for a couple or a full villa for a family celebration.",
@@ -2559,11 +2554,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     ],
     faqs: [
       {
-        q: "What is the average hotel room rent in Murree at Himalaya Villas & Resorts?",
-        a: "Rates range from PKR 16,500/night for a single executive room up to PKR 99,000/night for a full four-bedroom luxury villa, depending on the category and size you choose.",
+        q: "What is the average hotel room rent in Murree at Himalaya Villas and Resort?",
+        a: "Rates range from PKR 16,000/night for a single executive room up to PKR 99,000/night for a full four-bedroom luxury villa, depending on the category and size you choose.",
       },
       {
-        q: "Is Himalaya Villas & Resorts close to Murree Mall Road?",
+        q: "Is Himalaya Villas and Resort close to Murree Mall Road?",
         a: "Yes. The villas are located in Bhurban, a short scenic drive from Mall Road, offering quick access to the main tourist area while keeping guests away from the crowd and parking congestion.",
       },
       {
@@ -2575,14 +2570,14 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         a: "Yes, demand across the Murree and Bhurban region rises during summer vacations and snowfall periods, which typically affects pricing. Booking in advance or during shoulder seasons can help you get better rates.",
       },
       {
-        q: "Is Himalaya Villas & Resorts suitable for corporate retreats?",
+        q: "Is Himalaya Villas and Resort suitable for corporate retreats?",
         a: "Yes. The property offers a private, distraction-free environment specifically suited to corporate groups and offsites, separate from its family and wedding accommodation options.",
       },
     ],
   },
   "murree-bhurban-hotel": {
     intro: [
-      "Choosing where to stay in Bhurban shapes your entire Murree trip. If you've been searching for the best villas in Murree, the right property gives you mountain views, comfortable rooms, and easy access to the area's best spots — without the guesswork. Himalaya Villas & Resorts is built around exactly that: a comfortable, well-located base in Bhurban for families, couples, and groups exploring Murree.",
+      "Choosing where to stay in Bhurban shapes your entire Murree trip. If you've been searching for the best villas in Murree, the right property gives you mountain views, comfortable rooms, and easy access to the area's best spots — without the guesswork. Himalaya Villas and Resort is built around exactly that: a comfortable, well-located base in Bhurban for families, couples, and groups exploring Murree.",
       "This guide covers everything you need before booking — location, room types, amenities, pricing guidance, and what makes Bhurban a smarter choice than staying in central Murree during peak season.",
     ],
     sections: [
@@ -2595,14 +2590,14 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Easier parking and less traffic congestion",
           "A calmer environment, especially useful for families with young children",
           "Quick access to Murree's main attractions when you want them",
-          "Himalaya Villas & Resorts is positioned in Bhurban specifically to give guests this balance — proximity to Murree's sights without the noise and congestion of staying directly on Mall Road.",
+          "Himalaya Villas and Resort is positioned in Bhurban specifically to give guests this balance — proximity to Murree's sights without the noise and congestion of staying directly on Mall Road.",
         ],
         image: "/assets/gallery-reflection.jpg",
       },
       {
-        heading: "About Himalaya Villas & Resorts",
+        heading: "About Himalaya Villas and Resort",
         paragraphs: [
-          "Himalaya Villas & Resorts offers villa-style accommodation in Bhurban, designed for travelers who want more space and privacy than a standard hotel room provides. Each villa is set up to accommodate families and groups comfortably, with living areas separate from sleeping spaces.",
+          "Himalaya Villas and Resort offers villa-style accommodation in Bhurban, designed for travelers who want more space and privacy than a standard hotel room provides. Each villa is set up to accommodate families and groups comfortably, with living areas separate from sleeping spaces.",
           "The property focuses on three things guests consistently look for when searching for a hotel in this area: comfortable rooms, dependable amenities, and a location that makes exploring Murree and Bhurban easy.",
         ],
         image: "/assets/gallery-exterior.jpg",
@@ -2610,18 +2605,18 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Room and Villa Types",
         paragraphs: [
-          "Himalaya Villas & Resorts offers a range of accommodation types to suit different group sizes and budgets:",
+          "Himalaya Villas and Resort offers a range of accommodation types to suit different group sizes and budgets:",
           "Family Villas — Multi-room villas suited to families traveling together. These typically include separate bedrooms, a shared living space, and enough room for children to move around comfortably — a common pain point at smaller hotel rooms in Murree.",
           "Couple Suites — Compact, private rooms designed for couples who want a quieter stay with mountain or valley views, without the extra space of a full villa.",
           "Group Accommodation — Larger villas or connected units for groups traveling together, such as friends on a trip or extended family gatherings.",
-          "For exact room availability, current rates, and seasonal offers, it's best to contact Himalaya Villas & Resorts directly, since pricing in Bhurban shifts with season and demand — more on that below.",
+          "For exact room availability, current rates, and seasonal offers, it's best to contact Himalaya Villas and Resort directly, since pricing in Bhurban shifts with season and demand — more on that below.",
         ],
         image: "/assets/villa-presidential-real.jpg",
       },
       {
         heading: "Amenities That Matter When Booking a Bhurban Hotel",
         paragraphs: [
-          "When searching for a hotel in Murree Bhurban, most travelers are comparing the same set of features. Here's what Himalaya Villas & Resorts offers guests:",
+          "When searching for a hotel in Murree Bhurban, most travelers are comparing the same set of features. Here's what Himalaya Villas and Resort offers guests:",
           "Parking — on-site parking, which matters more in Bhurban than in central Murree given the narrower roads near Mall Road",
           "Wi-Fi — available for guests who need to stay connected during their stay",
           "Mountain and valley views — a key reason travelers choose Bhurban over the town center",
@@ -2638,12 +2633,12 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Peak season (summer months and major holidays) — Rates rise noticeably, and availability drops fast. Booking villas or rooms in advance is strongly recommended if you're traveling in June, July, or during Eid holidays.",
           "Winter and snowfall season — Bhurban sees strong demand when snowfall is expected, since it's a popular destination for snow trips from Islamabad and Rawalpindi. Weekend rates during this period tend to be higher than weekday rates.",
           "Off-season (weekdays outside peak months) — This is generally the most affordable window to book, with more room availability and better rates.",
-          "Rather than quoting a fixed price that quickly becomes outdated, Himalaya Villas & Resorts recommends checking current rates directly, since actual pricing depends on villa type, number of guests, and dates. This also lets you confirm real-time availability instead of relying on a number that may no longer apply.",
+          "Rather than quoting a fixed price that quickly becomes outdated, Himalaya Villas and Resort recommends checking current rates directly, since actual pricing depends on villa type, number of guests, and dates. This also lets you confirm real-time availability instead of relying on a number that may no longer apply.",
         ],
         image: "/assets/villa-winter.jpg",
       },
       {
-        heading: "Who Himalaya Villas & Resorts Is Best For",
+        heading: "Who Himalaya Villas and Resort Is Best For",
         paragraphs: [
           "Different travelers have different priorities when picking accommodation in Bhurban. Here's how the property fits common traveler types:",
           "Villas with multiple rooms and shared living space work better for families than a single hotel room, especially with young children who need room to move.",
@@ -2654,7 +2649,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         image: "/assets/blog-family-tour-featured-banner.png",
       },
       {
-        heading: "Things to Do Near Himalaya Villas & Resorts",
+        heading: "Things to Do Near Himalaya Villas and Resort",
         paragraphs: [
           "Staying in Bhurban puts you close to several popular Murree-area spots:",
           "Patriata (New Murree) — home to the chairlift and cable car, a common day trip from Bhurban",
@@ -2673,7 +2668,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Cancellation policy — confirm whether your booking is refundable and by what deadline, especially if you're booking during peak season when weather or plans can change",
           "Check-in and check-out times — these vary by property, so confirm before you travel",
           "Group size vs. room capacity — make sure your villa or room actually fits your group; this avoids surprises at check-in",
-          "Himalaya Villas & Resorts can confirm current booking terms and cancellation policy directly when you inquire — always worth doing before finalizing travel plans.",
+          "Himalaya Villas and Resort can confirm current booking terms and cancellation policy directly when you inquire — always worth doing before finalizing travel plans.",
         ],
       },
       {
@@ -2701,7 +2696,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         a: "Summer months (June–August) are popular for pleasant weather, while winter (especially December–February) draws visitors hoping to see snowfall. Weekdays outside these peak periods tend to have better availability and rates.",
       },
       {
-        q: "Can I book directly with Himalaya Villas & Resorts?",
+        q: "Can I book directly with Himalaya Villas and Resort?",
         a: "Yes, contacting the property directly is the best way to confirm current rates, villa availability, and cancellation terms for your specific travel dates.",
       },
     ],
@@ -2709,7 +2704,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   "resorts-in-murree-for-couples": {
     intro: [
       "Most people searching for \"resorts in Murree for couples\" already know what they don't want — a crowded hotel corridor, a room facing a parking lot, or a lobby full of strangers. What they actually want is simpler: a quiet place, a view worth waking up to, and a stay that feels like it was made for two people, not fifty.",
-      "That's harder to find in Murree than you'd think. The town gets millions of visitors every year, and most hotels are built to handle that volume rather than offer any real privacy to a couple. If you're searching for Murree for couples, this guide breaks down what to actually look for and where Himalaya Villas & Resorts in Bhurban fits into that picture.",
+      "That's harder to find in Murree than you'd think. The town gets millions of visitors every year, and most hotels are built to handle that volume rather than offer any real privacy to a couple. If you're searching for Murree for couples, this guide breaks down what to actually look for and where Himalaya Villas and Resort in Bhurban fits into that picture.",
     ],
     sections: [
       {
@@ -2737,11 +2732,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         image: "/assets/why-villa-private.jpg",
       },
       {
-        heading: "Himalaya Villas & Resorts: A Private Couples Resort in Bhurban, Murree",
+        heading: "Himalaya Villas and Resort: A Private Couples Resort in Bhurban, Murree",
         paragraphs: [
-          "Himalaya Villas & Resorts sits in Bhurban, inside a stretch of cedar forest with a direct view of the Himalayan foothills. It's a short drive from Murree's Mall Road — close enough to visit without hassle, far enough that you're not dealing with the noise once you're back at the property.",
+          "Himalaya Villas and Resort sits in Bhurban, inside a stretch of cedar forest with a direct view of the Himalayan foothills. It's a short drive from Murree's Mall Road — close enough to visit without hassle, far enough that you're not dealing with the noise once you're back at the property.",
           "A few things about the setup work specifically well for couples:",
-          "A private, gated estate. No shared hallways or unrelated guests passing through — the property is closed off, so the sense of privacy starts the moment you arrive.",
+          "A private, gated estate. No shared hotel hallways or passers-by — multiple groups and families can stay at the same time, each in its own room, suite or villa, so the sense of privacy starts the moment you arrive.",
           "Terraces that actually face the hills. Every room option comes with a view of the Murree hills, rather than the more common setup of a window facing another building.",
           "Private dining, not a shared hall. The resort arranges private chefs and custom menus, so a terrace dinner for two is something you can actually set up in advance.",
           "A team that plans around the stay, not a fixed package. Rather than one standard couple's package, the resort adjusts details — dinner timing, room choice, small extras — based on what the trip is actually for.",
@@ -2749,11 +2744,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         image: "/assets/gallery-reflection.jpg",
       },
       {
-        heading: "Best Rooms and Villas for Couples at Himalaya Villas & Resorts",
+        heading: "Best Rooms and Villas for Couples at Himalaya Villas and Resort",
         paragraphs: [
           "Choosing the right room comes down to how much space you want versus how private you want the stay to feel:",
-          "Rakaposhi Single Executive Room — PKR 16,500/night. A compact, private option with a proper king bed and warm lighting. Good for a short trip where you mainly want a comfortable base and a view.",
-          "Luxury Suite — PKR 50,000/night. Pairs a bedroom with its own separate sitting area, suited to a longer stay or a bigger occasion like an anniversary.",
+          "Rakaposhi Single Executive Room — PKR 16,000/night. A compact, private option with a proper king bed and warm lighting. Good for a short trip where you mainly want a comfortable base and a view.",
+          "Luxury Suite — PKR 35,000/night. Pairs a bedroom with its own separate sitting area, suited to a longer stay or a bigger occasion like an anniversary.",
           "Attic Room — PKR 27,000/night. A small, self-contained loft with sloped ceilings and soft evening light — the option to pick if privacy matters more than square footage.",
           "Single Luxury Room — PKR 27,000/night. Marble accents and elegant lighting, with the same mountain-facing setup, for a slightly more polished finish.",
           "For most couples on a two- or three-night trip, either the Executive Room or the Attic Room covers what's needed. The suite makes more sense when the trip is longer or the occasion calls for more space.",
@@ -2801,7 +2796,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     ],
     faqs: [
       {
-        q: "Is Himalaya Villas & Resorts a good option for a honeymoon?",
+        q: "Is Himalaya Villas and Resort a good option for a honeymoon?",
         a: "Yes. The private terraces and the option to arrange dinner separately make it a solid fit for a honeymoon or anniversary trip, rather than a standard family-style hotel stay.",
       },
       {
@@ -2822,7 +2817,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       },
       {
         q: "What's the price range for a couple's room at the resort?",
-        a: "Rooms start around PKR 16,500 a night and go up to PKR 50,000 for a suite, depending on the space and privacy level you want.",
+        a: "Rooms start around PKR 16,000 a night and go up to PKR 35,000 for the Luxury Suite, depending on the space and privacy level you want.",
       },
     ],
   },
@@ -2830,7 +2825,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
 
   "murree-resorts-for-rent": {
     intro: [
-      "If you're searching for Murree resorts for rent, you're probably trying to answer a few practical questions: Where should I stay? What will it cost? What should I check before booking? This guide walks through all of that, using real details from Himalaya Villas & Resorts — widely considered among the best villas in Murree — a private luxury estate in Bhurban, just outside Murree.",
+      "If you're searching for Murree resorts for rent, you're probably trying to answer a few practical questions: Where should I stay? What will it cost? What should I check before booking? This guide walks through all of that, using real details from Himalaya Villas and Resort — widely considered among the best villas in Murree — a private luxury estate in Bhurban, just outside Murree.",
     ],
     introLinks: [
       { paragraph: 0, text: "best villas in Murree", href: "/villas" },
@@ -2839,11 +2834,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Guide to Renting a Resort in Murree",
         links: [
-          { paragraph: 1, text: "Himalaya Villas & Resorts", href: "/" },
+          { paragraph: 1, text: "Himalaya Villas and Resort", href: "/" },
         ],
         paragraphs: [
           "Murree accommodation generally falls into three categories: hotels, guest houses, and private villa resorts. Villa resorts sit in between a hotel and a vacation rental — you get hotel-style service (breakfast, staff, security) but with the privacy and space of renting an entire property or a private room within one.",
-          "Himalaya Villas & Resorts in Bhurban offers this exact model. Rooms range from PKR 16,500 per night for a single executive room up to PKR 99,000 per night for a complete four-bedroom villa with a private garden. Every rate includes complimentary breakfast for two guests.",
+          "Himalaya Villas and Resort in Bhurban offers this exact model. Rooms range from PKR 16,000 per night for a single executive room up to PKR 99,000 per night for a complete four-bedroom villa with a private garden. Every rate includes complimentary breakfast for two guests.",
         ],
         image: "/assets/gallery-exterior.jpg",
       },
@@ -2854,7 +2849,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Hotel: individual rooms in a shared building, standard hotel services, less privacy.",
           "Vacation rental: an entire house or apartment rented independently, usually without daily staff or breakfast.",
           "Villa resort: a private estate with individual villas or rooms, resort-style facilities (staff, dining, event space), and the option to book either one room or the whole property.",
-          "If you want the convenience of a hotel but don't want to share hallways and common areas with strangers, a villa resort is the better fit. That's the gap Himalaya Villas & Resorts is built to fill in Bhurban.",
+          "If you want the convenience of a hotel but don't want to share hallways and common areas with strangers, a villa resort is the better fit. That's the gap Himalaya Villas and Resort is built to fill in Bhurban.",
         ],
       },
       {
@@ -2863,7 +2858,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Where you stay changes your entire trip. Here's how the main areas compare.",
           "Mall Road — The commercial heart of Murree. Best for first-time visitors who want walkable restaurants, shopping, and street food. Downside: heavy traffic, limited parking, and higher noise, especially on weekends and during peak season.",
           "Kashmir Point — Slightly removed from the main bazaar, known for scenic views and a quieter pace. Good for couples and families who still want reasonable access to Mall Road.",
-          "Bhurban — A few minutes' drive from Mall Road, Bhurban is where Murree's more upscale, resort-style properties are concentrated. It trades a small amount of walking convenience for privacy, space, and calmer surroundings. Himalaya Villas & Resorts is located here — close enough for an easy trip into Murree's markets and viewpoints, but private enough that you're not dealing with crowd noise or parking hassles once you're back at the property.",
+          "Bhurban — A few minutes' drive from Mall Road, Bhurban is where Murree's more upscale, resort-style properties are concentrated. It trades a small amount of walking convenience for privacy, space, and calmer surroundings. Himalaya Villas and Resort is located here — close enough for an easy trip into Murree's markets and viewpoints, but private enough that you're not dealing with crowd noise or parking hassles once you're back at the property.",
           "Jhika Gali — Quiet and less commercial, often chosen for value and a slower pace, though it's further from central attractions.",
           "Bottom line: if convenience to shops matters more than anything else, stay on or near Mall Road. If you want a calmer stay without giving up easy access to Murree, Bhurban is usually the better trade-off — particularly for families, couples, and anyone planning a wedding or event that needs open outdoor space.",
         ],
@@ -2878,18 +2873,18 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Room type — a single room, a suite, or an entire villa are priced very differently.",
           "Number of guests — most Murree properties, including ours, cap standard occupancy and charge extra for additional mattresses.",
           "Area — properties directly on Mall Road often charge a premium for location alone.",
-          "Here's what an actual rate sheet looks like, using Himalaya Villas & Resorts as an example:",
+          "Here's what an actual rate sheet looks like, using Himalaya Villas and Resort as an example:",
           "All rates include breakfast for two per room and allow a maximum of three people per room, with an extra mattress available for an additional charge. Because rates change with season and availability, always confirm the current price directly before booking rather than relying on figures you find elsewhere online.",
         ],
         table: {
           headers: ["Room Type", "Category", "Price per Night"],
           rows: [
-            ["Single Executive Room", "Rakaposhi Villa", "PKR 16,500"],
-            ["Executive Suite (2 rooms + TV lounge)", "Rakaposhi Villa", "PKR 30,000"],
+            ["Single Executive Room", "Rakaposhi Villa", "PKR 16,000"],
+            ["Executive Suite (2 rooms + TV lounge)", "Rakaposhi Villa", "PKR 45,000"],
             ["Complete Rakaposhi Villa (5 rooms)", "Whole Villa", "PKR 70,000"],
             ["Single Luxury Room", "Himalaya Luxury Villas", "PKR 27,000"],
             ["Attic Room", "Himalaya Luxury Villas", "PKR 27,000"],
-            ["Luxury Suite", "Himalaya Luxury Villas", "PKR 50,000"],
+            ["Luxury Suite", "Himalaya Luxury Villas", "PKR 35,000"],
             ["Complete Luxury Villa (4 bedrooms)", "Whole Villa", "PKR 99,000"],
             ["Single Apartment Room", "Himalaya Apartments", "PKR 27,000"],
             ["Complete Apartment (2 bedrooms)", "Himalaya Apartments", "PKR 60,000"],
@@ -2909,16 +2904,16 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Wi-Fi — useful for remote work stays or staying in touch.",
           "Breakfast inclusion — check if it's included or charged separately.",
           "Road access — some properties are harder to reach after snowfall.",
-          "Himalaya Villas & Resorts includes complimentary breakfast for two guests per room across every category, and its Bhurban location means guests avoid the parking congestion that's common closer to Mall Road.",
+          "Himalaya Villas and Resort includes complimentary breakfast for two guests per room across every category, and its Bhurban location means guests avoid the parking congestion that's common closer to Mall Road.",
         ],
         image: "/assets/amenities-interior-real.jpg",
       },
       {
         heading: "Best Resorts in Murree for Different Types of Travelers",
         paragraphs: [
-          "Best for Families — Families need space, safety, and enough room for kids to move without disturbing other guests. Himalaya Villas & Resorts' apartment collection — particularly the two-bedroom Complete Apartment with a shared living area — is designed for exactly this, on a gated, private estate.",
-          "Best for Couples — Private terraces and mountain views matter more than square footage here. The Luxury Suite, with its private sitting area, is built for that kind of stay.",
-          "Best Budget Option — If you're comparing cheap hotels in Murree against a full luxury stay, the Rakaposhi Single Executive Room at PKR 16,500/night is worth a look — it's a genuine private-estate stay with mountain views and breakfast included, at a lower nightly rate than the flagship villas.",
+          "Best for Families — Families need space, safety, and enough room for kids to move without disturbing other guests. Himalaya Villas and Resort' apartment collection — particularly the two-bedroom Complete Apartment with a shared living area — is designed for exactly this, on a gated, private estate.",
+          "Best for Couples — Private terraces and mountain views matter more than square footage here. The Luxury Suite (PKR 35,000/night), with its private sitting area, is built for that kind of stay.",
+          "Best Budget Option — If you're comparing cheap hotels in Murree against a full luxury stay, the Rakaposhi Single Executive Room at PKR 16,000/night is worth a look — it's a genuine private-estate stay with mountain views and breakfast included, at a lower nightly rate than the flagship villas.",
           "Best for Groups or Weddings — For larger groups, celebrations, or destination weddings, the Complete Luxury Villa (four bedrooms, private garden) or the Complete Rakaposhi Villa (five rooms) can be booked entirely, giving one group exclusive use of the space along with outdoor lawns for events.",
         ],
         image: "/assets/blog-family-tour-featured-banner.png",
@@ -2953,18 +2948,18 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Ask about heating, parking, and generator backup if you're traveling in winter.",
           "Check the cancellation policy before paying anything.",
           "Book directly with the property and keep your confirmation message.",
-          "At Himalaya Villas & Resorts, booking is handled directly through WhatsApp, where the team can confirm availability, walk you through room options, and answer questions about current offers before you commit.",
+          "At Himalaya Villas and Resort, booking is handled directly through WhatsApp, where the team can confirm availability, walk you through room options, and answer questions about current offers before you commit.",
         ],
       },
     ],
     faqs: [
       {
         q: "How much does it cost to rent a resort in Murree?",
-        a: "Rates vary by property, room type, and season. At Himalaya Villas & Resorts, prices range from PKR 16,500 per night for a single executive room to PKR 99,000 per night for a complete four-bedroom villa.",
+        a: "Rates vary by property, room type, and season. At Himalaya Villas and Resort, prices range from PKR 16,000 per night for a single executive room to PKR 99,000 per night for a complete four-bedroom villa.",
       },
       {
         q: "Which area is best for staying near Murree — Mall Road or Bhurban?",
-        a: "Mall Road offers walkable shopping and street food but comes with traffic and parking pressure. Bhurban, where Himalaya Villas & Resorts is located, is a short drive from Mall Road and offers a quieter, more private stay — often a better fit for families, couples, and events.",
+        a: "Mall Road offers walkable shopping and street food but comes with traffic and parking pressure. Bhurban, where Himalaya Villas and Resort is located, is a short drive from Mall Road and offers a quieter, more private stay — often a better fit for families, couples, and events.",
       },
       {
         q: "Is Bhurban good for families?",
@@ -2972,7 +2967,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       },
       {
         q: "Can I book an entire villa instead of a single room?",
-        a: "Yes. Himalaya Villas & Resorts offers full-villa bookings for groups and events, including a four-bedroom luxury villa with a private garden and a five-room Rakaposhi Villa.",
+        a: "Yes. Himalaya Villas and Resort offers full-villa bookings for groups and events, including a four-bedroom luxury villa with a private garden and a five-room Rakaposhi Villa.",
       },
     ],
   },
@@ -2981,11 +2976,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   // "choosing-the-right-villa": {
   //   intro: [
   //     "If you've ever booked a \"resort\" in Murree only to end up in a cramped room squeezed between two other families, you already understand why so many travellers are now turning to villas in Murree instead of relying on regular hotel rooms. A villa offers something a hotel room simply cannot: room to actually breathe, the freedom to move at your own pace, and no strangers passing by your door in the hallway at seven in the morning. Yet not every villa in Murree is built with the same care, and choosing the wrong one can quickly turn what should be a relaxing getaway into an exhausting exercise in logistics.",
-  //     "This is precisely why it helps to understand what separates the best villas in Murree from the rest, and why Himalaya Villas & Resorts in Bhurban has steadily become one of the best places to stay in Murree for families, couples, and corporate teams alike — all of whom, for their own reasons, are simply looking for genuine privacy.",
+  //     "This is precisely why it helps to understand what separates the best villas in Murree from the rest, and why Himalaya Villas and Resort in Bhurban has steadily become one of the best places to stay in Murree for families, couples, and corporate teams alike — all of whom, for their own reasons, are simply looking for genuine privacy.",
   //   ],
   //   introLinks: [
   //     { paragraph: 0, text: "villas in Murree", href: "/villas" },
-  //     { paragraph: 1, text: "Himalaya Villas & Resorts", href: "/" },
+  //     { paragraph: 1, text: "Himalaya Villas and Resort", href: "/" },
   //   ],
   //   sections: [
   //     {
@@ -3017,7 +3012,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   //         "Whether bathrooms are attached to each room, since shared bathrooms can slow mornings down significantly once a group is involved",
   //         "Whether there's a common lounge or sitting area where everyone can gather in the evening",
   //         "How well each room handles heating or air conditioning, and whether it gets natural light",
-  //         "Himalaya Villas & Resorts is a good example of this done right — its two-bedroom villas come with king beds, a sofa-bed living room, and private attached bathrooms in every unit, giving the whole place a layout that feels like a real family home rather than a row of stacked hotel rooms.",
+  //         "Himalaya Villas and Resort is a good example of this done right — its two-bedroom villas come with king beds, a sofa-bed living room, and private attached bathrooms in every unit, giving the whole place a layout that feels like a real family home rather than a row of stacked hotel rooms.",
   //       ],
   //       image: "/assets/amenities-interior-real.jpg",
   //     },
@@ -3025,7 +3020,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   //       heading: "Family Villas in Murree: What to Look For",
   //       paragraphs: [
   //         "Families with kids or older parents need more than a bed with a view — safety and quiet matter more than decor. When you're comparing family villas in Murree, a fully private setup makes the biggest difference: no shared lobby full of strangers, no hallway noise interrupting an afternoon nap, and meals happening on-site instead of managing a restaurant with a toddler in tow.",
-  //         "That's a big reason joint families now lean toward estates like Himalaya Villas & Resorts, where the entire property is reserved for one group only — not shared with other guests.",
+  //         "That's a big reason joint families now lean toward estates like Himalaya Villas and Resort, where the entire property is reserved for one group only — not shared with other guests.",
   //       ],
   //       image: "/assets/blog-family-tour-featured-banner.png",
   //     },
@@ -3043,7 +3038,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   //         ],
   //       },
   //       paragraphs: [
-  //         "Himalaya Villas & Resorts, tucked in the cedar forests of Bhurban, covers most of this list — bonfire terrace, BBQ pavilions, a kids' play area, an on-site café, and private forest trails right on the property.",
+  //         "Himalaya Villas and Resort, tucked in the cedar forests of Bhurban, covers most of this list — bonfire terrace, BBQ pavilions, a kids' play area, an on-site café, and private forest trails right on the property.",
   //       ],
   //     },
   //     {
@@ -3061,7 +3056,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   //       heading: "Villas with Mountain Views in Murree: Location and Accessibility",
   //       paragraphs: [
   //         "Location changes the whole feel of the trip, and it's usually what decides whether you actually get proper villas with mountain views in Murree or end up staring at a neighbouring building instead.",
-  //         "Most Murree properties are roughly 1.5–2 hours from Islamabad airport, so factor that into your plans. Himalaya Villas & Resorts sits in Mohra Iswal, Bhurban — inside the cedar forest with open mountain and forest views, quiet enough to feel away from it all, yet a short drive from Murree's main spots.",
+  //         "Most Murree properties are roughly 1.5–2 hours from Islamabad airport, so factor that into your plans. Himalaya Villas and Resort sits in Mohra Iswal, Bhurban — inside the cedar forest with open mountain and forest views, quiet enough to feel away from it all, yet a short drive from Murree's main spots.",
   //       ],
   //       table: {
   //         headers: ["Location", "Pros", "Cons"],
@@ -3117,7 +3112,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   //     {
   //       heading: "Why Himalaya Villas Is the Best Place to Stay in Murree",
   //       paragraphs: [
-  //         "Himalaya Villas & Resorts runs on one idea — one booking, one group, one private estate. The whole property in Bhurban's cedar forests is yours: villas, a cafe, a bonfire terrace, BBQ pavilions, a kids' play area, and private forest trails with mountain views.",
+  //         "Himalaya Villas and Resort runs on one idea — one booking, one group, one private estate. The whole property in Bhurban's cedar forests is yours: villas, a cafe, a bonfire terrace, BBQ pavilions, a kids' play area, and private forest trails with mountain views.",
   //         "Whether it's a family after real family accommodation in Murree, a company offsite, or friends wanting their own place in the hills — you get full privacy without losing access to Murree. Mall Road and Pindi Point are still a short drive away.",
   //       ],
   //       image: "/assets/gallery-garden.jpg",
@@ -3126,7 +3121,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   //   faqs: [
   //     {
   //       q: "What's the actual difference between a villa and a hotel room in Murree?",
-  //       a: "A villa is a self-contained private space, usually with its own living area, instead of a single room. Estate-style properties like Himalaya Villas & Resorts take it further and give your group the entire property, not just a room in it.",
+  //       a: "A villa is a self-contained private space, usually with its own living area, instead of a single room. Estate-style properties like Himalaya Villas and Resort take it further and give your group the entire property, not just a room in it.",
   //     },
   //     {
   //       q: "Is a villa actually cheaper than booking several hotel rooms?",
@@ -3137,7 +3132,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   //       a: "Whether it's exclusive private use or shared, real guest reviews, what's actually included in the price, and the cancellation terms — in that order.",
   //     },
   //     {
-  //       q: "Are Himalaya Villas & Resorts good for a family gathering?",
+  //       q: "Are Himalaya Villas and Resort good for a family gathering?",
   //       a: "Yes — it's built for group bookings, with private outdoor space, a kids' play area, and enough separate villas on one estate to host extended families comfortably.",
   //     },
   //   ],
@@ -3147,10 +3142,10 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   "book-best-hotel-in-murree": {
     intro: [
       "If you're planning a trip to Murree and searching for the best hotel to book, you already know the decision isn't just about finding a room — it's about choosing the right location, the right price, and the right experience for the people you're traveling with. Whether you're visiting with family, celebrating an anniversary, or looking for a quiet retreat away from Islamabad, Murree's hilltop charm only shows itself fully when you pick the right place to stay.",
-      "This guide walks you through what actually matters when booking a hotel in Murree, and why Himalaya Villas & Resorts is built around solving the exact problems most travelers run into: unclear pricing, poor location choices, and hotels that don't match their group size or travel style.",
+      "This guide walks you through what actually matters when booking a hotel in Murree, and why Himalaya Villas and Resort is built around solving the exact problems most travelers run into: unclear pricing, poor location choices, and hotels that don't match their group size or travel style.",
     ],
     introLinks: [
-      { paragraph: 1, text: "Himalaya Villas & Resorts", href: "/" },
+      { paragraph: 1, text: "Himalaya Villas and Resort", href: "/" },
     ],
     sections: [
       {
@@ -3161,7 +3156,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "When are you traveling? Prices and availability shift significantly between weekdays, weekends, and peak snow season (December–February).",
           "What's your budget per night? Murree hotels range from modest guesthouses to full luxury resorts, so knowing your range narrows the search fast.",
           "Who are you traveling with? A family with children has different needs — space, safety, parking — than a couple looking for a scenic, private stay.",
-          "Himalaya Villas & Resorts is designed around these three factors, offering villa-style accommodation that adapts to families, couples, and small groups without forcing you into a generic hotel room layout.",
+          "Himalaya Villas and Resort is designed around these three factors, offering villa-style accommodation that adapts to families, couples, and small groups without forcing you into a generic hotel room layout.",
         ],
         image: "/assets/blog-bhurban-sunset-mountains.png",
       },
@@ -3170,19 +3165,19 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   heading: "Book a Hotel Stay in Murree for Next Month",
   paragraphs: [
     "If you are visiting Murree next month, book as early as possible, especially for weekends and public holidays. Popular dates fill quickly, and early booking gives you better availability and more choice.",
-    "Himalaya Villas & Resorts lets you confirm your stay online, by phone or on WhatsApp. Share your dates, number of guests and any special requests when you contact us. Our team will confirm availability and guide you through the booking steps.",
-    "Reserve your stay with Himalaya Villas & Resorts and plan your mountain trip with confidence.",
+    "Himalaya Villas and Resort lets you confirm your stay online, by phone or on WhatsApp. Share your dates, number of guests and any special requests when you contact us. Our team will confirm availability and guide you through the booking steps.",
+    "Reserve your stay with Himalaya Villas and Resort and plan your mountain trip with confidence.",
   ],
 
 },
 
       {
-        heading: "Why Choose Himalaya Villas & Resorts in Murree",
+        heading: "Why Choose Himalaya Villas and Resort in Murree",
         paragraphs: [
-          "A Villa Experience, Not Just a Hotel Room — Most Murree hotels offer standard rooms. Himalaya Villas & Resorts takes a different approach with private villa units — giving guests more space, more privacy, and a layout that actually works for families and groups traveling together. Instead of squeezing into a single hotel room, you get separate living and sleeping areas, which makes a real difference on multi-day trips.",
-          "Location That Balances Access and Peace — One of the biggest mistakes travelers make is booking a hotel purely on Mall Road proximity without considering noise, traffic, and crowding — or booking too far out and losing easy access to Murree's main attractions. Himalaya Villas & Resorts is positioned to give guests practical access to central Murree while avoiding the constant congestion of the busiest tourist strip, so you get convenience without sacrificing a peaceful stay.",
-          "Mountain Views and Natural Surroundings — Murree's biggest draw is its scenery — pine forests, hill views, and cooler weather compared to Islamabad and Rawalpindi. Villas at Himalaya Villas & Resorts are set up to take advantage of this, with rooms oriented toward the natural surroundings rather than parking lots or neighboring buildings.",
-          "Family-Friendly by Design — If you're traveling with children or elderly family members, space and safety matter more than star ratings. Himalaya Villas & Resorts offers:",
+          "A Villa Experience, Not Just a Hotel Room — Most Murree hotels offer standard rooms. Himalaya Villas and Resort takes a different approach with private villa units — giving guests more space, more privacy, and a layout that actually works for families and groups traveling together. Instead of squeezing into a single hotel room, you get separate living and sleeping areas, which makes a real difference on multi-day trips.",
+          "Location That Balances Access and Peace — One of the biggest mistakes travelers make is booking a hotel purely on Mall Road proximity without considering noise, traffic, and crowding — or booking too far out and losing easy access to Murree's main attractions. Himalaya Villas and Resort is positioned to give guests practical access to central Murree while avoiding the constant congestion of the busiest tourist strip, so you get convenience without sacrificing a peaceful stay.",
+          "Mountain Views and Natural Surroundings — Murree's biggest draw is its scenery — pine forests, hill views, and cooler weather compared to Islamabad and Rawalpindi. Villas at Himalaya Villas and Resort are set up to take advantage of this, with rooms oriented toward the natural surroundings rather than parking lots or neighboring buildings.",
+          "Family-Friendly by Design — If you're traveling with children or elderly family members, space and safety matter more than star ratings. Himalaya Villas and Resort offers:",
           "Multi-room villa layouts suited for families of 4 to 8+",
           "On-site parking, reducing the hassle of Murree's notoriously tight parking situation",
           "Kitchen or kitchenette access in select villas, useful for families traveling with young kids",
@@ -3197,8 +3192,8 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Murree hotel prices vary by season, with weekends and winter holidays commanding higher rates than weekdays in the off-season. As a general guide across the Murree market:",
           "Budget stays typically range from lower-cost guesthouses with basic amenities",
           "Mid-range properties offer better rooms, some amenities, and more reliable service",
-          "Premium and villa-style stays, like those at Himalaya Villas & Resorts, offer more space, privacy, and a higher standard of comfort, positioned for travelers who want a proper retreat rather than just a place to sleep",
-          "We recommend contacting Himalaya Villas & Resorts directly or checking current listings for exact nightly rates, since Murree pricing shifts with season and demand — any hotel page that lists a \"fixed\" price year-round should be treated with caution.",
+          "Premium and villa-style stays, like those at Himalaya Villas and Resort, offer more space, privacy, and a higher standard of comfort, positioned for travelers who want a proper retreat rather than just a place to sleep",
+          "We recommend contacting Himalaya Villas and Resort directly or checking current listings for exact nightly rates, since Murree pricing shifts with season and demand — any hotel page that lists a \"fixed\" price year-round should be treated with caution.",
           "Booking tip: If you're traveling during peak season (major holidays, snowfall weekends), book at least 2–3 weeks in advance. Murree fills up fast, and villa-style accommodation with limited units goes first.",
         ],
         image: "/assets/why-villa-private.jpg",
@@ -3218,17 +3213,17 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       {
         heading: "Best Areas to Stay Near Murree",
         paragraphs: [
-          "While Himalaya Villas & Resorts is the focus of this guide, it helps to understand Murree's broader geography so you know what you're choosing:",
+          "While Himalaya Villas and Resort is the focus of this guide, it helps to understand Murree's broader geography so you know what you're choosing:",
           "Mall Road — The commercial and tourist center; busy, walkable, but often crowded and noisy, especially on weekends.",
           "Bhurban — Known for a more resort-style, upscale feel with quieter surroundings.",
           "Jhika Gali and surrounding hills — Scenic, boutique-style settings away from the main crowds.",
-          "Himalaya Villas & Resorts is positioned to give you a balance: reasonable access to Murree's core attractions without placing you directly in the busiest, noisiest stretch.",
+          "Himalaya Villas and Resort is positioned to give you a balance: reasonable access to Murree's core attractions without placing you directly in the busiest, noisiest stretch.",
         ],
       },
       {
         heading: "Conclusion",
         paragraphs: [
-          "Choosing the best hotel in Murree isn't about picking whatever ranks highest on a booking site — it's about matching the property to your actual trip: your budget, your group, your season, and the kind of experience you want. Himalaya Villas & Resorts is built specifically to serve travelers who want more space, more privacy, and a more comfortable stay than a standard hotel room can offer, in a location that balances access with peace and quiet.",
+          "Choosing the best hotel in Murree isn't about picking whatever ranks highest on a booking site — it's about matching the property to your actual trip: your budget, your group, your season, and the kind of experience you want. Himalaya Villas and Resort is built specifically to serve travelers who want more space, more privacy, and a more comfortable stay than a standard hotel room can offer, in a location that balances access with peace and quiet.",
           "If you're ready to book, reach out directly to confirm current availability, exact pricing for your travel dates, and villa options that fit your group size. Murree's beauty is worth experiencing properly — and the right stay makes all the difference.",
         ],
         image: "/assets/gallery-garden.jpg",
@@ -3237,22 +3232,22 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     faqs: [
       {
         q: "Which hotel is best in Murree for families?",
-        a: "Family suitability depends on space, parking, and safety more than star rating alone. Villa-style accommodation, like what Himalaya Villas & Resorts offers, generally works better for families than standard single hotel rooms, since it provides separate sleeping areas and more room to spread out.",
+        a: "Family suitability depends on space, parking, and safety more than star rating alone. Villa-style accommodation, like what Himalaya Villas and Resort offers, generally works better for families than standard single hotel rooms, since it provides separate sleeping areas and more room to spread out.",
       },
       {
-        q: "Are Himalaya Villas & Resorts good for couples?",
+        q: "Are Himalaya Villas and Resort good for couples?",
         a: "Yes. The villa format offers more privacy than a typical shared-hallway hotel room, and the setting is suited to a quieter, scenic stay rather than a busy tourist strip.",
       },
       {
         q: "What is the average price for booking a hotel in Murree?",
-        a: "Prices vary widely by season and property type, ranging from budget guesthouses to premium villa stays. Weekend and peak-season rates are typically higher than weekday off-season rates. Contact Himalaya Villas & Resorts directly for current nightly rates.",
+        a: "Prices vary widely by season and property type, ranging from budget guesthouses to premium villa stays. Weekend and peak-season rates are typically higher than weekday off-season rates. Contact Himalaya Villas and Resort directly for current nightly rates.",
       },
       {
         q: "How early should I book a hotel in Murree?",
         a: "For weekends, holidays, or winter snowfall periods, book at least 2–3 weeks ahead. Murree accommodation, especially limited-unit villa properties, fills up quickly during peak demand.",
       },
       {
-        q: "Does Himalaya Villas & Resorts offer parking?",
+        q: "Does Himalaya Villas and Resort offer parking?",
         a: "Yes, on-site parking is available, which is a significant advantage given how congested parking can get in central Murree during peak tourist season.",
       },
     ],
@@ -3282,7 +3277,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "Murree Areas Compared at a Glance",
       paragraphs: [
-        "Ratings and conditions change by season, so check parking and access directly with Himalaya Villas & Resorts before booking.",
+        "Ratings and conditions change by season, so check parking and access directly with Himalaya Villas and Resort before booking.",
       ],
       table: {
         headers: ["Area", "Best for", "Atmosphere", "Access to attractions", "Parking", "Suits"],
@@ -3329,7 +3324,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "Bhurban: Best for Resorts, Privacy and Space",
       paragraphs: [
-        "Bhurban is further from central Murree and is known for resort-style accommodation, forested hills and a more relaxed pace. This is where Himalaya Villas & Resorts is located, so we know this area well and can describe it from direct experience.",
+        "Bhurban is further from central Murree and is known for resort-style accommodation, forested hills and a more relaxed pace. This is where Himalaya Villas and Resort is located, so we know this area well and can describe it from direct experience.",
         "Advantages:",
         "- Space is the main benefit. Private villas let a family spread out rather than share one hotel room.",
         "- Mountain views and quiet surroundings make it easier for children to rest and for adults to unwind.",
@@ -3366,7 +3361,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "The accommodation type matters as much as the area.",
         "- Family Hotels: Hotels are convenient for short stays, with services included and a central location. The trade-off is that a family of five or six may need two rooms.",
         "- Resorts: Resorts offer more facilities and a more relaxed setting. They are well suited to longer stays where the property is part of the experience.",
-        "- Villas and Cottages: Private villas are often the most practical option for larger families or groups travelling together. You get separate bedrooms, a shared living space, privacy and usually easier parking. Parents can put children to bed without leaving the room, and grandparents are not climbing between floors of a crowded hotel. This is the format we specialise in at Himalaya Villas & Resorts.",
+        "- Villas and Cottages: Private villas are often the most practical option for larger families or groups travelling together. You get separate bedrooms, a shared living space, privacy and usually easier parking. Parents can put children to bed without leaving the room, and grandparents are not climbing between floors of a crowded hotel. This is the format we specialise in at Himalaya Villas and Resort.",
         "- Guest Houses: Guest houses can be good value for short, budget-focused stays. Check hot water, heating and room size carefully.",
       ],
     },
@@ -3427,7 +3422,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "Final Thoughts",
       paragraphs: [
         "Pick the area first, then the accommodation. Mall Road suits families who want to be in the middle of everything. Kashmir Point offers calm close to the centre. Bhurban and Lower Topa suit families who want space, quiet and views.",
-        "If you want a private, spacious base in the hills with room for everyone, Himalaya Villas & Resorts in Bhurban was built with families in mind. Contact us to check availability and discuss the right villa for your group.",
+        "If you want a private, spacious base in the hills with room for everyone, Himalaya Villas and Resort in Bhurban was built with families in mind. Contact us to check availability and discuss the right villa for your group.",
       ],
       image: "/images/blogs/murree-family-stay.jpg",
     },
@@ -3461,7 +3456,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
 "best-resorts-in-murree-for-2-day-weekend-trip": {
   intro: [
     "When you only have two days in Murree, where you stay matters more than almost anything else. A hotel in the wrong spot can cost you hours in traffic, and a good resort can turn a short break into a proper escape.",
-    "This guide explains how to choose the right resort for a weekend in Murree, which areas work best, what to do over two days, and what the trip typically costs. It also explains why Himalaya Villas & Resorts is a good base for travelers who want comfort, scenery, and a stress-free weekend.",
+    "This guide explains how to choose the right resort for a weekend in Murree, which areas work best, what to do over two days, and what the trip typically costs. It also explains why Himalaya Villas and Resort is a good base for travelers who want comfort, scenery, and a stress-free weekend.",
   ],
   sections: [
     {
@@ -3476,12 +3471,12 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ],
     },
     {
-      heading: "Why Choose Himalaya Villas & Resorts for a Weekend in Murree?",
+      heading: "Why Choose Himalaya Villas and Resort for a Weekend in Murree?",
       paragraphs: [
         "If you are searching for the best resort in Murree for a weekend trip, you should evaluate more than the room itself.",
         "For a short stay, convenience, comfort, accessibility, suitability for your group, and the overall pace of the trip are especially important.",
-        "Himalaya Villas & Resorts can be considered as the accommodation base around which you organize your weekend.",
-        "Before confirming your reservation, contact Himalaya Villas & Resorts directly to verify current information such as:",
+        "Himalaya Villas and Resort can be considered as the accommodation base around which you organize your weekend.",
+        "Before confirming your reservation, contact Himalaya Villas and Resort directly to verify current information such as:",
         "- Available room or accommodation categories",
         "- Maximum number of guests per unit",
         "- Current room rates",
@@ -3521,7 +3516,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "A Practical 2-Day Murree Itinerary",
       paragraphs: [
-        "This plan assumes you arrive from Islamabad or Rawalpindi, which takes roughly 1.5 to 2 hours depending on traffic and weather.",
+        "This plan assumes you arrive from Islamabad or Rawalpindi, which takes about 1 hour 20 minutes from Islamabad, depending on traffic and weather.",
       ],
     },
     {
@@ -3568,14 +3563,14 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "Final Thoughts",
       paragraphs: [
-        "A great Murree weekend comes down to a few smart choices: stay in the right location, plan around traffic, and keep your schedule relaxed. If you want a comfortable, scenic base that lets you enjoy both the sights and the calm, Himalaya Villas & Resorts is built for exactly that kind of trip.",
+        "A great Murree weekend comes down to a few smart choices: stay in the right location, plan around traffic, and keep your schedule relaxed. If you want a comfortable, scenic base that lets you enjoy both the sights and the calm, Himalaya Villas and Resort is built for exactly that kind of trip.",
       ],
     },
   ],
   faqs: [
     {
       q: "What is the best resort in Murree for families?",
-      a: "A resort with spacious rooms, safe surroundings, parking, and on-site dining is ideal for families. Himalaya Villas & Resorts offers [family-friendly features] that make a short trip easier with children.",
+      a: "A resort with spacious rooms, safe surroundings, parking, and on-site dining is ideal for families. Himalaya Villas and Resort offers [family-friendly features] that make a short trip easier with children.",
     },
     {
       q: "Is two days enough for Murree?",
@@ -3601,7 +3596,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     "Planning a vacation is exciting, but finding the perfect place to stay can sometimes feel overwhelming. Whether you are arranging a family holiday, planning a romantic escape, organizing a group trip, or simply looking for a peaceful retreat, your accommodation plays an important role in shaping the experience. This is why choosing the right villa deserves careful consideration before you make a reservation.",
     "A villa offers a different accommodation experience, often providing more living space, greater flexibility, a private atmosphere, and opportunities to spend quality time with loved ones. However, not every villa offers the same level of comfort, privacy, convenience, or facilities. The ideal choice depends on your travel purpose, group size, preferred location, budget, and personal expectations.",
     "A beautiful property may look impressive in photographs, but appearance alone does not guarantee a satisfying stay. Practical details such as bedroom arrangements, accessibility, cleanliness, nearby attractions, security, and booking policies can make a significant difference.",
-    "At Himalaya Villas & Resorts, we understand that selecting accommodation is about more than finding somewhere to sleep. It is about identifying an environment that suits your travel needs and allows you to enjoy your time away.",
+    "At Himalaya Villas and Resort, we understand that selecting accommodation is about more than finding somewhere to sleep. It is about identifying an environment that suits your travel needs and allows you to enjoy your time away.",
     "This comprehensive guide explains how to choose the right villa, what features to prioritize, which mistakes to avoid, and how to make an informed accommodation decision for a relaxing and memorable getaway.",
   ],
   sections: [
@@ -3793,7 +3788,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "Additional Recreational Facilities",
       paragraphs: [
-        "Depending on the property, amenities may include private pools, barbecue spaces, entertainment rooms, outdoor seating, or recreational areas.",
+        "Depending on the property, amenities may include barbecue spaces, entertainment rooms, outdoor seating, or recreational areas.",
         "Treat these as optional benefits and confirm their availability, condition, charges, and usage rules before booking.",
         "When choosing the right villa, prioritize facilities that you will genuinely use.",
       ],
@@ -3842,7 +3837,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "Confirm Basic Safety Measures",
       paragraphs: [
         "Ask the property about relevant safety arrangements, including secure doors and windows, emergency contact procedures, and appropriate fire-safety provisions.",
-        "For properties with pools, balconies, fireplaces, or elevated outdoor areas, inquire about protective measures and usage guidelines.",
+        "For properties with balconies, fireplaces, or elevated outdoor areas, inquire about protective measures and usage guidelines.",
         "Families with young children should pay particular attention to potential hazards.",
       ],
     },
@@ -4005,7 +4000,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       paragraphs: [
         "A successful mountain vacation does not need to involve continuous sightseeing.",
         "Choosing comfortable accommodation allows time for rest between excursions, shared meals, conversations, and enjoying the surrounding atmosphere.",
-        "At Himalaya Villas & Resorts, we believe that thoughtful accommodation planning is an important part of making a getaway enjoyable. Selecting a property that aligns with your expectations helps create the conditions for a more comfortable travel experience.",
+        "At Himalaya Villas and Resort, we believe that thoughtful accommodation planning is an important part of making a getaway enjoyable. Selecting a property that aligns with your expectations helps create the conditions for a more comfortable travel experience.",
       ],
     },
     {
@@ -4034,11 +4029,11 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       tableAfter: true,
     },
     {
-      heading: "Why Consider Himalaya Villas & Resorts for Your Next Getaway?",
+      heading: "Why Consider Himalaya Villas and Resort for Your Next Getaway?",
       paragraphs: [
         "Choosing accommodation involves finding a balance between comfort, convenience, location, and personal expectations.",
-        "At Himalaya Villas & Resorts, we recognize that every traveler approaches a vacation differently. Some guests value peaceful surroundings, others prioritize family time, and many simply want a comfortable place to relax after exploring their destination.",
-        "When considering Himalaya Villas & Resorts for your next trip, begin by discussing your travel dates, group size, preferred accommodation arrangements, and essential facilities with the reservations team.",
+        "At Himalaya Villas and Resort, we recognize that every traveler approaches a vacation differently. Some guests value peaceful surroundings, others prioritize family time, and many simply want a comfortable place to relax after exploring their destination.",
+        "When considering Himalaya Villas and Resort for your next trip, begin by discussing your travel dates, group size, preferred accommodation arrangements, and essential facilities with the reservations team.",
         "Confirm current availability, rates, included services, and booking conditions directly before making your decision.",
         "This helps ensure that the accommodation you select aligns with your needs and gives you a clearer understanding of what to expect.",
         "Whether you are planning a family vacation, a short break, or a longer retreat, careful preparation can help turn a simple trip into a more rewarding experience.",
@@ -4050,8 +4045,8 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Choosing the right villa is about more than attractive interiors, impressive views, or affordable rates. It involves understanding your travel needs and finding accommodation that offers the right combination of comfort, location, privacy, safety, and practical facilities.",
         "A thoughtful selection process can help you avoid unexpected expenses, inconvenient arrangements, and unnecessary stress. Whether you are traveling with family, enjoying a romantic escape, exploring mountain landscapes, or planning a peaceful break, the most suitable villa is the one that supports the experience you want.",
         "Take time to compare your options, ask relevant questions, verify property details, and understand booking conditions before confirming your stay.",
-        "At Himalaya Villas & Resorts, we believe that memorable travel experiences begin with informed choices and comfortable accommodation.",
-        "Planning your next getaway? Contact Himalaya Villas & Resorts to explore available accommodation options, confirm the facilities that matter to you, and find a stay suited to your travel plans.",
+        "At Himalaya Villas and Resort, we believe that memorable travel experiences begin with informed choices and comfortable accommodation.",
+        "Planning your next getaway? Contact Himalaya Villas and Resort to explore available accommodation options, confirm the facilities that matter to you, and find a stay suited to your travel plans.",
       ],
     },
   ],
@@ -4106,7 +4101,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "A standard hotel room might be suitable for a couple, but families often need more space, comfortable sleeping arrangements, and privacy.",
         "Children need room to relax, parents appreciate personal space, and larger families may prefer staying together rather than booking several separate rooms.",
         "Families with younger children may prefer having everyone close, while families with teenagers or grandparents might appreciate separate bedrooms.",
-        "For those exploring Himalaya Villas & Resorts, private villa accommodation in the Bhurban area is worth considering as an alternative to a conventional hotel room. Confirm bedroom configurations, occupancy limits, and available facilities before choosing a villa.",
+        "For those exploring Himalaya Villas and Resort, private villa accommodation in the Bhurban area is worth considering as an alternative to a conventional hotel room. Confirm bedroom configurations, occupancy limits, and available facilities before choosing a villa.",
       ],
     },
     {
@@ -4205,7 +4200,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Bhurban is known for its green surroundings, mountain views, and resort accommodation.",
         "Families seeking a quieter environment may prefer exploring accommodation in Bhurban rather than staying in Murree's busiest central areas.",
         "Private villas can be particularly appealing for groups that value privacy, more room to relax, and time together away from crowded public spaces.",
-        "Himalaya Villas & Resorts offers a relevant option for travelers researching villa accommodation around Bhurban. Before booking, compare the property's exact location, road access, nearby services, and travel requirements.",
+        "Himalaya Villas and Resort offers a relevant option for travelers researching villa accommodation around Bhurban. Before booking, compare the property's exact location, road access, nearby services, and travel requirements.",
       ],
     },
     {
@@ -4402,10 +4397,10 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       tableAfter: true,
     },
     {
-      heading: "11. Why Consider Himalaya Villas & Resorts for a Family Stay Near Murree?",
+      heading: "11. Why Consider Himalaya Villas and Resort for a Family Stay Near Murree?",
       paragraphs: [
         "For families researching accommodation in Murree, the Bhurban area provides an alternative to staying in the busiest parts of town.",
-        "Himalaya Villas & Resorts, associated with private villa accommodation in Bhurban, is worth exploring if your family prefers a villa-style mountain getaway.",
+        "Himalaya Villas and Resort, associated with private villa accommodation in Bhurban, is worth exploring if your family prefers a villa-style mountain getaway.",
       ],
     },
     {
@@ -4426,7 +4421,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     {
       heading: "Confirm the facilities your family needs",
       paragraphs: [
-        "When evaluating Himalaya Villas & Resorts, ask directly about the following:",
+        "When evaluating Himalaya Villas and Resort, ask directly about the following:",
         "Available villa sizes and bedroom configurations.",
         "Maximum occupancy and extra-bed arrangements.",
         "Heating, hot water, and backup power.",
@@ -4435,7 +4430,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Outdoor spaces and their suitability for children.",
         "Check-in arrangements and cancellation policies.",
         "These details will help you determine which accommodation option best matches your family's needs.",
-        "Planning a getaway to Bhurban or Murree? Explore accommodation options and contact Himalaya Villas & Resorts to confirm current villa configurations, amenities, availability, and booking policies for your travel dates.",
+        "Planning a getaway to Bhurban or Murree? Explore accommodation options and contact Himalaya Villas and Resort to confirm current villa configurations, amenities, availability, and booking policies for your travel dates.",
       ],
     },
     {
@@ -4445,7 +4440,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Spacious rooms, child-safe surroundings, convenient dining, recreational opportunities, and reliable essential services all contribute to a more enjoyable stay.",
         "Location is equally important. Some families prefer the convenience of central Murree, while others appreciate the quieter mountain environment associated with areas such as Bhurban.",
         "Most importantly, a family-friendly resort should make traveling together easier, whether you're visiting with young children, teenagers, parents, or grandparents.",
-        "If you're planning a family holiday and considering private villa accommodation, explore Himalaya Villas & Resorts as part of your search. Review the available options, confirm the facilities that matter to your family, and choose a stay that combines comfort, convenience, and the mountain experience you're looking for.",
+        "If you're planning a family holiday and considering private villa accommodation, explore Himalaya Villas and Resort as part of your search. Review the available options, confirm the facilities that matter to your family, and choose a stay that combines comfort, convenience, and the mountain experience you're looking for.",
       ],
     },
   ],
@@ -4748,7 +4743,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       paragraphs: [
         "As your trip approaches, review the weather forecast and local road advisories.",
         "Confirm that the property is accessible and that your expected arrival time is suitable.",
-        "For visitors exploring accommodation with Himalaya Villas & Resorts, the best next step is to request verified availability, facilities, exact property location, and booking conditions for the chosen dates.",
+        "For visitors exploring accommodation with Himalaya Villas and Resort, the best next step is to request verified availability, facilities, exact property location, and booking conditions for the chosen dates.",
       ],
     },
     {
@@ -4818,17 +4813,17 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ],
     },
     {
-      heading: "Why Consider Himalaya Villas & Resorts for Your Murree Stay?",
+      heading: "Why Consider Himalaya Villas and Resort for Your Murree Stay?",
       paragraphs: [
         "Choosing the right accommodation provider is an important part of planning a successful winter holiday.",
-        "If you're comparing hotels, resorts, holiday homes, and private villas in Murree, Himalaya Villas & Resorts is one of the accommodation providers worth exploring.",
+        "If you're comparing hotels, resorts, holiday homes, and private villas in Murree, Himalaya Villas and Resort is one of the accommodation providers worth exploring.",
         "Its suitability for your trip will depend on the specific property or room offered, your dates, budget, and required facilities.",
       ],
     },
     {
       heading: "Evaluate the Accommodation That Fits Your Needs",
       paragraphs: [
-        "Before making a reservation, ask Himalaya Villas & Resorts about the accommodation options available for your preferred dates.",
+        "Before making a reservation, ask Himalaya Villas and Resort about the accommodation options available for your preferred dates.",
         "Confirm whether your selected option is a private villa, resort accommodation, hotel room, or another lodging category.",
         "This distinction matters when comparing privacy, space, and shared facilities.",
       ],
@@ -4845,7 +4840,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       paragraphs: [
         "A useful booking enquiry should include your check-in date, check-out date, number of guests, preferred accommodation type, and any special requirements.",
         "Request a full quotation and review the cancellation conditions before payment.",
-        "Planning your winter escape? Explore Himalaya Villas & Resorts and enquire about accommodation availability for your preferred Murree travel dates.",
+        "Planning your winter escape? Explore Himalaya Villas and Resort and enquire about accommodation availability for your preferred Murree travel dates.",
       ],
     },
     {
@@ -4855,7 +4850,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "The key to a successful experience is thoughtful planning.",
         "Choose the right location, confirm essential winter facilities, compare complete booking costs, and monitor weather and road conditions before traveling.",
         "Whether you're organizing a romantic getaway, family vacation, or group retreat, the best villa is one that matches your needs while providing a practical and comfortable base for your trip.",
-        "Ready to plan your winter holiday? Explore Himalaya Villas & Resorts, check suitable accommodation options, and request updated rates and availability for your preferred dates.",
+        "Ready to plan your winter holiday? Explore Himalaya Villas and Resort, check suitable accommodation options, and request updated rates and availability for your preferred dates.",
       ],
     },
   ],
@@ -4890,7 +4885,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   intro: [
     "Planning a family trip to Murree is exciting, especially when grandparents, parents, children, and relatives are travelling together. However, finding accommodation for a large group requires more planning than booking a room for two or three people.",
     "If you're wondering how to book a villa for a large family in Murree, start by confirming your group size, travel dates, budget, and accommodation requirements. Then, choose a property with suitable bedrooms, sufficient bathrooms, comfortable shared spaces, and essential family facilities. Before paying, verify the total cost, occupancy limits, cancellation policy, and booking confirmation.",
-    "At Himalaya Villas & Resorts, families can begin their accommodation search by discussing their travel plans and requirements directly with the team. This helps travellers ask the right questions before deciding whether the available accommodation suits their group.",
+    "At Himalaya Villas and Resort, families can begin their accommodation search by discussing their travel plans and requirements directly with the team. This helps travellers ask the right questions before deciding whether the available accommodation suits their group.",
     "This guide explains the complete booking process, from choosing the right location to preparing for a comfortable family stay in Murree.",
   ],
   sections: [
@@ -4998,7 +4993,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       paragraphs: [
         "Ask about access to pharmacies, grocery shops, medical facilities, and restaurants, particularly when travelling with children or elderly relatives.",
         "Murree and the surrounding hill areas can have different access conditions depending on the exact property location and season.",
-        "When enquiring with Himalaya Villas & Resorts, request the property's exact location and directions so you can evaluate travel convenience before booking.",
+        "When enquiring with Himalaya Villas and Resort, request the property's exact location and directions so you can evaluate travel convenience before booking.",
       ],
     },
     {
@@ -5017,8 +5012,8 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
 
         
         "Example family accommodation budget:",
-        "Imagine a family of 12 planning a three-night stay. If a hypothetical villa costs PKR 40,000 per night, the base accommodation cost would be PKR 40,000 × 3 nights = PKR 120,000. If additional non-refundable charges total PKR 6,000, the estimated cost becomes PKR 126,000. Divided among 12 guests, that equals PKR 10,500 per person for the three-night accommodation.",
-        "This is an illustrative calculation, not a current quotation from Himalaya Villas & Resorts or a verified average rental price in Murree.",
+        "Imagine a family of 12 planning a three-night stay in the Rakaposhi Villa at PKR 70,000 per night. The base accommodation cost would be PKR 70,000 × 3 nights = PKR 210,000. Divided among 12 guests, that equals PKR 17,500 per person for the three nights, before any extra-guest charges.",
+        "This is an illustrative calculation using the published Rakaposhi Villa rate; confirm availability and any extra-guest charges for your dates.",
         "Actual costs depend on the property's size, dates, rental conditions, and included facilities.",
       ],
     },
@@ -5066,7 +5061,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Is there enough seating for family meals, conversations, and indoor activities?",
         "For example, a group of 15 guests may find a property with several spacious bedrooms more practical than one with numerous small rooms and limited bathrooms.",
         "The right arrangement depends on actual sleeping capacity, layout, and the family's preferences.",
-        "Ask Himalaya Villas & Resorts for room configurations and occupancy details relevant to your group before finalising your reservation.",
+        "Ask Himalaya Villas and Resort for room configurations and occupancy details relevant to your group before finalising your reservation.",
       ],
     },
     {
@@ -5144,7 +5139,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "- Check-in instructions",
         "Share the relevant information with family members who are helping organise the trip.",
         "Before departing, reconfirm your expected arrival time and review current road and weather information.",
-        "For an enquiry with Himalaya Villas & Resorts, provide your family size, preferred dates, budget, and essential requirements so the team can explain the available options and booking process.",
+        "For an enquiry with Himalaya Villas and Resort, provide your family size, preferred dates, budget, and essential requirements so the team can explain the available options and booking process.",
       ],
     },
     {
@@ -5190,15 +5185,15 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ],
     },
     {
-      heading: "Why Consider Himalaya Villas & Resorts for Your Family Stay?",
+      heading: "Why Consider Himalaya Villas and Resort for Your Family Stay?",
       paragraphs: [
         "When arranging accommodation for a large family, direct communication can be valuable.",
-        "Himalaya Villas & Resorts is an accommodation brand families can contact when exploring a stay in Murree.",
+        "Himalaya Villas and Resort is an accommodation brand families can contact when exploring a stay in Murree.",
         "Rather than selecting accommodation based on photographs alone, discuss your practical requirements and ask for relevant property details.",
         "Explain your preferred dates, number of family members, budget, and any requirements relating to sleeping arrangements, children, or elderly guests.",
         "The team can then clarify availability, accommodation details, applicable facilities, prices, and reservation terms.",
         "Families should verify that the proposed accommodation meets their needs before confirming payment.",
-        "Planning a family trip to Murree? Contact Himalaya Villas & Resorts to enquire about accommodation availability, family requirements, and booking details.",
+        "Planning a family trip to Murree? Contact Himalaya Villas and Resort to enquire about accommodation availability, family requirements, and booking details.",
       ],
     },
     {
@@ -5208,14 +5203,14 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Start by understanding your family's requirements rather than choosing accommodation solely on appearance or price.",
         "Ask questions, verify important facilities, review booking policies, and make sure everyone in your group can stay comfortably.",
         "A little preparation before the trip can save time, reduce unexpected expenses, and help your family enjoy Murree together.",
-        "Ready to plan your family stay? Get in touch with Himalaya Villas & Resorts to discuss your dates, number of guests, accommodation preferences, and booking requirements.",
+        "Ready to plan your family stay? Get in touch with Himalaya Villas and Resort to discuss your dates, number of guests, accommodation preferences, and booking requirements.",
       ],
     },
   ],
   faqs: [
     {
       q: "How do I book a villa for a large family in Murree?",
-      a: "Start by confirming your travel dates, number of guests, and budget. Contact Himalaya Villas & Resorts with your requirements, ask about suitable accommodation and facilities, review the total price and policies, and complete the reservation after receiving clear written terms.",
+      a: "Start by confirming your travel dates, number of guests, and budget. Contact Himalaya Villas and Resort with your requirements, ask about suitable accommodation and facilities, review the total price and policies, and complete the reservation after receiving clear written terms.",
     },
     {
       q: "How many bedrooms does a family of 12 need?",
@@ -5246,7 +5241,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   intro: [
     "Planning a mountain getaway and wondering how much a villa costs in Murree? The answer depends on where you stay, the type of villa you choose, your travel dates, and the number of nights you plan to spend in the hills.",
     "Murree is one of Pakistan's well-known mountain destinations, attracting families, couples, and groups looking for cooler weather, scenic surroundings, and a peaceful escape from busy city life. For many travellers, renting a private villa is an appealing way to enjoy a mountain holiday with more space and flexibility.",
-    "At Himalaya Villas & Resorts, travellers can explore villa accommodation options for their Murree getaway. Understanding how villa rental prices work can help you plan a realistic budget and choose a stay that meets your needs.",
+    "At Himalaya Villas and Resort, travellers can explore villa accommodation options for their Murree getaway. Understanding how villa rental prices work can help you plan a realistic budget and choose a stay that meets your needs.",
     "This guide explains villa rental costs, the factors that influence pricing, how to calculate your total accommodation budget, and what to consider before reserving your stay.",
   ],
   sections: [
@@ -5254,16 +5249,16 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "How Much Does It Cost to Rent a Villa in Murree?",
       paragraphs: [
         "The price of a villa in Murree isn't always the same for every traveller. A short weekday visit, a family weekend, and a longer holiday may involve different accommodation costs.",
-        "At Himalaya Villas & Resorts, the best starting point is to review the latest villa information and published rates directly on the official website.",
+        "At Himalaya Villas and Resort, the best starting point is to review the latest villa information and published rates directly on the official website.",
         "The table below shows the published Himalaya Villa Murree prices:",
       ],
       table: {
         headers: ["Accommodation", "Best for", "Price per night (PKR)"],
         rows: [
-          ["Single Executive Room", "Solo travellers, short stays", "16,500"],
+          ["Single Executive Room", "Solo travellers, short stays", "16,000"],
           ["Single Luxury Room / Attic Room", "Couples, solo guests", "27,000"],
-          ["Executive Suite (2 rooms + private TV lounge)", "Small families, friends", "30,000"],
-          ["Luxury Suite (bedroom + private sitting area)", "Honeymooners, anniversaries", "50,000"],
+          ["Luxury Suite (bedroom + private sitting area)", "Honeymooners, anniversaries", "35,000"],
+          ["Executive Suite (2 rooms + private TV lounge)", "Small families, friends", "45,000"],
           ["Complete Apartment (2 bedrooms + living area)", "Families", "60,000"],
           ["Complete Rakaposhi Villa (5 executive rooms)", "Large families, groups", "70,000"],
           ["Complete Luxury Villa (4 bedrooms, private garden)", "Premium group stays, celebrations", "99,000"],
@@ -5276,7 +5271,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       paragraphs: [
         "People searching for \"villa price in Murree\" may be looking for two different things: purchasing a property or renting accommodation for a holiday.",
         "Buying a villa involves a property purchase price, ownership-related expenses, and potentially ongoing maintenance costs. Renting a villa involves paying for accommodation over a specified period, usually calculated by the night or according to the booking terms.",
-        "This guide focuses on villa rental prices in Murree, particularly for travellers considering a stay at Himalaya Villas & Resorts.",
+        "This guide focuses on villa rental prices in Murree, particularly for travellers considering a stay at Himalaya Villas and Resort.",
         "If you're visiting Murree for a weekend, family holiday, or extended vacation, the most useful figure is the total accommodation cost for your selected dates rather than the purchase price of a property.",
       ],
       
@@ -5332,7 +5327,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "The facilities included in a villa can affect its overall value.",
         "Before booking, travellers may want to check for features such as comfortable bedrooms, heating arrangements, parking, a kitchen, internet connectivity, and suitable spaces for spending time together.",
         "Not every accommodation package necessarily includes the same facilities or services.",
-        "Review the details of your selected villa at Himalaya Villas & Resorts to confirm which amenities are available and whether any service involves an additional charge.",
+        "Review the details of your selected villa at Himalaya Villas and Resort to confirm which amenities are available and whether any service involves an additional charge.",
         "Choosing accommodation that meets your requirements is generally more useful than paying for features you don't need.",
       ],
     },
@@ -5377,7 +5372,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "For a three-night stay, calculate three nights of accommodation and account for any additional fees.",
         "You should also include transportation, meals, sightseeing, and personal expenses in your overall holiday budget.",
         "A three-night visit may be convenient for families who prefer a less hurried itinerary and want more time to enjoy the destination.",
-        "For the most accurate accommodation estimate, explore the villas at Himalaya Villas & Resorts and check the rates applicable to your intended stay.",
+        "For the most accurate accommodation estimate, explore the villas at Himalaya Villas and Resort and check the rates applicable to your intended stay.",
       ],
     },
     {
@@ -5387,7 +5382,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Rather than evaluating a property only by its price, consider whether the layout works for everyone travelling with you.",
         "For families with young children, bedroom arrangements, accessibility, heating, and general comfort may be particularly important.",
         "Larger groups may prioritise sleeping capacity, bathrooms, parking arrangements, and common areas.",
-        "At Himalaya Villas & Resorts, review the details of the villa you're interested in and confirm its suitability for your family size before booking.",
+        "At Himalaya Villas and Resort, review the details of the villa you're interested in and confirm its suitability for your family size before booking.",
       ],
     },
     {
@@ -5494,10 +5489,10 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ],
     },
     {
-      heading: "Why Consider Himalaya Villas & Resorts for Your Murree Getaway?",
+      heading: "Why Consider Himalaya Villas and Resort for Your Murree Getaway?",
       paragraphs: [
         "When planning accommodation in Murree, choosing a villa that fits your travel plans is just as important as understanding the rental cost.",
-        "Himalaya Villas & Resorts provides a dedicated place to explore its villa accommodation options, making it a relevant starting point for travellers researching a Murree villa stay.",
+        "Himalaya Villas and Resort provides a dedicated place to explore its villa accommodation options, making it a relevant starting point for travellers researching a Murree villa stay.",
         "Whether you're organising a short break, travelling with family, or planning a longer mountain holiday, comparing the available villa information with your requirements can help you make a confident decision.",
         "We recommend considering three things before booking: the accommodation cost for your dates, the suitability of the villa for your group, and the facilities you need for a comfortable visit.",
         "Ready to plan your stay? Message us on WhatsApp and we will help you choose the right villa for your budget.",
@@ -5509,8 +5504,8 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "So, how much does a villa cost in Murree? The final rental cost depends on the villa you select, your travel dates, the length of your stay, and any applicable booking charges.",
         "Rather than judging a villa by a single advertised price, consider the complete value of your stay. The right accommodation should fit your budget, comfortably accommodate your group, and provide the features that matter most to your holiday.",
         "Murree offers opportunities to enjoy mountain scenery, cooler weather, and time away from everyday routines. A carefully planned villa stay can help you make the most of that experience.",
-        "If you're planning your next mountain getaway, Himalaya Villas & Resorts is a place to begin exploring your accommodation options.",
-        "Explore Villas & Check Latest Prices at Himalaya Villas & Resorts.",
+        "If you're planning your next mountain getaway, Himalaya Villas and Resort is a place to begin exploring your accommodation options.",
+        "Explore Villas & Check Latest Prices at Himalaya Villas and Resort.",
         "Last pricing review: [Insert verified publication or update date]. Villa prices and availability are subject to the applicable booking terms and may change.",
       ],
     },
@@ -5518,7 +5513,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   faqs: [
     {
       q: "How much does a villa cost per night in Murree?",
-      a: "Villa rental prices in Murree depend on the property, travel dates, guest requirements, and booking conditions. At Himalaya Villas & Resorts, check the current rate for your preferred villa on the official website before making a reservation.",
+      a: "Villa rental prices in Murree depend on the property, travel dates, guest requirements, and booking conditions. At Himalaya Villas and Resort, check the current rate for your preferred villa on the official website before making a reservation.",
     },
     {
       q: "Is renting a villa in Murree expensive?",
@@ -5526,7 +5521,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     },
     {
       q: "How much does a luxury villa cost in Murree?",
-      a: "Luxury villa prices depend on factors such as property size, location, furnishings, amenities, and seasonal demand. For an accurate rate at Himalaya Villas & Resorts, review the specific villa details and published pricing rather than relying on general market estimates.",
+      a: "Luxury villa prices depend on factors such as property size, location, furnishings, amenities, and seasonal demand. For an accurate rate at Himalaya Villas and Resort, review the specific villa details and published pricing rather than relying on general market estimates.",
     },
     {
       q: "Can I rent a villa in Murree for one night?",
@@ -5558,7 +5553,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     "Planning a family vacation in Murree is about more than finding somewhere to sleep. It is about spending quality time together, enjoying the mountain atmosphere, and choosing accommodation where everyone, from young children to grandparents, can feel comfortable.",
     "Murree remains one of Pakistan's favorite hill stations for family holidays. Its pine-covered hills, cool mountain weather, scenic roads, and popular sightseeing areas attract visitors looking for a refreshing break from everyday routines.",
     "But choosing the best hotel in Murree for family vacations requires careful consideration. The right accommodation should match your family's size, budget, travel plans, and expectations for comfort.",
-    "Whether you are planning a weekend escape, a summer holiday, or a winter getaway, Himalaya Villas & Resorts is worth considering as you explore accommodation for your Murree trip.",
+    "Whether you are planning a weekend escape, a summer holiday, or a winter getaway, Himalaya Villas and Resort is worth considering as you explore accommodation for your Murree trip.",
     "This guide explains what makes a great family stay, how to plan your accommodation budget, which facilities to check, and how to organize a memorable family vacation.",
   ],
   sections: [
@@ -5568,7 +5563,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "The best hotel in Murree for a family vacation is one that provides suitable accommodation for your group, convenient access to your planned activities, essential facilities, and a comfortable environment for children and adults.",
         "There is no single accommodation choice that suits every family. Parents traveling with toddlers may prioritize a quiet room and convenient meal arrangements, while larger families may need additional beds, connected accommodation, or more living space.",
         "Families traveling with elderly relatives may value accessible entrances, fewer stairs, convenient parking, and comfortable indoor areas.",
-        "When considering Himalaya Villas & Resorts, focus on the details that make a difference to your particular trip. Confirm the available accommodation categories, guest capacity, facilities, pricing, and booking conditions before making your reservation.",
+        "When considering Himalaya Villas and Resort, focus on the details that make a difference to your particular trip. Confirm the available accommodation categories, guest capacity, facilities, pricing, and booking conditions before making your reservation.",
         "A carefully selected stay can make your family vacation in Murree more relaxed, organized, and enjoyable.",
       ],
     },
@@ -5619,7 +5614,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "A family of four may require a different room configuration from a group traveling with grandparents or several children.",
         "Before booking, confirm the maximum occupancy and whether appropriate sleeping arrangements are available. You can compare our villa and apartment options.",
         "Important questions include whether the accommodation can fit the entire family comfortably, whether an additional bed can be arranged, and whether larger groups need multiple rooms.",
-        "If you are considering Himalaya Villas & Resorts, request details about the available accommodation options and their occupancy limits.",
+        "If you are considering Himalaya Villas and Resort, request details about the available accommodation options and their occupancy limits.",
         "Choosing the right arrangement in advance prevents unnecessary inconvenience after arrival.",
       ],
     },
@@ -5665,16 +5660,16 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         image: "/images/blogs/best-hotels-family-vacation-2.webp",
     },
     {
-      heading: "Why Consider Himalaya Villas & Resorts for Your Murree Family Trip?",
+      heading: "Why Consider Himalaya Villas and Resort for Your Murree Family Trip?",
       paragraphs: [
         "Finding the right accommodation starts with understanding what your family actually needs.",
-        "For travelers researching family accommodation in Murree, Himalaya Villas & Resorts is a property to include in their planning and booking inquiries.",
+        "For travelers researching family accommodation in Murree, Himalaya Villas and Resort is a property to include in their planning and booking inquiries.",
         "Instead of choosing accommodation based only on photographs or promotional descriptions, begin with practical questions about comfort, guest capacity, and convenience.",
         "If you are traveling with children, ask which available accommodation arrangement would best suit your group. If you are traveling with several adults, confirm the sleeping arrangements before making a decision.",
         "Families planning a longer stay should also check which services are included and what arrangements can be made for additional requirements.",
-        "At Himalaya Villas & Resorts, your booking inquiry should cover your travel dates, number of adults and children, preferred accommodation type, and any special needs.",
+        "At Himalaya Villas and Resort, your booking inquiry should cover your travel dates, number of adults and children, preferred accommodation type, and any special needs.",
         "This helps you evaluate whether the available options match your expectations.",
-        "Planning your next family getaway? Explore the accommodation options at Himalaya Villas & Resorts and request details for your preferred travel dates before making a reservation.",
+        "Planning your next family getaway? Explore the accommodation options at Himalaya Villas and Resort and request details for your preferred travel dates before making a reservation.",
       ],
     },
     {
@@ -5706,7 +5701,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       paragraphs: [
         "The most scenic location is not necessarily the most convenient for every family.",
         "Parents traveling with infants may want shorter journeys, while elderly visitors may appreciate easy vehicle access and minimal walking.",
-        "When contacting Himalaya Villas & Resorts, confirm the precise location, approach road, parking arrangements, and expected travel routes.",
+        "When contacting Himalaya Villas and Resort, confirm the precise location, approach road, parking arrangements, and expected travel routes.",
         "This is particularly important when visiting during heavy rain, fog, or winter snowfall.",
       ],
     },
@@ -5740,7 +5735,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Large family groups should pay special attention to occupancy limits and the number of beds available.",
         "Rather than assuming one large room will accommodate everyone, ask about different room combinations and whether family members can stay close to one another. For a larger party, explore the Rakaposhi complete villa.",
         "Confirm the total price for the entire group, including children, before paying a deposit.",
-        "For your stay at Himalaya Villas & Resorts, share your complete group details when requesting a quotation.",
+        "For your stay at Himalaya Villas and Resort, share your complete group details when requesting a quotation.",
       ],
     },
     {
@@ -5851,7 +5846,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ],
     },
     {
-      heading: "Important Things to Confirm Before Booking Himalaya Villas & Resorts",
+      heading: "Important Things to Confirm Before Booking Himalaya Villas and Resort",
       paragraphs: [
         "Before finalizing accommodation, make sure you understand exactly what is included in your reservation.",
         "A useful booking checklist includes:",
@@ -5861,18 +5856,18 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Accessibility: Are there stairs, difficult approaches, or other considerations for children and older guests?",
         "Policies: What are the check-in, check-out, advance payment, and cancellation requirements?",
         "Also ask about road access during your travel season and any arrangements that may be important for your family.",
-        "Ready to plan your stay? Contact Himalaya Villas & Resorts with your preferred dates and guest details to check suitable accommodation and current booking information.",
+        "Ready to plan your stay? Contact Himalaya Villas and Resort with your preferred dates and guest details to check suitable accommodation and current booking information.",
       ],
     },
     {
-      heading: "Plan Your Family Vacation With Himalaya Villas & Resorts",
+      heading: "Plan Your Family Vacation With Himalaya Villas and Resort",
       paragraphs: [
         "A memorable family vacation in Murree begins with thoughtful planning and the right accommodation.",
         "From the beauty of the surrounding mountains to the atmosphere of Mall Road and the comfort of spending time together, Murree offers many reasons to plan a family getaway.",
         "When searching for the best hotel in Murree for family vacations, prioritize the details that genuinely matter: suitable space, practical facilities, convenient access, clear pricing, and accommodation that matches your family's needs.",
-        "Himalaya Villas & Resorts is ready to be part of your accommodation search as you plan your next Murree holiday.",
+        "Himalaya Villas and Resort is ready to be part of your accommodation search as you plan your next Murree holiday.",
         "Explore the available stay options, confirm the facilities that matter most, and request a quotation for your family.",
-        "Plan your next Murree family getaway with Himalaya Villas & Resorts. Contact the reservations team to check availability and take the next step toward your vacation.",
+        "Plan your next Murree family getaway with Himalaya Villas and Resort. Contact the reservations team to check availability and take the next step toward your vacation.",
       ],
     },
   ],
@@ -5890,8 +5885,8 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       a: "Yes, Murree is a popular family holiday destination with mountain scenery and sightseeing opportunities. Parents should choose age-appropriate activities, monitor weather conditions, and arrange suitable accommodation and transportation.",
     },
     {
-      q: "Are family rooms available at Himalaya Villas & Resorts?",
-      a: "To confirm the available room or villa categories, contact Himalaya Villas & Resorts directly. Share the number of adults, children's ages, travel dates, and preferred sleeping arrangements so the team can explain suitable options and occupancy limits.",
+      q: "Are family rooms available at Himalaya Villas and Resort?",
+      a: "To confirm the available room or villa categories, contact Himalaya Villas and Resort directly. Share the number of adults, children's ages, travel dates, and preferred sleeping arrangements so the team can explain suitable options and occupancy limits.",
     },
     {
       q: "How much does a three-day family trip to Murree cost?",
@@ -5906,8 +5901,8 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       a: "Confirm heating and hot-water arrangements, check road access, and review weather forecasts. Carry appropriate winter clothing and follow local traffic advisories, especially during snowfall or icy conditions.",
     },
     {
-      q: "How can I book a family stay at Himalaya Villas & Resorts?",
-      a: "Contact Himalaya Villas & Resorts through its verified official booking or contact channel. Provide your preferred dates, total number of guests, accommodation requirements, and any special requests. Review the full quotation and cancellation conditions before confirming.",
+      q: "How can I book a family stay at Himalaya Villas and Resort?",
+      a: "Contact Himalaya Villas and Resort through its verified official booking or contact channel. Provide your preferred dates, total number of guests, accommodation requirements, and any special requests. Review the full quotation and cancellation conditions before confirming.",
     },
   ],
 },
@@ -5918,7 +5913,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
     "Planning a trip to Nathiagali? Choosing the right accommodation can make a big difference to your mountain getaway. Whether you're visiting with family, planning a romantic retreat, or escaping the summer heat, finding the best hotel in Nathiagali requires more than comparing room prices.",
     "Comfort, location, privacy, reliable facilities, and a straightforward booking process all matter.",
     "Nestled in Pakistan's beautiful Galyat region, Nathiagali attracts travelers with its pine-covered hills, refreshing mountain air, scenic walking trails, and peaceful surroundings. It's an appealing destination for a weekend getaway, family vacation, or longer mountain escape.",
-    "If you're considering Himalaya Villas & Resorts for your next visit, this complete booking guide will help you understand what to look for, when to reserve your accommodation, and which questions to ask before confirming your stay.",
+    "If you're considering Himalaya Villas and Resort for your next visit, this complete booking guide will help you understand what to look for, when to reserve your accommodation, and which questions to ask before confirming your stay.",
     "From seasonal travel advice to practical room-selection tips, here's everything you need to plan a comfortable Nathiagali holiday.",
   ],
   sections: [
@@ -5941,7 +5936,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
          "Booking flexibility:",
           "Understand the cancellation, refund, and date-change policies.",
 
-          "Himalaya Villas & Resorts is one accommodation option to consider when planning your Nathiagali visit. Before booking, review the property's current accommodation details and confirm which facilities are included in your selected reservation.",
+          "Himalaya Villas and Resort is one accommodation option to consider when planning your Nathiagali visit. Before booking, review the property's current accommodation details and confirm which facilities are included in your selected reservation.",
        
           "Taking these steps helps you choose accommodation based on your actual requirements instead of relying on promotional photographs or general descriptions.",
       ],
@@ -5976,10 +5971,10 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ],
     },
     {
-      heading: "Why Consider Himalaya Villas & Resorts for Your Nathiagali Stay?",
+      heading: "Why Consider Himalaya Villas and Resort for Your Nathiagali Stay?",
       paragraphs: [
         "When searching for the best hotel in Nathiagali, it's worth looking beyond the room itself and considering the complete stay.",
-        "Himalaya Villas & Resorts is a property to explore when organizing accommodation for your Nathiagali trip.",
+        "Himalaya Villas and Resort is a property to explore when organizing accommodation for your Nathiagali trip.",
         "The right booking decision should be based on the property's current room offerings, location, facilities, policies, and suitability for your travel group.",
       ],
     },
@@ -5987,7 +5982,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "Accommodation That Matches Your Travel Plans",
       paragraphs: [
         "Different travelers have different requirements.",
-        "Before choosing accommodation at Himalaya Villas & Resorts, ask about the currently available room or villa options and confirm which arrangement suits your group.",
+        "Before choosing accommodation at Himalaya Villas and Resort, ask about the currently available room or villa options and confirm which arrangement suits your group.",
         "Important questions include:",
         "How many adults and children can the accommodation comfortably accommodate?",
         "What sleeping arrangements are included?",
@@ -6009,9 +6004,9 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       heading: "A Booking Experience Built Around Clear Information",
       paragraphs: [
         "A smooth mountain holiday starts with knowing exactly what you've reserved.",
-        "When contacting Himalaya Villas & Resorts, request written confirmation of your selected accommodation, total charges, included services, payment requirements, and applicable policies.",
+        "When contacting Himalaya Villas and Resort, request written confirmation of your selected accommodation, total charges, included services, payment requirements, and applicable policies.",
         "Clear communication makes it easier to plan your trip confidently.",
-        "Planning your Nathiagali getaway? Contact Himalaya Villas & Resorts through its verified booking or contact channel to explore current accommodation options and availability.",
+        "Planning your Nathiagali getaway? Contact Himalaya Villas and Resort through its verified booking or contact channel to explore current accommodation options and availability.",
       ],
     },
     {
@@ -6040,10 +6035,10 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         "Suppose you are planning a two-night family trip.",
         "Rather than comparing only the nightly room rate, calculate:",
         "Total accommodation cost = Nightly rate × Number of nights + applicable taxes and additional charges.",
-        "For example, a hypothetical nightly rate of Rs. 18,000 would cost Rs. 36,000 for two nights before any extra charges.",
-        "This is only a calculation example, not a quoted rate for Himalaya Villas & Resorts.",
+        "For example, the Himalaya Apartment at PKR 60,000 per night would cost PKR 120,000 for two nights before any extra charges.",
+        "This example uses the published Himalaya Apartment rate; confirm availability for your dates.",
         "Before booking, ask for the total amount in Pakistani rupees, including all mandatory charges.",
-        "For accurate pricing, contact Himalaya Villas & Resorts with your travel dates, number of guests, and preferred accommodation type.",
+        "For accurate pricing, contact Himalaya Villas and Resort with your travel dates, number of guests, and preferred accommodation type.",
       ],
     },
     {
@@ -6093,7 +6088,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ],
     },
     {
-      heading: "How to Book Himalaya Villas & Resorts in Nathiagali",
+      heading: "How to Book Himalaya Villas and Resort in Nathiagali",
       paragraphs: [
         "Booking accommodation should be simple, transparent, and secure.",
         "Follow these steps before confirming your reservation.",
@@ -6116,7 +6111,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ],
     },
     {
-      heading: "Step 3: Contact Himalaya Villas & Resorts",
+      heading: "Step 3: Contact Himalaya Villas and Resort",
       paragraphs: [
         "Use the property's verified official contact details or booking channel.",
         "Ask about availability for your preferred dates, accommodation options, total price, and reservation conditions.",
@@ -6256,28 +6251,28 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       paragraphs: [
         "Room capacity, shared facilities, transportation, and total cost are essential planning considerations. For group accommodation, compare the Rakaposhi Complete Villa with your guest requirements.",
         "Confirm the permitted number of guests and any rules regarding noise or shared spaces.",
-        "Whether you're traveling with family, as a couple, or with friends, communicate your preferences clearly when inquiring about accommodation at Himalaya Villas & Resorts.",
+        "Whether you're traveling with family, as a couple, or with friends, communicate your preferences clearly when inquiring about accommodation at Himalaya Villas and Resort.",
       ],
     },
     {
-      heading: "Plan Your Mountain Getaway With Himalaya Villas & Resorts",
+      heading: "Plan Your Mountain Getaway With Himalaya Villas and Resort",
       paragraphs: [
         "Finding the best hotel in Nathiagali is ultimately about choosing accommodation that supports the holiday you want to enjoy.",
         "A great booking decision combines the right location, suitable sleeping arrangements, essential facilities, a clear total price, and transparent reservation policies.",
         "Whether you're planning a summer family vacation, an autumn retreat, or a peaceful weekend surrounded by the landscapes of the Galyat region, preparing in advance can make your journey more comfortable.",
-        "Considering Himalaya Villas & Resorts for your next Nathiagali trip?",
+        "Considering Himalaya Villas and Resort for your next Nathiagali trip?",
         "Explore the property's current accommodation options, request accurate pricing for your dates, and confirm the facilities that matter to you.",
-        "Contact Himalaya Villas & Resorts through its verified official booking channel to inquire about availability and take the next step toward your Nathiagali getaway.",
+        "Contact Himalaya Villas and Resort through its verified official booking channel to inquire about availability and take the next step toward your Nathiagali getaway.",
       ],
     },
   ],
   faqs: [
     {
       q: "Which is the best hotel in Nathiagali for a family stay?",
-      a: "The best hotel depends on your family's size, budget, location preferences, and comfort requirements. Consider accommodation with suitable sleeping arrangements, heating, hot water, and convenient access. You can contact Himalaya Villas & Resorts to check whether its available options meet your family's needs.",
+      a: "The best hotel depends on your family's size, budget, location preferences, and comfort requirements. Consider accommodation with suitable sleeping arrangements, heating, hot water, and convenient access. You can contact Himalaya Villas and Resort to check whether its available options meet your family's needs.",
     },
     {
-      q: "How can I book Himalaya Villas & Resorts?",
+      q: "How can I book Himalaya Villas and Resort?",
       a: "Contact the property using its verified official contact or reservation details. Provide your check-in and check-out dates, number of guests, and accommodation requirements. Confirm the total price and payment conditions before finalizing your booking.",
     },
     {

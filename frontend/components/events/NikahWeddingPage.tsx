@@ -46,17 +46,17 @@ const whyChooseIcons = [Users, ChefHat, Sparkles, Building2, Car];
 const EVENT_LABEL = "Nikah / wedding reception";
 
 const heroPoints = [
-  "The whole estate for your family: one celebration per day",
-  "Hall, lawn or private room for 20 to 120 guests",
+  "22 rooms on the same property for family staying overnight",
+  "Hall, lawn or private room, matched to your guest count",
   "Halal in-house catering, with a menu tasting",
   "Villa rooms on site, so family can stay the night",
 ];
 
 const quickFacts = [
-  { icon: Heart, value: "1 event", label: "per day, never shared" },
-  { icon: Users, value: "20 – 120", label: "guests, hall or lawn" },
-  { icon: BedDouble, value: "12 villas", label: "on the same property" },
-  { icon: MapPin, value: "~2 hrs", label: "by road from Islamabad" },
+  { icon: MapPin, value: "1 hr 20 min", label: "from Islamabad" },
+  { icon: Users, value: "Hall or lawn", label: "matched to your guest count" },
+  { icon: BedDouble, value: "22 rooms", label: "on the same property" },
+  { icon: Heart, value: "Full estate", label: "bookable for your family" },
 ];
 
 const venueImages = ["/assets/nikah-night-stage.png", "/assets/nikah-aerial-lawn.png", "/assets/nikah-ceremony-setup.png"];
@@ -151,11 +151,17 @@ export default function NikahWeddingPage({
               Nikah Venue · Bhurban, Murree
             </p>
             <h1 className="font-display max-w-2xl text-4xl leading-[1.08] text-white md:text-6xl">
-              Nikkah &amp; Wedding Reception in the Murree Hills
+              Nikah &amp; Wedding Reception Venue in Bhurban, Murree
             </h1>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">
-              A private mountain estate for your Nikkah, Walima and the family who travel for it. Calm for the
-              ceremony, beautiful for the photographs, and only two hours from Islamabad.
+              Himalaya Villas and Resort hosts Nikah ceremonies and wedding receptions in Bhurban, Murree, about 1
+              hour 20 minutes from Islamabad. Families use the hall, the lawn or the Private Hall, with halal catering
+              from the in-house kitchen, and 22 rooms on the same property let relatives stay overnight. Each event is
+              quoted on date, guest count and menu.
+            </p>
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">
+              A hillside estate in Bhurban for your Nikah, Walima and the family who travel for it. Calm for the
+              ceremony, beautiful for the photographs, and about 1 hour 20 minutes from Islamabad.
             </p>
             <ul className="mt-7 grid max-w-xl gap-3 sm:grid-cols-2">
               {heroPoints.map((point) => (
@@ -206,7 +212,8 @@ export default function NikahWeddingPage({
       {intro.length > 0 && (
         <section className="border-b border-[#eadfcd] bg-[#faf7f1] py-14 md:py-20">
           <div className="mx-auto max-w-3xl space-y-5 px-6 text-center">
-            <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Your Nikkah, Your Way</p>
+            <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Your Nikah, Your Way</p>
+            <h2 className="font-display text-3xl text-neutral-900 md:text-4xl">A destination Nikah near Islamabad</h2>
             {intro.map((paragraph) => (
               <p key={paragraph.slice(0, 40)} className="text-base leading-relaxed text-neutral-600 md:text-lg">
                 {paragraph}
@@ -222,7 +229,7 @@ export default function NikahWeddingPage({
             <div className="mb-12 max-w-3xl">
               <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Why Choose Us</p>
               <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-5xl">
-                Why Couples Choose Himalaya Villas &amp; Resorts for their Nikkah Ceremony
+                Why Couples Choose Himalaya Villas and Resort for their Nikah Ceremony
               </h2>
             </div>
             <div className="grid gap-6 md:grid-cols-2 lg:gap-8">
@@ -256,7 +263,7 @@ export default function NikahWeddingPage({
           <div className="mx-auto max-w-7xl px-6">
             <div className="mb-12 text-center">
               <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Our Venues</p>
-              <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-5xl">Our Nikkah &amp; Reception Venues</h2>
+              <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-5xl">Our Nikah &amp; Reception Venues</h2>
             </div>
             <div className="grid gap-8 md:grid-cols-3">
               {venues.map((venue, index) => (
@@ -328,8 +335,8 @@ export default function NikahWeddingPage({
             <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Visual Gallery</p>
             <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-5xl">Every moment, beautifully captured</h2>
             <p className="mx-auto mt-4 max-w-2xl text-base text-neutral-600">
-              From the Nikkah itself to the Walima reception — a complete look at how your celebration comes
-              together at Himalaya Villas &amp; Resorts.
+              From the Nikah itself to the Walima reception — a complete look at how your celebration comes
+              together at Himalaya Villas and Resort.
             </p>
           </div>
 
@@ -363,7 +370,7 @@ export default function NikahWeddingPage({
             <div className="lg:col-span-2">
               <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Packages</p>
               <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-4xl">
-                What&apos;s Included in Our Nikkah &amp; Wedding Packages
+                What&apos;s Included in Our Nikah &amp; Wedding Packages
               </h2>
               <div className="mt-8 grid gap-4 sm:grid-cols-2">
                 {event.features.map((feature) => (
@@ -386,7 +393,8 @@ export default function NikahWeddingPage({
                 <p className="mt-3 text-sm leading-relaxed text-white/80 md:text-base">
                   There is no fixed catalogue rate. Your quote is built from the date, guest count, menu, décor and how
                   many villa rooms the family needs, so you only pay for what your celebration uses. Send the form and
-                  we will come back with availability and a written quote.
+                  we will come back with availability and a written quote. Overnight rooms for your family start from
+                  PKR 16,000 per night with breakfast for two, and the full estate is PKR 229,000 per night.
                 </p>
               </div>
             </div>
@@ -412,7 +420,7 @@ export default function NikahWeddingPage({
             <div className="mb-12 text-center">
               <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Planning Guide</p>
               <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-4xl">
-                Planning Your Nikkah: A Simple Timeline
+                Planning Your Nikah: A Simple Timeline
               </h2>
             </div>
             <div className="space-y-6">
@@ -446,15 +454,15 @@ export default function NikahWeddingPage({
 
       <section className="bg-[#1c1914] py-16 text-white md:py-24">
         <div className="mx-auto max-w-3xl px-6 text-center">
-          <h2 className="font-display text-3xl md:text-4xl">Book Your Nikkah at Himalaya Villas &amp; Resorts</h2>
+          <h2 className="font-display text-3xl md:text-4xl">Book Your Nikah at Himalaya Villas and Resort</h2>
           <p className="mt-5 text-base leading-relaxed text-white/80 md:text-lg">
-            Every Nikkah has its own rhythm — some quiet and reflective, others full of music and celebration. Our
+            Every Nikah has its own rhythm — some quiet and reflective, others full of music and celebration. Our
             team&apos;s job is to make sure the venue supports whichever version fits your family, not the other way
             around.
           </p>
           <p className="mt-4 text-base leading-relaxed text-white/80 md:text-lg">
             Contact our events team today to check availability, arrange a venue tour, or request a customized
-            quotation for your Nikkah or wedding reception.
+            quotation for your Nikah or wedding reception.
           </p>
           <a
             href="#quote"
@@ -469,7 +477,7 @@ export default function NikahWeddingPage({
         <div className="mx-auto max-w-4xl px-6">
           <div className="mb-10 text-center">
             <h2 className="font-display text-3xl text-neutral-900 md:text-4xl">FAQs</h2>
-            <p className="mt-3 text-neutral-600">Practical details for planning your Nikkah and reception.</p>
+            <p className="mt-3 text-neutral-600">Practical details for planning your Nikah and reception.</p>
           </div>
           <EventFAQs faqs={event.faqs} />
         </div>

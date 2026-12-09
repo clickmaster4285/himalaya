@@ -120,7 +120,7 @@ const gallery = [
 const packages = [
   {
     name: "Intimate",
-    price: "PKR 4.5 Lac",
+    price: "Priced on request",
     guests: "50–100",
     features: [
       "5-hour hall venue",
@@ -131,7 +131,7 @@ const packages = [
   },
   {
     name: "Classic",
-    price: "PKR 8.5 Lac",
+    price: "Priced on request",
     guests: "100–200",
     features: [
       "8-hour venue access",
@@ -142,7 +142,7 @@ const packages = [
   },
   {
     name: "Premium",
-    price: "PKR 15 Lac",
+    price: "Priced on request",
     guests: "200–300",
     features: [
       "10-hour full hall",
@@ -153,7 +153,7 @@ const packages = [
   },
   {
     name: "Royal",
-    price: "PKR 25 Lac",
+    price: "Priced on request",
     guests: "300–500",
     features: [
       "12-hour full estate",
@@ -539,7 +539,7 @@ export default function WeddingsPage() {
           </p>
           <div className="mt-8 flex flex-wrap gap-4 justify-center">
             <a
-              href={buildWhatsAppBookingUrl("a destination wedding at Himalaya Villas & Resorts")}
+              href={buildWhatsAppBookingUrl("a destination wedding at Himalaya Villas and Resort")}
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-4 rounded-full bg-white text-neutral-900 font-semibold hover:bg-neutral-100 transition shadow-xl"

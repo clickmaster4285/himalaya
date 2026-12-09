@@ -31,7 +31,7 @@ import {
 const hotelBookingSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Book Murree Hotel - Himalaya Villas & Resorts",
+  "name": "Book Murree Hotel - Himalaya Villas and Resort",
   "description": "Luxury hotel booking in Murree with premium accommodations, world-class amenities, and breathtaking mountain views.",
   "serviceType": "Hotel Accommodation Booking",
   "areaServed": {
@@ -50,8 +50,7 @@ export default function BookMurreeHotelPage() {
     {
       id: "rakaposhi-single-executive",
       name: "Single Executive Room",
-      price: "16,500",
-      originalPrice: "22,000",
+      price: "16,000",
       image: "/images/villas/rak-single-room.jpg",
       features: ["King Size Bed", "Mountain View", "Private Terrace", "Breakfast Included"],
       size: "280 sq ft",
@@ -62,7 +61,6 @@ export default function BookMurreeHotelPage() {
       id: "luxury-single",
       name: "Single Luxury Room",
       price: "27,000",
-      originalPrice: "35,000",
       image: "/images/villas/lux-single-villa.jpg",
       features: ["Marble Accents", "Mountain Views", "Premium Linens", "Breakfast Included"],
       size: "380 sq ft",
@@ -72,23 +70,21 @@ export default function BookMurreeHotelPage() {
     {
       id: "luxury-suite",
       name: "Luxury Suite (1 & 2)",
-      price: "50,000",
-      originalPrice: "65,000",
+      price: "35,000",
       image: "/images/villas/lux-suite-villa.jpg",
-      features: ["Private Sitting Area", "Chandelier Lighting", "Mountain Views", "Breakfast Included"],
-      size: "520 sq ft",
-      capacity: "2–3 Adults",
+      features: ["1 King Bed", "Mountain Views", "Breakfast for Two Included"],
+      size: "Suite",
+      capacity: "2 Adults (+1 extra mattress)",
       icon: <Heart className="w-5 h-5" />
     },
     {
       id: "luxury-complete-villa",
-      name: "Complete Luxury Villa",
+      name: "Himalaya Luxury Villa",
       price: "99,000",
-      originalPrice: "120,000",
       image: "/images/villas/lux-complete-villa.jpg",
       features: ["4 Bedrooms", "Private Garden", "Exclusive Use", "Breakfast Included"],
       size: "Full Villa",
-      capacity: "Up to 8 Adults",
+      capacity: "Up to 3 guests per room",
       icon: <Mountain className="w-5 h-5" />
     }
   ];
@@ -99,7 +95,7 @@ export default function BookMurreeHotelPage() {
     { icon: <Utensils className="w-6 h-6" />, name: "Fine Dining", description: "Multi-cuisine restaurants with mountain views" },
     { icon: <Coffee className="w-6 h-6" />, name: "Coffee Shop", description: "24/7 coffee shop and lounge area" },
     { icon: <Dumbbell className="w-6 h-6" />, name: "Fitness Center", description: "Modern gym with latest equipment" },
-    { icon: <Bath className="w-6 h-6" />, name: "Spa & Wellness", description: "Full-service spa with massage treatments" }
+    { icon: <Bath className="w-6 h-6" />, name: "Outdoor Cinema", description: "Full outdoor movie setup on the estate" }
   ];
 
   const testimonials = [
@@ -107,19 +103,19 @@ export default function BookMurreeHotelPage() {
       name: "Fatima Hassan",
       text: "Absolutely stunning property! The mountain views from our room were breathtaking. Service was impeccable.",
       rating: 5,
-      roomType: "Presidential Suite"
+      roomType: "Himalaya Luxury Villa"
     },
     {
       name: "Ahmed Raza",
       text: "Perfect honeymoon destination. The romantic setup and private terrace made our stay magical.",
       rating: 5,
-      roomType: "Honeymoon Villa"
+      roomType: "Luxury Room"
     },
     {
       name: "Sarah Khan",
-      text: "Luxury at its finest! The penthouse suite exceeded all expectations. Will definitely return.",
+      text: "Luxury at its finest! The Himalaya Apartment exceeded all expectations. Will definitely return.",
       rating: 5,
-      roomType: "Penthouse Suite"
+      roomType: "Himalaya Apartment"
     }
   ];
 
@@ -226,12 +222,12 @@ export default function BookMurreeHotelPage() {
       <section className="bg-[#1b261b] text-white py-12">
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           <div>
-            <div className="text-3xl font-bold text-[#c9a55b] mb-2">50+</div>
-            <div className="text-sm">Luxury Rooms</div>
+            <div className="text-3xl font-bold text-[#c9a55b] mb-2">22</div>
+            <div className="text-sm">Rooms</div>
           </div>
           <div>
-            <div className="text-3xl font-bold text-[#c9a55b] mb-2">4.9/5</div>
-            <div className="text-sm">Guest Rating</div>
+            <div className="text-3xl font-bold text-[#c9a55b] mb-2">4.8/5</div>
+            <div className="text-sm">Google Rating</div>
           </div>
           <div>
             <div className="text-3xl font-bold text-[#c9a55b] mb-2">15+</div>
@@ -268,9 +264,6 @@ export default function BookMurreeHotelPage() {
                     fill
                     className="object-cover"
                   />
-                  <div className="absolute top-4 right-4 bg-red-500 text-white px-2 py-1 rounded-full text-xs font-semibold">
-                    -{Math.round((1 - parseInt(room.price.replace(',', '')) / parseInt(room.originalPrice.replace(',', ''))) * 100)}% OFF
-                  </div>
                 </div>
                 <div className="p-4">
                   <div className="flex items-center gap-2 mb-2">
@@ -279,7 +272,6 @@ export default function BookMurreeHotelPage() {
                   </div>
                   <div className="flex items-center gap-2 mb-3">
                     <span className="text-2xl font-bold text-[#c9a55b]">PKR {room.price}</span>
-                    <span className="text-sm text-neutral-500 line-through">{room.originalPrice}</span>
                     <span className="text-xs text-neutral-500">/night</span>
                   </div>
                   <div className="space-y-1 mb-3">
@@ -381,19 +373,19 @@ export default function BookMurreeHotelPage() {
             <div className="bg-gradient-to-br from-[#c9a55b] to-[#b8944a] text-white rounded-xl p-8">
               <div className="text-white/90 text-sm font-semibold mb-2">WEEKEND SPECIAL</div>
               <h3 className="text-2xl font-bold mb-4">Weekend Getaway</h3>
-              <div className="text-3xl font-bold mb-4">Save 25%</div>
+              <div className="text-3xl font-bold mb-4">From PKR 16,000</div>
               <ul className="space-y-2 mb-6 text-white/90">
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4" />
-                  <span>2 Nights Stay</span>
+                  <span>Executive Room, per night</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4" />
-                  <span>Complimentary Breakfast</span>
+                  <span>Breakfast for Two Included</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4" />
-                  <span>Late Checkout</span>
+                  <span>Extra Guests PKR 1,200 Each</span>
                 </li>
               </ul>
               <button className="w-full bg-white text-[#c9a55b] py-3 rounded-lg font-semibold hover:bg-neutral-100 transition">
@@ -404,19 +396,19 @@ export default function BookMurreeHotelPage() {
             <div className="bg-gradient-to-br from-[#1b261b] to-[#2a342a] text-white rounded-xl p-8">
               <div className="text-white/90 text-sm font-semibold mb-2">ROMANCE PACKAGE</div>
               <h3 className="text-2xl font-bold mb-4">Honeymoon Special</h3>
-              <div className="text-3xl font-bold mb-4">PKR 45,000</div>
+              <div className="text-3xl font-bold mb-4">PKR 27,000</div>
               <ul className="space-y-2 mb-6 text-white/90">
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4" />
-                  <span>3 Nights Honeymoon Villa</span>
+                  <span>Luxury Room, per night</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4" />
-                  <span>Romantic Dinner</span>
+                  <span>Breakfast for Two Included</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4" />
-                  <span>Couples Spa Treatment</span>
+                  <span>Bonfire Evening</span>
                 </li>
               </ul>
               <button className="w-full bg-white text-[#1b261b] py-3 rounded-lg font-semibold hover:bg-neutral-100 transition">
@@ -427,15 +419,15 @@ export default function BookMurreeHotelPage() {
             <div className="bg-gradient-to-br from-neutral-900 to-neutral-700 text-white rounded-xl p-8">
               <div className="text-white/90 text-sm font-semibold mb-2">FAMILY DEAL</div>
               <h3 className="text-2xl font-bold mb-4">Family Package</h3>
-              <div className="text-3xl font-bold mb-4">Kids Stay Free</div>
+              <div className="text-3xl font-bold mb-4">PKR 60,000</div>
               <ul className="space-y-2 mb-6 text-white/90">
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4" />
-                  <span>Connecting Rooms</span>
+                  <span>Himalaya Apartment, 2 Bedrooms</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4" />
-                  <span>Kids Club Access</span>
+                  <span>Breakfast for Two per Room</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4" />
@@ -505,7 +497,7 @@ export default function BookMurreeHotelPage() {
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready for Your Luxury Stay?</h2>
           <p className="text-xl text-white/90 mb-8">
-            Book your dream room at Himalaya Villas & Resorts and experience the perfect blend of luxury and nature.
+            Book your dream room at Himalaya Villas and Resort and experience the perfect blend of luxury and nature.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

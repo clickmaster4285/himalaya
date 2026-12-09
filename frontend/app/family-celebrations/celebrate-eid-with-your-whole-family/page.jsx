@@ -22,8 +22,8 @@ const heroSlides = [
 
 const celebrationSpaces = [
     {
-        title: "Grand Villa Estate",
-        text: "Sprawling 6-bedroom villa with private garden, outdoor majlis, and capacity for up to 150 guests. Perfect for extended family gatherings and Eid feasts.",
+        title: "Full Estate",
+        text: "All 22 rooms across 3 villas and 4 apartments for 60 to 70 overnight guests, with private gardens, at PKR 229,000 per night. Perfect for extended family gatherings and Eid feasts.",
         icon: Home,
     },
     {
@@ -101,7 +101,7 @@ const reunionPackages = [
             "Daily breakfast & one feast dinner",
             "BBQ night with live grilling",
             "Game night & movie screening",
-            "Pool access & outdoor activities",
+            "Play area & outdoor activities",
             "Fully equipped kitchen access",
             "Concierge for local excursions"
         ],
@@ -110,7 +110,7 @@ const reunionPackages = [
 ];
 
 const reunionBenefits = [
-    "Spacious 6-bedroom villa with 5,000 sq ft of indoor/outdoor space",
+    "Rooms, whole villas, or the full estate: 22 rooms for 60 to 70 overnight guests",
     "Fully equipped kitchen for catering or self-cooking",
     "Dedicated family reunion coordinator from planning to farewell",
     "Ample parking for 30+ cars and valet available",
@@ -137,12 +137,12 @@ const gallery = [
 ];
 
 const faqs = [
-    { q: "What's the maximum capacity for an Eid gathering?", a: "Our Grand Villa Estate accommodates up to 150 guests for seated dining, and up to 200 for standing receptions. The garden and indoor hall can be used simultaneously." },
+    { q: "What's the maximum capacity for an Eid gathering?", a: "The full estate sleeps 60 to 70 overnight guests across 22 rooms. For larger day gatherings, message us on WhatsApp with your guest count and we will confirm what works." },
     { q: "Do you provide catering or can we bring our own?", a: "Both options available! We have in-house traditional catering, or you're welcome to bring your own caterer or cook family recipes in our fully equipped kitchen." },
     { q: "Is there a prayer space at the venue?", a: "Yes, we have a dedicated indoor prayer room with qibla direction, prayer mats, and copies of the Quran available for guests." },
     { q: "Can we have separate areas for men and women?", a: "Absolutely. The villa layout includes separate majlis areas that can be arranged for gender-segregated gatherings if preferred." },
     { q: "Is the venue child-friendly?", a: "Yes! We offer a kids' activity zone with supervision, playground equipment, and child-safe amenities throughout the villa." },
-    { q: "What about overnight stays?", a: "Our multi-day package includes overnight accommodation for up to 20 family members across 6 bedrooms. Additional rooms can be arranged." },
+    { q: "What about overnight stays?", a: "Yes. Book individual rooms (from PKR 16,000), a whole villa (Rakaposhi Villa PKR 70,000, Himalaya Luxury Villa PKR 99,000), or the full estate (PKR 229,000) for 60 to 70 guests. Breakfast for two is included with every room." },
     { q: "Is there parking available?", a: "Yes, complimentary on-site parking for 30+ vehicles, plus overflow parking nearby. Valet service available upon request." },
     { q: "Can we bring our own decor or entertainment?", a: "Yes, you're welcome to bring personal decor, DJ, or live entertainment. Our coordinator will help integrate everything seamlessly." },
 ];
@@ -157,7 +157,7 @@ const testimonials = [
     {
         name: "Ahmed & Sara Khan",
         event: "Multi-Generational Reunion",
-        text: "We booked the 3-day package for 20 family members. The pool, BBQ night, and game room kept everyone entertained. Will definitely return.",
+        text: "We booked the 3-day package for 20 family members. The bonfire, BBQ night, and game room kept everyone entertained. Will definitely return.",
         rating: 5,
     },
     {

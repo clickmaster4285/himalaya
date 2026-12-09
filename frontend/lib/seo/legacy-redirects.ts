@@ -23,8 +23,19 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
   { source: "/events/live-band-performances", destination: "/events/private-musical-concerts", permanent: true },
   { source: "/events/team-building-retreats", destination: "/events/corporate-retreat-packages", permanent: true },
   { source: "/events/digital-detox-experiences", destination: "/events/yoga-meditation-retreats", permanent: true },
-  { source: "/events/health-fitness-camps", destination: "/events/spa-relaxation-escapes", permanent: true },
-  { source: "/events/holistic-healing-programs", destination: "/events/spa-relaxation-escapes", permanent: true },
+  { source: "/events/health-fitness-camps", destination: "/experiences", permanent: true },
+  { source: "/events/holistic-healing-programs", destination: "/experiences", permanent: true },
+  // Spa pages removed: spa treatments are not offered.
+  { source: "/events/spa-relaxation-escapes", destination: "/experiences", permanent: true },
+  { source: "/mountain-spa-bhurban", destination: "/experiences", permanent: true },
+  { source: "/in-villa-spa-bhurban", destination: "/experiences", permanent: true },
+  // Placeholder villa units that never existed.
+  { source: "/villas/alpine-family-lodge", destination: "/accommodations", permanent: true },
+  { source: "/villas/presidential-suite", destination: "/accommodations", permanent: true },
+  { source: "/villas/himalayan-penthouse", destination: "/accommodations", permanent: true },
+  { source: "/villas/garden-villa-retreat", destination: "/accommodations", permanent: true },
+  { source: "/villas/sunset-suite", destination: "/accommodations", permanent: true },
+  { source: "/villas/serene-valley-cabin", destination: "/accommodations", permanent: true },
   // Standalone pages and posts consolidated into their event pages / canonical post.
   { source: "/corporate-retreats", destination: "/events/corporate-retreat-packages", permanent: true },
   { source: "/corporate-hotels-murree-bhurban", destination: "/events/conferences-seminars", permanent: true },

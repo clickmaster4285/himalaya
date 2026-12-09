@@ -153,7 +153,7 @@ const GONE_HTML = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>This page has been removed | Himalaya Villas &amp; Resorts</title>
+<title>This page has been removed | Himalaya Villas and Resort</title>
 <style>
   *{box-sizing:border-box}
   html,body{margin:0;min-height:100%}
@@ -168,7 +168,7 @@ const GONE_HTML = `<!doctype html>
 </head>
 <body>
 <main>
-  <p class="eyebrow">Himalaya Villas &amp; Resorts</p>
+  <p class="eyebrow">Himalaya Villas and Resort</p>
   <h1>This page has been removed</h1>
   <p>The page you were looking for is no longer available. Explore our villas, experiences and guides from the home page.</p>
   <a href="/">Back to the home page</a>

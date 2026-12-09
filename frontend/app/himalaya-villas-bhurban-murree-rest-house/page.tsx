@@ -143,8 +143,8 @@ export default function HimalayaVillasBhurbanMurreeRestHouse() {
 
               <div className="mt-12 flex justify-center gap-12 text-sm">
                 <div className="text-center">
-                  <div className="text-2xl font-light text-[#c9a55b]">45</div>
-                  <div className="text-white/60">Minutes from Islamabad</div>
+                  <div className="text-2xl font-light text-[#c9a55b]">1h 20m</div>
+                  <div className="text-white/60">From Islamabad</div>
                 </div>
                 <div className="text-center">
                   <div className="text-2xl font-light text-[#c9a55b]">6,500</div>
@@ -210,7 +210,7 @@ export default function HimalayaVillasBhurbanMurreeRestHouse() {
                 {
                   icon: "🔒",
                   title: "Complete Privacy",
-                  description: "Exclusive villa ownership with no shared spaces"
+                  description: "Your own private villa with no shared rooms or corridors"
                 },
                 {
                   icon: "🍽️",
@@ -421,9 +421,9 @@ export default function HimalayaVillasBhurbanMurreeRestHouse() {
       {[
         {
           name: "Family Mountain Escape",
-          guests: "4-8 Guests",
-          price: "PKR 80,000 - 150,000",
-          duration: "2-3 Nights",
+          guests: "Up to 3 Guests per Room",
+          price: "PKR 70,000",
+          duration: "Rakaposhi Villa, per night",
           features: ["Breakfast & Dinner", "Villa Host Service", "Kids Activities", "Private BBQ Terrace"],
           popular: false,
           icon: "👨‍👩‍👧‍👦"
@@ -431,18 +431,18 @@ export default function HimalayaVillasBhurbanMurreeRestHouse() {
         {
           name: "Honeymoon Sanctuary",
           guests: "2 Guests",
-          price: "PKR 65,000 - 95,000",
-          duration: "2 Nights",
-          features: ["Suite with Views", "Romantic Dinner", "Private Bonfire", "Welcome Cake & Flowers"],
+          price: "PKR 27,000",
+          duration: "Luxury Room, per night",
+          features: ["Breakfast for Two", "Romantic Dinner", "Private Bonfire", "Welcome Cake & Flowers"],
           popular: true,
           icon: "🛖"
         },
         {
           name: "Corporate Retreat",
-          guests: "10-50 Guests",
-          price: "PKR 180,000+",
-          duration: "2+ Nights",
-          features: ["Conference Room", "All Meals", "Team Activities", "AV Equipment"],
+          guests: "60-70 Guests",
+          price: "PKR 229,000",
+          duration: "Full Estate, per night",
+          features: ["22 Rooms", "Conference Hall PKR 30,000/day", "Breakfast for Two per Room", "Outdoor Cinema"],
           popular: false,
           icon: "🏔️"
         }

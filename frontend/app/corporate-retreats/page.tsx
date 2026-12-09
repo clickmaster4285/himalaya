@@ -35,45 +35,43 @@ export default function CorporateRetreatsPage() {
     {
       id: "executive",
       name: "Executive Leadership Retreat",
-      duration: "2-3 Days",
-      teamSize: "5-15 People",
-      price: "180,000",
+      duration: "Per night",
+      teamSize: "Up to 15 People",
+      price: "PKR 70,000",
       features: [
-        "Private Villa Accommodation",
-        "Executive Meeting Room",
-        "All Meals In-Villa",
-        "Strategy Facilitation",
-        "Team Building Activities"
+        "Rakaposhi Villa, 5 Executive Rooms",
+        "Breakfast for Two per Room",
+        "Conference Hall PKR 30,000 per Day",
+        "Up to 3 Guests per Room"
       ],
       icon: <Briefcase className="w-6 h-6" />
     },
     {
       id: "team",
       name: "Team Cohesion Retreat",
-      duration: "3-4 Days",
-      teamSize: "10-25 People",
-      price: "250,000",
+      duration: "Per night",
+      teamSize: "60-70 People",
+      price: "PKR 229,000",
       features: [
-        "Multiple Villas",
-        "Conference Facilities",
-        "Adventure Activities",
-        "Evening Entertainment",
-        "Professional Photography"
+        "Full Estate, All 22 Rooms",
+        "3 Villas and 4 Apartments",
+        "The Estate to Yourselves",
+        "Full Outdoor Cinema Setup",
+        "Breakfast for Two per Room"
       ],
       icon: <Users className="w-6 h-6" />
     },
     {
       id: "strategy",
       name: "Strategic Planning Offsite",
-      duration: "4-5 Days",
-      teamSize: "8-20 People",
-      price: "320,000",
+      duration: "Per day",
+      teamSize: "Any Group Size",
+      price: "PKR 30,000",
       features: [
-        "Board Room Setup",
-        "Presentation Equipment",
-        "One-on-One Coaching",
-        "Wellness Activities",
-        "Gala Dinner Event"
+        "Conference Hall Hire",
+        "Add Rooms from PKR 16,000 per Night",
+        "Or Whole Villas from PKR 70,000",
+        "Bonfire Evenings"
       ],
       icon: <Target className="w-6 h-6" />
     }
@@ -82,8 +80,8 @@ export default function CorporateRetreatsPage() {
   const benefits = [
     {
       icon: <Shield className="w-8 h-8" />,
-      title: "Complete Privacy",
-      description: "Exclusive venue ensures confidential discussions and strategic planning without external interruptions."
+      title: "Private Sessions",
+      description: "Book the conference hall, or the full estate for complete privacy, for confidential discussions and strategic planning without external interruptions."
     },
     {
       icon: <Users className="w-8 h-8" />,
@@ -132,7 +130,7 @@ export default function CorporateRetreatsPage() {
             data: {
               "@context": "https://schema.org",
               "@type": "Service",
-              name: "Corporate retreats at Himalaya Villas & Resorts",
+              name: "Corporate retreats at Himalaya Villas and Resort",
               serviceType: "Executive offsite and retreat hosting",
               areaServed: "Bhurban, Murree, Pakistan",
             },
@@ -248,7 +246,7 @@ export default function CorporateRetreatsPage() {
                   <h3 className="text-xl font-bold text-neutral-900">{pkg.name}</h3>
                 </div>
                 <div className="mb-6">
-                  <div className="text-3xl font-bold text-[#c9a55b] mb-2">PKR {pkg.price}</div>
+                  <div className="text-3xl font-bold text-[#c9a55b] mb-2">{pkg.price}</div>
                   <div className="text-sm text-neutral-500">{pkg.duration} | {pkg.teamSize}</div>
                 </div>
                 <ul className="space-y-3 mb-6">

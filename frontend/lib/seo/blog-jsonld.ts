@@ -23,12 +23,12 @@ export function buildBlogPostingJsonLd(post: VillaBlogPost): JsonLdScript {
       },
       author: {
         "@type": "Organization",
-        name: "Himalaya Villas & Resorts",
+        name: "Himalaya Villas and Resort",
         url: `${origin}/`,
       },
       publisher: {
         "@type": "Organization",
-        name: "Himalaya Villas & Resorts",
+        name: "Himalaya Villas and Resort",
         url: `${origin}/`,
         logo: {
           "@type": "ImageObject",

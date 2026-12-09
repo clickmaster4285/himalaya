@@ -5,9 +5,9 @@ import { ContentReviewNote } from "@/components/seo/ContentReviewNote";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const baseMetadata: Metadata = {
-  title: "Murree Weather by Season and Month | Himalaya Villas & Resort",
+  title: "Murree Weather by Season and Month | Himalaya Villas and Resort",
   description: "Murree weather guide with seasonal patterns, a monthly breakdown, and the best time to visit. Check the Pakistan Meteorological Department for the latest forecast before you travel.",
-  authors: [{ name: "Himalaya Villas & Resorts" }],
+  authors: [{ name: "Himalaya Villas and Resort" }],
   keywords: "Murree weather, Murree climate, Murree temperature, best time to visit Murree, Murree weather forecast, Murree seasonal weather, Murree rainfall, Murree snowfall",
   openGraph: {
     title: "Murree Weather Guide - Seasonal Conditions & Forecast",

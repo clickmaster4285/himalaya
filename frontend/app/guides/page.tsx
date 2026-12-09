@@ -26,7 +26,7 @@ export default async function GuidesIndexPage() {
           <p className="text-[11px] font-semibold uppercase tracking-[0.3em] text-[#a07c1f]">Guides</p>
           <h1 className="mt-3 font-display text-4xl text-neutral-900 md:text-6xl">Murree and Bhurban Travel Guides</h1>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-neutral-600">
-            Practical guides from the team at Himalaya Villas & Resorts in Bhurban, grouped by what you are planning.
+            Practical guides from the team at Himalaya Villas and Resort in Bhurban, grouped by what you are planning.
           </p>
 
           <div className="mt-14 grid gap-8 md:grid-cols-2">

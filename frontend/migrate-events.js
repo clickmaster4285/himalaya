@@ -57,7 +57,7 @@ for (const baseDir of baseDirs) {
     const pRegex = /(<h1[^>]*>[\s\S]*?<\/h1>\s*)<p[^>]*>([\s\S]*?)<\/p>/;
     const pMatch = content.match(pRegex);
     
-    let descriptionText = `Experience the best ${h1Text.toLowerCase()} at Himalaya Villas & Resorts. Our premium services ensure a memorable event.`;
+    let descriptionText = `Experience the best ${h1Text.toLowerCase()} at Himalaya Villas and Resort. Our premium services ensure a memorable event.`;
     
     if (pMatch) {
       const pText = pMatch[2].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();

@@ -122,48 +122,48 @@ const HERO_SLIDES = [...RESORT_GALLERY_IMAGES];
 
 const MURREE_HOTELS = [
   { 
-    name: "Himalaya Villas Resort", 
-    tag: "PREMIUM LUXURY RESORT", 
-    price: "₨75,000+",
-    desc: "Experience unparalleled luxury at Himalaya Villas Resort, the premier destination in Murree with breathtaking mountain views and world-class amenities",
+    name: "Himalaya Luxury Villa", 
+    tag: "TOP-TIER VILLA", 
+    price: "₨99,000",
+    desc: "4 bedrooms with private gardens and mountain views. Breakfast for two included with every room",
     img: "/assets/murree-luxury-resort.jpg",
-    perks: ["Mountain Views", "Fine Dining", "Spa & Wellness", "Conference Facilities", "Luxury Villas", "Private Gardens"] 
+    perks: ["4 Bedrooms", "Private Gardens", "Mountain Views", "Breakfast for Two per Room", "Outdoor Cinema on the Estate"] 
   },
   { 
-    name: "Himalaya Premium Suites", 
-    tag: "EXECUTIVE LUXURY", 
-    price: "₨60,000+",
-    desc: "Spacious premium suites with panoramic mountain views and exclusive amenities for discerning guests",
+    name: "Rakaposhi Villa", 
+    tag: "WHOLE VILLA", 
+    price: "₨70,000",
+    desc: "A whole villa of 5 executive rooms for larger families and groups",
     img: "/assets/villa-presidential-real.jpg",
-    perks: ["Panoramic Views", "Butler Service", "Private Terrace", "Premium Amenities", "Executive Lounge", "Concierge Service"] 
+    perks: ["5 Executive Rooms", "Mountain Views", "Breakfast for Two per Room", "Up to 3 Guests per Room"] 
   },
   { 
-    name: "Himalaya Mountain Retreat", 
-    tag: "NATURE LUXURY", 
-    price: "₨50,000+",
-    desc: "Secluded mountain retreat surrounded by pristine nature with eco-luxury accommodations and wellness facilities",
+    name: "Himalaya Apartment", 
+    tag: "2-BEDROOM APARTMENT", 
+    price: "₨60,000",
+    desc: "A 2-bedroom apartment for small families, with breakfast for two included with every room",
     img: "/assets/villa-alpine-real.jpg",
-    perks: ["Nature Views", "Eco-Luxury", "Wellness Spa", "Hiking Trails", "Organic Dining", "Yoga Pavilion"] 
+    perks: ["2 Bedrooms", "Mountain Views", "Breakfast for Two per Room", "Extra Guests ₨1,200 Each"] 
   }
 ];
 
 const MALL_ROAD_HOTELS = [
-  { name: "Himalaya Villas Resort", price: "₨75,000+", desc: "Premium luxury resort near Mall Road with panoramic mountain views" },
-  { name: "Himalaya Mall Road Suites", price: "₨55,000+", desc: "Modern luxury suites with easy access to Mall Road shopping and dining" },
-  { name: "Himalaya Downtown Residence", price: "₨40,000+", desc: "Contemporary accommodation in the heart of Murree's commercial district" },
+  { name: "Luxury Room", price: "₨27,000", desc: "Premium room for couples, breakfast for two included" },
+  { name: "Executive Room", price: "₨16,000", desc: "Rakaposhi Single Executive Room, breakfast for two included" },
+  { name: "Full Estate", price: "₨229,000", desc: "All 22 rooms for 60 to 70 guests, the only option where your group has the estate to itself" },
 ];
 
 const NATHIA_GALI_HOTELS = [
-  { name: "Himalaya Villas Resort", price: "₨75,000+", desc: "Luxury mountain resort with spectacular views and premium amenities" },
-  { name: "Himalaya Nathia Extension", price: "₨60,000+", desc: "Premium extension with access to Nathia Gali trails and scenic beauty" },
-  { name: "Himalaya Hillside Cottages", price: "₨45,000+", desc: "Cozy luxury cottages nestled in the hills near Nathia Gali" },
+  { name: "Himalaya Luxury Villa", price: "₨99,000", desc: "4 bedrooms with private gardens" },
+  { name: "Rakaposhi Villa", price: "₨70,000", desc: "5 executive rooms in one villa" },
+  { name: "Himalaya Apartment", price: "₨60,000", desc: "2-bedroom apartment for small families" },
 ];
 
 const ROOM_TYPES = [
-  { icon: Bed, title: "Standard Rooms", desc: "Comfortable rooms with essential amenities", price: "₨15,000-30,000" },
-  { icon: Home, title: "Executive Suites", desc: "Spacious suites with living areas", price: "₨30,000-60,000" },
-  { icon: Star, title: "Presidential Suites", desc: "Luxury suites with premium services", price: "₨60,000-150,000" },
-  { icon: Users, title: "Family Rooms", desc: "Large rooms for families and groups", price: "₨20,000-50,000" },
+  { icon: Bed, title: "Executive Room", desc: "Rakaposhi Single Executive Room, breakfast for two included", price: "₨16,000" },
+  { icon: Home, title: "Luxury Room", desc: "Premium room for couples, breakfast for two included", price: "₨27,000" },
+  { icon: Star, title: "Himalaya Luxury Villa", desc: "4 bedrooms with private gardens", price: "₨99,000" },
+  { icon: Users, title: "Himalaya Apartment", desc: "2 bedrooms for small families", price: "₨60,000" },
 ];
 
 /* ----------------------------- Hero Slider ----------------------------- */
@@ -226,7 +226,7 @@ function HeroSlider() {
           </Reveal>
           <Reveal delay={150}>
             <h1 className="text-4xl font-bold leading-tight sm:text-5xl md:text-8xl">
-              <span className="murree-hotels-text-gold">Hotels in Murree Pakistan</span> — <span className="text-3xl sm:text-4xl md:text-6xl">Discover Himalaya Villas & Resorts</span>
+              <span className="murree-hotels-text-gold">Hotels in Murree Pakistan</span> — <span className="text-3xl sm:text-4xl md:text-6xl">Discover Himalaya Villas and Resort</span>
             </h1>
           </Reveal>
           <Reveal delay={300}>
@@ -431,11 +431,11 @@ function Introduction() {
                   Standard hotels in Murree, no matter how decorated, share a fundamental limitation: they are built for volume. Hundreds of guests. Shared facilities. Corridors full of strangers. Fixed menus. Rigid schedules. The moment you step outside your room, the escape you came for begins to dissolve.
                 </p>
                 <p className="mb-6 text-lg leading-relaxed font-semibold">
-                  Himalaya Villas & Resorts was built on a completely different premise.
+                  Himalaya Villas and Resort was built on a completely different premise.
                 </p>
                 <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 my-8 murree-hotels-shadow-lux">
                   <p className="text-xl font-semibold text-center mb-4" style={{ color: "hsl(165 60% 18%)" }}>
-                    This is not a hotel. It is a fully private luxury estate located in Bhurban — the most prestigious enclave within the greater Murree Hills region — where the entire property is reserved exclusively for you. No shared lobbies. No other guests. No compromises. Just a world-class private estate set against the backdrop of the Himalayas, designed to deliver the kind of experience that simply cannot be replicated in any hotel in Murree, Pakistan.
+                    This is not a hotel. It is a private luxury villa estate located in Bhurban — the most prestigious enclave within the greater Murree Hills region — where multiple groups and families can stay at the same time, each in its own villa or rooms. No shared lobbies. No hotel corridors. No compromises. Just a world-class private estate set against the backdrop of the Himalayas, designed to deliver the kind of experience that simply cannot be replicated in any hotel in Murree, Pakistan.
                   </p>
                   <p className="text-lg text-center font-semibold" style={{ color: "hsl(165 60% 18%)" }}>
                     If you are searching for the finest accommodation the Murree region has to offer, your search ends here.
@@ -455,8 +455,8 @@ function WhyPerfectForFamilies() {
   const features = [
     { 
       icon: Home, 
-      title: "Entire Estate — Exclusively Yours", 
-      desc: "Unlike any hotel in Murree Pakistan, Himalaya Villas & Resorts accepts strictly limited bookings each month. When you arrive, the entire estate belongs to you and your guests — every room, every terrace, every outdoor space. No strangers. No shared amenities. Pure exclusivity."
+      title: "Your Own Villa — Or the Full Estate", 
+      desc: "Unlike any hotel in Murree Pakistan, Himalaya Villas and Resort is a private villa estate. Multiple groups and families can stay at the same time, each in its own villa or rooms, with the café, bonfire terrace, BBQ area and lawns shared across the estate. Groups that want the whole estate to themselves can book the full estate."
     },
     { 
       icon: Mountain, 
@@ -466,7 +466,7 @@ function WhyPerfectForFamilies() {
     { 
       icon: Utensils, 
       title: "Bespoke In-Villa Dining", 
-      desc: "Forget crowded hotel restaurants and fixed breakfast hours. At Himalaya Villas & Resorts, every meal is an experience crafted entirely around your preferences — from private candlelit dinners to open-air barbecue evenings under a sky full of stars above the Murree Hills."
+      desc: "Forget crowded hotel restaurants and fixed breakfast hours. At Himalaya Villas and Resort, every meal is an experience crafted entirely around your preferences — from private candlelit dinners to open-air barbecue evenings under a sky full of stars above the Murree Hills."
     },
     { 
       icon: Star, 
@@ -476,7 +476,7 @@ function WhyPerfectForFamilies() {
     { 
       icon: Shield, 
       title: "Privacy as a Standard — Not an Upgrade", 
-      desc: "At Himalaya Villas & Resorts, privacy is not a premium add-on — it is the foundation of every stay. From the secured estate entrance to the private outdoor terraces, every inch of the property is designed to keep your world exactly where you want it: completely your own."
+      desc: "At Himalaya Villas and Resort, privacy is not a premium add-on — it is the foundation of every stay. From the secured estate entrance to the private outdoor terraces, every inch of the property is designed to keep your world exactly where you want it: completely your own."
     },
     { 
       icon: Phone, 
@@ -490,8 +490,8 @@ function WhyPerfectForFamilies() {
       <Container>
         <SectionHeader 
           kicker="What Makes It Different" 
-          title={<>Why Himalaya Villas & Resorts <span className="murree-hotels-text-emerald">Redefines Luxury Hotels</span> in Murree Pakistan</>}
-          sub="When every detail of your stay matters — when you want more than four walls and a view — Himalaya Villas & Resorts delivers an experience that sets a new standard for accommodation in the Murree Hills." 
+          title={<>Why Himalaya Villas and Resort <span className="murree-hotels-text-emerald">Redefines Luxury Hotels</span> in Murree Pakistan</>}
+          sub="When every detail of your stay matters — when you want more than four walls and a view — Himalaya Villas and Resort delivers an experience that sets a new standard for accommodation in the Murree Hills." 
         />
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {features.map((feature, k) => (
@@ -535,7 +535,7 @@ function EstateDetail() {
                 Inside the Estate — <span className="text-yellow-300">Everything a Luxury Stay Should Be</span>
               </h2>
               <p className="text-xl text-center mb-12 max-w-4xl mx-auto" style={{ color: "hsl(40 38% 85%)" }}>
-                Himalaya Villas & Resorts is not just a place to sleep. It is a complete private world — every element curated to the highest standard, every space designed to make the most of its extraordinary natural setting in the Murree Hills of Pakistan.
+                Himalaya Villas and Resort is not just a place to sleep. It is a complete private world — every element curated to the highest standard, every space designed to make the most of its extraordinary natural setting in the Murree Hills of Pakistan.
               </p>
             </Reveal>
             
@@ -605,7 +605,7 @@ function IdealGuests() {
     { 
       icon: Home, 
       title: "Friend Groups", 
-      desc: "who want an entire estate to themselves — shared with the people they choose, and no one else"
+      desc: "who want a villa of their own — or the full estate for a bigger crowd — shared with the people they choose"
     },
     { 
       icon: Star, 
@@ -620,8 +620,8 @@ function IdealGuests() {
       <div className="relative" style={{ zIndex: 1 }}>
         <Container>
           <SectionHeader 
-            kicker="Who Chooses Himalaya Villas & Resorts" 
-            title={<>Who Chooses Himalaya Villas & Resorts <span className="murree-hotels-text-emerald">Over a Hotel in Murree?</span></>}
+            kicker="Who Chooses Himalaya Villas and Resort" 
+            title={<>Who Chooses Himalaya Villas and Resort <span className="murree-hotels-text-emerald">Over a Hotel in Murree?</span></>}
             sub="Travellers who value quality over quantity. Those who understand the difference between a stay and an experience. Guests who know exactly what they want — and will not settle for less." 
           />
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -690,7 +690,7 @@ function MurreeBhurbanLocation() {
             <Reveal>
               <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 my-8 murree-hotels-shadow-lux">
                 <p className="text-lg font-semibold leading-relaxed mb-4" style={{ color: "hsl(165 60% 18%)" }}>
-                  Within the wider Murree region, Bhurban stands out as its most prestigious enclave — quieter, more elevated, and more exclusive than Murree's busy main ridge. It is here, in Bhurban, that Himalaya Villas & Resorts is located — placing you at the very best address the Murree Pakistan region has to offer.
+                  Within the wider Murree region, Bhurban stands out as its most prestigious enclave — quieter, more elevated, and more exclusive than Murree's busy main ridge. It is here, in Bhurban, that Himalaya Villas and Resort is located — placing you at the very best address the Murree Pakistan region has to offer.
                 </p>
               </div>
             </Reveal>
@@ -722,23 +722,23 @@ function MurreeBhurbanLocation() {
 function FAQ() {
   const faqs = [
     {
-      q: "What makes Himalaya Villas & Resorts different from other hotels in Murree Pakistan?",
-      a: "Himalaya Villas & Resorts is not a hotel — it is a fully private luxury estate in Bhurban, the most prestigious enclave of the Murree Hills. Unlike any hotel in Murree Pakistan, the entire estate is reserved exclusively for one booking at a time, ensuring complete privacy, bespoke service, and a level of luxury that shared hotel environments simply cannot offer."
+      q: "What makes Himalaya Villas and Resort different from other hotels in Murree Pakistan?",
+      a: "Himalaya Villas and Resort is not a hotel — it is a fully private luxury estate in Bhurban, the most prestigious enclave of the Murree Hills. Unlike any hotel in Murree Pakistan, multiple groups and families can stay at the same time, each in its own villa or rooms, with bespoke service and a level of privacy that hotel corridors simply cannot offer. Groups that want the whole estate to themselves can book the full estate."
     },
     {
-      q: "Where exactly is Himalaya Villas & Resorts located?",
+      q: "Where exactly is Himalaya Villas and Resort located?",
       a: "The estate is located in Bhurban, Murree, Pakistan — approximately 50 kilometres from Islamabad. Bhurban is widely regarded as the most exclusive and scenic enclave within the greater Murree Hills region."
     },
     {
-      q: "Is Himalaya Villas & Resorts suitable for destination weddings?",
+      q: "Is Himalaya Villas and Resort suitable for destination weddings?",
       a: "Absolutely. The estate is one of the most sought-after destination wedding venues in the Murree Pakistan region. With panoramic Himalayan views, dedicated event infrastructure, and a full planning and concierge team, it is designed to host extraordinary weddings and celebrations."
     },
     {
       q: "What is the best time to visit Murree Pakistan?",
-      a: "The Murree Hills region is beautiful year-round. Summer (May–August) offers cool weather and lush greenery; winter (December–February) brings snowfall and magical landscapes; autumn and spring offer quieter, equally stunning experiences. Himalaya Villas & Resorts is available for exclusive bookings across all seasons."
+      a: "The Murree Hills region is beautiful year-round. Summer (May–August) offers cool weather and lush greenery; winter (December–February) brings snowfall and magical landscapes; autumn and spring offer quieter, equally stunning experiences. Himalaya Villas and Resort is available for bookings across all seasons."
     },
     {
-      q: "Can corporate groups book Himalaya Villas & Resorts for retreats?",
+      q: "Can corporate groups book Himalaya Villas and Resort for retreats?",
       a: "Yes. The estate is fully equipped to host executive corporate retreats, strategy sessions, and leadership off-sites. With high-speed connectivity, private meeting spaces, bespoke catering, and an inspiring natural environment, it offers a setting that no hotel conference room in Murree can match."
     }
   ];
@@ -749,7 +749,7 @@ function FAQ() {
         <SectionHeader 
                 kicker="Frequently Asked Questions" 
                 title={<>Hotels in Murree Pakistan — <span className="murree-hotels-text-emerald">SEO Rich Snippets</span></>}
-                sub="Get answers to common questions about Himalaya Villas & Resorts and luxury accommodation in Murree" 
+                sub="Get answers to common questions about Himalaya Villas and Resort and luxury accommodation in Murree" 
               />
           <div className="max-w-4xl mx-auto">
             <div className="space-y-8">
@@ -781,25 +781,24 @@ function FAQ() {
 /* ----------------------------- 7. Pricing ----------------------------- */
 function Pricing() {
   const rows = [
-    { tag: "BUDGET", name: "Budget Hotels", price: "10,000 – 20,000", best: "Backpackers, solo travelers", bg: "hsl(160 60% 92%)", fg: "hsl(160 60% 25%)" },
-    { tag: "MID-RANGE", name: "Mid-Range Hotels", price: "20,000 – 40,000", best: "Families, couples", bg: "hsl(200 80% 92%)", fg: "hsl(200 80% 30%)" },
-    { tag: "LUXURY", name: "Luxury Hotels", price: "40,000 – 80,000", best: "Business, luxury seekers", bg: "hsl(40 90% 90%)", fg: "hsl(38 88% 35%)" },
-    { tag: "PREMIUM", name: "5-Star Hotels", price: "80,000 – 150,000+", best: "VIP guests, honeymoon", bg: "hsl(340 80% 94%)", fg: "hsl(340 70% 40%)" },
+    { tag: "BUDGET", name: "Budget Hotels", best: "Backpackers, solo travelers", bg: "hsl(160 60% 92%)", fg: "hsl(160 60% 25%)" },
+    { tag: "MID-RANGE", name: "Mid-Range Hotels", best: "Families, couples", bg: "hsl(200 80% 92%)", fg: "hsl(200 80% 30%)" },
+    { tag: "LUXURY", name: "Luxury Hotels", best: "Business, luxury seekers", bg: "hsl(40 90% 90%)", fg: "hsl(38 88% 35%)" },
+    { tag: "PREMIUM", name: "5-Star Hotels", best: "VIP guests, honeymoon", bg: "hsl(340 80% 94%)", fg: "hsl(340 70% 40%)" },
   ];
   return (
     <Section id="pricing">
       <ParallaxBg src="/assets/murree-sunrise-mountains.jpg" speed={0.3} opacity={0.1} />
       <div className="relative" style={{ zIndex: 1 }}>
         <Container>
-          <SectionHeader kicker="Rates" title="Hotel Pricing in Murree" sub="Transparent pricing for all categories of hotels" />
+          <SectionHeader kicker="Rates" title="Hotel Categories in Murree" sub="How the main hotel categories compare, and who each one suits" />
           <Reveal>
             <div className="murree-hotels-card murree-hotels-border murree-hotels-shadow-lux overflow-hidden">
               <table className="w-full">
                 <thead className="murree-hotels-grad-emerald" style={{ color: "hsl(40 38% 97%)" }}>
                   <tr>
                     <th className="p-5 text-left text-lg">Hotel Category</th>
-                    <th className="p-5 text-left text-lg">Price (PKR/night)</th>
-                    <th className="hidden p-5 text-left text-lg md:table-cell">Best For</th>
+                    <th className="p-5 text-left text-lg">Best For</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -810,8 +809,7 @@ function Pricing() {
                           style={{ background: r.bg, color: r.fg }}>{r.tag}</span>
                         <span className="font-semibold" style={{ color: "hsl(165 60% 18%)" }}>{r.name}</span>
                       </td>
-                      <td className="p-5">{r.price}</td>
-                      <td className="murree-hotels-muted hidden p-5 md:table-cell">{r.best}</td>
+                      <td className="murree-hotels-muted p-5">{r.best}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -819,7 +817,7 @@ function Pricing() {
             </div>
           </Reveal>
           <p className="murree-hotels-muted mt-6 text-center text-sm italic">
-            *Prices vary depending on season, weekends, and holidays. Contact hotels for special packages and discounts.
+            *Rates vary by property, season, weekends, and holidays. Contact each hotel directly for current rates.
           </p>
         </Container>
       </div>
@@ -842,12 +840,12 @@ function FinalCTA() {
             </Reveal>
             <Reveal delay={150}>
               <p className="mx-auto mt-5 max-w-3xl text-lg" style={{ color: "hsl(40 38% 97% / .85)" }}>
-                Stop searching for hotels in Murree Pakistan. Himalaya Villas & Resorts offers something the Murree Hills have never seen before — a fully private luxury estate where every detail, every space, and every moment is designed exclusively around you.
+                Stop searching for hotels in Murree Pakistan. Himalaya Villas and Resort offers something the Murree Hills have never seen before — a private luxury villa estate where every detail, every space, and every moment is designed around you.
               </p>
             </Reveal>
             <Reveal delay={300}>
               <p className="mx-auto mt-5 max-w-3xl text-lg" style={{ color: "hsl(40 38% 97% / .85)" }}>
-                Bookings are strictly limited each month to preserve the exclusivity of your experience. Secure your private estate before availability is gone.
+                With 22 rooms across 3 villas and 4 apartments, peak dates fill early. Secure your villa or rooms before availability is gone.
               </p>
             </Reveal>
             <Reveal delay={450}>
@@ -1099,7 +1097,7 @@ function Gallery() {
       src === "/assets/gallery-dining-night.jpg" ? "Fine Dining at Himalaya Villas" :
       src === "/assets/gallery-bbq.jpg" ? "Outdoor BBQ Area" :
       src === "/assets/gallery-sunlight.jpg" ? "Morning Sunlight over the Hills" :
-      "Pool and Mountain Reflection",
+      "Mountain View at Himalaya Villas",
   }));
 
   return (
@@ -1272,7 +1270,7 @@ function SectionCTA() {
 /* ----------------------------- Page ----------------------------- */
 export default function Index() {
   useEffect(() => {
-    document.title = "Family Hotels in Murree — Himalaya Villas & Resorts, Where Families Belong";
+    document.title = "Family Hotels in Murree — Himalaya Villas and Resort, Where Families Belong";
   }, []);
   return (
     <>

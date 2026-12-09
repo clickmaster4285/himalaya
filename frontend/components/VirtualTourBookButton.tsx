@@ -25,7 +25,7 @@ export default function VirtualTourBookButton({
     <section  id="virtual_tour" className="relative h-[350px] sm:h-[400px] md:h-[460px] lg:h-[520px] overflow-hidden">
       <Image
         src={backgroundImage}
-        alt="Begin your journey at Himalaya Villas & Resorts"
+        alt="Begin your journey at Himalaya Villas and Resort"
         fill
         sizes="100vw"
         className="object-cover object-center"

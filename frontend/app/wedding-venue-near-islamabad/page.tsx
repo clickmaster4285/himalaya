@@ -7,12 +7,12 @@ import { Check, X, MapPin, Users, Camera, Shield, Heart, Clock, Utensils, BedDou
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const baseMetadata: Metadata = {
-    title: "Wedding Venue Near Islamabad in Bhurban | Himalaya Villas & Resort",
-    description: "Wedding venue near Islamabad at Himalaya Villas Bhurban. Mountain wedding venue with pine forest setting, full catering, on-site accommodation. Perfect destination wedding 60 minutes from Islamabad. Book your dream wedding!",
+    title: "Wedding Venue Near Islamabad in Bhurban | Himalaya Villas and Resort",
+    description: "Wedding venue near Islamabad at Himalaya Villas Bhurban. Mountain wedding venue with pine forest setting, full catering, on-site accommodation. Perfect destination wedding about 1 hour 20 minutes from Islamabad. Book your dream wedding!",
     keywords: "wedding venue near Islamabad, mountain wedding Bhurban, destination wedding Murree Hills, outdoor wedding venue Pakistan, wedding resort Himalaya Villas, wedding ceremony Bhurban, wedding reception near Islamabad",
     openGraph: {
         title: "Wedding Venue Near Islamabad - Mountain Wedding at Himalaya Villas",
-        description: "Exclusive mountain wedding venue near Islamabad with pine forest setting, full catering, and accommodation at Himalaya Villas Bhurban.",
+        description: "Private mountain wedding venue near Islamabad with pine forest setting, full catering, and accommodation at Himalaya Villas Bhurban.",
         type: "website",
         url: "https://himalayavillas.com/wedding-venue-near-islamabad",
     },
@@ -33,7 +33,7 @@ const faqSchema = {
             "name": "How far is Himalaya Villas from Islamabad for a wedding?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Himalaya Villas is 60–70 minutes from central Islamabad and 45–60 minutes from Rawalpindi. Private guest transport from Islamabad is arranged as part of wedding packages."
+                "text": "Himalaya Villas is about 1 hour 20 minutes from central Islamabad and 45–60 minutes from Rawalpindi. Private guest transport from Islamabad is arranged as part of wedding packages."
             }
         },
         {
@@ -49,7 +49,7 @@ const faqSchema = {
             "name": "What is the cost of a wedding at Himalaya Villas?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Wedding packages range from PKR 150,000 for an intimate elopement to PKR 1.2M+ for a full two-day Mountain Wedding Weekend. All packages include exclusive property use."
+                "text": "Wedding packages are customised to your guest count, functions, catering and décor, so they are priced on request — message us on WhatsApp for a quote. Accommodation is charged at our published room rates, from PKR 16,000 per night for an Executive Room, and families who want the whole estate to themselves can book the full estate at PKR 229,000 per night."
             }
         }
     ]
@@ -59,7 +59,7 @@ const eventVenueSchema = {
     "@context": "https://schema.org",
     "@type": "EventVenue",
     "name": "Himalaya Villas Wedding Venue",
-    "description": "Private mountain wedding venue in Bhurban, Murree Hills. Exclusive pine forest estate for nikkah ceremonies, walima receptions, and destination weddings. 60 minutes from Islamabad.",
+    "description": "Private mountain wedding venue in Bhurban, Murree Hills. Private pine forest villa estate for nikkah ceremonies, walima receptions, and destination weddings. About 1 hour 20 minutes from Islamabad.",
     "url": "https://himalayavillas.com/wedding-venue-near-islamabad",
     "telephone": "+92 304 567 9000",
     "address": {
@@ -81,7 +81,7 @@ const eventVenueSchema = {
         { "@type": "LocationFeatureSpecification", "name": "On-Site Accommodation", "value": true },
         { "@type": "LocationFeatureSpecification", "name": "In-House Catering", "value": true },
         { "@type": "LocationFeatureSpecification", "name": "Event Coordinator", "value": true },
-        { "@type": "LocationFeatureSpecification", "name": "Exclusive Venue Hire", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Full Estate Hire", "value": true },
         { "@type": "LocationFeatureSpecification", "name": "Halal Catering", "value": true }
     ]
 };
@@ -120,7 +120,7 @@ export default function WeddingVenuePage() {
             <span className="text-[#c9a55b] italic font-normal">A Mountain Setting Your Guests Will Never Forget</span>
         </h1>
         <p className="mt-4 text-base md:text-lg text-white/90 max-w-3xl font-light leading-relaxed">
-            Himalaya Villas, Bhurban — 60 minutes from Islamabad. Pakistan&apos;s most distinctive private wedding venue. Exclusive pine forest setting, in-villa accommodation, and complete privacy from arrival to the last guest&apos;s departure.
+            Himalaya Villas, Bhurban — about 1 hour 20 minutes from Islamabad. Pakistan&apos;s most distinctive private wedding venue. Pine forest setting, in-villa accommodation, and the full estate available for families who want complete privacy.
         </p>
         <div className="mt-6 flex flex-wrap gap-4">
             <a
@@ -141,7 +141,7 @@ export default function WeddingVenuePage() {
                     <div className="absolute top-0 left-0 w-2 h-full bg-[#c9a55b]"></div>
                     <h2 className="text-2xl font-bold text-neutral-900 mb-4">What is the best wedding venue near Islamabad?</h2>
                     <p className="text-neutral-700 leading-relaxed">
-                        Himalaya Villas in Bhurban, Murree Hills, is Pakistan&apos;s leading private destination wedding venue near Islamabad — 60–90 minutes from the capital by road. The venue offers exclusive use of a pine forest property for nikkah ceremonies, walima receptions, and intimate pre-wedding functions, with on-site villa accommodation for the wedding party. Guest capacity ranges from 20 to 120. The setting — natural pine forest, mountain views, complete privacy — provides a visual backdrop unmatched by any banquet hall or hotel ballroom in the region.
+                        Himalaya Villas in Bhurban, Murree Hills, is Pakistan&apos;s leading private destination wedding venue near Islamabad — about 1 hour 20 minutes from the capital by road. The venue offers a pine forest villa estate, bookable as a full estate, for nikkah ceremonies, walima receptions, and intimate pre-wedding functions, with on-site villa accommodation for the wedding party. The space is matched to your guest count. The setting — natural pine forest, mountain views, private villas — provides a visual backdrop unmatched by any banquet hall or hotel ballroom in the region.
                     </p>
                 </div>
             </section>
@@ -156,7 +156,7 @@ export default function WeddingVenuePage() {
                         Every wedding venue search eventually confronts the same shortlist: the hotel ballroom, the banquet hall, the Bahria farmhouse. They are competent options. They are not memorable ones. In a Pakistani wedding culture where the photography and the guest experience are remembered for decades, the venue that produces something genuinely different has a permanent advantage over one that could be any function room in any city.
                     </p>
                     <p>
-                        Himalaya Villas in Bhurban occupies a position that no Islamabad banquet hall can replicate: a private pine forest estate on the Murree Hills, 60–90 minutes from the capital, with mountain views, clean air, and the kind of natural setting that does not need to be decorated — it simply needs to be used.
+                        Himalaya Villas in Bhurban occupies a position that no Islamabad banquet hall can replicate: a private pine forest estate on the Murree Hills, about 1 hour 20 minutes from the capital, with mountain views, clean air, and the kind of natural setting that does not need to be decorated — it simply needs to be used.
                     </p>
                     <p className="font-medium text-neutral-800">
                         For couples who have attended enough weddings in commercial banquet halls to know exactly what they do not want, Himalaya Villas is the alternative that makes the decision obvious.
@@ -173,7 +173,7 @@ export default function WeddingVenuePage() {
                     <div className="grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto text-left">
                         <div className="bg-white/10 p-6 rounded-xl backdrop-blur-sm border border-white/10">
                             <p className="text-[#c9a55b] text-sm uppercase tracking-wider font-semibold mb-1">Islamabad (F-10 / Blue Area)</p>
-                            <p className="text-2xl font-light">60–70 minutes</p>
+                            <p className="text-2xl font-light">About 1 hr 20 min</p>
                         </div>
                         <div className="bg-white/10 p-6 rounded-xl backdrop-blur-sm border border-white/10">
                             <p className="text-[#c9a55b] text-sm uppercase tracking-wider font-semibold mb-1">Rawalpindi (Saddar / Bahria Town)</p>
@@ -217,16 +217,15 @@ export default function WeddingVenuePage() {
                         <tbody className="text-sm md:text-base">
                             {[
                                 { label: "Setting", hv: "Pine Forest · Mountain", b1: "Commercial Hall", b2: "Hotel Interior", b3: "Flat Farmland" },
-                                { label: "Privacy", hv: "Fully Exclusive", b1: "Shared Complex", b2: "Shared Building", b3: "Semi-Exclusive" },
-                                { label: "Guest Capacity", hv: "20–120 guests", b1: "100–800 guests", b2: "50–300 guests", b3: "50–200 guests" },
+                                { label: "Privacy", hv: "Full Estate Bookable", b1: "Shared Complex", b2: "Shared Building", b3: "Semi-Exclusive" },
+                                { label: "Guest Capacity", hv: "Matched to your guest count", b1: "100–800 guests", b2: "50–300 guests", b3: "50–200 guests" },
                                 { label: "Accommodation", hv: "On-site Villas", b1: "Not Available", b2: "Hotel Rooms", b3: "Limited / None" },
                                 { label: "Outdoor Ceremony", hv: "Pine Forest Setting", b1: "Not Available", b2: "Rarely", b3: "Garden (flat)" },
                                 { label: "Photography", hv: "Mountain Backdrop", b1: "Plain Backdrop", b2: "Indoor / Staged", b3: "Garden" },
                                 { label: "Catering", hv: "In-Villa · Custom", b1: "Standardised", b2: "Hotel Menu", b3: "External" },
-                                { label: "Distance from ISB", hv: "60–90 minutes", b1: "0–20 minutes", b2: "0–20 minutes", b3: "30–60 minutes" },
-                                { label: "Exclusivity", hv: "Entire Property", b1: "Hall Only", b2: "Ballroom Only", b3: "Partial" },
+                                { label: "Distance from ISB", hv: "~1 hr 20 min", b1: "0–20 minutes", b2: "0–20 minutes", b3: "30–60 minutes" },
+                                { label: "Exclusivity", hv: "Full Estate Option", b1: "Hall Only", b2: "Ballroom Only", b3: "Partial" },
                                 { label: "Overnight Stay", hv: "Full Guest Accommodation", b1: "None", b2: "Hotel Rooms", b3: "Rare" },
-                                { label: "Rate Range", hv: "PKR 300K–1.2M+ /event", b1: "PKR 150K–600K", b2: "PKR 250K–700K", b3: "PKR 100K–400K" },
                             ].map((row, i) => (
                                 <tr key={i} className="border-b border-neutral-100 last:border-0 hover:bg-neutral-50/50 transition">
                                     <td className="p-5 font-medium text-neutral-700">{row.label}</td>
@@ -240,7 +239,7 @@ export default function WeddingVenuePage() {
                     </table>
                 </div>
                 <p className="mt-4 text-xs text-neutral-500 italic max-w-4xl mx-auto">
-                    *Rates are per event / function. Himalaya Villas rates include full venue exclusivity, not per-head catering. Guest transport from Islamabad arranged on request.
+                    *Rates are per event / function, not per-head catering. The full estate can be booked for complete privacy. Guest transport from Islamabad arranged on request.
                 </p>
 
                 <div className="mt-12 flex flex-wrap justify-center gap-6">
@@ -276,8 +275,8 @@ export default function WeddingVenuePage() {
                         {[
                             {
                                 icon: <Shield className="w-8 h-8 text-[#c9a55b]" />,
-                                title: "Exclusive Use of the Entire Property",
-                                desc: "When you book Himalaya Villas for a wedding function, the entire property is yours. No other guests. No other events running simultaneously. No shared car park, shared entrance, or shared facilities. From the moment your first guest arrives to the last departure, the pine forest estate is exclusively your family's. This is structurally impossible at a hotel ballroom or a multi-function banquet complex."
+                                title: "Private Villas, or the Full Estate",
+                                desc: "Multiple groups and families can stay at Himalaya Villas at the same time, each in its own villa or rooms. Families who want the whole estate to themselves can book the full estate, so from the moment your first guest arrives to the last departure, the pine forest estate is your family's alone. That option is structurally impossible at a hotel ballroom or a multi-function banquet complex."
                             },
                             {
                                 icon: <Mountain className="w-8 h-8 text-[#c9a55b]" />, // Need Mountain imported or replace. Let's use Camera for now or Tree? Will replace with Camera
@@ -296,8 +295,8 @@ export default function WeddingVenuePage() {
                             },
                             {
                                 icon: <Shield className="w-8 h-8 text-[#c9a55b]" />, // Reusing shield
-                                title: "Complete Privacy — No Public",
-                                desc: "Wedding functions at Himalaya Villas are not visible from public roads. The property is accessed via a private entry and the grounds are fully enclosed. There are no passing guests, no hotel residents walking through the lobby, and no other functions sharing the property. For families where the guest list is curated and discretion is expected, this is a baseline requirement."
+                                title: "Private Setting — No Public",
+                                desc: "Wedding functions at Himalaya Villas are not visible from public roads. The property is accessed via a private entry and the grounds are fully enclosed. There is no hotel lobby for passing guests to walk through. For families where the guest list is curated and discretion is expected, the full estate can be booked so no other guests are on the property."
                             },
                             {
                                 icon: <Users className="w-8 h-8 text-[#c9a55b]" />,
@@ -332,31 +331,31 @@ export default function WeddingVenuePage() {
                             name: "Nikkah Ceremony",
                             includes: "Ceremony setup · Floral arrangement · In-villa dining · Suite for couple · Photography access",
                             capacity: "20–50 guests",
-                            price: "PKR 300K–500K"
+                            price: "Priced on request — ask on WhatsApp"
                         },
                         {
                             name: "Intimate Reception",
                             includes: "Private reception space · Full catering · Décor · Accommodation (3 villas) · Dedicated event coordinator",
                             capacity: "30–80 guests",
-                            price: "PKR 500K–800K"
+                            price: "Priced on request — ask on WhatsApp"
                         },
                         {
                             name: "Mountain Wedding Weekend",
-                            includes: "Nikkah + Walima across 2 days · Full venue exclusivity · Guest accommodation · All F&B · Photography backdrop access",
+                            includes: "Nikkah + Walima across 2 days · Full estate option · Guest accommodation · All F&B · Photography backdrop access",
                             capacity: "50–120 guests",
-                            price: "PKR 800K–1.2M+"
+                            price: "Priced on request — ask on WhatsApp"
                         },
                         {
                             name: "Pre-Wedding Functions",
                             includes: "Dholki / Mehndi setup · Outdoor evening space · Custom F&B · Lighting · Music arrangement",
                             capacity: "30–80 guests",
-                            price: "PKR 200K–400K"
+                            price: "Priced on request — ask on WhatsApp"
                         },
                         {
                             name: "Destination Elopement",
-                            includes: "Intimate ceremony · 2-night villa stay · Romantic dining · Floral setup · Total privacy",
+                            includes: "Intimate ceremony · 2-night villa stay · Romantic dining · Floral setup · Private villa",
                             capacity: "2–15 guests",
-                            price: "PKR 150K–300K"
+                            price: "Priced on request — ask on WhatsApp"
                         }
                     ].map((pkg, i) => (
                         <div key={i} className="bg-white p-8 rounded-2xl border border-[#eadfce] shadow-sm hover:shadow-md transition flex flex-col justify-between">
@@ -374,7 +373,7 @@ export default function WeddingVenuePage() {
                 </div>
 
                 <p className="mt-8 text-xs text-neutral-500 text-center italic">
-                    *All packages include exclusive property use for the function duration. Accommodation charges for overnight guests are in addition to event package rates. Customisation available on all packages — contact us to discuss specific requirements.
+                    *The full estate can be booked for families who want complete privacy. Accommodation charges for overnight guests are in addition to event package rates. Customisation available on all packages — contact us to discuss specific requirements.
                 </p>
 
                 <div className="mt-12 flex flex-wrap justify-center gap-6">
@@ -405,7 +404,7 @@ export default function WeddingVenuePage() {
                             Which Weddings Work Best at Himalaya Villas
                         </h2>
                         <p className="text-white/80 max-w-3xl mx-auto">
-                            Himalaya Villas is the correct choice for specific types of wedding — and the wrong choice for others. This is deliberate. We are not a 500-guest banquet facility. We are a private estate for families who want an event that is exclusive, visually extraordinary, and entirely theirs.
+                            Himalaya Villas is the correct choice for specific types of wedding — and the wrong choice for others. This is deliberate. We are not a 500-guest banquet facility. We are a private villa estate for families who want an event that is personal, visually extraordinary, and, with the full estate booked, entirely theirs.
                         </p>
                     </div>
 
@@ -416,7 +415,7 @@ export default function WeddingVenuePage() {
                             </h3>
                             <ul className="space-y-4">
                                 {[
-                                    "Intimate weddings — 20 to 120 guests where quality of experience matters more than volume of attendance",
+                                    "Intimate weddings, matched to your guest count, where quality of experience matters more than volume of attendance",
                                     "Nikkah ceremonies where the family wants a setting with natural spiritual significance rather than a commercial hall",
                                     "Destination weddings for couples who want their event to feel like a deliberate, curated experience rather than a standard function",
                                     "Pre-wedding functions (Dholki, Mehndi, Baraat) where the outdoor forest setting creates an evening atmosphere no hall can match",
@@ -437,9 +436,9 @@ export default function WeddingVenuePage() {
                             </h3>
                             <ul className="space-y-4">
                                 {[
-                                    "Weddings exceeding 150 guests — our property is designed for exclusivity, not volume",
+                                    "Weddings exceeding 150 guests — our property is designed for intimate events, not volume",
                                     "Families requiring a dedicated on-site kitchen for bharat/barat functions of 300+ guests",
-                                    "Families for whom location is strictly Islamabad or Rawalpindi city limits — Bhurban is 60–90 minutes away"
+                                    "Families for whom location is strictly Islamabad or Rawalpindi city limits — Bhurban is about 1 hour 20 minutes away"
                                 ].map((item, i) => (
                                     <li key={i} className="flex gap-3 text-white/90">
                                         <X className="w-5 h-5 text-red-400 flex-shrink-0 mt-0.5" />
@@ -467,7 +466,7 @@ export default function WeddingVenuePage() {
                         "We send a tailored package proposal within 24 hours, including venue, catering, accommodation, and event coordination.",
                         "Site visit — we arrange a private viewing of the property so the family can walk the ceremony space, the reception area, and the villa accommodation before confirming.",
                         "Package customisation — menu finalisation, décor discussion, guest transport co-ordination, accommodation allocation.",
-                        "Booking confirmed with deposit. Date held exclusively for your family — no other events on your date.",
+                        "Booking confirmed with deposit. Date and the spaces you have booked held for your family.",
                         "Dedicated coordinator assigned 30 days before the event for detailed day-of planning.",
                         "Wedding day execution — our team manages all logistics. Your family's role is to be present."
                     ].map((step, i) => (
@@ -521,11 +520,11 @@ export default function WeddingVenuePage() {
                     {[
                         {
                             q: "How far is Himalaya Villas from Islamabad for a wedding?",
-                            a: "Himalaya Villas is located in Bhurban, Murree Hills — 60–70 minutes from central Islamabad (F-10, Blue Area) and 45–60 minutes from Rawalpindi. We arrange private coaches for wedding guest transport from designated Islamabad and Rawalpindi pickup points, eliminating the need for individual guests to drive. The journey through the Murree Hills is part of the guest experience — many guests describe the approach to the venue as the moment the wedding weekend began."
+                            a: "Himalaya Villas is located in Bhurban, Murree Hills — about 1 hour 20 minutes from central Islamabad (F-10, Blue Area) and 45–60 minutes from Rawalpindi. We arrange private coaches for wedding guest transport from designated Islamabad and Rawalpindi pickup points, eliminating the need for individual guests to drive. The journey through the Murree Hills is part of the guest experience — many guests describe the approach to the venue as the moment the wedding weekend began."
                         },
                         {
                             q: "What is the maximum guest capacity at Himalaya Villas for a wedding?",
-                            a: "Himalaya Villas accommodates 20 to 120 guests for wedding functions. The property is designed for intimate, exclusive events — not high-volume banquet functions. For families expecting 150+ guests, we recommend discussing your requirements directly with our team, as configuration options vary by function type. If your guest list exceeds our capacity, we will tell you honestly rather than over-promise."
+                            a: "Himalaya Villas matches the hall and lawn to your guest count for wedding functions. The property is designed for intimate events — not high-volume banquet functions. For families expecting 150+ guests, we recommend discussing your requirements directly with our team, as configuration options vary by function type. If your guest list exceeds our capacity, we will tell you honestly rather than over-promise."
                         },
                         {
                             q: "Can we have an outdoor nikkah ceremony at Himalaya Villas?",
@@ -541,7 +540,7 @@ export default function WeddingVenuePage() {
                         },
                         {
                             q: "What is the cost of a wedding at Himalaya Villas?",
-                            a: "Wedding packages at Himalaya Villas range from PKR 150,000 for an intimate elopement ceremony to PKR 1.2M+ for a full two-day Mountain Wedding Weekend covering nikkah, walima, guest accommodation, all F&B, and event coordination. Packages are per event/function and include exclusive property use — not per-head charges. For most families, the cost compares favourably with premium Islamabad ballrooms once the per-head food, decoration, and venue hire are combined."
+                            a: "Wedding packages at Himalaya Villas are customised — from an intimate elopement ceremony to a full two-day Mountain Wedding Weekend covering nikkah, walima, guest accommodation, all F&B, and event coordination — so they are priced on request; message us on WhatsApp for a quote. Accommodation is charged at our published room rates, from PKR 16,000 per night for an Executive Room, and the full estate can be booked for complete privacy at PKR 229,000 per night."
                         },
                         {
                             q: "Can we visit the venue before booking?",
@@ -549,7 +548,7 @@ export default function WeddingVenuePage() {
                         },
                         {
                             q: "Do you host multiple weddings on the same date?",
-                            a: "No. Himalaya Villas hosts one wedding function at a time. When your date is confirmed, it is exclusively yours — no other family shares the property or the team on that day. This is a fundamental part of the Himalaya Villas model. We will never double-book or run concurrent events."
+                            a: "Multiple groups and families can stay at Himalaya Villas at the same time. Families who want the whole estate to themselves on their date can book the full estate, so no other family shares the property. Ask our team about availability for your date when you enquire."
                         },
                         {
                             q: "Is Himalaya Villas suitable for Mehndi and Dholki functions?",
@@ -557,7 +556,7 @@ export default function WeddingVenuePage() {
                         },
                         {
                             q: "How do we book Himalaya Villas for a wedding?",
-                            a: "Contact our wedding team via WhatsApp with your proposed date, approximate guest count, and the functions you are planning. We will send a tailored proposal within 24 hours and arrange a site visit at your convenience. Dates are confirmed with a deposit and held exclusively for your family from that point forward. Early enquiry is recommended — peak wedding season dates (October–December and March–May) book 3–6 months in advance."
+                            a: "Contact our wedding team via WhatsApp with your proposed date, approximate guest count, and the functions you are planning. We will send a tailored proposal within 24 hours and arrange a site visit at your convenience. Dates are confirmed with a deposit and held for your family from that point forward. Early enquiry is recommended — peak wedding season dates (October–December and March–May) book 3–6 months in advance."
                         }
                     ].map((faq, i) => (
                         <div key={i} className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-[#eadfce]">
@@ -575,7 +574,7 @@ export default function WeddingVenuePage() {
                 </div>
                 <div className="relative z-10 max-w-3xl mx-auto text-white">
                     <h2 className="font-display text-4xl md:text-5xl font-bold mb-4">Reserve Your Wedding Date at Himalaya Villas</h2>
-                    <p className="text-lg text-white/80 mb-10 tracking-wide font-light">Pine forest · Mountain views · Complete privacy · 60 minutes from Islamabad</p>
+                    <p className="text-lg text-white/80 mb-10 tracking-wide font-light">Pine forest · Mountain views · Private villas · About 1 hr 20 min from Islamabad</p>
                     <a
                         href={buildWhatsAppBookingUrl("I would like to check date availability for a wedding at Himalaya Villas")}
                         target="_blank"

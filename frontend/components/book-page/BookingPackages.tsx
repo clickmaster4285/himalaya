@@ -8,18 +8,17 @@ export default function BookingPackages() {
   const packages = [
     {
       category: "COUPLES & LEISURE",
-      title: "Honeymoon Sanctuary",
-      duration: "2 Nights · Private Villa",
-      price: "PKR 65,000",
+      title: "Honeymoon Stay",
+      duration: "Luxury Room · Breakfast for Two",
+      price: "PKR 27,000",
       priceSuffix: "night",
       mostPopular: false,
       features: [
-        "Private honeymoon villa with panoramic view",
-        "Romantic candlelit dinner on arrival night",
-        "Spa treatment for two (60 minutes each)",
-        "Fresh flowers, fruit basket & welcome amenities",
-        "Late checkout at 3 PM",
-        "Dedicated villa attendant throughout stay"
+        "Luxury room with mountain views",
+        "Breakfast for two included",
+        "Outdoor movie evening on the estate",
+        "Extra guests PKR 1,200 each (up to 3 per room)",
+        "Ask on WhatsApp about a private dinner or bonfire"
       ],
       ctaText: "ENQUIRE - WHATSAPP",
       ctaLink: "https://wa.me/923000000000",
@@ -28,17 +27,16 @@ export default function BookingPackages() {
     {
       category: "FAMILIES & GROUPS",
       title: "Family Mountain Escape",
-      duration: "2-3 Nights · Grand Family Villa",
-      price: "PKR 80,000",
+      duration: "Rakaposhi Villa · 5 Executive Rooms",
+      price: "PKR 70,000",
       priceSuffix: "night",
       mostPopular: true,
       features: [
-        "Grand family villa (sleeps 6-8)",
-        "Daily breakfast for all guests",
-        "One private family dinner in the villa",
-        "Guided nature trail in the Bhurban pine forest",
-        "Bonfire & s'mores experience",
-        "Children's welcome hamper on arrival"
+        "Whole villa of 5 executive rooms",
+        "Breakfast for two included with every room",
+        "Up to 3 guests per room; extra guests PKR 1,200 each",
+        "Smaller family? Himalaya Apartment (2 bedrooms) PKR 60,000",
+        "Larger family? Himalaya Luxury Villa (4 bedrooms, private gardens) PKR 99,000"
       ],
       ctaText: "CHECK AVAILABILITY",
       ctaLink: "/book/stay",
@@ -47,17 +45,16 @@ export default function BookingPackages() {
     {
       category: "CORPORATE & BUSINESS",
       title: "Executive Retreat",
-      duration: "2 Nights · Exclusive Villa Wing",
-      price: "PKR 180,000",
-      priceSuffix: "group",
+      duration: "Full Estate · 22 Rooms",
+      price: "PKR 229,000",
+      priceSuffix: "night",
       mostPopular: false,
       features: [
-        "Exclusive villa wing (10-50 guests)",
-        "Private board room with AV equipment",
-        "All-inclusive catering for all sessions",
-        "Team building activity programme",
-        "Corporate billing & GST invoicing",
-        "Dedicated event coordinator"
+        "All 22 rooms across 3 villas and 4 apartments",
+        "60 to 70 overnight guests, the estate to yourselves",
+        "Conference hall PKR 30,000 per day",
+        "Breakfast for two included with every room",
+        "Full outdoor movie setup on the estate"
       ],
       ctaText: "REQUEST GROUP QUOTE",
       ctaLink: "https://wa.me/923000000000",

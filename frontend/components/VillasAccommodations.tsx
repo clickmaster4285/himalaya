@@ -202,7 +202,7 @@ export default function VillasAccommodations({
         {/* Budget note */}
         {/* <p className="mt-14 text-center text-sm text-[#6b6357] leading-relaxed max-w-3xl mx-auto">
           If you&apos;re comparing cheap hotels in Murree, Pakistan against a
-          full luxury stay, our Rakaposhi Executive Room at PKR 16,500/night is
+          full luxury stay, our Rakaposhi Executive Room at PKR 16,000/night is
           one of the most accessible low price hotel in Murree options that
           still gives you a genuine 5-star setting—private terrace, mountain
           views, and breakfast included, without the noise of a standard

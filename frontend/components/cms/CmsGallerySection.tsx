@@ -26,7 +26,7 @@ export default function CmsGallerySection({
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm">
               <Image
                 src={item.image}
-                alt={item.caption || data.heading || "Himalaya Villas & Resorts"}
+                alt={item.caption || data.heading || "Himalaya Villas and Resort"}
                 fill
                 unoptimized={isExternal(item.image)}
                 sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"

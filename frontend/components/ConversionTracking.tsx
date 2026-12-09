@@ -10,7 +10,7 @@ export default function ConversionTracking() {
       const anchor = (event.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
       if (!anchor) return;
       const href = anchor.href;
-      if (/^https?:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\//i.test(href)) {
+      if (/^https?:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\/|^https?:\/\/(www\.)?whatsapp\.com\/send/i.test(href)) {
         pushConversion("whatsapp_click", {
           unit: anchor.dataset.unit || unitForWhatsAppLink(href, window.location.pathname),
           link_url: href,

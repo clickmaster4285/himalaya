@@ -26,6 +26,10 @@ export const trackAndOpen = async (
 
   const elementId = `${section}_${baseElementId}`;
 
+  // Open first: browsers (Safari especially) block window.open after an await,
+  // because the click no longer counts as a user gesture.
+  window.open(url, "_blank", "noopener,noreferrer");
+
   await trackEvent({
     eventType: element.dataset.eventType || "link_click",
     page: window.location.pathname,
@@ -36,8 +40,6 @@ export const trackAndOpen = async (
       ...metadata,
     },
   });
-
-  window.open(url, "_blank", "noopener,noreferrer");
 };
 
 

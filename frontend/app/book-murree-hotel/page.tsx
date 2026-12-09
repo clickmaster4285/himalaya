@@ -33,7 +33,6 @@ const hotelBookingSchema = {
   "@type": "Service",
   "name": "Book Murree Hotel - Himalaya Villas & Resorts",
   "description": "Luxury hotel booking in Murree with premium accommodations, world-class amenities, and breathtaking mountain views.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Hotel Accommodation Booking",
   "areaServed": {
     "@type": "Place",

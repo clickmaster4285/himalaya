@@ -75,9 +75,6 @@ const eventVenueSchema = {
         "latitude": "33.9562",
         "longitude": "73.385"
     },
-    "containedInPlace": {
-        "@id": "https://himalayavillas.com/#lodging"
-    },
     "maximumAttendeeCapacity": 120,
     "amenityFeature": [
         { "@type": "LocationFeatureSpecification", "name": "Outdoor Ceremony Space", "value": true },

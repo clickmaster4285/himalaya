@@ -2,7 +2,6 @@ export {
   createPageMetadata,
   JsonLd,
   StructuredData,
-  SiteStructuredData,
   HomeStructuredData,
   ContactStructuredData,
   buildBlogPostingJsonLd,

@@ -5,7 +5,6 @@ const creativeServiceSchema = {
   "@type": "Service",
   "name": "Workshops & Creative Sessions at Himalaya Villas",
   "description": "Hands-on workshops for teams, families, and creators. Unleash your creativity in a beautiful, inspiring environment with guest instructors and artists.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Creative Workshops",
   "areaServed": {
     "@type": "Place",

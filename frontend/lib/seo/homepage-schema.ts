@@ -7,12 +7,11 @@ const SCRIPT_ID = "hv-jsonld-homepage";
 
 const HOME_URL = "https://himalayavillas.com/";
 const HOME_DESCRIPTION =
-  "Enjoy a comfortable stay at Himalaya Villas & Resort Hotel in Murree, Bhurban. Choose from rooms, suites, apartments and private villas. Book Now!";
+  "Enjoy a comfortable stay at Himalaya Villas and Resort Hotel in Murree, Bhurban. Choose from rooms, suites, apartments and private villas. Book Now!";
 
 /**
  * Homepage JSON-LD graph (Resort + WebSite + WebPage).
- * Rendered only on the root route `/` (app/page.tsx). The sitewide hotel graph
- * in the root layout is skipped on `/` so these @ids are not defined twice.
+ * Rendered only on the root route `/` (app/page.tsx).
  */
 export function buildHomepageJsonLd(): JsonLdScript {
   return {

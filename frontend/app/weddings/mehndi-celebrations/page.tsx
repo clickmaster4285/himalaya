@@ -12,7 +12,6 @@ const mehndiEventSchema = {
   "name": "Mehndi Celebrations at Himalaya Villas",
   "description": "Vibrant mehndi celebrations with traditional yellow-orange themes, floral hangings, live dhol music, and family event coordination in Bhurban, Murree Hills.",
   "url": "https://himalayavillas.com/weddings/mehndi-celebrations",
-  "provider": { "@id": "https://himalayavillas.com/#organization" }
 };
 
 

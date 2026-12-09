@@ -12,7 +12,6 @@ const walimaEventSchema = {
   "name": "Walima and Wedding Dinner at Himalaya Villas",
   "description": "Luxury walima reception and wedding dinner services with premium stage themes, banquet hall ambiance, and professional guest flow management in Bhurban, Murree Hills.",
   "url": "https://himalayavillas.com/weddings/walima-and-wedding-dinner",
-  "provider": { "@id": "https://himalayavillas.com/#organization" }
 };
 
 

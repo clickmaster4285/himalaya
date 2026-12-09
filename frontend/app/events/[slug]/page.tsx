@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import { ArrowRight, BedDouble, Calendar, Check, ChefHat, Heart, MapPin, ShieldCheck, Sparkles, Users } from "lucide-react";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
-import { absoluteUrl, getSiteOrigin } from "@/lib/seo/site-config";
+import { absoluteUrl } from "@/lib/seo/site-config";
 import { SITE_CONTACT } from "@/lib/site-contact";
 import EventQuoteForm from "@/components/EventQuoteForm";
 import EventFAQs from "@/components/EventFAQs";
@@ -2084,7 +2084,6 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
 
   if (!event) return <CmsRoute path={`/events/${slug.toLowerCase()}`} />;
 
-  const origin = getSiteOrigin();
   const capacity =
     event.capacity && !event.capacity.includes("[")
       ? event.capacity
@@ -2108,7 +2107,6 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
     description: event.longDescription,
     image: absoluteUrl(event.image),
     url: absoluteUrl(`/events/${slug}`),
-    provider: { "@id": `${origin}/#organization` },
     areaServed: {
       "@type": "AdministrativeArea",
       name: "Bhurban, Murree, Pakistan",

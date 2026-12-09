@@ -12,7 +12,6 @@ const engagementEventSchema = {
   "name": "Engagement Ceremonies at Himalaya Villas",
   "description": "Romantic engagement ceremonies with elegant ring ceremony styling, premium lighting and backdrop, smooth guest flow management, and memorable family photo moments in Bhurban, Murree Hills.",
   "url": "https://himalayavillas.com/weddings/engagement-ceremonies",
-  "provider": { "@id": "https://himalayavillas.com/#organization" }
 };
 
 

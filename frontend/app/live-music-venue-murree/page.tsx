@@ -134,7 +134,6 @@ const articleSchema = {
   },
   datePublished: "2026-07-30",
   dateModified: "2026-07-30",
-  publisher: { "@id": "https://himalayavillas.com/#organization" },
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": absoluteUrl("/live-music-venue-murree"),

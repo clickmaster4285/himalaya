@@ -17,7 +17,6 @@ const bookingServiceSchema = {
   "@type": "Service",
   "name": "Hotel Booking Service at Himalaya Villas",
   "description": "Book a private villa stay at Himalaya Villas & Resorts in Bhurban, Murree. Rates are confirmed in the quote on WhatsApp.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Hotel Booking",
   "areaServed": {
     "@type": "Place",

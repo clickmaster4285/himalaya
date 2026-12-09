@@ -5,7 +5,6 @@ const adventureServiceSchema = {
   "@type": "Service",
   "name": "Adventure & Outdoor Activities at Himalaya Villas",
   "description": "Thrilling mountain activities designed for safe fun. Explore the outdoors with guided adventures for all ages and skill levels in Bhurban, Murree Hills.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Adventure Activities",
   "areaServed": {
     "@type": "Place",

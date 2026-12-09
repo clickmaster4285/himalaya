@@ -11,7 +11,6 @@ const termsSchema = {
   "name": "Terms & Conditions | Himalaya Villas & Resort",
   "description": "Terms and Conditions for Himalaya Villas & Resorts - Understand our booking terms and guest policies.",
   "url": "https://himalayavillas.com/terms-and-conditions",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "dateModified": "2024-01-01"
 };
 

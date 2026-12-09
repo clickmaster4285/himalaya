@@ -12,7 +12,6 @@ const baratEventSchema = {
   "name": "Barat Celebrations at Himalaya Villas",
   "description": "Grand barat celebrations with regal entry setup, large-format stage design, sofa setup, floral wall, coordinated lighting, and smooth guest hospitality flow in Bhurban, Murree Hills.",
   "url": "https://himalayavillas.com/weddings/barat-celebrations",
-  "provider": { "@id": "https://himalayavillas.com/#organization" }
 };
 
 

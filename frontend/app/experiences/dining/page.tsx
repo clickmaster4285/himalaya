@@ -5,7 +5,6 @@ const diningServiceSchema = {
   "@type": "Service",
   "name": "Private Chef & Dining Experiences at Himalaya Villas",
   "description": "Personalized dining themes and curated food journeys with gourmet meals prepared by top chefs in a stunning mountain setting.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Private Dining Services",
   "areaServed": {
     "@type": "Place",

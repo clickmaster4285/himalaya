@@ -30,7 +30,6 @@ const luxuryHotelSchema = {
   "@type": "Service",
   "name": "Luxury Hotel in Murree - Himalaya Villas",
   "description": "Ultra-luxury accommodations in Murree with premium suites, butler service, fine dining, and exclusive amenities for discerning travelers.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Luxury Accommodation",
   "offers": {
     "@type": "Offer",

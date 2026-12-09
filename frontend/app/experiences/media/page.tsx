@@ -5,7 +5,6 @@ const mediaServiceSchema = {
   "@type": "Service",
   "name": "Photography & Content Packages at Himalaya Villas",
   "description": "Professional photography and media services for weddings and brand campaigns. Expert coverage with drone aerial shots and video production.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Photography and Media Services",
   "areaServed": {
     "@type": "Place",

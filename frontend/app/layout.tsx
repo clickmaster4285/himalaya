@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, DM_Sans, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
-import { HotelGraphStructuredData } from "@/components/seo/HotelGraphStructuredData";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import SiteAnalytics from "@/components/SiteAnalytics";
 import ErpPageEdits from "@/components/cms/ErpPageEdits";
@@ -77,7 +76,6 @@ export default function RootLayout({
       <head>
         {/* Hides <main> on ERP-edited pages before the first paint; nothing on other pages. */}
         <ErpAntiFlicker />
-        <HotelGraphStructuredData />
         <BreadcrumbJsonLd />
       </head>
       <body className={`${geistMono.variable} min-h-dvh`} suppressHydrationWarning>

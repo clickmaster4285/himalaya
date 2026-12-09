@@ -37,7 +37,6 @@ const corporateHotelSchema = {
   "@type": "Service",
   "name": "Corporate Hotels in Murree Bhurban - Himalaya Villas",
   "description": "Premium corporate hotels in Murree Bhurban with business facilities, conference rooms, executive accommodations, and professional services for corporate events and meetings.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Corporate Accommodation",
   "offers": {
     "@type": "Offer",

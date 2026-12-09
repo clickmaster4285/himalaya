@@ -112,7 +112,6 @@ const articleSchema = {
   },
   "datePublished": "2026-07-27",
   "dateModified": "2026-07-27",
-  "publisher": { "@id": "https://himalayavillas.com/#organization" },
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": absoluteUrl("/guest-house-murree")

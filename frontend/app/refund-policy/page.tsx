@@ -11,7 +11,6 @@ const refundSchema = {
   "name": "Refund Policy | Himalaya Villas & Resort",
   "description": "Refund Policy for Himalaya Villas & Resorts - Learn about our cancellation and refund terms.",
   "url": "https://himalayavillas.com/refund-policy",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "dateModified": "2024-01-01"
 };
 

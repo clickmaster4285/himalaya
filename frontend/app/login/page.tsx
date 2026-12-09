@@ -9,7 +9,6 @@ const loginPageSchema = {
   "name": "Sign In | Himalaya Villas & Resort",
   "description": "Sign in to your Himalaya Villas account to manage bookings, view reservations, and access exclusive member benefits.",
   "url": "https://himalayavillas.com/login",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "dateModified": "2024-01-01"
 };
 

@@ -11,7 +11,6 @@ const privacySchema = {
   "name": "Privacy Policy | Himalaya Villas & Resort",
   "description": "Privacy Policy for Himalaya Villas & Resorts - Learn how we protect your personal information.",
   "url": "https://himalayavillas.com/privacy-policy",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "dateModified": "2024-01-01"
 };
 

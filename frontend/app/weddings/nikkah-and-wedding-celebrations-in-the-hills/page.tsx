@@ -13,7 +13,6 @@ const nikkahEventSchema = {
   "name": "Nikkah and Wedding Celebrations in the Hills at Himalaya Villas",
   "description": "Traditional nikkah ceremonies and wedding celebrations in the beautiful hills of Bhurban, Murree with elegant floral design, family-friendly private venue, and professional event management.",
   "url": "https://himalayavillas.com/weddings/nikkah-and-wedding-celebrations-in-the-hills",
-  "provider": { "@id": "https://himalayavillas.com/#organization" }
 };
 
 const nikkahServiceSchema = {
@@ -21,7 +20,6 @@ const nikkahServiceSchema = {
   "@type": "Service",
   "name": "Nikkah Ceremony Services at Himalaya Villas",
   "description": "Complete nikkah ceremony services including imam coordination, witness setup, sacred seating plan, smooth flow management, and photography coverage.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Wedding Ceremony Services"
 };
 

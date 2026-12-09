@@ -240,7 +240,6 @@ export const ARTICLE_SCHEMA = {
     jobTitle: AUTHOR.role,
     url: "https://himalayavillas.com/about/amjad-khan",
   },
-  publisher: { "@id": "https://himalayavillas.com/#organization" },
   datePublished: "2026-07-29",
   dateModified: "2026-07-29",
   mainEntityOfPage: {

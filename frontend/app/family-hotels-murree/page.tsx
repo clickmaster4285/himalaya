@@ -30,7 +30,6 @@ const familyHotelSchema = {
   "@type": "Service",
   "name": "Family Hotels in Murree - Himalaya Villas",
   "description": "Family-friendly accommodations in Murree with spacious villas, kids activities, and family dining options perfect for family vacations and getaways.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Family Accommodation",
   "offers": {
     "@type": "Offer",

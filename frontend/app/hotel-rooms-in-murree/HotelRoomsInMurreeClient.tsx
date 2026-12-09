@@ -220,7 +220,6 @@ const ARTICLE_SCHEMA = {
   },
   datePublished: "2026-07-01",
   dateModified: "2026-07-23",
-  publisher: { "@id": "https://himalayavillas.com/#organization" },
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://himalayavillas.com/hotel-rooms-in-murree",

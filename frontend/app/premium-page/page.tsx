@@ -26,7 +26,6 @@ const premiumServiceSchema = {
   "@type": "Service",
   "name": "Premium Luxury Experience at Himalaya Villas",
   "description": "Exclusive premium luxury villa experience with personalized service, private accommodations, and world-class amenities in Bhurban, Murree Hills.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Premium Luxury Accommodation",
   "offers": {
     "@type": "Offer",

@@ -50,8 +50,6 @@ const snowfallSchema = {
   headline: "Snowfall in Murree — Complete Guide for 2025 & 2026",
   description:
     "Monthly snowfall calendar, weather forecast guide, snowfall pics and luxury winter stays in Bhurban, Murree Hills.",
-  author: { "@id": "https://himalayavillas.com/#organization" },
-  publisher: { "@id": "https://himalayavillas.com/#organization" },
   about: {
     "@type": "Place",
     name: "Murree Hills",

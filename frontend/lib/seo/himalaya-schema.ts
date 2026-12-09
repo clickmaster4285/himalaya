@@ -1,6 +1,6 @@
 import { faqData, type FaqPair } from "@/lib/faq-data";
 import { SITE_CONTACT } from "@/lib/site-contact";
-import { absoluteUrl, getSiteOrigin, orgSameAsFromEnv } from "@/lib/seo/site-config";
+import { absoluteUrl, getSiteOrigin } from "@/lib/seo/site-config";
 
 export type LodgingSchemaType = "Hotel" | "LodgingBusiness";
 
@@ -40,9 +40,6 @@ export type HimalayaJsonLdConfig = {
 };
 
 const SCRIPT_IDS = {
-  website: "hv-jsonld-website",
-  organization: "hv-jsonld-organization",
-  lodging: "hv-jsonld-lodging",
   service: "hv-jsonld-service",
   reservation: "hv-jsonld-reservation",
   faq: "hv-jsonld-faq",
@@ -121,116 +118,8 @@ function flattenFaqs(limit: number): FaqPair[] {
   return flat.slice(0, limit);
 }
 
-export function buildWebSiteJsonLd(cfg?: HimalayaJsonLdConfig): JsonLdScript {
-  const c = mergeConfig(cfg);
-  const origin = getSiteOrigin();
-  const base: Record<string, unknown> = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: c.siteName,
-    url: `${origin}/`,
-    publisher: {
-      "@type": "Organization",
-      name: c.organizationName,
-      url: `${origin}/`,
-    },
-  };
-
-  const template = c.searchUrlTemplate;
-  if (template?.includes("{search_term_string}")) {
-    base.potentialAction = {
-      "@type": "SearchAction",
-      target: template,
-      "query-input": "required name=search_term_string",
-    };
-  }
-
-  return { id: SCRIPT_IDS.website, data: base };
-}
-
-export function buildOrganizationJsonLd(cfg?: HimalayaJsonLdConfig): JsonLdScript {
-  const c = mergeConfig(cfg);
-  const origin = getSiteOrigin();
-  const sameAs = orgSameAsFromEnv();
-
-  const data: Record<string, unknown> = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: c.organizationName,
-    alternateName: c.siteName,
-    url: `${origin}/`,
-    logo: absoluteUrl(c.logoPath),
-    telephone: c.telephone,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: c.streetAddress,
-      addressLocality: c.addressLocality,
-      addressRegion: c.addressRegion,
-      postalCode: c.postalCode,
-      addressCountry: c.addressCountry,
-    },
-  };
-
-  if (sameAs?.length) {
-    data.sameAs = sameAs;
-  }
-
-  data.hasMap = SITE_CONTACT.googleMapsUrl;
-
-  return { id: SCRIPT_IDS.organization, data };
-}
-
-export function buildLodgingJsonLd(cfg?: HimalayaJsonLdConfig): JsonLdScript {
-  const c = mergeConfig(cfg);
-  const origin = getSiteOrigin();
-  const types = ["VacationRental", "LodgingBusiness"];
-
-  const images = c.lodgingImagePaths.map((p) => absoluteUrl(p));
-
-  const data: Record<string, unknown> = {
-    "@context": "https://schema.org",
-    "@type": types,
-    "@id": `${origin}/#lodging`,
-    name: c.organizationName,
-    alternateName: c.siteName,
-    url: `${origin}/`,
-    image: images,
-    telephone: c.telephone,
-    priceRange: c.priceRange,
-    currenciesAccepted: "PKR",
-    paymentAccepted: "Cash, Credit Card, Bank Transfer, JazzCash, Easypaisa",
-    petsAllowed: false,
-    numberOfRooms: 12,
-    description: c.lodgingDescription,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: c.streetAddress,
-      addressLocality: c.addressLocality,
-      addressRegion: c.addressRegion,
-      postalCode: c.postalCode,
-      addressCountry: c.addressCountry,
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: c.latitude,
-      longitude: c.longitude,
-    },
-    hasMap: SITE_CONTACT.googleMapsUrl,
-    checkinTime: c.checkinTime,
-    checkoutTime: c.checkoutTime,
-    amenityFeature: [
-      { "@type": "LocationFeatureSpecification", name: "Free WiFi", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Parking", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Mountain view", value: true },
-    ],
-  };
-
-  return { id: SCRIPT_IDS.lodging, data };
-}
-
 export function buildServiceJsonLd(cfg?: HimalayaJsonLdConfig): JsonLdScript {
   const c = mergeConfig(cfg);
-  const origin = getSiteOrigin();
 
   return {
     id: SCRIPT_IDS.service,
@@ -244,9 +133,6 @@ export function buildServiceJsonLd(cfg?: HimalayaJsonLdConfig): JsonLdScript {
         "@type": "Country",
         name: c.serviceArea,
       },
-      provider: {
-        "@id": `${origin}/#organization`,
-      },
       offers: {
         "@type": "Offer",
         url: absoluteUrl(c.bookingPath),
@@ -258,7 +144,6 @@ export function buildServiceJsonLd(cfg?: HimalayaJsonLdConfig): JsonLdScript {
 
 export function buildReservationJsonLd(cfg?: HimalayaJsonLdConfig): JsonLdScript {
   const c = mergeConfig(cfg);
-  const origin = getSiteOrigin();
 
   return {
     id: SCRIPT_IDS.reservation,
@@ -267,12 +152,6 @@ export function buildReservationJsonLd(cfg?: HimalayaJsonLdConfig): JsonLdScript
       "@type": "Reservation",
       name: c.reservationName,
       url: absoluteUrl(c.bookingPath),
-      reservationFor: {
-        "@id": `${origin}/#lodging`,
-      },
-      broker: {
-        "@id": `${origin}/#organization`,
-      },
     },
   };
 }
@@ -314,19 +193,11 @@ export function buildContactPageJsonLd(cfg?: HimalayaJsonLdConfig): JsonLdScript
         name: c.siteName,
         url: `${getSiteOrigin()}/`,
       },
-      mainEntity: {
-        "@id": `${getSiteOrigin()}/#lodging`,
-      },
     },
   };
 }
 
-/** Site-wide JSON-LD (root layout): WebSite + Organization — no duplicates on inner pages. */
-export function globalJsonLdScripts(cfg?: HimalayaJsonLdConfig): JsonLdScript[] {
-  return [buildWebSiteJsonLd(cfg), buildOrganizationJsonLd(cfg)];
-}
-
-/** Home page extras. The lodging entity itself is the sitewide graph in the root layout. */
+/** Home page extras. */
 export function homePageJsonLdScripts(cfg?: HimalayaJsonLdConfig): JsonLdScript[] {
   return [buildServiceJsonLd(cfg), buildReservationJsonLd(cfg)];
 }

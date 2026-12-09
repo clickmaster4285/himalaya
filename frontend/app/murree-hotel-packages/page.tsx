@@ -41,7 +41,6 @@ const hotelPackagesSchema = {
   "@type": "Service",
   "name": "Murree Hotel Packages - Himalaya Villas",
   "description": "All-inclusive hotel packages in Murree with accommodation, dining, activities, and transport options for families, couples, and corporate groups.",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "serviceType": "Hotel Packages",
   "areaServed": {
     "@type": "Place",

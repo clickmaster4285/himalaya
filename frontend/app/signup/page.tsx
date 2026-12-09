@@ -8,7 +8,6 @@ const signupPageSchema = {
   "name": "Sign Up | Himalaya Villas & Resort",
   "description": "Create your Himalaya Villas account to start booking luxury villas, managing reservations, and accessing exclusive member benefits.",
   "url": "https://himalayavillas.com/signup",
-  "provider": { "@id": "https://himalayavillas.com/#organization" },
   "dateModified": "2024-01-01"
 };
 

@@ -1,11 +1,10 @@
 import type { Villa } from "@/lib/villa-types";
 import { SITE_CONTACT } from "@/lib/site-contact";
-import { absoluteUrl, getSiteOrigin } from "@/lib/seo/site-config";
+import { absoluteUrl } from "@/lib/seo/site-config";
 import type { JsonLdScript } from "@/lib/seo/himalaya-schema";
 import { getValidImageSrc } from "@/lib/image-utils";
 
 export function buildVillaVacationRentalJsonLd(villa: Villa): JsonLdScript {
-  const origin = getSiteOrigin();
   const path = `/villas/${encodeURIComponent(villa.slug)}`;
   const url = absoluteUrl(path);
   const images = [villa.image, ...(villa.gallery ?? [])].map((src) => absoluteUrl(getValidImageSrc(src)));
@@ -34,9 +33,6 @@ export function buildVillaVacationRentalJsonLd(villa: Villa): JsonLdScript {
         addressCountry: "PK",
       },
       hasMap: SITE_CONTACT.googleMapsUrl,
-      containedInPlace: {
-        "@id": `${origin}/#lodging`,
-      },
       geo: {
         "@type": "GeoCoordinates",
         latitude: SITE_CONTACT.geo.latitude,

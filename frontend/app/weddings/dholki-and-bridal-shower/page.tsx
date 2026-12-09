@@ -12,7 +12,6 @@ const dholkiEventSchema = {
   "name": "Dholki and Bridal Shower at Himalaya Villas",
   "description": "Traditional dholki celebrations and bridal showers with themed styling, dhol arrangements, music setup, and family flow management in Bhurban, Murree Hills.",
   "url": "https://himalayavillas.com/weddings/dholki-and-bridal-shower",
-  "provider": { "@id": "https://himalayavillas.com/#organization" }
 };
 
 

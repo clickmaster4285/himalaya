@@ -26,9 +26,6 @@ const weddingVenueSchema = {
     "latitude": "33.9562",
     "longitude": "73.385"
   },
-  "containedInPlace": {
-    "@id": "https://himalayavillas.com/#lodging"
-  },
   "maximumAttendeeCapacity": 120,
   "amenityFeature": [
     {"@type": "LocationFeatureSpecification", "name": "Grand Wedding Hall", "value": true},
@@ -44,9 +41,6 @@ const weddingServicesSchema = {
   "@type": "Service",
   "name": "Wedding Planning Services at Himalaya Villas",
   "description": "Complete wedding services including nikkah ceremonies, mehndi nights, barat celebrations, walima receptions, engagement ceremonies, and professional photography.",
-  "provider": {
-    "@id": "https://himalayavillas.com/#organization"
-  },
   "serviceType": "Wedding Planning"
 };
 

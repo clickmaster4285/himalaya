@@ -188,7 +188,7 @@ const FAQS = [
   },
   {
     q: "Are there private villas in Murree instead of hotel rooms?",
-    a: "Yes — mainly in Bhurban. The area hosts private villa estates alongside its hotels, including single-group estates such as Himalaya Villas, where a booking reserves the entire property and its grounds for one group at a time rather than a room in a shared building.",
+    a: "Yes — mainly in Bhurban. The area hosts private villa estates alongside its hotels, including villa estates such as Himalaya Villas, where multiple groups and families can stay at the same time, each in a private villa rather than a room in a shared building.",
   },
   {
     q: "Is it safe to pay a hotel booking advance on WhatsApp in Murree?",

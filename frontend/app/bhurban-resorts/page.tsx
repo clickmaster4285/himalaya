@@ -218,7 +218,7 @@ export default function BhurbanResortsPage() {
                 Private estate resort
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                The whole property — villas, grounds, and amenities — is the booking unit, reserved for one group at a time. There is exactly one operating example of this model in Bhurban, covered in the final section. <span className="font-medium">Best at:</span> gatherings, occasions, and total privacy.
+                The whole property — villas, grounds, and amenities — is shared across the estate, and multiple groups and families can stay at the same time. There is exactly one operating example of this model in Bhurban, covered in the final section. <span className="font-medium">Best at:</span> gatherings, occasions, and total privacy.
               </p>
             </div>
           </div>
@@ -282,7 +282,7 @@ export default function BhurbanResortsPage() {
                 Private Estate Resorts
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                The newest tier, and in Bhurban it currently has a single occupant: Himalaya Villas at Mohra Iswal, near Kashmiri Bazar — a gated cedar estate of twelve villas that books to one group at a time. It belongs in this landscape survey as a category of its own, because nothing else on the ridge — at any price — offers exclusive use of an entire resort property. The final section of this guide covers when that model is worth it and when it isn't.
+                The newest tier, and in Bhurban it currently has a single occupant: Himalaya Villas at Mohra Iswal, near Kashmiri Bazar — a gated cedar estate of twelve villas where multiple groups and families can stay at the same time. It belongs in this landscape survey as a category of its own, because nothing else on the ridge — at any price — offers exclusive use of an entire resort property. The final section of this guide covers when that model is worth it and when it isn't.
               </p>
             </div>
           </div>
@@ -439,7 +439,7 @@ export default function BhurbanResortsPage() {
               Every property in this guide shares one assumption: that you will share the resort. The dining room, the grounds, the viewpoints, the bonfire — all of it is common space, and the price of the facilities list is the crowd using it. For most solo trips and couples' weekends, that trade is fine. But Bhurban's most common booking is not a solo trip — it is a family, or several, travelling together for something that matters. And for that booking, the shared-resort model is the wrong tool, however many stars it carries.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              Himalaya Villas is the ridge's answer to that problem, and it is currently the only one. The estate — twelve private cedar villas at Mohra Iswal near Kashmiri Bazar, minutes from the five-star anchor — operates on a rule no hotel-resort can adopt: one group at a time, the whole property or nothing. When your booking is confirmed, the villas, café, bonfire terrace, BBQ pavilions, children's play area, and private hiking trails close to everyone else. There is no other guest to meet on the trail, no stranger at the next table, no wedding party in the corridor — because there is no corridor, and no other party.
+              Himalaya Villas is the ridge's answer to that problem, and it is currently the only one. The estate — twelve private cedar villas at Mohra Iswal near Kashmiri Bazar, minutes from the five-star anchor — operates on a simple model: twelve private villas where multiple groups and families can stay at the same time. When your booking is confirmed, the villas, café, bonfire terrace, BBQ pavilions, children's play area, and private hiking trails close to everyone else. There is no other guest to meet on the trail, no stranger at the next table, no wedding party in the corridor — because there is no corridor, and no other party.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
               What makes it the best resort in Bhurban for its purpose is not the amenity list — the five-star anchor's list is longer — but the fact that every amenity it has is exclusively yours. A bonfire terrace shared with two hundred guests and a bonfire terrace reserved for your family are different products entirely, and only one of them exists anywhere else on this ridge. The same logic runs through the practical layer: residential-grade heating and hot water in every villa, food timed to your family rather than a buffet schedule, and a booking process that is one WhatsApp conversation with a written record.

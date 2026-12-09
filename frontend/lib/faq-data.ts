@@ -162,7 +162,7 @@ export const faqData: FaqCategory[] = [
     questions: [
       {
         q: "Is Himalaya Villas & Resorts a wedding venue in Murree?",
-        a: "Yes. Himalaya Villas & Resorts is one of the most sought-after destination wedding venues in Murree and Bhurban. The property offers scenic outdoor ceremony spaces, mountain backdrops, luxury accommodation for the wedding party, and coordinated event services — all within an exclusively private setting.",
+        a: "Yes. Himalaya Villas & Resorts is one of the most sought-after destination wedding venues in Murree and Bhurban. The property offers scenic outdoor ceremony spaces, mountain backdrops, luxury accommodation for the wedding party, and coordinated event services — all within a private villa estate setting.",
       },
       {
         q: "What types of events can be hosted at Himalaya Villas & Resorts?",
@@ -181,8 +181,8 @@ export const faqData: FaqCategory[] = [
         a: "Yes. Our events team works with clients from initial consultation through to event day, coordinating venue setup, catering, décor arrangements, and hospitality logistics. We can also work with your preferred external vendors and event planners.",
       },
       {
-        q: "Can we exclusively book Himalaya Villas & Resorts for our event?",
-        a: "Yes. Exclusive buyout of the property is available for weddings and major private events, ensuring complete privacy and uninterrupted use of all facilities. Please contact our team to discuss exclusive booking arrangements and pricing.",
+        q: "Can we book Himalaya Villas & Resorts for our event?",
+        a: "Yes. Multiple villas can be reserved together for weddings and major private events, with your group in its own villas and event spaces coordinated by our team. Multiple groups and families can stay on the estate at the same time. Please contact our team to discuss group booking arrangements and pricing.",
       },
       {
         q: "Is Himalaya Villas & Resorts available for birthday parties and private celebrations?",

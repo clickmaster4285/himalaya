@@ -58,7 +58,7 @@ const faqSchema = {
       name: "Can I host a private music night with no curfew near Islamabad?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Only on a property with no other paying guests. Exclusive-use estates in Bhurban, such as Himalaya Villas, admit one group at a time, so there is no internal curfew to enforce — just the external consideration of neighbours and the hour, which distance from other households largely resolves.",
+        text: "Only on a property with no other paying guests. Exclusive-use properties have no internal curfew to enforce — just the external consideration of neighbours and the hour. At Himalaya Villas in Bhurban, multiple groups and families can stay at the same time, so music should also respect other guests.",
       },
     },
     {
@@ -438,7 +438,7 @@ export default function LiveMusicVenuePage() {
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
                 The last model is the smallest and the least understood: a
-                property that sells its entire premises to one group at a time
+                property that sells its entire premises to a single booking
                 rather than selling rooms to several groups at once. Bhurban has
                 a small number of these. They are usually described as villas or
                 estates, and they are frequently mistaken for hotels by search
@@ -1050,9 +1050,7 @@ export default function LiveMusicVenuePage() {
               one such property. It is a private cedar estate of three buildings
               — Rakaposhi Villa with five executive rooms, Himalaya Luxury
               Villas with four bedrooms, and Himalaya Apartments with two —
-              eleven keys in total, and it books to one group at a time. There
-              is no second party on the property while you are there, which is
-              the whole of the point.
+              eleven keys in total, and multiple groups and families can stay at the same time.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
               For music specifically, the relevant features are ordinary rather

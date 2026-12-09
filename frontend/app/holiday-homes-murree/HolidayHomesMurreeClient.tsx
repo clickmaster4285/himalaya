@@ -918,7 +918,7 @@ export default function HolidayHomesMurreeClient() {
                 </p>
                 <p>
                   That structure carries an obvious constraint worth stating plainly:
-                  because the estate takes one group at a time, the calendar is genuinely
+                  even though multiple groups and families can stay at the same time, the calendar is genuinely
                   limited, and Eid and snowfall weekends are usually committed months in
                   advance.
                 </p>

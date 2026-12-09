@@ -414,7 +414,7 @@ const eventDetails: Record<string, {
     ]
   },
   category: "Weddings & Ceremonies",
-  capacity: "About 20 to 120 guests. The estate is booked for one group at a time. The indoor and lawn limit is confirmed with the date.",
+  capacity: "About 20 to 120 guests. Multiple groups and families can stay at the same time. The indoor and lawn limit is confirmed with the date.",
   location: "Himalaya Villas & Resorts, near Bhurban, Murree Hills",
   priceFrom: "Quoted for the event. There is no catalogue price.",
   sections: [
@@ -994,7 +994,7 @@ const eventDetails: Record<string, {
     title: "Corporate Retreat Packages",
     h1: "Luxury Corporate Retreat in Bhurban, Murree",
     description: "Team offsites with private villas, meeting space, and guided activities in the hills.",
-    longDescription: "Private corporate retreats in Bhurban, Murree: villas, a meeting room, all meals and team activities for one group at a time, under two hours from Islamabad. Get a quote.",
+    longDescription: "Private corporate retreats in Bhurban, Murree: villas, a meeting room, all meals and team activities, under two hours from Islamabad. Multiple groups and families can stay at the same time. Get a quote.",
     features: [
       "Private villa accommodation for your team",
       "Meeting room with presentation setup",
@@ -1033,7 +1033,7 @@ const eventDetails: Record<string, {
       highlightsKicker: "Why Himalaya Villas",
       highlightsHeading: "Why teams come to the hills, and come back",
       highlights: [
-        { title: "No shared lobbies, no outside guests", text: "The estate hosts one group at a time, so your sessions, meals and evenings stay private and free of distractions." },
+        { title: "Room for more than one group", text: "Multiple groups and families can stay at the same time, with private villas so your sessions, meals and evenings stay free of distractions." },
         { title: "Work and downtime in one place", text: "Move from a morning workshop to a forest walk without getting back in the car. The meeting room and villas are on the same property." },
         { title: "Meals handled in-house", text: "Breakfast, working lunches, tea breaks and a team dinner by the bonfire, planned around your agenda and your team's dietary needs." },
         { title: "Rooms for the whole team", text: "Villa accommodation keeps everyone together overnight, which is where much of the real team bonding happens." },
@@ -1047,7 +1047,7 @@ const eventDetails: Record<string, {
       whatsapp: "+92 304 567 9000",
     },
     intro: [
-      "Himalaya Villas & Resorts gives your team a private estate in Bhurban for a corporate retreat that balances focused work with real time away from the office. Set among pine forest a short drive from Islamabad, the estate is booked for one group at a time, so your sessions, meals, and evenings stay entirely your own.",
+      "Himalaya Villas & Resorts gives your team a private estate in Bhurban for a corporate retreat that balances focused work with real time away from the office. Set among pine forest a short drive from Islamabad, multiple groups and families can stay at the same time, with private villas giving your team its own space for sessions, meals, and evenings.",
       "Whether you are planning a two-day company offsite for a leadership group or a longer corporate offsite with the whole department, our team handles accommodation, meeting setup, catering, and activities under a single booking. For organisations comparing the best corporate retreat locations in the north, the combination of privacy, mountain air, and easy access is what sets Bhurban apart.",
     ],
     sections: [
@@ -1102,7 +1102,7 @@ const eventDetails: Record<string, {
     faqs: [
       {
         question: "How many people can join a company retreat at Himalaya Villas?",
-        answer: "Most groups are between 10 and 50 people, with villa arrangements and activities scaled to your headcount. The estate hosts one group at a time.",
+        answer: "Most groups are between 10 and 50 people, with villa arrangements and activities scaled to your headcount. Multiple groups and families can stay at the same time.",
       },
       {
         question: "What makes Bhurban one of the better company retreat locations near Islamabad?",
@@ -2088,8 +2088,8 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
     event.capacity && !event.capacity.includes("[")
       ? event.capacity
       : event.category.startsWith("Corporate") || event.category.startsWith("Music")
-        ? "One group at a time, typically up to about 120 guests. This is a villa estate, not a convention hall or a public venue."
-        : "One group at a time. Most gatherings are planned for about 20 to 120 guests. The indoor and lawn limit for the date is confirmed in the quote.";
+        ? "Multiple groups and families can stay at the same time, typically up to about 120 guests. This is a villa estate, not a convention hall or a public venue."
+        : "Multiple groups and families can stay at the same time. Most gatherings are planned for about 20 to 120 guests. The indoor and lawn limit for the date is confirmed in the quote.";
   const seasonalLimits = [
     "May to September: mild days and cool evenings. July and August can bring heavy rain, so an outdoor plan needs an indoor backup.",
     "October and November: clear days and cold evenings. Plan heating after sunset.",

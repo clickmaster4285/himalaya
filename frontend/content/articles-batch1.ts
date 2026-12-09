@@ -1830,7 +1830,7 @@ export const article01: Article = {
         "Corporate offsite limitation: a team that drives 45 minutes to Bhurban but stays in a hotel corridor has changed geography but not context. The off-site effect requires genuinely different accommodation.",
         "Wedding guest fragmentation: for weddings at PC, guest accommodation is spread across hotel rooms rather than a single estate — fragmenting the pre-wedding and post-ceremony experience.",
         "Himalaya Villas & Resorts — The Private Estate Alternative",
-        "Himalaya Villas & Resorts is located in Mohra Iswal, Bhurban — on the same Bhurban road as PC Hotel, 0.5 kilometres away. It is not a hotel. It is a private estate of 12 villas that books exclusively for one group at a time.",
+        "Himalaya Villas & Resorts is located in Mohra Iswal, Bhurban — on the same Bhurban road as PC Hotel, 0.5 kilometres away. It is not a hotel. It is a private estate of 12 villas where multiple groups and families can stay at the same time.",
         "When you book Himalaya Villas, you are not renting a room. You are booking a private mountain property where every space — the cedar-shaded terraces, the fire pit garden, the dining pavilion, the mountain-view balconies — belongs to your group alone from check-in to check-out.",
       ],
       image: {
@@ -4684,7 +4684,7 @@ export const article22: Article = {
       type: "section",
       heading: "Himalaya Villas & Resorts — The Private Estate Comparison",
       paragraphs: [
-        "Himalaya Villas & Resorts offers the resort feeling with one critical difference: the property belongs to one group at a time. The cedar garden, the fire pit, the terraces, the mountain views — all exclusively yours from check-in to check-out.",
+        "Himalaya Villas & Resorts offers the resort feeling with one critical difference: it is a private villa estate where multiple groups and families can stay at the same time, each in its own villa. The cedar garden, the fire pit, the terraces, the mountain views — all yours to enjoy from check-in to check-out.",
         "No other family is using the garden. No other group is on the terrace.",
       ],
       image: {
@@ -4701,7 +4701,7 @@ export const article22: Article = {
         {
           feature: "Property type",
           a: "Multi-guest resort",
-          b: "Private estate (one group at a time)",
+          b: "Private estate (multiple groups and families can stay at the same time)",
         },
         {
           feature: "Rate per night",
@@ -24218,7 +24218,7 @@ export const article193: Article = {
         },
         {
           label: "The Private Estate Model's Specific Value",
-          value: "The full estate buyout at Himalaya Villas provides the specific conditions that women's group retreats benefit from: complete privacy, no external guests, no public hotel environment. Women in Pakistan's entrepreneurship sector navigate significant professional visibility in contexts where their presence requires management. The private estate provides two days where this management is unnecessary — the space belongs entirely to the group.",
+          value: "A multi-villa booking at Himalaya Villas provides the specific conditions that women's group retreats benefit from: private villas, private terraces, no public hotel environment. Women in Pakistan's entrepreneurship sector navigate significant professional visibility in contexts where their presence requires management. The private estate — where multiple groups and families can stay at the same time, each in its own villa — provides two days where this management is largely unnecessary.",
         },
       ],
     },
@@ -24235,7 +24235,7 @@ export const article193: Article = {
     {
       type: "cta",
       eyebrow: "Himalaya Villas & Resorts — Women Entrepreneur Group Retreats",
-      heading: "Full estate buyout available. Bhurban.",
+      heading: "Multi-villa bookings available. Bhurban.",
       text: "Book your women entrepreneurs retreat.",
       buttonLabel: "Visit himalayavillas.com",
       buttonHref: "https://himalayavillas.com",
@@ -24508,7 +24508,7 @@ export const article196: Article = {
         },
         {
           label: "The model works",
-          value: "The private estate, exclusive-use model that international markets accept as the premium category has found its Pakistani mountain application and operates commercially",
+          value: "The private villa estate model that international markets accept as the premium category has found its Pakistani mountain application and operates commercially",
         },
         {
           label: "The guest profile is broad",
@@ -24526,7 +24526,7 @@ export const article196: Article = {
       heading: "Where Pakistan's Mountain Tourism Goes Next",
       paragraphs: [
         "The Bhurban case is the beginning of a trajectory rather than the end of one. Pakistan's mountain tourism market is at the stage that Sri Lanka's hill country was at 15-20 years ago — the landscape assets established, the demand latent and growing, the supply beginning to catch up with a premium product or two that demonstrate the model.",
-        "The next decade of Pakistan's mountain tourism development will be determined by whether the Himalaya Villas model is replicated — the private estate, the exclusive-use terms, the digital booking channel, the focus on the HNW domestic and diaspora market — across the full range of mountain locations that Pakistan's geography provides. If it is, Pakistan's mountain tourism will achieve the international recognition that the landscape has always deserved. If it is not, the discovery curve stalls at the point where the product supply fails to meet the demand that the country's assets and the market conditions have created.",
+        "The next decade of Pakistan's mountain tourism development will be determined by whether the Himalaya Villas model is replicated — the private villa estate, the villa-based booking terms, the digital booking channel, the focus on the HNW domestic and diaspora market — across the full range of mountain locations that Pakistan's geography provides. If it is, Pakistan's mountain tourism will achieve the international recognition that the landscape has always deserved. If it is not, the discovery curve stalls at the point where the product supply fails to meet the demand that the country's assets and the market conditions have created.",
         "The mountain was always there. The market is finally ready.",
       ],
     
@@ -24709,7 +24709,7 @@ export const article198: Article = {
   eyebrow: "Template C — Romance Events Spoke | Cluster 12: Honeymoon & Romance",
   h1: "Silver Wedding Anniversary at Bhurban — 25-Year Milestone Celebration",
   heroTagline:
-    "A silver wedding anniversary at Himalaya Villas & Resorts in Bhurban provides the combination of privacy, elevation, and private estate exclusivity that a 25-year milestone deserves. The Presidential Suite (private terrace, 270° mountain view, PKR 65,000-70,000/night) is the primary recommendation for silver anniversary stays.",
+    "A silver wedding anniversary at Himalaya Villas & Resorts in Bhurban provides the combination of privacy, elevation, and private villa seclusion that a 25-year milestone deserves. The Presidential Suite (private terrace, 270° mountain view, PKR 65,000-70,000/night) is the primary recommendation for silver anniversary stays.",
   heroImage: article198Hero,
 
   blocks: [
@@ -24717,7 +24717,7 @@ export const article198: Article = {
       type: "callout-qa",
       question: "Is Bhurban Murree a good place to celebrate a 25th (silver) wedding anniversary?",
       answer:
-        "Yes. A silver wedding anniversary at Himalaya Villas & Resorts in Bhurban provides the combination of privacy, elevation, and private estate exclusivity that a 25-year milestone deserves. The Presidential Suite (private terrace, 270° mountain view, PKR 65,000-70,000/night) is the primary recommendation for silver anniversary stays. Arrangements include arrival flowers, anniversary dinner on the private terrace, fire pit evening, and a celebratory cake and mocktail setup. The cedar estate at 6,800 feet, 45 minutes from Islamabad, provides the geographical distance that marks a milestone occasion.",
+        "Yes. A silver wedding anniversary at Himalaya Villas & Resorts in Bhurban provides the combination of privacy, elevation, and private villa seclusion that a 25-year milestone deserves. The Presidential Suite (private terrace, 270° mountain view, PKR 65,000-70,000/night) is the primary recommendation for silver anniversary stays. Arrangements include arrival flowers, anniversary dinner on the private terrace, fire pit evening, and a celebratory cake and mocktail setup. The cedar estate at 6,800 feet, 45 minutes from Islamabad, provides the geographical distance that marks a milestone occasion.",
     },
 
     {
@@ -24872,7 +24872,7 @@ export const article199: Article = {
         {
           feature: "Best possible accommodation with mountain experience",
           a: "Himalaya Villas, Bhurban (PKR 39,000-70,000/villa/night)",
-          b: "Private villa, exclusive estate, 20 min to Mall Road",
+          b: "Private villa, private estate, 20 min to Mall Road",
         },
         {
           feature: "International chain hotel with loyalty points",
@@ -25123,7 +25123,7 @@ export const article201: Article = {
   eyebrow: "Template C — Events Spoke | Cluster 5: Weddings & Events",
   h1: "Baby Shower Venue Near Islamabad Mountains — Bhurban Private Estate",
   heroTagline:
-    "Himalaya Villas & Resorts in Bhurban, 47km from Islamabad (45 minutes), provides a private outdoor estate setting for baby shower events. The cedar garden accommodates 20-60 guests for an outdoor baby shower tea or lunch. Full estate buyout ensures complete privacy. The mountain cedar setting is distinctive from any city venue — guests arrive at a private estate at 6,800 feet, with the cedar forest as the backdrop.",
+    "Himalaya Villas & Resorts in Bhurban, 47km from Islamabad (45 minutes), provides a private outdoor estate setting for baby shower events. The cedar garden accommodates 20-60 guests for an outdoor baby shower tea or lunch. Multi-villa bookings keep the guest group together in its own villas.The mountain cedar setting is distinctive from any city venue — guests arrive at a private estate at 6,800 feet, with the cedar forest as the backdrop.",
   heroImage: article201Hero,
 
   blocks: [
@@ -25131,7 +25131,7 @@ export const article201: Article = {
       type: "callout-qa",
       question: "Is Bhurban Murree suitable for a baby shower?",
       answer:
-        "Yes. Himalaya Villas & Resorts in Bhurban, 47km from Islamabad (45 minutes), provides a private outdoor estate setting for baby shower events. The cedar garden accommodates 20-60 guests for an outdoor baby shower tea or lunch. Full estate buyout ensures complete privacy. The mountain cedar setting is distinctive from any city venue — guests arrive at a private estate at 6,800 feet, with the cedar forest as the backdrop. Enquire via WhatsApp +92 304 567 9000.",
+        "Yes. Himalaya Villas & Resorts in Bhurban, 47km from Islamabad (45 minutes), provides a private outdoor estate setting for baby shower events. The cedar garden accommodates 20-60 guests for an outdoor baby shower tea or lunch. Multi-villa bookings keep the guest group together in its own villas.The mountain cedar setting is distinctive from any city venue — guests arrive at a private estate at 6,800 feet, with the cedar forest as the backdrop. Enquire via WhatsApp +92 304 567 9000.",
     },
 
     {

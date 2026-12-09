@@ -176,7 +176,7 @@ export const FAQS = [
   },
   {
     q: "What are the top-rated holiday home options in Murree for family vacations?",
-    a: "Families should look for whole-property rentals with a working kitchen, on-site staff, enclosed outdoor space and confirmed heating. Bhurban is the strongest area for family stays because road access holds year-round. For multi-family groups, an estate that books to one group at a time removes the scattering problem entirely.",
+    a: "Families should look for whole-property rentals with a working kitchen, on-site staff, enclosed outdoor space and confirmed heating. Bhurban is the strongest area for family stays because road access holds year-round. For multi-family groups, an estate where multiple groups and families can stay at the same time keeps everyone on one property.",
   },
   {
     q: "What is the average weekly rental cost for a three-bedroom holiday home in Murree?",

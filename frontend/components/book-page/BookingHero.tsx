@@ -42,8 +42,8 @@ export default function BookingHero() {
               <p className="text-[10px] text-white/60 uppercase tracking-widest font-semibold">PRIVATE VILLAS</p>
             </div>
             <div>
-              <p className="text-[#c9a55b] font-display text-2xl md:text-3xl mb-1">1</p>
-              <p className="text-[10px] text-white/60 uppercase tracking-widest font-semibold">GROUP AT A TIME</p>
+              <p className="text-[#c9a55b] font-display text-2xl md:text-3xl mb-1">Own</p>
+              <p className="text-[10px] text-white/60 uppercase tracking-widest font-semibold">VILLA FOR EACH GROUP</p>
             </div>
           </div>
 

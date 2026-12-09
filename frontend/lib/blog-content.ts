@@ -1671,14 +1671,14 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   "why-people-choose-himalaya-villas-resorts-in-murree": {
     intro: [
       "Murree has no shortage of hotels. Mall Road alone is lined with them, and Bhurban has its share of established names too. So when a private villa property like Himalaya Villas & Resorts keeps showing up in family trip recommendations, wedding planning groups, and repeat-guest reviews, it's worth asking what's actually different about it.",
-      "The short answer: it isn't really competing as a hotel. It's built around a different idea — an entire villa (or villa estate) reserved for one group at a time, set inside a pine and cedar forest above Bhurban. That single design choice explains most of why guests keep choosing it over a standard hotel room.",
+      "The short answer: it isn't really competing as a hotel. It's built around a different idea — private villas where multiple groups and families can stay at the same time, set inside a pine and cedar forest above Bhurban. That single design choice explains most of why guests keep choosing it over a standard hotel room.",
       "This guide breaks down what Himalaya Villas & Resorts actually offers, who it suits best, what past guests say, and what to check before you book — based on the property's own details, verified listings, and guest reviews.",
     ],
     sections: [
       {
         heading: "Himalaya Villas & Resorts Bhurban — What Makes This Murree Villa Stay Different",
         paragraphs: [
-          "Murree has no shortage of hotels — but a private villa estate reserved for one group at a time is a fundamentally different category of stay. That's the core idea behind Himalaya Villas & Resorts in Bhurban.",
+          "Murree has no shortage of hotels — but a private villa estate where multiple groups and families can stay at the same time is a fundamentally different category of stay. That's the core idea behind Himalaya Villas & Resorts in Bhurban.",
         ],
         image: "/assets/why-villa-private.jpg",
       },

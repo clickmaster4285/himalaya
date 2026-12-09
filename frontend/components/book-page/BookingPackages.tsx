@@ -50,7 +50,7 @@ export default function BookingPackages() {
       priceSuffix: "night",
       mostPopular: false,
       features: [
-        "All 22 rooms across 3 villas and 4 apartments",
+        "All 22 rooms across 3 villas, 3 apartments and a separate apartment",
         "60 to 70 overnight guests, the estate to yourselves",
         "Conference hall PKR 30,000 per day",
         "Breakfast for two included with every room",

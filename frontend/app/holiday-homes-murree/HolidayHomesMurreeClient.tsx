@@ -884,7 +884,7 @@ export default function HolidayHomesMurreeClient() {
                   <Link href="/villas" className="text-amber-200 underline underline-offset-4 hover:text-amber-100">
                     three private cedar villas
                   </Link>{" "}
-                  and four apartments — 22 rooms — on one hillside. Multiple groups and
+                  plus three apartments and a separate apartment — 22 rooms — on one hillside. Multiple groups and
                   families can stay at the same time, each in its own rooms, villa or
                   apartment, sharing the café, the bonfire terrace, the barbecue area,
                   the children&apos;s play area and the trail access. Groups that want

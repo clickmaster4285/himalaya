@@ -91,7 +91,7 @@ export default function CorporateHotelsMurreeBhurbanPage() {
     {
       id: "luxury",
       name: "Full Estate",
-      description: "All 22 rooms across 3 villas and 4 apartments for 60 to 70 overnight guests: the only option where your team has the estate to itself.",
+      description: "All 22 rooms across 3 villas, 3 apartments and a separate apartment for 60 to 70 overnight guests: the only option where your team has the estate to itself.",
       price: "PKR 229,000",
       unit: "per night",
       image: "/assets/murree-luxury-resort.jpg",

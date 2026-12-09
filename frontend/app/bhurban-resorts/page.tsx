@@ -38,7 +38,7 @@ const faqSchema = {
       "name": "Which is the best resort in Bhurban?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on the trip. For full-service facilities, dining, and events at scale, Pearl Continental Bhurban is the ridge's five-star anchor. For privacy and groups, Himalaya Villas is Bhurban's private villa estate — 22 rooms across 3 villas and 4 apartments, where multiple groups and families can stay at the same time, and groups that want the whole estate to themselves can book the full estate."
+        "text": "It depends on the trip. For full-service facilities, dining, and events at scale, Pearl Continental Bhurban is the ridge's five-star anchor. For privacy and groups, Himalaya Villas is Bhurban's private villa estate — 22 rooms across 3 villas, 3 apartments and a separate apartment, where multiple groups and families can stay at the same time, and groups that want the whole estate to themselves can book the full estate."
       }
     },
     {
@@ -54,7 +54,7 @@ const faqSchema = {
       "name": "Are there private resorts in Bhurban?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — one. Himalaya Villas at Mohra Iswal near Kashmiri Bazar is a gated estate of 22 rooms across 3 villas and 4 apartments, where multiple groups and families can stay at the same time. Groups that want exclusive use of every villa, the café, bonfire terrace, BBQ areas, play area, and private hiking trails can book the full estate for the length of the stay."
+        "text": "Yes — one. Himalaya Villas at Mohra Iswal near Kashmiri Bazar is a gated estate of 22 rooms across 3 villas, 3 apartments and a separate apartment, where multiple groups and families can stay at the same time. Groups that want exclusive use of every villa, the café, bonfire terrace, BBQ areas, play area, and private hiking trails can book the full estate for the length of the stay."
       }
     },
     {
@@ -282,7 +282,7 @@ export default function BhurbanResortsPage() {
                 Private Estate Resorts
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                The newest tier, and in Bhurban it currently has a single occupant: Himalaya Villas at Mohra Iswal, near Kashmiri Bazar — a gated cedar estate of 3 villas and 4 apartments (22 rooms) where multiple groups and families can stay at the same time. It belongs in this landscape survey as a category of its own, because nothing else on the ridge — at any price — combines private villas on a gated estate with the option of booking the entire resort property. The final section of this guide covers when that model is worth it and when it isn't.
+                The newest tier, and in Bhurban it currently has a single occupant: Himalaya Villas at Mohra Iswal, near Kashmiri Bazar — a gated cedar estate of 3 villas, 3 apartments and a separate apartment (22 rooms) where multiple groups and families can stay at the same time. It belongs in this landscape survey as a category of its own, because nothing else on the ridge — at any price — combines private villas on a gated estate with the option of booking the entire resort property. The final section of this guide covers when that model is worth it and when it isn't.
               </p>
             </div>
           </div>
@@ -400,7 +400,7 @@ export default function BhurbanResortsPage() {
               Every property in this guide shares one assumption: that you will share the resort. The dining room, the grounds, the viewpoints, the bonfire — all of it is common space, and the price of the facilities list is the crowd using it. For most solo trips and couples' weekends, that trade is fine. But Bhurban's most common booking is not a solo trip — it is a family, or several, travelling together for something that matters. And for that booking, the shared-resort model is the wrong tool, however many stars it carries.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              Himalaya Villas is the ridge's answer to that problem. The estate — 22 rooms across 3 private cedar villas and 4 apartments at Mohra Iswal near Kashmiri Bazar, minutes from the five-star anchor — operates on a simple model: private villas and apartments where multiple groups and families can stay at the same time, each in its own space rather than along a hotel corridor. Groups that want the whole estate to themselves can book the full estate, and then the villas, café, bonfire terrace, BBQ pavilions, children's play area, and private hiking trails close to everyone else — no other guest on the trail, no stranger at the next table.
+              Himalaya Villas is the ridge's answer to that problem. The estate — 22 rooms across 3 private cedar villas, 3 apartments and a separate apartment at Mohra Iswal near Kashmiri Bazar, minutes from the five-star anchor — operates on a simple model: private villas and apartments where multiple groups and families can stay at the same time, each in its own space rather than along a hotel corridor. Groups that want the whole estate to themselves can book the full estate, and then the villas, café, bonfire terrace, BBQ pavilions, children's play area, and private hiking trails close to everyone else — no other guest on the trail, no stranger at the next table.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
               What makes it the best resort in Bhurban for its purpose is not the amenity list — the five-star anchor's list is longer — but the fact that every amenity it has is shared by a few families on one private estate rather than a hotel's worth of guests — or, with a full-estate booking, by your group alone. A bonfire terrace shared with two hundred guests and a bonfire terrace on a private villa estate are different products entirely, and only one of them exists anywhere else on this ridge. The same logic runs through the practical layer: residential-grade heating and hot water in every villa, food timed to your family rather than a buffet schedule, and a booking process that is one WhatsApp conversation with a written record.
@@ -447,7 +447,7 @@ export default function BhurbanResortsPage() {
                 Which is the best resort in Bhurban?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                It depends on the trip. For full-service facilities, dining, and events at scale, Pearl Continental Bhurban is the ridge's five-star anchor. For privacy and groups, Himalaya Villas is Bhurban's private villa estate — 22 rooms across 3 villas and 4 apartments, where multiple groups and families can stay at the same time, and groups that want the whole estate to themselves can book the full estate.
+                It depends on the trip. For full-service facilities, dining, and events at scale, Pearl Continental Bhurban is the ridge's five-star anchor. For privacy and groups, Himalaya Villas is Bhurban's private villa estate — 22 rooms across 3 villas, 3 apartments and a separate apartment, where multiple groups and families can stay at the same time, and groups that want the whole estate to themselves can book the full estate.
               </p>
             </div>
 
@@ -465,7 +465,7 @@ export default function BhurbanResortsPage() {
                 Are there private resorts in Bhurban?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Yes — one. Himalaya Villas at Mohra Iswal near Kashmiri Bazar is a gated estate of 22 rooms across 3 villas and 4 apartments, where multiple groups and families can stay at the same time. Groups that want exclusive use of every villa, the café, bonfire terrace, BBQ areas, play area, and private hiking trails can book the full estate for the length of the stay.
+                Yes — one. Himalaya Villas at Mohra Iswal near Kashmiri Bazar is a gated estate of 22 rooms across 3 villas, 3 apartments and a separate apartment, where multiple groups and families can stay at the same time. Groups that want exclusive use of every villa, the café, bonfire terrace, BBQ areas, play area, and private hiking trails can book the full estate for the length of the stay.
               </p>
             </div>
 

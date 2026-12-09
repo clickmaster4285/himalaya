@@ -845,7 +845,7 @@ function FinalCTA() {
             </Reveal>
             <Reveal delay={300}>
               <p className="mx-auto mt-5 max-w-3xl text-lg" style={{ color: "hsl(40 38% 97% / .85)" }}>
-                With 22 rooms across 3 villas and 4 apartments, peak dates fill early. Secure your villa or rooms before availability is gone.
+                With 22 rooms across 3 villas, 3 apartments and a separate apartment, peak dates fill early. Secure your villa or rooms before availability is gone.
               </p>
             </Reveal>
             <Reveal delay={450}>

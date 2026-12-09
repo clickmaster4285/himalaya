@@ -1145,7 +1145,7 @@ export default function HotelRoomsInMurreeClient() {
                 <p>
                   This is the gap the private estate model fills, and in Murree it
                   is concentrated in Bhurban. Himalaya Villas, a cedar estate of
-                  22 rooms across 3 private villas and 4 apartments near Kashmiri
+                  22 rooms across 3 private villas, 3 apartments and a separate apartment near Kashmiri
                   Bazar in Bhurban, operates on a different model from a hotel:
                   multiple groups and families can stay at the same time, each in
                   its own rooms, villa or apartment, with the café, the bonfire

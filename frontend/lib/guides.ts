@@ -4,6 +4,7 @@
  */
 import { allArticles } from "@/content/allArticles";
 import { isRedirectedDuplicate } from "@/lib/seo/intent-canonicals";
+import { isLegacyRedirectSource } from "@/lib/seo/legacy-redirects";
 
 export type GuideTopicId = "plan-your-trip" | "weather-and-seasons" | "getting-here" | "events-and-celebrations" | "stays";
 
@@ -61,7 +62,8 @@ function cleanTitle(title: string): string {
 
 /** Retained guides, grouped by topic, sorted by title for a stable order. */
 export const GUIDES: GuideLink[] = allArticles
-  .filter((article) => !isRedirectedDuplicate(`/${article.slug}`))
+  // Guides that redirect (merged into an event page, or retired) leave every hub listing.
+  .filter((article) => !isRedirectedDuplicate(`/${article.slug}`) && !isLegacyRedirectSource(`/${article.slug}`))
   .map((article) => ({
     slug: article.slug,
     href: `/${article.slug}`,

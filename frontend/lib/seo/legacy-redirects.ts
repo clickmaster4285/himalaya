@@ -57,6 +57,12 @@ export const legacyRedirects301: { source: string; destination: string; statusCo
   { source: "/family-celebrations/celebrate-eid-with-your-whole-family", destination: "/events/eid-gatherings-family-reunions", statusCode: 301 },
   // Section 9.1: school and group trips are no longer offered on the site.
   { source: "/school-trips", destination: "/events", statusCode: 301 },
+  { source: "/murree-school-group-bhurban", destination: "/events", statusCode: 301 },
+  { source: "/islamabad-international-school-bhurban", destination: "/events", statusCode: 301 },
+  { source: "/pakistan-school-leadership-retreat", destination: "/events", statusCode: 301 },
+  { source: "/pakistan-private-schools-mountain-retreat", destination: "/events", statusCode: 301 },
+  { source: "/environmental-education-bhurban-field-trip", destination: "/events", statusCode: 301 },
+  { source: "/friends-trip-bhurban-murree", destination: "/accommodations", statusCode: 301 },
 ];
 
 const REDIRECT_SOURCES = new Set(

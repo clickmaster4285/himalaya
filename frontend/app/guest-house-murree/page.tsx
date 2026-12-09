@@ -46,7 +46,7 @@ const faqSchema = {
       "name": "Which is the best guest house in Murree?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For the category's core promise — privacy and home-like space — the standard is set by Himalaya Villas in Bhurban, a private estate of 22 rooms across 3 villas and 4 apartments, where multiple groups and families can stay at the same time. For budget solo or couple stays, the family-run guest houses of Jhika Gali and Kuldana offer the best value."
+        "text": "For the category's core promise — privacy and home-like space — the standard is set by Himalaya Villas in Bhurban, a private estate of 22 rooms across 3 villas, 3 apartments and a separate apartment, where multiple groups and families can stay at the same time. For budget solo or couple stays, the family-run guest houses of Jhika Gali and Kuldana offer the best value."
       }
     },
     {
@@ -86,7 +86,7 @@ const faqSchema = {
       "name": "Are there guest houses in Murree for large families or groups?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Whole cottages sleep one family of six to eight. Larger gatherings — multiple families or fifteen-plus friends — typically outgrow single properties and split across buildings. The whole-estate alternative, such as booking the full estate at Himalaya Villas in Bhurban (22 rooms across 3 villas and 4 apartments), keeps the entire group on one private property."
+        "text": "Whole cottages sleep one family of six to eight. Larger gatherings — multiple families or fifteen-plus friends — typically outgrow single properties and split across buildings. The whole-estate alternative, such as booking the full estate at Himalaya Villas in Bhurban (22 rooms across 3 villas, 3 apartments and a separate apartment), keeps the entire group on one private property."
       }
     },
     {
@@ -94,7 +94,7 @@ const faqSchema = {
       "name": "Is a private guest house in Murree available with full privacy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Whole-cottage rentals offer building-level privacy but share lanes and viewpoints with neighbours. Villa-level privacy with estate grounds, trails, and amenities exists at Himalaya Villas in Bhurban, where multiple groups and families can stay at the same time across its 22 rooms in 3 villas and 4 apartments."
+        "text": "Whole-cottage rentals offer building-level privacy but share lanes and viewpoints with neighbours. Villa-level privacy with estate grounds, trails, and amenities exists at Himalaya Villas in Bhurban, where multiple groups and families can stay at the same time across its 22 rooms in 3 villas, 3 apartments and a separate apartment."
       }
     }
   ]
@@ -425,13 +425,13 @@ export default function GuestHouseMurreePage() {
           </h2>
           <div className="space-y-4">
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              Judge the category by its own promise — privacy, space, home-like comfort, food on your schedule, a place that feels like yours — and the property that delivers it most completely in the Murree Hills is Himalaya Villas, a cedar estate of 3 private villas and 4 apartments (22 rooms) at Mohra Iswal near Kashmiri Bazar, Bhurban.
+              Judge the category by its own promise — privacy, space, home-like comfort, food on your schedule, a place that feels like yours — and the property that delivers it most completely in the Murree Hills is Himalaya Villas, a cedar estate of 3 private villas, 3 apartments and a separate apartment (22 rooms) at Mohra Iswal near Kashmiri Bazar, Bhurban.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
               What separates it from every guest house in this guide is structural, not cosmetic: multiple groups and families can stay at the same time, each in its own rooms, villa or apartment behind the estate gates — and groups that want the whole estate to themselves can book the full estate. Around them, the café, the bonfire terrace, the BBQ areas, the children's play area, and the private hiking trails are estate facilities shared with the other families staying. It is the guest house ideal — a house in the hills that is genuinely yours — set within a private, staffed estate.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              It also removes the category's classic risks, the ones the eight-point checklist exists to catch. Heating, hot water, and backup power are built to residential standards across all 3 villas and 4 apartments. The kitchen and dining run to your family's timings, not a menu board's. There is a named team on the grounds around the clock, and the booking itself is a single WhatsApp conversation with a confirmed written record — the exact process this guide recommends, run properly.
+              It also removes the category's classic risks, the ones the eight-point checklist exists to catch. Heating, hot water, and backup power are built to residential standards across all 3 villas, 3 apartments and a separate apartment. The kitchen and dining run to your family's timings, not a menu board's. There is a named team on the grounds around the clock, and the booking itself is a single WhatsApp conversation with a confirmed written record — the exact process this guide recommends, run properly.
             </p>
             <div className="bg-white p-6 rounded-lg border border-[#eadfce]">
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
@@ -491,7 +491,7 @@ export default function GuestHouseMurreePage() {
                 Which is the best guest house in Murree?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                For the category's core promise — privacy and home-like space — the standard is set by Himalaya Villas in Bhurban, a private estate of 22 rooms across 3 villas and 4 apartments, where multiple groups and families can stay at the same time. For budget solo or couple stays, the family-run guest houses of Jhika Gali and Kuldana offer the best value.
+                For the category's core promise — privacy and home-like space — the standard is set by Himalaya Villas in Bhurban, a private estate of 22 rooms across 3 villas, 3 apartments and a separate apartment, where multiple groups and families can stay at the same time. For budget solo or couple stays, the family-run guest houses of Jhika Gali and Kuldana offer the best value.
               </p>
             </div>
 
@@ -536,7 +536,7 @@ export default function GuestHouseMurreePage() {
                 Are there guest houses in Murree for large families or groups?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Whole cottages sleep one family of six to eight. Larger gatherings — multiple families or fifteen-plus friends — typically outgrow single properties and split across buildings. The whole-estate alternative, such as booking the full estate at Himalaya Villas in Bhurban (22 rooms across 3 villas and 4 apartments), keeps the entire group on one private property.
+                Whole cottages sleep one family of six to eight. Larger gatherings — multiple families or fifteen-plus friends — typically outgrow single properties and split across buildings. The whole-estate alternative, such as booking the full estate at Himalaya Villas in Bhurban (22 rooms across 3 villas, 3 apartments and a separate apartment), keeps the entire group on one private property.
               </p>
             </div>
 
@@ -545,7 +545,7 @@ export default function GuestHouseMurreePage() {
                 Is a private guest house in Murree available with full privacy?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Whole-cottage rentals offer building-level privacy but share lanes and viewpoints with neighbours. Villa-level privacy with estate grounds, trails, and amenities exists at Himalaya Villas in Bhurban, where multiple groups and families can stay at the same time across its 22 rooms in 3 villas and 4 apartments.
+                Whole-cottage rentals offer building-level privacy but share lanes and viewpoints with neighbours. Villa-level privacy with estate grounds, trails, and amenities exists at Himalaya Villas in Bhurban, where multiple groups and families can stay at the same time across its 22 rooms in 3 villas, 3 apartments and a separate apartment.
               </p>
             </div>
           </div>

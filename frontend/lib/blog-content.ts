@@ -1801,7 +1801,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
           "Himalaya Apartments — built for couples and small families who want a warm, homely stay with mountain-facing windows. Single Luxury Room: PKR 27,000/night. Complete Apartment (2 bedrooms + living area): PKR 60,000/night.",
           "Rakaposhi Villa — the signature villa collection, offering both individual rooms and a full-villa buyout option for larger groups. Single Executive Room: PKR 16,000/night. Executive Suite (2 rooms + private TV lounge): PKR 45,000/night. Complete Villa (5 executive rooms): PKR 70,000/night. The Rakaposhi Executive Room is the most budget-friendly option on the property. At PKR 16,000 per night, it still includes a private terrace, mountain views, and breakfast — a genuinely useful option if you're comparing cheap hotels in Murree against a full luxury stay and don't want to compromise on quality.",
           "Himalaya Luxury Villas — the flagship residences, ranging from a cozy attic room to a full four-bedroom villa for celebrations. Attic Room: PKR 27,000/night. Single Luxury Room: PKR 27,000/night. Luxury Suite (1 & 2): PKR 35,000/night. Complete Villa (4 bedrooms, private garden): PKR 99,000/night.",
-          "All rates include complimentary breakfast for two guests per room, with a maximum of three persons per room (an extra mattress can be added for an additional charge). If you're planning a group trip, booking a Complete Villa — either the 5-room Rakaposhi or the 4-bedroom Luxury Villa — usually works out more practical and more private than booking several separate rooms at a hotel.",
+          "All rates include complimentary breakfast for two guests per room, with a maximum of three persons per room (an extra mattress can be added for an additional charge). If you're travelling as a larger family, booking a Complete Villa — either the 5-room Rakaposhi or the 4-bedroom Luxury Villa — usually works out more practical and more private than booking several separate rooms at a hotel.",
         ],
         image: "/assets/villa-presidential-real.jpg",
       },
@@ -3593,7 +3593,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
 
 "choosing-the-right-villa": {
   intro: [
-    "Planning a vacation is exciting, but finding the perfect place to stay can sometimes feel overwhelming. Whether you are arranging a family holiday, planning a romantic escape, organizing a group trip, or simply looking for a peaceful retreat, your accommodation plays an important role in shaping the experience. This is why choosing the right villa deserves careful consideration before you make a reservation.",
+    "Planning a vacation is exciting, but finding the perfect place to stay can sometimes feel overwhelming. Whether you are arranging a family holiday, planning a romantic escape, or simply looking for a peaceful retreat, your accommodation plays an important role in shaping the experience. This is why choosing the right villa deserves careful consideration before you make a reservation.",
     "A villa offers a different accommodation experience, often providing more living space, greater flexibility, a private atmosphere, and opportunities to spend quality time with loved ones. However, not every villa offers the same level of comfort, privacy, convenience, or facilities. The ideal choice depends on your travel purpose, group size, preferred location, budget, and personal expectations.",
     "A beautiful property may look impressive in photographs, but appearance alone does not guarantee a satisfying stay. Practical details such as bedroom arrangements, accessibility, cleanliness, nearby attractions, security, and booking policies can make a significant difference.",
     "At Himalaya Villas and Resort, we understand that selecting accommodation is about more than finding somewhere to sleep. It is about identifying an environment that suits your travel needs and allows you to enjoy your time away.",
@@ -3625,7 +3625,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ],
     },
     {
-      heading: "Group Trips",
+      heading: "Friends and Extended Family",
       paragraphs: [
         "Traveling with friends or extended family requires careful planning.",
         "Shared living spaces, sufficient bedrooms, bathroom availability, and convenient parking can affect the comfort of the entire group.",

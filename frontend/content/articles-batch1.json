@@ -254,6 +254,14 @@
         "heading": "📎  Related Pages — Internal Links",
         "items": [
           {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon stay in Bhurban"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Bhurban"
+          },
+          {
             "href": "/villas",
             "label": "Browse individual villa options at Himalaya Villas"
           },
@@ -978,6 +986,18 @@
         "heading": "📎  Related Pages — Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday party venue near Islamabad"
+          },
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon in Murree"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Murree"
+          },
+          {
             "href": "/events",
             "label": "Full events overview including corporate and private celebrations"
           },
@@ -1005,7 +1025,7 @@
     "keywords": "corporate retreat near islamabad, corporate retreat murree, team building bhurban, executive offsite pakistan, corporate offsite venue bhurban, annual dinner venue bhurban",
     "eyebrow": "Template B — Spoke | Cluster 6: Corporate Retreats",
     "h1": "/corporate-retreat-near-islamabad ~1,600 words",
-    "heroTagline": "Himalaya Villas and Resort in Bhurban, Murree, is the nearest private estate venue to Islamabad suitable for corporate retreats. The property is 47km from Islamabad (1 hour 20 minute drive), offers dedicated meeting space, accommodation for 60 to 70 overnight guests across 22 rooms, in-estate catering, and the option of booking the full estate. It is used by corporate teams from Islamabad, Rawalpindi, and Lahore seeking a ...",
+    "heroTagline": "Himalaya Villas and Resort in Bhurban, Murree, is a private estate venue near Islamabad suitable for corporate retreats. The property is 47km from Islamabad (1 hour 20 minute drive), offers a conference hall (PKR 30,000/day), accommodation for 60 to 70 overnight guests across 22 rooms, in-estate catering, and the option of booking the full estate. It is used by corporate teams from Islamabad, Rawalpindi, and Lahore seeking a ...",
     "heroImage": "/images/articles/article07-hero.jpg",
     "blocks": [
       {
@@ -1019,7 +1039,17 @@
       {
         "type": "callout-qa",
         "question": "What is the best corporate retreat venue near Islamabad?",
-        "answer": "Himalaya Villas and Resort in Bhurban, Murree, is the nearest private estate venue to Islamabad suitable for corporate retreats. The property is 47km from Islamabad (1 hour 20 minute drive), offers dedicated meeting space, accommodation for 60 to 70 overnight guests across 22 rooms, in-estate catering, and the option of booking the full estate. It is used by corporate teams from Islamabad, Rawalpindi, and Lahore seeking a genuine offsite environment rather than a hotel conference room. The psychology of a corporate offsite depends on genuine separation from the office environment. A team that drives one hour and arrives at a hotel conference room has changed geography but not context. The conversations in a hotel cor..."
+        "answer": "Himalaya Villas and Resort in Bhurban, Murree, is a private estate venue near Islamabad suitable for corporate retreats. The property is 47km from Islamabad (1 hour 20 minute drive), offers a conference hall (PKR 30,000/day), accommodation for 60 to 70 overnight guests across 22 rooms, in-estate catering, and the option of booking the full estate. It is used by corporate teams from Islamabad, Rawalpindi, and Lahore seeking a genuine offsite environment rather than a hotel conference room. The psychology of a corporate offsite depends on genuine separation from the office environment. A team that drives one hour and arrives at a hotel conference room has changed geography but not context. The conversations in a hotel cor..."
+      },
+      {
+        "type": "related",
+        "heading": "Plan a Corporate Retreat",
+        "items": [
+          {
+            "href": "/events/corporate-retreat-packages",
+            "label": "Corporate retreat near Islamabad"
+          }
+        ]
       },
       {
         "type": "section",
@@ -1156,11 +1186,11 @@
         "items": [
           {
             "q": "What is the maximum team size at Himalaya Villas?",
-            "a": "30–40 team members for a residential retreat. Day events up to 60 attendees. For larger teams requiring overnight accommodation, a combination of Himalaya Villas (core team) and nearby Bhurban accommodation is recommended."
+            "a": "60 to 70 overnight guests across 22 rooms, with day-event numbers matched to your guest count. Multiple groups and families can stay at the same time; book the full estate (PKR 229,000/night) for complete privacy."
           },
           {
-            "q": "Is there a meeting room at Himalaya Villas?",
-            "a": "Yes. Dedicated indoor meeting room accommodating gatherings matched to your guest count for structured sessions. Outdoor terrace space available for larger groups in suitable weather. AV equipment and whiteboards available on request."
+            "q": "Is there a conference hall at Himalaya Villas?",
+            "a": "Yes. The conference hall is available at PKR 30,000/day for structured sessions. Outdoor terrace space available for larger groups in suitable weather. AV equipment and whiteboards available on request."
           },
           {
             "q": "How do I request a corporate package?",
@@ -2684,6 +2714,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Eid stay in Murree"
+          },
+          {
             "href": "/villas",
             "label": "Full villa portfolio including family configurations"
           },
@@ -2820,6 +2854,14 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday venue in Murree"
+          },
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon near Islamabad"
+          },
           {
             "href": "/villas",
             "label": "Browse villa options and outdoor dining spaces"
@@ -6230,6 +6272,14 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday party venue near Islamabad"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Bhurban"
+          },
+          {
             "href": "/wedding-venues-bhurban-murree",
             "label": "Full wedding venue guide"
           },
@@ -8264,6 +8314,14 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday party venue near Islamabad"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Murree"
+          },
+          {
             "href": "/in-villa-dining-bhurban",
             "label": "Full in-villa dining guide"
           },
@@ -8378,6 +8436,18 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday venue in Murree"
+          },
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon in Murree"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Wedding reception venue near Islamabad"
+          },
           {
             "href": "/wedding-venues-bhurban-murree",
             "label": "Full wedding venue guide"
@@ -9567,6 +9637,14 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Milestone birthday venue in Bhurban"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Bhurban"
+          },
+          {
             "href": "/wedding-venues-bhurban-murree",
             "label": "Full wedding venue guide"
           },
@@ -9670,6 +9748,18 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday venue in Murree"
+          },
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon near Islamabad"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Wedding reception venue near Islamabad"
+          },
           {
             "href": "/wedding-venues-bhurban-murree",
             "label": "Full wedding venue guide"
@@ -10104,6 +10194,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday venue in Murree"
+          },
+          {
             "href": "/murree-in-december",
             "label": "December winter guide"
           },
@@ -10432,8 +10526,18 @@
         "answer": "Yes. Himalaya Villas and Resort in Bhurban, 47km from Islamabad (about 1 hour 20 minutes), offers a private mountain estate for corporate team building. The combination of private accommodation across multiple villas, the outdoor cedar garden and fire pit, nearby hiking trails (Patriata Chairlift, Pipeline Track at Ayubia), and a setting that is physically and psychologically distinct from the office makes Bhurban one of the strongest team building environments accessible from Islamabad. Corporate team building is most effective when the environment itself signals a departure from normal operating conditions. A hotel meeting room does not provide this signal — it replicates the office format in a differen..."
       },
       {
+        "type": "related",
+        "heading": "Plan a Team Offsite",
+        "items": [
+          {
+            "href": "/events/corporate-retreat-packages",
+            "label": "Team offsite venue in Murree"
+          }
+        ]
+      },
+      {
         "type": "paragraph",
-        "text": "Morning: Structured Session The estate's dining pavilion accommodates workshop-format sessions for teams of 10-30 with portable AV (projector, screen). Morning sessions (9-12pm) follow the off-site workshop format: strategy discussions, retrospectives, planning sessions, or facilitated team workshops in a space that is genuinely different from the office. Afternoon: Activity Patriata Chairlift outing (15 minutes from Bhurban): the aerial experience above the pine forest — not competitive, no..."
+        "text": "Morning: Structured Session The conference hall (PKR 30,000/day) hosts workshop-format sessions with portable AV (projector, screen). Morning sessions (9-12pm) follow the off-site workshop format: strategy discussions, retrospectives, planning sessions, or facilitated team workshops in a space that is genuinely different from the office. Afternoon: Activity Patriata Chairlift outing (15 minutes from Bhurban): the aerial experience above the pine forest — not competitive, no..."
       },
       {
         "type": "section",
@@ -13472,6 +13576,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/corporate-retreat-packages",
+            "label": "Corporate retreat near Islamabad"
+          },
+          {
             "href": "/corporate-retreat-near-islamabad",
             "label": "Full corporate retreat guide"
           },
@@ -14074,6 +14182,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Wedding reception venue near Islamabad"
+          },
+          {
             "href": "/events",
             "label": "Full events at Himalaya Villas"
           },
@@ -14168,6 +14280,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/corporate-retreat-packages",
+            "label": "Team offsite venue in Murree"
+          },
           {
             "href": "/corporate-retreat-near-islamabad",
             "label": "Full corporate retreat guide"
@@ -14572,6 +14688,14 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon stay in Bhurban"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Murree"
+          },
           {
             "href": "/bhurban-photography-guide",
             "label": "General photography guide"
@@ -15389,6 +15513,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon in Murree"
+          },
+          {
             "href": "/murree-in-january",
             "label": "Winter romantic experience"
           }
@@ -15823,6 +15951,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/corporate-retreat-packages",
+            "label": "Team offsite venue in Murree"
+          },
+          {
             "href": "/corporate-retreat-near-islamabad",
             "label": "Full corporate retreat guide"
           },
@@ -16053,6 +16185,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Eid gathering venue in Bhurban"
+          },
+          {
             "href": "/family-villa-bhurban-murree",
             "label": "Family villa guide"
           },
@@ -16099,6 +16235,16 @@
         "type": "callout-qa",
         "question": "How should I plan a Murree or Bhurban trip for Eid holiday?",
         "answer": ""
+      },
+      {
+        "type": "related",
+        "heading": "Plan Your Eid Stay",
+        "items": [
+          {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Eid stay in Murree"
+          }
+        ]
       },
       {
         "type": "comparison",
@@ -16209,10 +16355,6 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
-          {
-            "href": "/events/eid-gatherings-family-reunions",
-            "label": "Eid ul Fitr guide"
-          },
           {
             "href": "/murree-in-spring",
             "label": "Spring Eid season"
@@ -16548,6 +16690,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Eid stay in Murree"
+          },
           {
             "href": "/family-villa-bhurban-murree",
             "label": "Family villa overview"
@@ -17685,6 +17831,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon in Murree"
+          },
+          {
             "href": "/affordable-villa-bhurban",
             "label": "Budget villa options"
           },
@@ -17755,6 +17905,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/corporate-retreat-packages",
+            "label": "Corporate retreat near Islamabad"
+          },
           {
             "href": "/corporate-wellness-retreat-bhurban",
             "label": "Wellness retreat guide"
@@ -17914,6 +18068,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon stay in Bhurban"
+          },
           {
             "href": "/bhurban-photography-guide",
             "label": "Full photography guide"
@@ -18226,6 +18384,14 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday party venue near Islamabad"
+          },
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon stay in Bhurban"
+          },
+          {
             "href": "/villas",
             "label": "Browse villa options"
           }
@@ -18356,6 +18522,14 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday party venue near Islamabad"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Bhurban"
+          },
           {
             "href": "/wedding-venues-bhurban-murree",
             "label": "Full wedding venue guide"
@@ -18644,6 +18818,18 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/milestone-birthdays",
+            "label": "Milestone birthday venue in Bhurban"
+          },
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon near Islamabad"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Bhurban"
+          },
           {
             "href": "/villas",
             "label": "Browse villa options"
@@ -19223,6 +19409,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon near Islamabad"
+          },
+          {
             "href": "/bhurban-for-elderly-guests",
             "label": "Accessibility guide"
           },
@@ -19310,6 +19500,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Wedding reception venue near Islamabad"
+          },
           {
             "href": "/events/milestone-birthdays",
             "label": "Birthday party guide"
@@ -20542,6 +20736,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Family reunion venue near Islamabad"
+          },
           {
             "href": "/family-villa-bhurban-murree",
             "label": "Family villa guide"
@@ -21973,6 +22171,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Eid gathering venue in Bhurban"
+          },
+          {
             "href": "/family-villa-bhurban-murree",
             "label": "Family accommodation guide"
           },
@@ -23245,6 +23447,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/corporate-retreat-packages",
+            "label": "Corporate retreat venue in Bhurban"
+          },
           {
             "href": "/corporate-wellness-retreat-bhurban",
             "label": "Wellness retreat guide"
@@ -25658,7 +25864,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Guests drawn to Opulent Hotel Bhurban are often attracted by the idea of a more intimate, less corporate accommodation experience than the large chain hotels. The boutique hotel model — fewer rooms, more personal service — is a legitimate and appealing category. Himalaya Villas and Resort represents the next step above boutique: not a smaller hotel, but a fundamentally different model. No shared building. No other guests on your outdoor spaces. Three private villas and four apartments in an estate, each with e..."
+        "text": "Guests drawn to Opulent Hotel Bhurban are often attracted by the idea of a more intimate, less corporate accommodation experience than the large chain hotels. The boutique hotel model — fewer rooms, more personal service — is a legitimate and appealing category. Himalaya Villas and Resort represents the next step above boutique: not a smaller hotel, but a fundamentally different model. No shared building. No other guests on your outdoor spaces. Three private villas, three apartments and a separate apartment in an estate, each with e..."
       },
       {
         "type": "section",
@@ -26677,6 +26883,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon near Islamabad"
+          },
+          {
             "href": "/karachi-summer-escape-mountains",
             "label": "Karachi summer guide"
           },
@@ -27492,6 +27702,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Eid gathering venue in Bhurban"
+          },
           {
             "href": "/family-villa-bhurban-murree",
             "label": "Full family villa guide"
@@ -29308,6 +29522,10 @@
         "heading": "Internal Links",
         "items": [
           {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Bhurban"
+          },
+          {
             "href": "/wedding-venues-bhurban-murree",
             "label": "->  — Full wedding guide"
           },
@@ -29380,6 +29598,14 @@
         "type": "related",
         "heading": "Internal Links",
         "items": [
+          {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday venue in Murree"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Murree"
+          },
           {
             "href": "/bhurban-nikah-package",
             "label": "->  — Nikah ceremony guide"
@@ -32131,6 +32357,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Family reunion venue near Islamabad"
+          },
+          {
             "href": "/bhurban-for-lahore-families",
             "label": "Lahore family guide"
           },
@@ -33099,6 +33329,14 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/milestone-birthdays",
+            "label": "Milestone birthday venue in Bhurban"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Bhurban"
+          },
           {
             "href": "/extended-family-reunion-bhurban",
             "label": "Large gatherings"
@@ -38109,6 +38347,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday party venue near Islamabad"
+          },
+          {
             "href": "/islamabad-to-bhurban-guide",
             "label": "Getting to Bhurban"
           },
@@ -39874,6 +40116,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/corporate-retreat-packages",
+            "label": "Corporate retreat venue in Bhurban"
+          },
+          {
             "href": "/extended-family-reunion-bhurban",
             "label": "Event gatherings"
           },
@@ -40317,6 +40563,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Eid stay in Murree"
+          },
+          {
             "href": "/bhurban-villa-pricing-guide",
             "label": "Villa pricing for families"
           },
@@ -40367,10 +40617,20 @@
         "answer": ""
       },
       {
+        "type": "related",
+        "heading": "Plan Your Nikah",
+        "items": [
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Bhurban"
+          }
+        ]
+      },
+      {
         "type": "cta",
         "eyebrow": "How to Book",
         "heading": "Yes. Himalaya Villas and Resort accommodates intimate destination Nikah ceremonies and post-wedding celebrations at the Bhurban estate. The cedar garden provides the natural outdoor setting for the Nikah ceremony — the deodar cedar canopy as the backdrop, the cedar garden fire pit as the evening reception focal point. Typical configuration: 2-3 villas for the immediate wedding family; additional villas for guests. The estate destination Nikah is for intimate gatherings (matched to your guest count) rather than large traditional weddings. Contact: WhatsApp +92 304 567 9000.",
-        "text": "The Bhurban estate destination Nikah addresses a specific unmet need in Pakistan's premium wedding market: the intimate mountain ceremony in a private forest estate, distinct from the city banquet hall wedding and the hotel ballroom Nikah. The Himalaya Villas cedar garden is the only private cedar forest venue within 1.5 hours of Islamabad.",
+        "text": "The Bhurban estate destination Nikah addresses a specific unmet need in Pakistan's premium wedding market: the intimate mountain ceremony in a private forest estate, distinct from the city banquet hall wedding and the hotel ballroom Nikah. The Himalaya Villas cedar garden is about 1 hour 20 minutes from Islamabad. Multiple groups and families can stay at the same time; the full estate (PKR 229,000/night) can be booked for complete privacy.",
         "buttonLabel": "Book Your Stay",
         "buttonHref": "https://wa.me/923045679000",
         "footnote": "Direct bookings receive priority response and best available rate."
@@ -40447,6 +40707,14 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday party venue near Islamabad"
+          },
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon in Murree"
+          },
           {
             "href": "/extended-family-reunion-bhurban",
             "label": "Extended family events"
@@ -42772,6 +43040,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon near Islamabad"
+          },
           {
             "href": "/bhurban-villa-pricing-guide",
             "label": "Villa pricing"
@@ -45652,6 +45924,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Bhurban"
+          },
+          {
             "href": "/pc-bhurban-pearl-continental-guide",
             "label": "Full PC Bhurban guide"
           },
@@ -47842,6 +48118,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Wedding reception venue near Islamabad"
+          },
+          {
             "href": "/destination-wedding-bhurban-murree",
             "label": "Weddings and events"
           },
@@ -48600,6 +48880,14 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Milestone birthday venue in Bhurban"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Wedding reception venue near Islamabad"
+          },
+          {
             "href": "/destination-wedding-bhurban-murree",
             "label": "Full wedding guide"
           },
@@ -48756,6 +49044,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/corporate-retreat-packages",
+            "label": "Corporate retreat near Islamabad"
+          },
           {
             "href": "/extended-family-reunion-bhurban",
             "label": "Group accommodation"
@@ -50885,6 +51177,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon stay in Bhurban"
+          },
+          {
             "href": "/bhurban-villa-pricing-guide",
             "label": "Luxury room and villa pricing"
           },
@@ -50961,6 +51257,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon in Murree"
+          },
           {
             "href": "/bhurban-for-pakistani-diaspora",
             "label": "Diaspora guide"
@@ -51913,6 +52213,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon near Islamabad"
+          },
+          {
             "href": "/about-himalaya-villas-bhurban",
             "label": "About the estate"
           },
@@ -52229,6 +52533,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon near Islamabad"
+          },
+          {
             "href": "/bhurban-villa-pricing-guide",
             "label": "Full pricing"
           },
@@ -52522,6 +52830,18 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday venue in Murree"
+          },
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon in Murree"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Murree"
+          },
+          {
             "href": "/destination-wedding-bhurban-murree",
             "label": "Wedding guide"
           },
@@ -52672,6 +52992,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Family reunion venue near Islamabad"
+          },
           {
             "href": "/bhurban-murree-for-families",
             "label": "Full families guide"
@@ -53636,6 +53960,16 @@
         "answer": ""
       },
       {
+        "type": "related",
+        "heading": "Plan a Milestone Birthday",
+        "items": [
+          {
+            "href": "/events/milestone-birthdays",
+            "label": "Milestone birthday venue in Bhurban"
+          }
+        ]
+      },
+      {
         "type": "cta",
         "eyebrow": "How to Book",
         "heading": "Yes — Himalaya Villas accommodates anniversary and birthday milestone celebrations at the Bhurban estate. The private villa model is specifically well-suited to celebratory stays: the setup can be pre-arranged (flowers in the villa, cake at the cedar garden fire, personalised table setup) without the hotel event-planner formality. Coordinate all celebration arrangements via WhatsApp +92 304 567 9000 at the booking stage.",
@@ -53720,6 +54054,14 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon in Murree"
+          },
+          {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Murree"
+          },
           {
             "href": "/destination-wedding-bhurban-murree",
             "label": "Wedding guide"
@@ -55681,6 +56023,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/nikah-wedding-reception",
+            "label": "Nikah venue in Bhurban"
+          },
+          {
             "href": "/extended-family-reunion-bhurban",
             "label": "Family reunion guide"
           },
@@ -56649,6 +56995,14 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Birthday venue in Murree"
+          },
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon stay in Bhurban"
+          },
+          {
             "href": "/presidential-suite-himalaya-villas-bhurban",
             "label": "Himalaya Luxury Villa"
           },
@@ -57550,6 +57904,10 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon stay in Bhurban"
+          },
+          {
             "href": "/bhurban-villa-pricing-guide",
             "label": "Full pricing comparison"
           }
@@ -58321,6 +58679,14 @@
         "heading": "📎  Internal Links",
         "items": [
           {
+            "href": "/events/milestone-birthdays",
+            "label": "Milestone birthday venue in Bhurban"
+          },
+          {
+            "href": "/events/luxury-honeymoon-packages",
+            "label": "Honeymoon near Islamabad"
+          },
+          {
             "href": "/in-villa-dining-bhurban",
             "label": "Full dining guide"
           },
@@ -58561,6 +58927,16 @@
         "answer": ""
       },
       {
+        "type": "related",
+        "heading": "Plan Your Eid Gathering",
+        "items": [
+          {
+            "href": "/events/eid-gatherings-family-reunions",
+            "label": "Eid gathering venue in Bhurban"
+          }
+        ]
+      },
+      {
         "type": "cta",
         "eyebrow": "How to Book",
         "heading": "Planning the Eid weekend at Himalaya Villas: (1) Confirm the Eid date as soon as moon sighting is announced — book within 24 hours of date confirmation; (2) WhatsApp +92 304 567 9000 with dates, family count, and villa preference; (3) Coordinate the Eid meal menu via WhatsApp at booking — seviyan/kheer for Eid morning, Eid lunch/dinner menu; (4) Arrange Eid prayer logistics (Bhurban village mosque is accessible from estate); (5) Plan the cedar garden setup for the Eid gathering evening. Booking lead time: 10-14 weeks minimum for Eid periods.",
@@ -58571,7 +58947,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Eid Al-Fitr at the estate: the dawn Eid prayer before the cedar garden fire, the Eid morning seviyan and kheer at the terrace table, the family dressed for Eid in the private cedar garden. The specific combination of the Eid morning religious observance and the estate setting — the cedar forest visible from the prayer mat position, the kashmiri chai and seviyan on the private terrace after the prayer — is the specific Eid moment that returning guests describe."
+        "text": "Eid Al-Fitr at the estate: the dawn Eid prayer before the cedar garden fire, the Eid morning seviyan and kheer at the terrace table, the family dressed for Eid in the cedar garden. The specific combination of the Eid morning religious observance and the estate setting — the cedar forest visible from the prayer mat position, the kashmiri chai and seviyan on the private terrace after the prayer — is the specific Eid moment that returning guests describe."
       },
       {
         "type": "paragraph",
@@ -58662,10 +59038,6 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
-          {
-            "href": "/events/eid-gatherings-family-reunions",
-            "label": "Eid guide"
-          },
           {
             "href": "/bhurban-murree-trip-planning-timeline",
             "label": "Booking timeline"
@@ -59130,6 +59502,10 @@
         "type": "related",
         "heading": "📎  Internal Links",
         "items": [
+          {
+            "href": "/events/corporate-retreat-packages",
+            "label": "Team offsite venue in Murree"
+          },
           {
             "href": "/corporate-retreat-bhurban-planning-guide",
             "label": "Retreat planning guide"

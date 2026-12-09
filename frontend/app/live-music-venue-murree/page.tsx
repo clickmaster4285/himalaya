@@ -98,7 +98,7 @@ const faqSchema = {
       name: "How many guests can a private estate in Bhurban host for a music evening?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Estate scale in Bhurban is modest. Himalaya Villas has 22 rooms across 3 villas and 4 apartments, at up to three guests per room, which sleeps about 60 to 70 overnight guests, musicians included. Wedding-scale functions of several hundred need a marquee and lawn instead.",
+        text: "Estate scale in Bhurban is modest. Himalaya Villas has 22 rooms across 3 villas, 3 apartments and a separate apartment, at up to three guests per room, which sleeps about 60 to 70 overnight guests, musicians included. Wedding-scale functions of several hundred need a marquee and lawn instead.",
       },
     },
     {
@@ -1018,7 +1018,7 @@ export default function LiveMusicVenuePage() {
           <div className="space-y-4">
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
               Himalaya Villas, at Mohra Iswal near Kashmiri Bazar in Bhurban, is
-              a property that can work this way. It is a private cedar estate of
+              a property that can work this way. It is a cedar estate of
               22 rooms across 3 villas, 3 apartments and a separate apartment —
               including Rakaposhi Villa with five executive rooms, Himalaya
               Luxury Villa with four bedrooms, and the two-bedroom Himalaya
@@ -1208,7 +1208,7 @@ export default function LiveMusicVenuePage() {
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
                 Estate scale in Bhurban is modest. Himalaya Villas has 22 rooms
-                across 3 villas and 4 apartments, at up to three guests per
+                across 3 villas, 3 apartments and a separate apartment, at up to three guests per
                 room, which sleeps about 60 to 70 overnight guests, musicians
                 included. Wedding-scale functions of several hundred need a
                 marquee and lawn instead.

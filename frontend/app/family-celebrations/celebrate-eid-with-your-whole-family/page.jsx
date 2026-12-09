@@ -23,7 +23,7 @@ const heroSlides = [
 const celebrationSpaces = [
     {
         title: "Full Estate",
-        text: "All 22 rooms across 3 villas and 4 apartments for 60 to 70 overnight guests, with private gardens, at PKR 229,000 per night. Perfect for extended family gatherings and Eid feasts.",
+        text: "All 22 rooms across 3 villas, 3 apartments and a separate apartment for 60 to 70 overnight guests, with private gardens, at PKR 229,000 per night. Perfect for extended family gatherings and Eid feasts.",
         icon: Home,
     },
     {

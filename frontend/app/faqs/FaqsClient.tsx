@@ -124,7 +124,7 @@ const CATEGORIES: Category[] = [
       },
       {
         question: "What room types are available at premium Bhurban resorts?",
-        answer: "Himalaya Villas offers 22 rooms across 3 villas and 4 apartments: individual luxury and executive rooms (up to 3 guests per room), the Himalaya Apartment (2 bedrooms), the Rakaposhi Villa (5 executive rooms) and the Himalaya Luxury Villa (4 bedrooms with private gardens). Rooms, suites, whole villas or the full estate can be booked, and multiple groups and families can stay at the same time. All villas include private balconies or terraces, premium furnishings, en-suite bathrooms, climate control, and daily housekeeping. Specific villa details are available via our website or by contacting our reservations team.",
+        answer: "Himalaya Villas offers 22 rooms across 3 villas, 3 apartments and a separate apartment: individual luxury and executive rooms (up to 3 guests per room), the Himalaya Apartment (2 bedrooms), the Rakaposhi Villa (5 executive rooms) and the Himalaya Luxury Villa (4 bedrooms with private gardens). Rooms, suites, whole villas or the full estate can be booked, and multiple groups and families can stay at the same time. All villas include private balconies or terraces, premium furnishings, en-suite bathrooms, climate control, and daily housekeeping. Specific villa details are available via our website or by contacting our reservations team.",
         cta: "View villa options and check availability — WhatsApp: +92 304 567 9000"
       }
     ]

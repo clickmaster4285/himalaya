@@ -21,7 +21,7 @@ export default function BookingHero() {
           </h1>
 
           <p className="mt-8 text-[14px] md:text-[15px] text-white/80 leading-relaxed font-light">
-            Pakistan's most exclusive private mountain estate. 22 rooms across 3 villas and 4 apartments, perched
+            Pakistan's most exclusive private mountain estate. 22 rooms across 3 villas, 3 apartments and a separate apartment, perched
             above the pine forests of Bhurban — 60 kilometres from Islamabad, a world
             apart from everything else. Book hotels in Murree the way they were meant to
             be experienced.

@@ -38,7 +38,7 @@ const highlights = [
   {
     icon: <MapPin className="h-5 w-5" />,
     title: "Scenic mountain backdrop",
-    text: "A private estate view that elevates every ceremony photo and video.",
+    text: "A hillside estate view that elevates every ceremony photo and video.",
   },
   {
     icon: <Users className="h-5 w-5" />,

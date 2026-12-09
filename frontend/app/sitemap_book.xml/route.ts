@@ -2,7 +2,7 @@ import { getSiteOrigin } from "@/lib/seo/site-config";
 import { getCmsSitemapEntries } from "@/lib/seo/cms-sitemap";
 import { withoutDeletedPaths } from "@/lib/erp-deleted-pages-server";
 
-const DEFAULT_LASTMOD = "2026-07-31";
+const DEFAULT_LASTMOD = "2026-12-09";
 
 export const revalidate = 300;
 

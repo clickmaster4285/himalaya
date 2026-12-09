@@ -49,12 +49,7 @@ const BLOG_CUSTOM_SCHEMA: Record<string, Record<string, unknown>> = {
           { "@type": "Thing", name: "Apartment" },
           { "@type": "Thing", name: "Villa" },
         ],
-        mentions: {
-          "@type": "Resort",
-          "@id": "https://himalayavillas.com/#resort",
-          name: "Himalaya Villas and Resort",
-          url: "https://himalayavillas.com/",
-        },
+        mentions: { "@id": "https://himalayavillas.com/#resort" },
       },
       {
         "@type": "WebPage",
@@ -167,12 +162,6 @@ const BLOG_CUSTOM_SCHEMA: Record<string, Record<string, unknown>> = {
             item: "https://himalayavillas.com/blogs/what-is-accommodation/",
           },
         ],
-      },
-      {
-        "@type": "Resort",
-        "@id": "https://himalayavillas.com/#resort",
-        name: "Himalaya Villas and Resort",
-        url: "https://himalayavillas.com/",
       },
       {
         "@type": "WebSite",

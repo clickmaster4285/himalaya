@@ -4,7 +4,7 @@ import { withoutDeletedPaths } from "@/lib/erp-deleted-pages-server";
 import { getArticleSitemapRouteDefs } from "@/lib/seo/sitemap-routes";
 import { getAllVillaSlugsForSitemap } from "@/lib/seo/fetch-villa-slugs";
 
-const DEFAULT_LASTMOD = "2026-04-19";
+const DEFAULT_LASTMOD = "2026-12-09";
 
 export const revalidate = 300;
 

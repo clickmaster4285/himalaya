@@ -166,27 +166,13 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Hotel",
-      "@id": `${SITE}/#hotel`,
-      name: "Himalaya Villas and Resort",
-      url: `${SITE}/`,
-      description:
-        "Himalaya Villas and Resort provides short-stay accommodation in Bhurban, Murree.",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Bhurban",
-        addressRegion: "Punjab",
-        addressCountry: "PK",
-      },
-    },
-    {
       "@type": "CollectionPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
       name: "Villas in Murree for Short Stays at Himalaya Villas and Resort",
       description: META_DESCRIPTION,
       isPartOf: { "@id": `${SITE}/accommodations#webpage` },
-      about: { "@id": `${SITE}/#hotel` },
+      about: { "@id": `${SITE}/#resort` },
       mainEntity: { "@id": `${PAGE_URL}#villa-list` },
       breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
       hasPart: { "@id": `${PAGE_URL}#faq` },
@@ -196,7 +182,7 @@ const jsonLd = {
       "@id": `${SITE}/accommodations#webpage`,
       url: `${SITE}/accommodations`,
       name: "Accommodations at Himalaya Villas and Resort",
-      about: { "@id": `${SITE}/#hotel` },
+      about: { "@id": `${SITE}/#resort` },
     },
     {
       "@type": "ItemList",

@@ -2,6 +2,7 @@ import type { Villa } from "@/lib/villa-types";
 import { SITE_CONTACT } from "@/lib/site-contact";
 import { absoluteUrl } from "@/lib/seo/site-config";
 import type { JsonLdScript } from "@/lib/seo/himalaya-schema";
+import { RESORT_REF } from "@/lib/seo/resort-schema";
 import { getValidImageSrc } from "@/lib/image-utils";
 
 export function buildVillaVacationRentalJsonLd(villa: Villa): JsonLdScript {
@@ -15,6 +16,7 @@ export function buildVillaVacationRentalJsonLd(villa: Villa): JsonLdScript {
       "@context": "https://schema.org",
       "@type": "VacationRental",
       "@id": `${url}#villa`,
+      containedInPlace: RESORT_REF,
       name: villa.title,
       description: villa.description,
       url,

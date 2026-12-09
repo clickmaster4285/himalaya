@@ -85,7 +85,7 @@ const Footer = () => {
           className="font-display text-[30px] md:text-[60px] lg:text-[90px] tracking-[0.2em] uppercase whitespace-nowrap translate-y-6 md:translate-y-10"
           style={{ color: "hsl(0 0% 100% / 0.04)" }}
         >
-          Himalaya Villas & Resorts
+          Himalaya Villas and Resort
         </span>
       </div>
       <div className="relative max-w-7xl mx-auto">
@@ -97,7 +97,7 @@ const Footer = () => {
               className="inline-block font-display font-bold text-[13px] md:text-[14px] tracking-[0.15em] uppercase mb-4 hover:opacity-90 whitespace-nowrap"
               style={{ color: GOLD }}
             >
-              Himalaya Villas & Resorts
+              Himalaya Villas and Resort
             </Link>
             <p className="max-w-full sm:max-w-[420px] text-sm leading-6 font-body" style={{ color: "hsl(0 0% 100% / 0.5)" }}>
               A sanctuary of luxury nestled in the Himalayas. Experience breathtaking
@@ -112,7 +112,7 @@ const Footer = () => {
                   href={s.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`Himalaya Villas & Resorts ${s.label}`}
+                  aria-label={`Himalaya Villas and Resort ${s.label}`}
                   className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/25 text-white/80 transition hover:border-white/60 hover:text-white"
                 >
                   <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden="true">
@@ -181,7 +181,7 @@ const Footer = () => {
             className="text-xs font-body"
             style={{ color: "hsl(0 0% 100% / 0.35)" }}
           >
-            Himalaya Villas & Resorts 2026. All rights reserved.
+            Himalaya Villas and Resort 2026. All rights reserved.
           </p>
           <Link
             href="/sitemap_index.xml"

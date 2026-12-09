@@ -26,7 +26,7 @@ const baseMetadata: Metadata = createPageMetadata({
     "Host weddings, corporate events & celebrations at Himalaya Villas, Bhurban. Scenic mountain venues, indoor-outdoor spaces & full event support.",
   path: "/events",
   keywords: [
-    "events Himalaya Villas & Resorts",
+    "events Himalaya Villas and Resort",
     "wedding venues Bhurban",
     "nikah venue Murree",
     "destination events Pakistan",
@@ -38,7 +38,7 @@ const highlights = [
   {
     icon: <MapPin className="h-5 w-5" />,
     title: "Scenic mountain backdrop",
-    text: "A private estate view that elevates every ceremony photo and video.",
+    text: "A hillside estate view that elevates every ceremony photo and video.",
   },
   {
     icon: <Users className="h-5 w-5" />,
@@ -171,7 +171,7 @@ const eventSections = [
         id: 16,
         title: "Conferences & Seminars",
         description: "Professional setup with presentation zones and hospitality.",
-        badge: "Cooperate",
+        badge: "Corporate",
         slug: "conferences-seminars",
       },
       {
@@ -291,13 +291,6 @@ const eventSections = [
         slug: "yoga-meditation-retreats",
       },
       {
-        id: 33,
-        title: "Spa & Relaxation Escapes",
-        description: "In-villa relaxation for the group in residence. Camps and healing courses are not a standing service.",
-        badge: "Relax",
-        slug: "spa-relaxation-escapes",
-      },
-      {
         id: 36,
         title: "Luxury Honeymoon Packages",
         description: "Private and romantic stays with premium amenities.",
@@ -339,10 +332,18 @@ const process = [
 const eventsJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  name: "Events and Experiences at Himalaya Villas & Resorts",
+  name: "Events and Experiences at Himalaya Villas and Resort",
   description: "Luxury destination events and wedding experiences in Bhurban",
   url: absoluteUrl("/events"),
 };
+
+const mostBooked = [
+  { href: "/events/nikah-wedding-reception", title: "Nikah & Wedding Reception", text: "Nikah venue in Bhurban, Murree" },
+  { href: "/events/corporate-retreat-packages", title: "Corporate Retreats", text: "Corporate retreat venue near Islamabad" },
+  { href: "/events/luxury-honeymoon-packages", title: "Honeymoon Stays", text: "Honeymoon stay in Bhurban, Murree" },
+  { href: "/events/milestone-birthdays", title: "Milestone Birthdays", text: "Birthday venue near Islamabad" },
+  { href: "/events/eid-gatherings-family-reunions", title: "Eid Gatherings", text: "Eid and family reunion venue" },
+];
 
 export default function EventsPage() {
 
@@ -353,7 +354,7 @@ export default function EventsPage() {
      {/* Hero Section - Left Aligned with Card Width */}
 {/* Hero Section - Left aligned content with form on right */}
 <section className="relative min-h-[780px] w-full overflow-hidden">
-  <EventsHeroSlider alt="Luxury events at Himalaya Villas & Resorts" priority />
+  <EventsHeroSlider alt="Luxury events at Himalaya Villas and Resort" priority />
   <div className="absolute inset-0 bg-black/50" aria-hidden="true" />
 
   <Navbar />
@@ -365,6 +366,26 @@ export default function EventsPage() {
 </section>
 
 
+
+      <section aria-labelledby="most-booked-heading" className="border-b border-[#e8dfcf] bg-white py-10">
+        <div className="mx-auto max-w-7xl px-6">
+          <h2 id="most-booked-heading" className="mb-5 text-center text-sm font-semibold uppercase tracking-[0.16em] text-neutral-800">
+            Most booked
+          </h2>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+            {mostBooked.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="rounded-xl border border-neutral-200 bg-[#faf7f1] p-4 text-center transition hover:-translate-y-0.5 hover:border-[#d8c093] hover:shadow-md"
+              >
+                <span className="block text-sm font-semibold text-neutral-900">{item.title}</span>
+                <span className="mt-1 block text-xs text-neutral-600">{item.text}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <section className="bg-[#faf7f1] py-16 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-6 px-6 md:grid-cols-3">

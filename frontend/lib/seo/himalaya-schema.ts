@@ -79,8 +79,8 @@ function defaults(): Required<
 > &
   Pick<HimalayaJsonLdConfig, "searchUrlTemplate"> {
   return {
-    organizationName: "Himalaya Villas & Resorts",
-    siteName: "Himalaya Villas & Resorts",
+    organizationName: "Himalaya Villas and Resort",
+    siteName: "Himalaya Villas and Resort",
     telephone: SITE_CONTACT.phoneDisplay,
     bookingPath: "/book",
     contactPath: "/contact",

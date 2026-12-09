@@ -62,7 +62,7 @@ const GALLERY: { file: string; full: number; h: number; alt: string; cap: string
 ];
 
 const FAQS: [string, string][] = [
-  ["How far is Bhurban from Islamabad, and how long is the journey?", "Roughly 50 kilometres by the Murree Expressway — about an hour and twenty minutes by car on a clear weekday morning. Coaches take longer on the climb, and so do weekends, public holidays and snow; our sample day itinerary allows two hours each way."],
+  ["How far is Bhurban from Islamabad, and how long is the journey?", "Roughly 50 kilometres by the Murree Expressway — about an hour and twenty minutes by car on a clear weekday morning. Coaches take longer on the climb, and so do weekends, public holidays and snow; our sample day itinerary allows extra time each way."],
   ["How many students can stay overnight?", "The property sleeps 60 to 70 people across its 22 rooms, up to three to a room. Villas and apartments can be allocated between boys, girls and staff on request."],
   ["How many students can come for a day trip?", "Day-trip numbers are agreed per booking. Tell us your expected headcount when you ask for a plan and we will confirm in writing what we can host on your date."],
   ["What is included?", "A day excursion includes lunch, the lawns and terraces, on-site games and a guided walk on the nearby forest trail. The evening programme adds a barbecue dinner and a bonfire; the overnight stay adds accommodation and breakfast. Transport is not included."],
@@ -137,7 +137,7 @@ export default function SchoolTripsPage() {
             <div><b>22 rooms</b><span>60–70 overnight across villas and apartments</span></div>
             <div><b>1 hr 20 min</b><span>from Islamabad by car, clear weekday morning</span></div>
             <div><b>Halal kitchen</b><span>multi-cuisine meals to your timetable</span></div>
-            <div><b>4.7 on Google</b><span>from more than 230 guest reviews</span></div>
+            <div><b>4.8 on Google</b><span>from more than 270 guest reviews</span></div>
           </div>
         </div>
 
@@ -291,7 +291,7 @@ export default function SchoolTripsPage() {
                     <tr><td>5:00 pm</td><td>Back at school</td></tr>
                   </tbody>
                 </table>
-                <footer>Allows about two hours each way for a coach, including the climb. Schools further away should start earlier or choose the evening or overnight format; in October and November, leave earlier still.</footer>
+                <footer>Allows extra time each way for a coach, including the climb. Schools further away should start earlier or choose the evening or overnight format; in October and November, leave earlier still.</footer>
               </article>
               <article className="itin">
                 <header><span>Illustrative — confirmed per booking</span><h3>Overnight stay</h3></header>

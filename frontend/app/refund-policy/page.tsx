@@ -8,15 +8,15 @@ import { withEditedPageSeo } from "@/lib/erp-edits";
 const refundSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Refund Policy | Himalaya Villas & Resort",
-  "description": "Refund Policy for Himalaya Villas & Resorts - Learn about our cancellation and refund terms.",
+  "name": "Refund Policy | Himalaya Villas and Resort",
+  "description": "Refund Policy for Himalaya Villas and Resort - Learn about our cancellation and refund terms.",
   "url": "https://himalayavillas.com/refund-policy",
   "dateModified": "2024-01-01"
 };
 
 const baseMetadata: Metadata = createPageMetadata({
-  title: "Refund Policy | Himalaya Villas & Resort",
-  description: "Refund Policy for Himalaya Villas & Resorts. Cancellation and refund terms for a stay.",
+  title: "Refund Policy | Himalaya Villas and Resort",
+  description: "Refund Policy for Himalaya Villas and Resort. Cancellation and refund terms for a stay.",
   path: "/refund-policy",
   appendSiteBrand: false,
 });
@@ -74,7 +74,7 @@ export default function RefundPolicyPage() {
                 Modification of Bookings
               </h2>
               <p>
-                Date modifications are subject to availability and may incur a fee of PKR 5,000 for changes made within 
+                Date modifications are subject to availability and may incur a change fee for changes made within
                 3 days of the original check-in date. Modifications requested 7 or more days in advance are free of charge 
                 based on availability.
               </p>

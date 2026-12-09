@@ -25,9 +25,9 @@ import VirtualTourSection from "@/components/VirtualTourSection";
 import ArchGallery from "@/components/ArchGallery";
 import VerticalGallerySection from "@/components/VerticalGallerySection";
 const baseMetadata: Metadata = createPageMetadata({
-  title: "Himalaya Villas & Resorts in Bhurban, Murree",
+  title: "Himalaya Villas and Resort in Bhurban, Murree",
   description:
-    "Enjoy a comfortable stay at Himalaya Villas & Resorts in Bhurban, Murree. Choose from rooms, suites, apartments and private villas. Book Now!",
+    "Enjoy a comfortable stay at Himalaya Villas and Resort in Bhurban, Murree. Choose from rooms, suites, apartments and private villas. Book Now!",
   path: "/",
   ogImage: "/assets/gallery-exterior.jpg",
     keywords: [

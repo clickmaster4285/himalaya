@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const baseMetadata: Metadata = {
-  title: "Corporate Hotels in Murree and Bhurban | Himalaya Villas & Resort",
+  title: "Corporate Hotels in Murree and Bhurban | Himalaya Villas and Resort",
   description: "Corporate hotels in Murree Bhurban for business meetings, conferences, and corporate retreats. Premium facilities, conference rooms, team building activities at Himalaya Villas. Book your corporate event.",
   keywords: "corporate hotels Murree, business hotels Bhurban, corporate retreats Murree, conference facilities Bhurban, business meetings Murree Hills, team building Pakistan, corporate events Himalaya Villas",
   openGraph: {

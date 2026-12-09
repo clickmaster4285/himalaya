@@ -15,7 +15,7 @@ import { withEditedPageSeo } from "@/lib/erp-edits";
 export const dynamic = "force-dynamic";
 
 const baseMetadata: Metadata = createPageMetadata({
-  title: "Virtual Tour - Himalaya Villas & Resorts Bhurban Murree",
+  title: "Virtual Tour - Himalaya Villas and Resort Bhurban Murree",
   description:
     "Take a virtual tour of Himalaya Villas in Bhurban, Murree—explore luxury suites, mountain views & private terraces online before you book your stay.",
   path: "/virtual-tour",
@@ -90,7 +90,7 @@ export default async function ExperiencePage() {
                 <div className="relative aspect-[4/3] w-full">
                   <Image
                     src={symphonyImg}
-                    alt="Himalaya Villas & Resorts philosophy interior design"
+                    alt="Himalaya Villas and Resort philosophy interior design"
                     fill
                     sizes="(max-width: 640px) 90vw, (max-width: 1024px) 80vw, 520px"
                     className="object-cover"
@@ -103,7 +103,7 @@ export default async function ExperiencePage() {
             {/* Text Content */}
             <div className="order-1 lg:order-2 text-center lg:text-left">
               <p className="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-neutral-500">
-                Himalaya Villas & Resorts
+                Himalaya Villas and Resort
               </p>
               <h2 className="mt-3 sm:mt-4 md:mt-5 font-display text-2xl sm:text-3xl md:text-4xl text-neutral-900 leading-tight">
                 A Symphony of <span className="italic text-[#c9a55b]">Nature</span> &amp;{" "}
@@ -166,11 +166,11 @@ export default async function ExperiencePage() {
         </div>
       </section>
 
-      {/* Pool / Rating Section */}
+      {/* Rating Section */}
       {/* <section className="relative h-[320px] sm:h-[380px] md:h-[480px] lg:h-[560px] overflow-hidden">
         <Image 
           src={poolImg} 
-          alt="Luxury pool experience" 
+          alt="Private villa at Himalaya Villas" 
           fill 
           sizes="100vw" 
           className="object-cover object-center" 

@@ -75,10 +75,10 @@ function Snow({ density = "normal" }: { density?: "light" | "normal" | "heavy" }
 }
 
 const stats = [
-  { k: "12", l: "Private Villas", icon: MountainSnow },
+  { k: "3", l: "Private Villas", icon: MountainSnow },
   { k: "6,500 ft", l: "Bhurban Elevation", icon: MapPin },
   { k: "Dec–Feb", l: "Peak Snowfall", icon: Snowflake },
-  { k: "4.9★", l: "Guest Rating", icon: Star },
+  { k: "4.8★", l: "Google Rating", icon: Star },
 ];
 
 const amenities = [
@@ -204,7 +204,7 @@ export default function WinterVillasClient({ villas }: { villas: Villa[] }) {
       </h2>
       <p className="mt-4 text-[color:var(--navy)]/70">
         Each villa is fully private — no shared corridors, no lobbies, no
-        other guests. Just your group, the snow, and the ridgeline.
+        other guests inside your villa. Just your group, the snow, and the ridgeline.
       </p>
     </div>
 

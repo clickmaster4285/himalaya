@@ -111,7 +111,7 @@ const retirementPackages = [
 
 const retirementBenefits = [
     "Elegant, dignified settings befitting a career celebration",
-    "Flexible spaces from intimate to grand (20-120 guests)",
+    "Flexible spaces from intimate to grand, matched to your guest count",
     "Custom tribute videos and slideshow capabilities",
     "Professional AV for speeches and presentations",
     "Dedicated event coordinator throughout the celebration",

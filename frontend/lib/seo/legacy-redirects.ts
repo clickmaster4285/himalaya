@@ -23,8 +23,19 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
   { source: "/events/live-band-performances", destination: "/events/private-musical-concerts", permanent: true },
   { source: "/events/team-building-retreats", destination: "/events/corporate-retreat-packages", permanent: true },
   { source: "/events/digital-detox-experiences", destination: "/events/yoga-meditation-retreats", permanent: true },
-  { source: "/events/health-fitness-camps", destination: "/events/spa-relaxation-escapes", permanent: true },
-  { source: "/events/holistic-healing-programs", destination: "/events/spa-relaxation-escapes", permanent: true },
+  { source: "/events/health-fitness-camps", destination: "/experience", permanent: true },
+  { source: "/events/holistic-healing-programs", destination: "/experience", permanent: true },
+  // Spa pages removed: spa treatments are not offered.
+  { source: "/events/spa-relaxation-escapes", destination: "/experience", permanent: true },
+  { source: "/mountain-spa-bhurban", destination: "/experience", permanent: true },
+  { source: "/in-villa-spa-bhurban", destination: "/experience", permanent: true },
+  // Placeholder villa units that never existed.
+  { source: "/villas/alpine-family-lodge", destination: "/accommodations", permanent: true },
+  { source: "/villas/presidential-suite", destination: "/accommodations", permanent: true },
+  { source: "/villas/himalayan-penthouse", destination: "/accommodations", permanent: true },
+  { source: "/villas/garden-villa-retreat", destination: "/accommodations", permanent: true },
+  { source: "/villas/sunset-suite", destination: "/accommodations", permanent: true },
+  { source: "/villas/serene-valley-cabin", destination: "/accommodations", permanent: true },
   // Standalone pages and posts consolidated into their event pages / canonical post.
   { source: "/corporate-retreats", destination: "/events/corporate-retreat-packages", permanent: true },
   { source: "/corporate-hotels-murree-bhurban", destination: "/events/conferences-seminars", permanent: true },
@@ -37,6 +48,21 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
 export const legacyRedirects301: { source: string; destination: string; statusCode: 301 }[] = [
   { source: "/booking", destination: "/book", statusCode: 301 },
   { source: "/experiences", destination: "/experience", statusCode: 301 },
+  // Section 9.2: old pages merged into the main event pages.
+  { source: "/weddings/nikkah-and-wedding-celebrations-in-the-hills", destination: "/events/nikah-wedding-reception", statusCode: 301 },
+  { source: "/milestone-birthday-bhurban", destination: "/events/milestone-birthdays", statusCode: 301 },
+  { source: "/family-celebrations/celebrate-your-milestone-moment", destination: "/events/milestone-birthdays", statusCode: 301 },
+  { source: "/eid-holiday-package-bhurban-murree", destination: "/events/eid-gatherings-family-reunions", statusCode: 301 },
+  { source: "/eid-ul-adha-bhurban", destination: "/events/eid-gatherings-family-reunions", statusCode: 301 },
+  { source: "/family-celebrations/celebrate-eid-with-your-whole-family", destination: "/events/eid-gatherings-family-reunions", statusCode: 301 },
+  // Section 9.1: school and group trips are no longer offered on the site.
+  { source: "/school-trips", destination: "/events", statusCode: 301 },
+  { source: "/murree-school-group-bhurban", destination: "/events", statusCode: 301 },
+  { source: "/islamabad-international-school-bhurban", destination: "/events", statusCode: 301 },
+  { source: "/pakistan-school-leadership-retreat", destination: "/events", statusCode: 301 },
+  { source: "/pakistan-private-schools-mountain-retreat", destination: "/events", statusCode: 301 },
+  { source: "/environmental-education-bhurban-field-trip", destination: "/events", statusCode: 301 },
+  { source: "/friends-trip-bhurban-murree", destination: "/accommodations", statusCode: 301 },
 ];
 
 const REDIRECT_SOURCES = new Set(

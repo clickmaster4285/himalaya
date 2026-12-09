@@ -3,7 +3,7 @@ import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const baseMetadata: Metadata = createPageMetadata({
-  title: "Walima and Wedding Dinner | Himalaya Villas & Resort",
+  title: "Walima and Wedding Dinner | Himalaya Villas and Resort",
   description: "Experience a refined walima and wedding dinner in Bhurban. We provide luxury dining and protocol for a perfect walima and wedding dinner.",
   path: "/weddings/walima-and-wedding-dinner",
 });

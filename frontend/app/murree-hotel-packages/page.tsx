@@ -54,59 +54,49 @@ export default function MurreeHotelPackagesPage() {
   const hotelPackages = [
     {
       id: "weekend",
-      name: "Weekend Escape Package",
-      description: "Perfect 2-day weekend getaway with accommodation, meals, and activities for couples and small families.",
-      price: "45,000",
-      originalPrice: "65,000",
-      duration: "2 Nights",
+      name: "Weekend Escape",
+      description: "A weekend in a Luxury room for couples, with breakfast for two included each morning.",
+      price: "27,000",
+      duration: "Per night",
       image: "/assets/gallery-exterior.jpg",
       features: [
-        "2 Nights Luxury Accommodation",
-        "Daily Breakfast & Dinner",
-        "Guided Nature Walk",
-        "Bonfire Evening",
-        "Welcome Drinks",
-        "Late Checkout"
+        "Luxury Room",
+        "Breakfast for Two Included",
+        "Mountain Views",
+        "Extra Guests PKR 1,200 Each"
       ],
       icon: <Sunset className="w-6 h-6" />,
-      includes: "2 Adults",
+      includes: "Up to 3 Guests",
       bestFor: "Couples & Small Families"
     },
     {
       id: "family",
-      name: "Family Fun Package",
-      description: "Complete family vacation package with kids activities, family dining, and entertainment for all ages.",
-      price: "85,000",
-      originalPrice: "120,000",
-      duration: "3 Nights",
+      name: "Family Stay",
+      description: "The 2-bedroom Himalaya Apartment for small families, with breakfast for two included with every room.",
+      price: "60,000",
+      duration: "Per night",
       image: "/assets/blog-family-tour-featured-banner.png",
       features: [
-        "3 Nights Family Villa",
-        "All Meals Included",
-        "Kids Club Activities",
-        "Family Game Night",
-        "Mountain Picnic",
-        "Airport Transfer"
+        "Himalaya Apartment, 2 Bedrooms",
+        "Breakfast for Two per Room",
+        "Up to 3 Guests per Room",
+        "Outdoor Cinema on the Estate"
       ],
       icon: <Users className="w-6 h-6" />,
-      includes: "2 Adults + 2 Kids",
+      includes: "Up to 3 Guests per Room",
       bestFor: "Families with Children"
     },
     {
       id: "honeymoon",
-      name: "Honeymoon Paradise Package",
-      description: "Romantic honeymoon package with luxury suite, private dining, spa treatments, and romantic experiences.",
-      price: "125,000",
-      originalPrice: "180,000",
-      duration: "3 Nights",
+      name: "Honeymoon Stay",
+      description: "A Luxury room for newlyweds, with breakfast for two included. Ask on WhatsApp about adding a private dinner or bonfire.",
+      price: "27,000",
+      duration: "Per night",
       image: "/assets/villa-honeymoon-real.jpg",
       features: [
-        "3 Nights Honeymoon Suite",
-        "Candlelight Dinners",
-        "Couples Spa Treatment",
-        "Romantic Room Setup",
-        "Photography Session",
-        "Welcome Cake & Chocolates"
+        "Luxury Room",
+        "Breakfast for Two Included",
+        "Mountain Views"
       ],
       icon: <Heart className="w-6 h-6" />,
       includes: "2 Adults",
@@ -114,63 +104,52 @@ export default function MurreeHotelPackagesPage() {
     },
     {
       id: "corporate",
-      name: "Corporate Retreat Package",
-      description: "All-inclusive corporate package with meeting facilities, team activities, and executive accommodation.",
-      price: "180,000",
-      originalPrice: "250,000",
-      duration: "2 Nights",
+      name: "Corporate Retreat",
+      description: "The Rakaposhi Villa (5 executive rooms) plus our conference hall. For larger teams, book the full estate at PKR 229,000 per night.",
+      price: "70,000",
+      duration: "Per night + hall PKR 30,000/day",
       image: "/assets/conference1.webp",
       features: [
-        "2 Nights Executive Suites",
-        "Meeting Room Access",
-        "Team Building Activities",
-        "All Meals & Coffee",
-        "Presentation Equipment",
-        "Business Center Access"
+        "Rakaposhi Villa, 5 Executive Rooms",
+        "Conference Hall PKR 30,000 per Day",
+        "Breakfast for Two per Room",
+        "Outdoor Cinema on the Estate"
       ],
       icon: <Shield className="w-6 h-6" />,
-      includes: "10-15 People",
+      includes: "Up to 3 Guests per Room",
       bestFor: "Corporate Teams"
     },
     {
       id: "adventure",
-      name: "Adventure Seeker Package",
-      description: "Action-packed adventure package with hiking, outdoor activities, and nature experiences for thrill-seekers.",
-      price: "65,000",
-      originalPrice: "90,000",
-      duration: "3 Nights",
+      name: "Explorer Stay",
+      description: "An Executive room as a base for exploring Bhurban and Murree, about 1 hour 20 minutes from Islamabad.",
+      price: "16,000",
+      duration: "Per night",
       image: "/assets/blog-bhurban-forest-nature-walk.png",
       features: [
-        "3 Nights Adventure Lodge",
-        "Guided Mountain Trek",
-        "Bonfire & BBQ Night",
-        "Adventure Sports",
-        "Nature Photography",
-        "Equipment Provided"
+        "Executive Room",
+        "Breakfast for Two Included",
+        "Up to 3 Guests"
       ],
       icon: <TreePine className="w-6 h-6" />,
-      includes: "2-4 Adults",
+      includes: "Up to 3 Guests",
       bestFor: "Adventure Enthusiasts"
     },
     {
       id: "wellness",
-      name: "Wellness & Spa Package",
-      description: "Relaxing wellness package with spa treatments, yoga sessions, healthy meals, and meditation activities.",
-      price: "95,000",
-      originalPrice: "130,000",
-      duration: "3 Nights",
+      name: "Large Family Stay",
+      description: "The Himalaya Luxury Villa: 4 bedrooms with private gardens, breakfast for two included with every room.",
+      price: "99,000",
+      duration: "Per night",
       image: "/assets/gallery-sunlight.jpg",
       features: [
-        "3 Nights Spa Suite",
-        "Daily Spa Treatment",
-        "Yoga & Meditation",
-        "Healthy Gourmet Meals",
-        "Wellness Consultation",
-        "Fitness Center Access"
+        "Himalaya Luxury Villa, 4 Bedrooms",
+        "Private Gardens",
+        "Breakfast for Two per Room"
       ],
       icon: <Sparkles className="w-6 h-6" />,
-      includes: "2 Adults",
-      bestFor: "Wellness Seekers"
+      includes: "Up to 3 Guests per Room",
+      bestFor: "Large Families"
     }
   ];
 
@@ -178,21 +157,21 @@ export default function MurreeHotelPackagesPage() {
     {
       title: "Summer Special",
       description: "Beat the heat with our summer package including extra activities and extended stay options.",
-      discount: "25% OFF",
+      discount: "From PKR 16,000/night",
       valid: "June - August",
       image: "/assets/dining-outdoor.jpg"
     },
     {
       title: "Winter Wonderland",
       description: "Experience magical winter with snow activities, hot beverages, and cozy fireplace evenings.",
-      discount: "30% OFF",
+      discount: "From PKR 16,000/night",
       valid: "December - February",
       image: "/assets/murree-snowy-peaks.jpg"
     },
     {
       title: "Spring Blossom",
       description: "Enjoy spring flowers and pleasant weather with special outdoor activities and nature walks.",
-      discount: "20% OFF",
+      discount: "From PKR 16,000/night",
       valid: "March - May",
       image: "/assets/gallery-reflection.jpg"
     }
@@ -207,7 +186,7 @@ export default function MurreeHotelPackagesPage() {
     },
     {
       name: "Ayesha & Omar",
-      text: "Our honeymoon package exceeded expectations! The romantic setup, spa treatments, and private dining were absolutely magical.",
+      text: "Our honeymoon package exceeded expectations! The romantic setup, bonfire evening, and private dining were absolutely magical.",
       rating: 5,
       package: "Honeymoon Paradise Package"
     },
@@ -316,10 +295,10 @@ export default function MurreeHotelPackagesPage() {
       {/* Stats */}
       <div className="mt-16 grid grid-cols-2 gap-8 border-t border-white/15 pt-10 md:grid-cols-4">
         {[
-          ["15+", "Luxury Villas"],
+          ["22", "Rooms"],
           ["24/7", "Concierge"],
-          ["100%", "Private Stay"],
-          ["4.9★", "Guest Rating"],
+          ["3", "Private Villas"],
+          ["4.8★", "Google Rating"],
         ].map(([value, label]) => (
           <div key={label} className="text-center">
             <div className="text-3xl font-light text-[#c9a55b]">

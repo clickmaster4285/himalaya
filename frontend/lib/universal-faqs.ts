@@ -6,11 +6,11 @@ export type UniversalFaq = {
 export const UNIVERSAL_FAQS: UniversalFaq[] = [
   {
     q: "What is special in Bhurban?",
-    a: "Bhurban sits high in the Murree Hills with pine forests, cool climate, and panoramic mountain views. Its biggest advantage is premium privacy close to Islamabad. Himalaya Villas & Resorts offers a private villa-style experience instead of crowded hotel-floor travel. For bookings and personalized arrangements, contact us on WhatsApp: +92 304 567 9000.",
+    a: "Bhurban sits high in the Murree Hills with pine forests, cool climate, and panoramic mountain views. Its biggest advantage is premium privacy close to Islamabad. Himalaya Villas and Resort offers a private villa-style experience instead of crowded hotel-floor travel. For bookings and personalized arrangements, contact us on WhatsApp: +92 304 567 9000.",
   },
   {
     q: "What is Bhurban known for?",
-    a: "Bhurban is known for scenic hill landscapes, cooler weather, and premium mountain stays in the Murree region. Travelers choose it for family trips, couple escapes, and curated private retreats away from city pressure. Himalaya Villas & Resorts is known for private accommodation and tailored guest support. Enquire on WhatsApp: +92 304 567 9000.",
+    a: "Bhurban is known for scenic hill landscapes, cooler weather, and premium mountain stays in the Murree region. Travelers choose it for family trips, couple escapes, and curated private retreats away from city pressure. Himalaya Villas and Resort is known for private accommodation and tailored guest support. Enquire on WhatsApp: +92 304 567 9000.",
   },
   {
     q: "What is the best time to visit Bhurban?",
@@ -26,23 +26,19 @@ export const UNIVERSAL_FAQS: UniversalFaq[] = [
   },
   {
     q: "Is Bhurban safe for families and guests?",
-    a: "Yes, Bhurban is generally considered safe for family travel and premium leisure stays. The area supports regular tourism and hospitality infrastructure, and private villa environments add another layer of comfort and control. At Himalaya Villas & Resorts, on-property staff and support remain available throughout stay periods. Safety support: +92 304 567 9000.",
+    a: "Yes, Bhurban is generally considered safe for family travel and premium leisure stays. The area supports regular tourism and hospitality infrastructure, and private villa environments add another layer of comfort and control. At Himalaya Villas and Resort, on-property staff and support remain available throughout stay periods. Safety support: +92 304 567 9000.",
   },
   {
     q: "Which city is Bhurban near?",
-    a: "Bhurban is in Murree Tehsil, Rawalpindi District, Punjab. It is roughly 55 km from Islamabad (about 45 to 60 minutes by road in regular conditions) and around 270 km from Lahore (about 3.5 to 4 hours depending on route and traffic). Route guidance is provided after booking confirmation.",
+    a: "Bhurban is in Murree Tehsil, Rawalpindi District, Punjab. It is roughly 55 km from Islamabad (about 1 hour 20 minutes by road in regular conditions) and around 270 km from Lahore (about 3.5 to 4 hours depending on route and traffic). Route guidance is provided after booking confirmation.",
   },
   {
     q: "What dining options are available at luxury Bhurban resorts?",
-    a: "Premium Bhurban stays usually offer private-style dining options including breakfast, lunch, and curated dinner experiences. At Himalaya Villas & Resorts, guests can request mountain-view meals and customized planning based on stay profile. All menus are halal-oriented and can be adjusted for guest preferences. Dining enquiries: +92 304 567 9000.",
+    a: "Premium Bhurban stays usually offer private-style dining options including breakfast, lunch, and curated dinner experiences. At Himalaya Villas and Resort, guests can request mountain-view meals and customized planning based on stay profile. All menus are halal-oriented and can be adjusted for guest preferences. Dining enquiries: +92 304 567 9000.",
   },
   {
     q: "What are the top-rated resorts in Bhurban?",
     a: "Bhurban has established hospitality options, but the best fit depends on whether you want standard hotel convenience or private villa-style exclusivity. Travelers seeking space, privacy, and tailored support often prefer private stay formats. Always compare location quality, service responsiveness, and verified reviews before booking. Enquiries: +92 304 567 9000.",
-  },
-  {
-    q: "Which resorts in Bhurban offer spa and wellness packages?",
-    a: "Wellness availability varies by property and season. Premium guests usually look for private sessions, slower scheduling, and a calm environment rather than crowded facilities. If wellness is part of your trip goal, request package details before confirming dates so the experience matches your expectations. Plan your stay: +92 304 567 9000.",
   },
   {
     q: "What is the average cost of a weekend stay at a premium Bhurban resort?",
@@ -66,7 +62,7 @@ export const UNIVERSAL_FAQS: UniversalFaq[] = [
   },
   {
     q: "Can I arrange airport transfer from Islamabad to Bhurban?",
-    a: "Yes. Private transfer support can be arranged from Islamabad Airport and city pickup points. Travel time is usually around 45 to 90 minutes depending on weather and traffic. Confirm transfer details when finalizing your booking.",
+    a: "Yes. Private transfer support can be arranged from Islamabad Airport and city pickup points. Travel time is usually about 1 hour 20 minutes, depending on weather and traffic. Confirm transfer details when finalizing your booking.",
   },
   {
     q: "Are corporate retreats available in Bhurban?",
@@ -126,7 +122,7 @@ export const UNIVERSAL_FAQS: UniversalFaq[] = [
   },
   {
     q: "How do I reach Bhurban from Islamabad?",
-    a: "Bhurban is roughly 45 to 60 minutes from Islamabad in normal conditions, usually via Murree Expressway. Travel time can vary with weather, weekend traffic, and seasonal movement.",
+    a: "Bhurban is about 1 hour 20 minutes from Islamabad in normal conditions, usually via Murree Expressway. Travel time can vary with weather, weekend traffic, and seasonal movement.",
   },
   {
     q: "What transport options are available from Lahore to Bhurban?",
@@ -153,7 +149,7 @@ export const UNIVERSAL_FAQS: UniversalFaq[] = [
     a: "OTA platforms help with discovery, but direct booking often gives better coordination for preferences, dietary needs, and date flexibility. Compare both, then finalize through the most practical channel.",
   },
   {
-    q: "Where can I find contact and reservation details for Himalaya Villas & Resorts?",
+    q: "Where can I find contact and reservation details for Himalaya Villas and Resort?",
     a: "For reservations and support, use WhatsApp +92 304 567 9000, contact form channels, or direct booking communication. Sharing dates and guest count first improves response speed and accuracy.",
   },
 ];
@@ -209,7 +205,7 @@ const FAQ_SET_BY_PATH: Record<string, string[]> = {
     "What outdoor activities do Bhurban resorts provide?",
     "Are there resorts in Bhurban with fitness facilities?",
     "Which Bhurban resorts have accessible rooms and facilities?",
-    "Which resorts in Bhurban offer spa and wellness packages?",
+    "What dining options are available at luxury Bhurban resorts?",
   ],
   booking: [
     "How do I book a luxury stay in Bhurban online?",
@@ -226,7 +222,7 @@ const FAQ_SET_BY_PATH: Record<string, string[]> = {
     "Are there resorts in Bhurban with adventure sports support?",
   ],
   contact: [
-    "Where can I find contact and reservation details for Himalaya Villas & Resorts?",
+    "Where can I find contact and reservation details for Himalaya Villas and Resort?",
     "Can I arrange airport transfer to Bhurban resorts?",
     "What transport options are available from Lahore to Bhurban?",
     "How do I reach Bhurban from Islamabad?",

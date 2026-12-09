@@ -83,7 +83,7 @@ async function baseMetadata({ params }: Props): Promise<Metadata> {
     title: post.title,
     description: post.excerpt,
     path,
-    keywords: ["Himalaya Villas & Resorts", "Bhurban", "Family friendly resort in Murree", "Murree", "luxury villa", post.slug.replace(/-/g, " ")],
+    keywords: ["Himalaya Villas and Resort", "Bhurban", "Family friendly resort in Murree", "Murree", "luxury villa", post.slug.replace(/-/g, " ")],
     ogImage: post.coverImage,
     ogType: "article",
     publishedTime: `${post.date}T12:00:00+05:00`,

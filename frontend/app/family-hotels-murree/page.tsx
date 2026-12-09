@@ -33,9 +33,9 @@ const familyHotelSchema = {
   "serviceType": "Family Accommodation",
   "offers": {
     "@type": "Offer",
-    "price": "75000",
+    "price": "60000",
     "priceCurrency": "PKR",
-    "description": "Family villas starting from PKR 75,000 per night"
+    "description": "Family stays from PKR 60,000 per night (2-bedroom Himalaya Apartment); Rakaposhi Villa PKR 70,000; Himalaya Luxury Villa PKR 99,000"
   },
   "areaServed": {
     "@type": "Place",
@@ -49,79 +49,66 @@ export default function FamilyHotelsMurreePage() {
   const familyPackages = [
     {
       id: "family",
-      name: "Family Retreat Villa",
-      description: "Spacious multi-bedroom villa perfect for families with children, featuring play areas and family dining.",
-      price: "75,000",
-      originalPrice: "95,000",
+      name: "Rakaposhi Villa",
+      description: "A whole villa of 5 executive rooms for larger families and groups, with breakfast for two included with every room.",
+      price: "70,000",
       image: "/assets/villa-presidential.jpg",
       features: [
-        "3-4 Bedrooms",
-        "Kids Play Area",
-        "Family Dining Space",
-        "Game Room",
-        "Private Garden",
-        "Kids Club Access"
+        "5 Executive Rooms",
+        "Whole-Villa Booking",
+        "Breakfast for Two per Room",
+        "Up to 3 Guests per Room"
       ],
       icon: <Home className="w-6 h-6" />,
-      size: "1200 sq ft",
-      capacity: "6-10 People"
+      size: "5 executive rooms",
+      capacity: "Up to 3 guests per room"
     },
     {
       id: "deluxe",
-      name: "Deluxe Family Suite",
-      description: "Comfortable family suite with connecting rooms and family-friendly amenities for smaller families.",
-      price: "55,000",
-      originalPrice: "70,000",
+      name: "Himalaya Apartment",
+      description: "A 2-bedroom apartment for small families, with breakfast for two included with every room.",
+      price: "60,000",
       image: "/assets/villa-alpine.jpg",
       features: [
-        "2 Connecting Rooms",
-        "Kids Corner",
-        "Mini Kitchen",
-        "Balcony Views",
-        "Family Entertainment",
-        "Child Safety Features"
+        "2 Bedrooms",
+        "Breakfast for Two per Room",
+        "Up to 3 Guests per Room",
+        "Mountain Views"
       ],
       icon: <Users className="w-6 h-6" />,
-      size: "650 sq ft",
-      capacity: "4-6 People"
+      size: "2 bedrooms",
+      capacity: "Up to 3 guests per room"
     },
     {
       id: "premium",
-      name: "Premium Family Estate",
-      description: "Luxury family estate with multiple villas, and exclusive family activities.",
-      price: "120,000",
-      originalPrice: "150,000",
+      name: "Himalaya Luxury Villa",
+      description: "Our top-tier villa: 4 bedrooms with private gardens and mountain views, breakfast for two included with every room.",
+      price: "99,000",
       image: "/assets/villa-presidential-real.jpg",
       features: [
-        "2 Private Villas",
-        "Swimming Pool",
-        "Personal Chef",
-        "Kids Activities",
-        "Family Butler",
-        "Private Transport"
+        "4 Bedrooms",
+        "Private Gardens",
+        "Breakfast for Two per Room",
+        "Up to 3 Guests per Room"
       ],
       icon: <Star className="w-6 h-6" />,
-      size: "2000 sq ft",
-      capacity: "8-15 People"
+      size: "4 bedrooms",
+      capacity: "Up to 3 guests per room"
     },
     {
       id: "budget",
-      name: "Family Comfort Room",
-      description: "Affordable family accommodation with essential amenities and access to family facilities.",
-      price: "35,000",
-      originalPrice: "45,000",
+      name: "Executive Room",
+      description: "Rakaposhi Single Executive Room with breakfast for two included. Extra guests PKR 1,200 each.",
+      price: "16,000",
       image: "/assets/villa-alpine-real.jpg",
       features: [
-        "Family Room",
-        "Shared Facilities",
-        "Kids Playground",
-        "Breakfast Included",
-        "Parking Space",
-        "WiFi Access"
+        "Breakfast for Two Included",
+        "Up to 3 Guests",
+        "Mountain Views"
       ],
       icon: <Heart className="w-6 h-6" />,
-      size: "400 sq ft",
-      capacity: "4 People"
+      size: "1 room",
+      capacity: "Up to 3 guests"
     }
   ];
 
@@ -250,7 +237,7 @@ export default function FamilyHotelsMurreePage() {
             <div className="text-sm">Happy Families</div>
           </div>
           <div>
-            <div className="text-3xl font-bold text-green-300 mb-2">12</div>
+            <div className="text-3xl font-bold text-green-300 mb-2">3</div>
             <div className="text-sm">Private Villas</div>
           </div>
           <div>
@@ -288,9 +275,6 @@ export default function FamilyHotelsMurreePage() {
                     fill
                     className="object-cover"
                   />
-                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-semibold">
-                    <span className="text-green-600">Save {Math.round((1 - parseInt(pkg.price.replace(',', '')) / parseInt(pkg.originalPrice.replace(',', ''))) * 100)}%</span>
-                  </div>
                 </div>
                 <div className="p-6">
                   <div className="flex items-center gap-3 mb-3">
@@ -299,7 +283,7 @@ export default function FamilyHotelsMurreePage() {
                   </div>
                   <div className="mb-4">
                     <div className="text-2xl font-bold text-green-600 mb-1">PKR {pkg.price}</div>
-                    <div className="text-sm text-neutral-500 line-through">{pkg.originalPrice}</div>
+                    <div className="text-sm text-neutral-500">per night</div>
                   </div>
                   <p className="text-neutral-600 text-sm mb-4">{pkg.description}</p>
                   <div className="flex justify-between text-xs text-neutral-500">

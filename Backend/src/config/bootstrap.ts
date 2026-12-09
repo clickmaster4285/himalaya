@@ -7,7 +7,7 @@ import {
 } from "./env";
 import { upsertStaffUser } from "../services/user.service";
 import { BookingM, InquiryM, VillaM } from "../models/schemas";
-import { STATIC_VILLAS } from "../data/static-villas";
+import { STATIC_VILLAS, RETIRED_VILLA_SLUGS } from "../data/static-villas";
 
 let bootstrapPromise: Promise<void> | null = null;
 
@@ -67,6 +67,12 @@ async function runBootstrap() {
     }
   } catch (err) {
     console.warn("[bootstrap] Villa catalog sync skipped:", err);
+  }
+
+  try {
+    await VillaM.updateMany({ slug: { $in: RETIRED_VILLA_SLUGS }, published: true }, { $set: { published: false } });
+  } catch (err) {
+    console.warn("[bootstrap] Retired villa unpublish skipped:", err);
   }
 }
 

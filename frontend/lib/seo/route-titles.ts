@@ -68,7 +68,7 @@ const PAGE_SEO: Record<string, { title: string; description: string; noindex?: b
   },
   "/weddings/nikkah-and-wedding-celebrations-in-the-hills": {
     title: "Nikkah in the Murree Hills | Himalaya Villas",
-    description: "A nikkah gathering at Himalaya Villas, Bhurban, for one group at a time.",
+    description: "A nikkah gathering at Himalaya Villas, Bhurban, where multiple groups and families can stay at the same time.",
   },
   "/dining": {
     title: "Dining at Himalaya Villas in Bhurban",

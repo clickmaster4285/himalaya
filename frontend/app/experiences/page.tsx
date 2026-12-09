@@ -83,7 +83,7 @@ export default function ExperiencesPage() {
       description: "Personalized dining themes and curated food journeys prepared by expert chefs in the comfort of your villa.",
       image: "/assets/gallery-dining-night.jpg",
       icon: <Utensils className="w-6 h-6" />,
-      price: "From PKR 25,000",
+      price: "Priced on request",
       duration: "2-4 hours",
       category: "dining"
     },
@@ -94,7 +94,7 @@ export default function ExperiencesPage() {
       description: "Thrilling mountain activities including guided trekking, bonfire nights, and nature walks designed for safe fun.",
       image: "/assets/journal-bonfire.jpg",
       icon: <Mountain className="w-6 h-6" />,
-      price: "From PKR 10,000",
+      price: "Priced on request",
       duration: "2-5 hours",
       category: "adventure"
     },
@@ -105,7 +105,7 @@ export default function ExperiencesPage() {
       description: "Hands-on workshops for teams, families, and creators including art, music, photography, and team-building activities.",
       image: "/assets/gallery-sunlight.jpg",
       icon: <Palette className="w-6 h-6" />,
-      price: "From PKR 15,000",
+      price: "Priced on request",
       duration: "3-6 hours",
       category: "creative"
     },
@@ -116,7 +116,7 @@ export default function ExperiencesPage() {
       description: "Professional coverage for weddings, brand campaigns, and special events with drone and video services.",
       image: "/assets/gallery-reflection.jpg",
       icon: <Camera className="w-6 h-6" />,
-      price: "From PKR 75,000",
+      price: "Priced on request",
       duration: "Full day",
       category: "media"
     }
@@ -127,7 +127,7 @@ export default function ExperiencesPage() {
       title: "Romantic Sunset Dinner",
       description: "Intimate dining experience with private chef, candlelight setup, and mountain sunset views.",
       image: "/assets/blog-bhurban-terrace-dining-dusk.png",
-      price: "PKR 35,000",
+      price: "Priced on request",
       rating: 5,
       icon: <Heart className="w-5 h-5" />
     },
@@ -135,7 +135,7 @@ export default function ExperiencesPage() {
       title: "Family Adventure Day",
       description: "Complete day of activities including treasure hunt, nature walk, and bonfire evening.",
       image: "/assets/blog-bhurban-forest-nature-walk.png",
-      price: "PKR 45,000",
+      price: "Priced on request",
       rating: 5,
       icon: <Users className="w-5 h-5" />
     },
@@ -143,7 +143,7 @@ export default function ExperiencesPage() {
       title: "Corporate Creative Workshop",
       description: "Team-building workshop with art activities, problem-solving challenges, and collaborative projects.",
       image: "/assets/team-dinner1.webp",
-      price: "PKR 55,000",
+      price: "Priced on request",
       rating: 5,
       icon: <Sparkles className="w-5 h-5" />
     }
@@ -227,8 +227,8 @@ export default function ExperiencesPage() {
             <div className="text-sm">Happy Guests</div>
           </div>
           <div>
-            <div className="text-3xl font-bold text-[#c9a55b] mb-2">4.9/5</div>
-            <div className="text-sm">Average Rating</div>
+            <div className="text-3xl font-bold text-[#c9a55b] mb-2">4.8/5</div>
+            <div className="text-sm">Google Rating</div>
           </div>
           <div>
             <div className="text-3xl font-bold text-[#c9a55b] mb-2">24/7</div>
@@ -256,7 +256,7 @@ export default function ExperiencesPage() {
                     className="object-cover"
                   />
                   <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-semibold">
-                    PKR {exp.price}
+                    {exp.price}
                   </div>
                 </div>
                 <div className="p-6">

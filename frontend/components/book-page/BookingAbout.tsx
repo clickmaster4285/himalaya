@@ -30,9 +30,9 @@ export default function BookingAbout() {
   const info = [
     { label: "CHECK-IN", value: "2:00 PM (Early from 12 PM on request)" },
     { label: "CHECK-OUT", value: "12:00 PM (Late to 3 PM for direct guests)" },
-    { label: "VILLAS AVAILABLE", value: "12 Private Villas" },
-    { label: "CAPACITY", value: "2 - 8 guests per villa" },
-    { label: "RATE RANGE", value: "PKR 35,000 - 95,000 / night" },
+    { label: "ACCOMMODATION", value: "22 Rooms · 3 Villas · 4 Apartments" },
+    { label: "CAPACITY", value: "Up to 3 guests per room · 60 - 70 overnight" },
+    { label: "RATE RANGE", value: "Luxury room PKR 27,000 · Full estate PKR 229,000 / night" },
     { label: "CANCELLATION", value: "Free — 7+ days before arrival" },
     { label: "PAYMENT METHODS", value: "Bank Transfer · Easypaisa · JazzCash" },
     { label: "LANGUAGES", value: "Urdu · English" },
@@ -62,7 +62,7 @@ export default function BookingAbout() {
               Himalaya Villas is Bhurban's original luxury private villa estate — conceived and built to fill a gap that Pakistan's mountain hospitality market had long ignored: truly private, truly personal, truly luxurious accommodation away from the noise of conventional hotels.
             </p>
             <p>
-              Located at 1,850 metres above sea level in Bhurban, Murree Hills, the estate comprises twelve individually appointed private villas ranging from intimate suites for two to grand family villas accommodating up to eight guests. Every villa commands unobstructed panoramic views across the Himalayan foothills.
+              Located at 1,850 metres above sea level in Bhurban, Murree Hills, the estate comprises 22 rooms across 3 private villas, 3 apartments and a separate apartment, from luxury rooms for up to three guests to whole villas for larger families. Multiple groups and families can stay at the same time, and groups that want the whole estate to themselves can book the full estate. Every villa commands unobstructed panoramic views across the Himalayan foothills.
             </p>
             <p>
               Our hospitality team — many drawn from Pakistan's finest hotel brands — operates on a single philosophy: anticipate before being asked, personalise without being intrusive, and deliver consistently at the highest standard.

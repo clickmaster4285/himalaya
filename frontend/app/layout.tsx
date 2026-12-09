@@ -3,6 +3,8 @@ import { Cormorant_Garamond, DM_Sans, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { resortJsonLd } from "@/lib/seo/resort-schema";
 import SiteAnalytics from "@/components/SiteAnalytics";
 import ErpPageEdits from "@/components/cms/ErpPageEdits";
 import ErpAntiFlicker from "@/components/cms/ErpAntiFlicker";
@@ -42,7 +44,7 @@ export const metadata: Metadata = {
     apple: "/favicon.ico",
   },
   description:
-    "Himalaya Villas & Resorts is a private villa estate in Bhurban, Murree Hills: twelve villas for family stays, weddings and company offsites, booked for one group at a time.",
+    "Himalaya Villas and Resort is a private villa estate in Bhurban, Murree Hills: 22 rooms across 3 villas, 3 apartments and a separate apartment for family stays, weddings and company offsites, where multiple groups and families can stay at the same time.",
   openGraph: {
     title: `${BRAND.name} | Private Villa Estate in Bhurban`,
     description:
@@ -77,6 +79,8 @@ export default function RootLayout({
         {/* Hides <main> on ERP-edited pages before the first paint; nothing on other pages. */}
         <ErpAntiFlicker />
         <BreadcrumbJsonLd />
+        {/* Section 9.4: the one Resort block, on every page. */}
+        <JsonLd items={[resortJsonLd]} />
       </head>
       <body className={`${geistMono.variable} min-h-dvh`} suppressHydrationWarning>
         {/* Google Tag Manager (noscript) */}

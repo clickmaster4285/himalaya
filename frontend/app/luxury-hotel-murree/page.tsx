@@ -29,13 +29,13 @@ const luxuryHotelSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Luxury Hotel in Murree - Himalaya Villas",
-  "description": "Ultra-luxury accommodations in Murree with premium suites, butler service, fine dining, and exclusive amenities for discerning travelers.",
+  "description": "Ultra-luxury accommodations in Murree with premium suites, personalised service, fine dining, and exclusive amenities for discerning travelers.",
   "serviceType": "Luxury Accommodation",
   "offers": {
     "@type": "Offer",
-    "price": "120000",
+    "price": "27000",
     "priceCurrency": "PKR",
-    "description": "Luxury suites starting from PKR 120,000 per night"
+    "description": "Luxury rooms from PKR 27,000 per night with breakfast for two; the 4-bedroom Himalaya Luxury Villa is PKR 99,000 per night"
   },
   "areaServed": {
     "@type": "Place",
@@ -49,86 +49,74 @@ export default function LuxuryHotelMurreePage() {
   const luxurySuites = [
     {
       id: "presidential",
-      name: "Presidential Suite",
-      description: "Ultimate luxury suite with panoramic mountain views, private butler service, and exclusive amenities.",
-      price: "120,000",
-      originalPrice: "150,000",
+      name: "Himalaya Luxury Villa",
+      description: "Our top-tier villa: 4 bedrooms with private gardens and mountain views. Breakfast for two included with every room.",
+      price: "99,000",
       image: "/assets/villa-presidential.jpg",
       features: [
-        "Private Butler Service",
-        "360° Mountain Views",
-        "Private & Spa",
-        "Home Theater System",
-        "Personal Chef Available",
-        "Helicopter Transfer Option"
+        "4 Bedrooms",
+        "Private Gardens",
+        "Mountain Views",
+        "Breakfast for Two per Room",
+        "Outdoor Cinema on the Estate"
       ],
       icon: <Crown className="w-6 h-6" />,
-      size: "1500 sq ft",
-      capacity: "4 Adults"
+      size: "4 bedrooms",
+      capacity: "Up to 3 guests per room"
     },
     {
       id: "royal",
-      name: "Royal Villa",
-      description: "Exclusive two-bedroom villa with garden, and royal treatment services.",
-      price: "95,000",
-      originalPrice: "120,000",
+      name: "Rakaposhi Villa",
+      description: "A whole villa of 5 executive rooms for larger families and groups. Breakfast for two included with every room.",
+      price: "70,000",
       image: "/assets/villa-presidential-real.jpg",
       features: [
-        
-        "Royal Garden Access",
-        "Two Master Suites",
-        "Private Dining Room",
-        "Dedicated Staff",
-        "Private Dining Setup"
+        "5 Executive Rooms",
+        "Whole-Villa Booking",
+        "Mountain Views",
+        "Breakfast for Two per Room"
       ],
       icon: <Star className="w-6 h-6" />,
-      size: "2000 sq ft",
-      capacity: "6 Adults"
+      size: "5 executive rooms",
+      capacity: "Up to 3 guests per room"
     },
     {
       id: "penthouse",
-      name: "Sky Penthouse",
-      description: "Rooftop penthouse with outdoor terrace, infinity pool, and breathtaking sunset views.",
-      price: "85,000",
-      originalPrice: "110,000",
+      name: "Himalaya Apartment",
+      description: "A 2-bedroom apartment for small families. Breakfast for two included with every room.",
+      price: "60,000",
       image: "/assets/villa-penthouse.jpg",
       features: [
-        "Rooftop Infinity Pool",
-        "360° Views",
-        "Outdoor Lounge",
-        "Gourmet Kitchen",
-        "Private Terrace Dining",
-        "Concierge Service"
+        "2 Bedrooms",
+        "Mountain Views",
+        "Breakfast for Two per Room",
+        "Outdoor Cinema on the Estate"
       ],
       icon: <Sparkles className="w-6 h-6" />,
-      size: "1200 sq ft",
-      capacity: "4 Adults"
+      size: "2 bedrooms",
+      capacity: "Up to 3 guests per room"
     },
     {
       id: "executive",
-      name: "Executive Suite",
-      description: "Sophisticated business luxury suite with office space, meeting facilities, and premium services.",
-      price: "75,000",
-      originalPrice: "95,000",
+      name: "Rakaposhi Executive Suite",
+      description: "A suite with a bedroom and living area, with breakfast for two included. Luxury rooms are also available from PKR 27,000.",
+      price: "45,000",
       image: "/assets/villa-alpine.jpg",
       features: [
-        "Private Office Space",
-        "Meeting Room Setup",
-        "High-Speed Internet",
-        "Business Lounge Access",
-        "Premium Workstation",
-        "Secretary Services"
+        "1 Bedroom + Living Area",
+        "Breakfast for Two",
+        "Mountain Views"
       ],
       icon: <Building className="w-6 h-6" />,
-      size: "800 sq ft",
-      capacity: "2 Adults"
+      size: "1 bedroom + living area",
+      capacity: "4 Adults (+2 extra mattresses)"
     }
   ];
 
   const luxuryServices = [
     {
-      title: "Personal Butler",
-      description: "24/7 dedicated butler service for all your needs and requests.",
+      title: "Dedicated Staff",
+      description: "Attentive estate staff for all your needs and requests.",
       image: "/assets/gallery-interior.jpg",
       icon: <Shield className="w-5 h-5" />
     },
@@ -140,13 +128,13 @@ export default function LuxuryHotelMurreePage() {
     },
     {
       title: "Luxury Transport",
-      description: "Private helicopter, luxury vehicles, and chauffeur services available.",
+      description: "About 1 hour 20 minutes from Islamabad; ask us on WhatsApp about getting here.",
       image: "/assets/gallery-exterior.jpg",
       icon: <Car className="w-5 h-5" />
     },
     {
-      title: "Spa & Wellness",
-      description: "Exclusive spa treatments, massage therapy, and wellness programs.",
+      title: "Outdoor Cinema",
+      description: "A full outdoor movie setup on the estate for evenings under the mountain sky.",
       image: "/assets/gallery-sunlight.jpg",
       icon: <Heart className="w-5 h-5" />
     }
@@ -155,23 +143,23 @@ export default function LuxuryHotelMurreePage() {
   const testimonials = [
     {
       name: "Mr. Ahmed Khan",
-      text: "The presidential suite exceeded all expectations. The butler service and attention to detail were simply outstanding. Truly 5-star luxury.",
+      text: "The Himalaya Luxury Villa exceeded all expectations. The service and attention to detail were simply outstanding. Truly 5-star luxury.",
       rating: 5,
-      suite: "Presidential Suite",
+      suite: "Himalaya Luxury Villa",
       title: "CEO, Tech Corporation"
     },
     {
       name: "Mrs. Sarah Malik",
-      text: "Our royal villa experience was magical. Every moment was filled with luxury and comfort. The garden were absolutely stunning.",
+      text: "Our stay in the Rakaposhi Villa was magical. Every moment was filled with comfort, and the views were absolutely stunning.",
       rating: 5,
-      suite: "Royal Villa",
+      suite: "Rakaposhi Villa",
       title: "Business Owner"
     },
     {
       name: "Mr. Omar Shah",
-      text: "The sky penthouse offers the most breathtaking views I've ever seen. Perfect for a romantic getaway with unparalleled luxury.",
+      text: "Our luxury room had the most breathtaking views I've ever seen. Perfect for a romantic getaway.",
       rating: 5,
-      suite: "Sky Penthouse",
+      suite: "Luxury Room",
       title: "Investment Banker"
     }
   ];
@@ -179,8 +167,8 @@ export default function LuxuryHotelMurreePage() {
   const luxuryAmenities = [
     {
       icon: <Crown className="w-8 h-8" />,
-      title: "Butler Service",
-      description: "Personal butler available 24/7 for all your needs and requests."
+      title: "Personalised Service",
+      description: "Attentive staff on hand for all your needs and requests."
     },
     {
       icon: <GlassWater className="w-8 h-8" />,
@@ -190,12 +178,12 @@ export default function LuxuryHotelMurreePage() {
     {
       icon: <Car className="w-8 h-8" />,
       title: "Luxury Transport",
-      description: "Private vehicles, helicopter transfers, and chauffeur services."
+      description: "About 1 hour 20 minutes from Islamabad, at Mohra Iswal near Kashmiri Bazar, Bhurban."
     },
     {
       icon: <Shield className="w-8 h-8" />,
-      title: "Exclusive Privacy",
-      description: "Complete privacy with exclusive access and high-level security."
+      title: "Private Stays",
+      description: "Private rooms and villas with secure access. Groups that want the whole estate to themselves can book the full estate."
     }
   ];
 
@@ -226,7 +214,7 @@ export default function LuxuryHotelMurreePage() {
               Luxury Hotel in Murree
             </h1>
             <p className="text-xl text-white/90 mb-8">
-              Experience unparalleled luxury with premium suites, personal butler service, fine dining, 
+              Experience unparalleled luxury with premium suites, personalised service, fine dining, 
               and exclusive amenities in the heart of the Himalayan mountains.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -249,12 +237,12 @@ export default function LuxuryHotelMurreePage() {
             <div className="text-sm">Luxury Rating</div>
           </div>
           <div>
-            <div className="text-3xl font-bold text-purple-300 mb-2">100%</div>
-            <div className="text-sm">Exclusive Privacy</div>
+            <div className="text-3xl font-bold text-purple-300 mb-2">22</div>
+            <div className="text-sm">Private Rooms</div>
           </div>
           <div>
-            <div className="text-3xl font-bold text-purple-300 mb-2">24/7</div>
-            <div className="text-sm">Butler Service</div>
+            <div className="text-3xl font-bold text-purple-300 mb-2">4.8</div>
+            <div className="text-sm">Google Rating</div>
           </div>
           <div>
             <div className="text-3xl font-bold text-purple-300 mb-2">VIP</div>
@@ -267,8 +255,8 @@ export default function LuxuryHotelMurreePage() {
       <section className="py-16 bg-[#faf7f1]">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-neutral-900 mb-4">Exclusive Luxury Suites</h2>
-            <p className="text-lg text-neutral-600">Choose from our collection of ultra-luxury accommodations</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-neutral-900 mb-4">Villas, Apartment and Rooms</h2>
+            <p className="text-lg text-neutral-600">22 rooms across 3 villas, 3 apartments and a separate apartment, booked by the room, the villa, or the full estate (PKR 229,000)</p>
           </div>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -287,9 +275,6 @@ export default function LuxuryHotelMurreePage() {
                     fill
                     className="object-cover"
                   />
-                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-semibold">
-                    <span className="text-purple-600">Save {Math.round((1 - parseInt(suite.price.replace(',', '')) / parseInt(suite.originalPrice.replace(',', ''))) * 100)}%</span>
-                  </div>
                 </div>
                 <div className="p-6">
                   <div className="flex items-center gap-3 mb-3">
@@ -298,7 +283,7 @@ export default function LuxuryHotelMurreePage() {
                   </div>
                   <div className="mb-4">
                     <div className="text-2xl font-bold text-purple-600 mb-1">PKR {suite.price}</div>
-                    <div className="text-sm text-neutral-500 line-through">{suite.originalPrice}</div>
+                    <div className="text-sm text-neutral-500">per night</div>
                   </div>
                   <p className="text-neutral-600 text-sm mb-4">{suite.description}</p>
                   <div className="flex justify-between text-xs text-neutral-500">
@@ -382,7 +367,7 @@ export default function LuxuryHotelMurreePage() {
                   </div>
                   <div>
                     <h3 className="font-bold text-neutral-900 mb-2">Business Executives</h3>
-                    <p className="text-neutral-600">Premium suites with office space, high-speed internet, and business services.</p>
+                    <p className="text-neutral-600">Executive rooms from PKR 16,000 per night and a conference hall at PKR 30,000 per day.</p>
                   </div>
                 </div>
                 
@@ -402,7 +387,7 @@ export default function LuxuryHotelMurreePage() {
                   </div>
                   <div>
                     <h3 className="font-bold text-neutral-900 mb-2">Luxury Seekers</h3>
-                    <p className="text-neutral-600">Ultimate luxury experiences with butler service and premium amenities.</p>
+                    <p className="text-neutral-600">Ultimate luxury experiences with personalised service and premium amenities.</p>
                   </div>
                 </div>
               </div>

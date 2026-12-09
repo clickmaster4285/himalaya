@@ -6,7 +6,7 @@ const view = "/images/articles/article498-view.jpg";
 
 export const article498: Article = {
   slug: "murree-hotel-booking-guide",
-  title: "Murree Hotel Booking Guide - Himalaya Villas & Resorts",
+  title: "Murree Hotel Booking Guide - Himalaya Villas and Resort",
   metaDescription:
     "Compare Murree hotel rates, Mall Road vs Bhurban locations & booking tips for 2026. Find budget, family & luxury villa stays before you book.",
   keywords:
@@ -29,22 +29,22 @@ export const article498: Article = {
   type: "section",
   heading: "How to Book a Hotel in Murree",
   paragraphs: [
-    "You can book a stay in Murree through the property's official website, by phone or WhatsApp, or through a trusted booking platform. On the Himalaya Villas & Resorts website, start by choosing your travel dates and group size. Then select the villa or room that suits you and submit your booking request. Our team will confirm availability and share the next steps with you. Keep your booking confirmation and payment details safe for check-in. Booking directly with Himalaya Villas & Resorts gives you clear pricing and direct communication with the property.",
+    "You can book a stay in Murree through the property's official website, by phone or WhatsApp, or through a trusted booking platform. On the Himalaya Villas and Resort website, start by choosing your travel dates and group size. Then select the villa or room that suits you and submit your booking request. Our team will confirm availability and share the next steps with you. Keep your booking confirmation and payment details safe for check-in. Booking directly with Himalaya Villas and Resort gives you clear pricing and direct communication with the property.",
   ],
 },    {
       type: "comparison",
-      heading: "Murree Hotel Rates Per Night",
-      columns: ["Hotel Type", "Typical Rate (PKR/night)", "Best For"],
+      heading: "Murree Hotel Types Compared",
+      columns: ["Hotel Type", "What to Expect", "Best For"],
       rows: [
-        { feature: "Budget guesthouses", a: "3,000 – 8,000", b: "Solo travelers, short stays" },
-        { feature: "Mid-range hotels", a: "8,000 – 20,000", b: "Couples, small families" },
-        { feature: "Luxury rooms & suites", a: "16,500 – 50,000", b: "Comfort-focused travelers" },
-        { feature: "Private villas (whole-villa rental)", a: "60,000 – 99,000+", b: "Families, groups, weddings" },
+        { feature: "Budget guesthouses", a: "Simple rooms, basic amenities", b: "Solo travelers, short stays" },
+        { feature: "Mid-range hotels", a: "Standard rooms, in-house dining", b: "Couples, small families" },
+        { feature: "Luxury rooms & suites", a: "Larger rooms, views, premium service", b: "Comfort-focused travelers" },
+        { feature: "Private villas (whole-villa rental)", a: "A whole villa with private living space", b: "Families, groups, weddings" },
       ],
     },
     {
       type: "paragraph",
-      text: "At Himalaya Villas & Resorts in Bhurban, for example, a single executive room starts around PKR 16,500 per night, while a complete four-bedroom luxury villa — suited to a large family or a small wedding party — runs closer to PKR 99,000. Every room rate typically includes breakfast for two guests, which is worth confirming with any hotel you're comparing, since some budget properties charge breakfast separately. These figures are indicative and will shift with the season, so always confirm the current rate directly with the property before booking.",
+      text: "At Himalaya Villas and Resort in Bhurban, for example, a single executive room is PKR 16,000 per night, while a complete four-bedroom luxury villa — suited to a large family or a small wedding party — is PKR 99,000. Every room rate typically includes breakfast for two guests, which is worth confirming with any hotel you're comparing, since some budget properties charge breakfast separately. Rates at other properties shift with the season, so always confirm the current rate directly with the property before booking.",
     },
     {
       type: "section",
@@ -90,7 +90,7 @@ export const article498: Article = {
       type: "section",
       heading: "Budget Hotels in Murree",
       paragraphs: [
-        "If cost is your primary concern, budget guesthouses in and around Murree town start from roughly PKR 3,000–8,000 per night. When booking budget accommodation, check these details carefully before paying:",
+        "If cost is your primary concern, budget guesthouses in and around Murree town are the cheapest option. When booking budget accommodation, check these details carefully before paying:",
         "Whether hot water and heating are included (a common gap in cheaper properties, especially in winter)",
         "Whether the quoted price is per room or per person",
         "Recent guest reviews — budget properties see more inconsistency in service quality",
@@ -103,7 +103,7 @@ export const article498: Article = {
       heading: "Luxury and 5-Star Hotels in Murree",
       paragraphs: [
         "At the premium end, Murree and its surrounding hills offer private villa estates and boutique luxury resorts rather than the large chain hotels you'd find in a major city. These properties compete on privacy, design, and personalized service rather than room count.",
-        "Himalaya Villas & Resorts in Bhurban is one example of this category — a private, gated estate offering three tiers of accommodation: cozy apartment-style rooms, executive rooms and suites in the Rakaposhi Villa, and flagship four-bedroom luxury villas that can be booked in full for weddings, celebrations, or corporate retreats. Rooms come with panoramic mountain views, and rates include breakfast for two guests per room, with a maximum of three guests per room (an additional mattress can usually be arranged for a fee). The estate also runs curated experiences — private chef dining, forest walks, and stargazing sessions — which is typical of how luxury properties in this region differentiate themselves from standard hotel stays.",
+        "Himalaya Villas and Resort in Bhurban is one example of this category — a private, gated estate offering three tiers of accommodation: cozy apartment-style rooms, executive rooms and suites in the Rakaposhi Villa, and flagship four-bedroom luxury villas that can be booked in full for weddings, celebrations, or corporate retreats. Rooms come with panoramic mountain views, and rates include breakfast for two guests per room, with a maximum of three guests per room (an additional mattress can usually be arranged for a fee). The estate also runs curated experiences — private chef dining, forest walks, and stargazing sessions — which is typical of how luxury properties in this region differentiate themselves from standard hotel stays.",
         "When evaluating any luxury property, ask specifically about: what's actually included in the nightly rate (breakfast, Wi-Fi, parking), whether the villa or room can be booked exclusively for events, and how far in advance you need to reserve during the wedding season (spring and early autumn tend to book out fastest).",
       ],
       image: { src: view, alt: "Luxury stays in Murree and Bhurban" },
@@ -167,7 +167,7 @@ export const article498: Article = {
       items: [
         {
           q: "Which hotel is best in Murree?",
-          a: "It depends on what you're prioritizing. If you want walkable access to markets and viewpoints, a hotel near Mall Road works best. If you're looking for privacy, space, and a mountain-forest setting — particularly for families or a wedding — a private estate like Himalaya Villas & Resorts in Bhurban is a better fit.",
+          a: "It depends on what you're prioritizing. If you want walkable access to markets and viewpoints, a hotel near Mall Road works best. If you're looking for privacy, space, and a mountain-forest setting — particularly for families or a wedding — a private estate like Himalaya Villas and Resort in Bhurban is a better fit.",
         },
         {
           q: "How do I book a hotel in Murree?",
@@ -175,11 +175,11 @@ export const article498: Article = {
         },
         {
           q: "What is the price range for hotel rooms in Murree?",
-          a: "Budget guesthouses start around PKR 3,000–8,000 per night, mid-range hotels run roughly PKR 8,000–20,000, and luxury rooms or private villas range from about PKR 16,500 up to PKR 99,000 for a full luxury villa, depending on size and season.",
+          a: "Rates at budget guesthouses and mid-range hotels vary by property and season, so check directly with each one. At Himalaya Villas and Resort, rooms start at PKR 16,000 per night and a full four-bedroom luxury villa is PKR 99,000.",
         },
         {
           q: "What is the average cost of a Murree hotel?",
-          a: "For a standard mid-range room, expect to pay somewhere between PKR 8,000 and 15,000 per night on a weekday, rising significantly on weekends and during snowfall season.",
+          a: "Mid-range room rates vary by property; expect weekday rates to be lowest, rising significantly on weekends and during snowfall season. Always confirm the total with the hotel.",
         },
         {
           q: "Is Mall Road a good place to stay?",
@@ -194,7 +194,7 @@ export const article498: Article = {
     {
       type: "cta",
       eyebrow: "Book Direct",
-      heading: "Book Your Murree Stay at Himalaya Villas & Resorts",
+      heading: "Book Your Murree Stay at Himalaya Villas and Resort",
       text: "Contact us on WhatsApp for live availability, current rates, and help choosing the right room or villa for your trip.",
       buttonLabel: "Book Your Stay",
       buttonHref: "https://wa.me/923045679000",

@@ -20,28 +20,6 @@ export function buildHomepageJsonLd(): JsonLdScript {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Resort",
-          "@id": `${HOME_URL}#resort`,
-          name: "Himalaya Villas and Resort",
-          url: HOME_URL,
-          description: HOME_DESCRIPTION,
-          telephone: "+92 304 567 9000",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "Mohra Iswal near Kashmiri Bazar",
-            addressLocality: "Bhurban",
-            addressRegion: "Punjab",
-            postalCode: "47190",
-            addressCountry: "PK",
-          },
-          contactPoint: {
-            "@type": "ContactPoint",
-            telephone: "+92 304 567 9000",
-            contactType: "reservations",
-          },
-          mainEntityOfPage: { "@id": `${HOME_URL}#webpage` },
-        },
-        {
           "@type": "WebSite",
           "@id": `${HOME_URL}#website`,
           url: HOME_URL,

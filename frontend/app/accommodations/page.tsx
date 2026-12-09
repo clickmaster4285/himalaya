@@ -154,18 +154,6 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Resort",
-      "@id": "https://himalayavillas.com/#resort",
-      name: "Himalaya Villas and Resort",
-      url: "https://himalayavillas.com/",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Bhurban",
-        addressRegion: "Murree",
-        addressCountry: "PK",
-      },
-    },
-    {
       "@type": "WebSite",
       "@id": "https://himalayavillas.com/#website",
       url: "https://himalayavillas.com/",

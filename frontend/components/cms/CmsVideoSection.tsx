@@ -44,7 +44,7 @@ export default function CmsVideoSection({
       <div className="relative aspect-video w-full max-w-5xl mx-auto overflow-hidden rounded-sm bg-[#1b261b]">
         <iframe
           src={data.embedUrl}
-          title={data.heading || "Himalaya Villas & Resorts video"}
+          title={data.heading || "Himalaya Villas and Resort video"}
           className="absolute inset-0 size-full"
           loading="lazy"
           allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"

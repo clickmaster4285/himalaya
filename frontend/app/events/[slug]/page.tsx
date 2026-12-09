@@ -14,8 +14,8 @@ import NikahWeddingPage from "@/components/events/NikahWeddingPage";
 import EventLeadForm from "@/components/events/EventLeadForm";
 import EventMobileCtaBar from "@/components/events/EventMobileCtaBar";
 import { RelatedGuides } from "@/components/seo/RelatedGuides";
-import { featuredGuides, guideHubPath } from "@/lib/guides";
 import { isLegacyRedirectSource } from "@/lib/seo/legacy-redirects";
+import { RESORT_REF } from "@/lib/seo/resort-schema";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 import CmsRoute, { cmsRouteMetadata } from "@/components/cms/CmsRoute";
 
@@ -31,6 +31,16 @@ const eventDetails: Record<string, {
     metaTitle?: string;
   metaDescription?: string;
   capacity?: string;
+  /** Overrides for stay-style pages built on the event template (e.g. honeymoon). */
+  capacityHeading?: string;
+  facilities?: string;
+  seasonalLimits?: string[];
+  enquire?: { text: string; whatsappText?: string };
+  /** Search / AI opening answer, rendered as the first paragraph under the H1. */
+  openingAnswer?: string;
+  /** Replaces the event quote form in the sidebar with a direct booking link. */
+  bookStayHref?: string;
+  guideLinks?: { href: string; title: string }[];
   location?: string;
   priceFrom?: string;
   cta?: {
@@ -66,6 +76,8 @@ const eventDetails: Record<string, {
     /** Written into the inquiry and WhatsApp messages, e.g. "Walima / Valima reception". */
     eventLabel: string;
     kicker: string;
+    /** First paragraph under the H1 (search / AI answer), shown before heroText. */
+    openingAnswer?: string;
     heroText: string;
     heroPoints: string[];
     /** Inquiry `source` + GA4 `form` param prefix, e.g. "valima" → event-hero-valima / event-section-valima. */
@@ -86,15 +98,21 @@ const eventDetails: Record<string, {
   }>;
 }> = {
   "nikah-wedding-reception": {
-    title: "Nikkah & Wedding Reception Venue - Himalaya Villas & Resorts",
-    description: "Sacred Nikkah ceremonies and elegant wedding receptions in Bhurban, Murree.",
+    title: "Nikah & Wedding Reception Venue - Himalaya Villas and Resort",
+    metaTitle: "Nikah & Nikkah Venue in Murree, Bhurban | Himalaya Villas",
+    metaDescription:
+      "Nikah, Walima and wedding receptions in Bhurban, Murree, 1 hr 20 min from Islamabad. Hall or lawn, halal catering and 22 rooms on site.",
+    description: "Sacred Nikah ceremonies and elegant wedding receptions in Bhurban, Murree.",
+    /** Same text as the opening paragraph in NikahWeddingPage (used for the Service schema). */
+    openingAnswer:
+      "Himalaya Villas and Resort hosts Nikah ceremonies and wedding receptions in Bhurban, Murree, about 1 hour 20 minutes from Islamabad. Families use the hall, the lawn or the Private Hall, with halal catering from the in-house kitchen, and 22 rooms on the same property let relatives stay overnight. Each event is quoted on date, guest count and menu.",
     longDescription:
-      "Host your Nikkah & wedding reception at Himalaya Villas & Resorts. Halal catering, elegant halls & lawns, expert event planning. Book your date today!",
+      "Host your Nikah & wedding reception at Himalaya Villas and Resort. Halal catering, elegant halls & lawns, expert event planning. Book your date today!",
     features: [
       "Venue rental for your chosen hall or lawn",
       "Basic stage and seating setup",
-      "Sound system for the Nikkah khutbah, vows, and speeches",
-      "In-house catering menu options (halal-certified)",
+      "Sound system for the Nikah khutbah, vows, and speeches",
+      "In-house catering menu options (halal in-house kitchen)",
       "Event coordination staff on the day",
       "Standard décor package, with upgrades available",
       "Parking and guest assistance",
@@ -102,25 +120,25 @@ const eventDetails: Record<string, {
     image: "/assets/nikah-hero-night.png",
     category: "Weddings & Ceremonies",
     intro: [
-      "A Nikkah marks the start of a new life together — a moment of faith, family, and celebration. At Himalaya Villas & Resorts, we've hosted Nikkah ceremonies and wedding receptions for couples who wanted their day to feel warm and personal, not just well-organized.",
-      "Whether you're planning a small Nikkah with close family or a large wedding reception with hundreds of guests, our team is with you every step of the way — from your first enquiry to the last goodbye.",
+      "A Nikah (or Nikkah) marks the start of a new life together — a moment of faith, family, and celebration. At Himalaya Villas and Resort, we've hosted Nikah ceremonies and wedding receptions for couples who wanted their day to feel warm and personal, not just well-organized.",
+      "Whether you're planning a small Nikah with close family or a large wedding reception with hundreds of guests, our team is with you every step of the way — from your first enquiry to the last goodbye.",
     ],
     whyChoose: [
       {
         title: "A venue built for both intimacy and scale",
-        text: "The estate is booked for one celebration at a time. Most Nikkah gatherings are planned for about 20 to 120 guests, using the hall, the lawn, or both.",
+        text: "Most Nikah gatherings use the hall, the lawn, or both, and we confirm the right space for your guest count in your quote. Families who want the property entirely to themselves can book the full estate.",
       },
       {
-        title: "In-house catering with halal-certified kitchens",
-        text: "Food is central to any Nikkah gathering. Our culinary team prepares traditional and continental menus in fully halal-certified kitchens, with tasting sessions available before you finalize your menu.",
+        title: "In-house catering from our halal in-house kitchen",
+        text: "Food is central to any Nikah gathering. Our culinary team prepares traditional and continental menus in our own halal in-house kitchen, with tasting sessions available before you finalize your menu.",
       },
       {
         title: "Dedicated event coordination",
-        text: "A single point of contact manages your booking — from décor and seating to sound system checks for the Nikkah khutbah (sermon) and vow exchange.",
+        text: "A single point of contact manages your booking — from décor and seating to sound system checks for the Nikah khutbah (sermon) and vow exchange.",
       },
       {
         title: "Flexible spaces for every part of the day",
-        text: "Many families host the Nikkah, a separate Walima or reception, and a Mehndi or Baraat, all within the same property — saving on logistics and guest travel.",
+        text: "Many families host the Nikah, a separate Walima or reception, and a Mehndi or Baraat, all within the same property — saving on logistics and guest travel.",
       },
       {
         title: "Ample parking and guest accommodation",
@@ -131,38 +149,38 @@ const eventDetails: Record<string, {
       {
         name: "Grand Banquet Hall",
         description:
-          "Our largest indoor space, suited for Nikkah ceremonies combined with a reception dinner. Climate-controlled, with a raised stage area for the couple and adjustable lighting for both the religious ceremony and the celebratory portion of the evening.",
+          "Our largest indoor space, suited for Nikah ceremonies combined with a reception dinner. Climate-controlled, with a raised stage area for the couple and adjustable lighting for both the religious ceremony and the celebratory portion of the evening.",
       },
       {
         name: "Garden Lawn",
         description:
-          "For families who prefer an open-air Nikkah under string lights or daytime shade, our landscaped lawn offers a scenic backdrop with the flexibility to add a marquee for weather protection.",
+          "For families who prefer an open-air Nikah under string lights or daytime shade, our landscaped lawn offers a scenic backdrop with the flexibility to add a marquee for weather protection.",
       },
       {
-        name: "Private Hall (Intimate Nikkah)",
+        name: "Private Hall (Intimate Nikah)",
         description:
-          "For smaller Nikkah ceremonies — close family, a handful of witnesses, and simple refreshments — this space offers a quieter, more personal setting without the cost of a full banquet hall booking.",
+          "For smaller Nikah ceremonies — close family, a handful of witnesses, and simple refreshments — this space offers a quieter, more personal setting without the cost of a full banquet hall booking.",
       },
     ],
     venueGuide: [
       {
         heading: "Your Nikah Ceremony in Murree, Planned with Care",
         paragraphs: [
-          "A Nikah ceremony is, above all, a moment of faith. Our team prepares a calm, dignified setting for the Qazi, the witnesses, and your closest family, with seating, sound, and lighting arranged so every word of the khutbah is heard. For couples who want a small venue for Nikah with only immediate family, the Private Hall offers a quiet, personal space, while for larger gatherings the whole estate becomes an event space for Nikah and celebration alike.",
-          "As one of the few halal wedding venues in the hills with fully halal-certified in-house kitchens, we understand what Muslim wedding venues need to get right: respect for prayer times, separate seating for men and women where families request it, and menus every guest can trust.",
+          "A Nikah ceremony is, above all, a moment of faith. Our team prepares a calm, dignified setting for the Qazi, the witnesses, and your closest family, with seating, sound, and lighting arranged so every word of the khutbah is heard. For couples who want a small venue for Nikah with only immediate family, the Private Hall offers a quiet, personal space, while larger gatherings can use the hall and the lawn together.",
+          "As a wedding venue with its own halal in-house kitchen, we understand what Muslim wedding venues need to get right: respect for prayer times, separate seating for men and women where families request it, and menus every guest can trust.",
         ],
       },
       {
         heading: "A Wedding Venue in Murree Shaped Around Your Family",
         paragraphs: [
-          "Rather than a conventional shadi hall in Murree, Himalaya Villas & Resorts is a hillside estate in Bhurban that hosts one celebration at a time. Among wedding venues in Bhurban, that exclusivity is what families notice first: no shared lobbies, no overlapping events, and a team focused entirely on your day.",
+          "Rather than a conventional shadi hall in Murree, Himalaya Villas and Resort is a hillside estate in Bhurban where your guests can celebrate and stay on the same property. Families notice the setting first: pine forest, mountain views, and 22 rooms a short walk from the hall. For complete privacy, the full estate can be booked for your dates.",
           "You get the intimacy of a private villa wedding with the service standards of a five-star property — a luxury wedding experience without the stiffness of a ballroom. Compared with most luxury wedding venues, guests here also have somewhere to stay: our luxury wedding villas sit steps from the lawn and hall, so elders and out-of-town relatives never have to travel between functions.",
         ],
       },
       {
         heading: "Outdoor Ceremonies Among the Pines",
         paragraphs: [
-          "For couples who prefer nature wedding venues over hotel banquet rooms, the estate offers landscaped lawns framed by pine forest and the surrounding hills. An outdoor wedding here feels unhurried — a Nikkah in the afternoon light, followed by dinner under string lights as the valley cools.",
+          "For couples who prefer nature wedding venues over hotel banquet rooms, the estate offers landscaped lawns framed by pine forest and the surrounding hills. An outdoor wedding here feels unhurried — a Nikah in the afternoon light, followed by dinner under string lights as the valley cools.",
           "Unlike many outdoor wedding venues, we plan every open-air event with a covered indoor backup, which matters in the Murree hills. That planning is why the estate is regularly shortlisted among the most scenic outdoor wedding places near Islamabad, and why our Garden Lawn has become a lawn wedding venue Murree couples book well in advance.",
           "With uninterrupted ridge views from the stage, it is a wedding venue with mountain view Pakistan families talk about long after the last guest has left — and a rare outdoor wedding venue Pakistan couples can pair with on-site accommodation.",
         ],
@@ -170,14 +188,14 @@ const eventDetails: Record<string, {
       {
         heading: "Why Families Choose the Hills for Their Wedding",
         paragraphs: [
-          "For a destination wedding Murree offers something the city cannot: cool evenings, a calm private estate, and a backdrop no décor team can recreate. Few places capture the charm of a hill station wedding Pakistan-style quite like Bhurban, and for couples comparing destination wedding Pakistan options, the short drive from Islamabad keeps travel easy for every generation.",
-          "It is one of the best-loved settings for a mountain wedding Pakistan has to offer, and one of the most romantic wedding venues in the region for an evening Nikkah. Unlike a typical resort wedding Murree hotels arrange alongside other guests, the estate is yours alone — a private villa wedding Murree visitors rarely get to experience, and one of the few truly private wedding venues in the hills.",
+          "For a destination wedding Murree offers something the city cannot: cool evenings, a calm hillside estate, and a backdrop no décor team can recreate. Few places capture the charm of a hill station wedding Pakistan-style quite like Bhurban, and for couples comparing destination wedding Pakistan options, the short drive from Islamabad keeps travel easy for every generation.",
+          "It is one of the best-loved settings for a mountain wedding Pakistan has to offer, and one of the most romantic wedding venues in the region for an evening Nikah. Unlike a typical resort wedding Murree hotels arrange around a busy lobby, your family stays in its own villas, or can book the full estate — a private villa wedding Murree visitors rarely get to experience, and one of the few truly private wedding venues in the hills.",
         ],
       },
       {
         heading: "One Estate for the Whole Wedding Week",
         paragraphs: [
-          "If you are looking for a Murree resort for wedding functions spread across several days, the same property can host your Dholki, Mehndi, Nikkah, Baraat, and Walima. The lawn doubles as a mehndi venue Murree families love for its colour and open space, while the Private Hall suits couples comparing small wedding venues for an intimate Nikkah with close family.",
+          "If you are looking for a Murree resort for wedding functions spread across several days, the same property can host your Dholki, Mehndi, Nikah, Baraat, and Walima. The lawn doubles as a mehndi venue Murree families love for its colour and open space, while the Private Hall suits couples comparing small wedding venues for an intimate Nikah with close family.",
         ],
       },
       {
@@ -205,7 +223,7 @@ const eventDetails: Record<string, {
       {
         phase: "1–2 Months Before",
         items: [
-          "Finalize décor, confirm the Nazim/Imam or Qazi who will conduct the Nikkah, and share your seating plan with our coordinator.",
+          "Finalize décor, confirm the Nazim/Imam or Qazi who will conduct the Nikah, and share your seating plan with our coordinator.",
         ],
       },
       {
@@ -221,44 +239,34 @@ const eventDetails: Record<string, {
     ],
     faqs: [
       {
-        question: "How many guests can Himalaya Villas & Resorts accommodate for a Nikkah?",
+        question: "Where can we hold a Nikah in the hills near Islamabad?",
         answer:
-          "Most Nikkah gatherings are planned for about 20 to 120 guests. The indoor and lawn limit for your date is confirmed in the quote.",
+          "Himalaya Villas and Resort in Bhurban, Murree is about 1 hour 20 minutes by road from Islamabad. Nikah ceremonies and receptions use the hall, the lawn or the Private Hall.",
       },
       {
-        question: "Is the food served at Nikkah events halal?",
+        question: "How many guests can a Nikah at Himalaya Villas have?",
         answer:
-          "Yes. All catering is prepared in-house in our halal-certified kitchens, covering both traditional South Asian dishes and continental options.",
+          "We confirm the right space for your guest count in your quote. Up to 60 to 70 guests can also stay overnight across 22 rooms.",
       },
       {
-        question: "Can we host the Nikkah and reception on the same day?",
+        question: "Is the food halal?",
         answer:
-          "Yes, many families combine the Nikkah and Walima reception in one evening using our banquet hall, with the space reconfigured between the two segments.",
+          "Yes. All catering is prepared in our halal in-house kitchen, with traditional South Asian and continental menus.",
       },
       {
-        question: "Do you allow outside caterers or decorators?",
+        question: "Can family stay overnight after the Nikah?",
         answer:
-          "We offer full in-house catering and décor teams, and can also accommodate approved outside vendors — ask our events team about our vendor policy.",
+          "Yes. Rooms start from PKR 16,000 per night with breakfast for two, whole villas from PKR 70,000, and the full estate is PKR 229,000 per night.",
       },
       {
-        question: "How far in advance should we book?",
+        question: "Can we book the whole estate for our wedding?",
         answer:
-          "We recommend booking 3–6 months ahead for wedding season dates, though smaller Nikkah ceremonies can sometimes be arranged with shorter notice depending on availability.",
+          "Yes. The full estate, all 22 rooms, can be booked for PKR 229,000 per night, so only your guests stay on the property.",
       },
       {
-        question: "We were searching for a Nikah venue Islamabad outdoor — is Bhurban a practical alternative?",
+        question: "How much does a Nikah at Himalaya Villas cost?",
         answer:
-          "Yes. Bhurban is a short drive from Islamabad, and the estate offers lawn and terrace spaces with cooler weather, wide hill views, and far more privacy than most city venues, plus on-site rooms for guests who prefer to stay overnight.",
-      },
-      {
-        question: "What determines the wedding in Murree price at Himalaya Villas & Resorts?",
-        answer:
-          "Pricing depends on your date, guest count, the spaces you book (hall, lawn, or both), the catering menu, and any décor upgrades. Weekends and peak season book fastest. Share your details through the quote form and our events team will send an itemized quotation.",
-      },
-      {
-        question: "Is accommodation available for out-of-town guests?",
-        answer:
-          "Yes, guests can book rooms directly at Himalaya Villas & Resorts, making it convenient for families traveling from other cities.",
+          "Each event is quoted on date, guest count, menu and décor. Send your details on WhatsApp to +92 304 567 9000 for a written quote.",
       },
     ],
   },
@@ -370,9 +378,9 @@ const eventDetails: Record<string, {
   metaDescription:
     "Walima wedding in Murree with a view: private mountain venue, indoor & outdoor setups, villa accommodation and custom packages. Check dates & get a quote.",
   longDescription:
-    "A Walima is the wedding reception hosted by the groom's family. It is a time to thank relatives and friends and to celebrate the marriage over a shared meal. Most families in Pakistan hold it at a banquet hall in the city. A growing number now choose the mountains instead, for the cool air, the pine forest and photographs no hall can match. At Himalaya Villas & Resorts, we host Walima and Valima weddings in the Murree Hills as a private, full-stay event. Your family, your guests and your celebration share one property, with no other event running beside you.",
+    "A Walima is the wedding reception hosted by the groom's family. It is a time to thank relatives and friends and to celebrate the marriage over a shared meal. Most families in Pakistan hold it at a banquet hall in the city. A growing number now choose the mountains instead, for the cool air, the pine forest and photographs no hall can match. At Himalaya Villas and Resort, we host Walima and Valima weddings in the Murree Hills as a private, full-stay event. Your family, your guests and your celebration come together on one property, with villa rooms for the families, and the full estate can be booked for complete privacy.",
   features: [
-    "Private use of the estate: no other event on your date",
+    "Full estate available for complete privacy",
     "Indoor hall and mountain-view lawn, with an indoor backup for outdoor plans",
     "Pakistani wedding dinner (karahi, biryani, BBQ, desserts) set in your quote",
     "Stage, seating and basic décor, with upgrades or your own approved decorator",
@@ -386,9 +394,9 @@ const eventDetails: Record<string, {
     eventLabel: "Walima / Valima reception",
     kicker: "Walima Venue · Bhurban, Murree",
     heroText:
-      "Host your Walima on a private estate in the pine forest, with mountain views for the photographs, a Pakistani wedding dinner and villa rooms for the family. Two hours from Islamabad, with no other event on your date.",
+      "Host your Walima on a hillside estate in the pine forest, with mountain views for the photographs, a Pakistani wedding dinner and villa rooms for the family. About 1 hour 20 minutes from Islamabad.",
     heroPoints: [
-      "Private estate: no other wedding on your date",
+      "Book the full estate for complete privacy",
       "Indoor hall and mountain-view lawn",
       "Pakistani wedding menu, quoted for your guests",
       "Villas on site, so no late drive down the hill"
@@ -397,15 +405,15 @@ const eventDetails: Record<string, {
     formHeading: "Check Your Walima Date",
     formSubheading: "Tell us your date and guest count. Our events team replies with availability and a quote, usually the same day.",
     facts: [
-      { value: "1 event", label: "per day, never shared" },
-      { value: "20 – 120", label: "guests, indoor or lawn" },
-      { value: "12 villas", label: "for the families to stay" },
-      { value: "~2 hrs", label: "by road from Islamabad" }
+      { value: "Full estate", label: "bookable for your family" },
+      { value: "Indoor or lawn", label: "matched to your guest count" },
+      { value: "22 rooms", label: "for the families to stay" },
+      { value: "~1 hr 20 min", label: "by road from Islamabad" }
     ],
     highlightsKicker: "Why families choose us",
     highlightsHeading: "A Walima that feels like a family occasion, not a hall booking",
     highlights: [
-      { title: "The estate is yours for the day", text: "We host one celebration at a time. Your guests, your stage and your dinner, with no other wedding party arriving next door." },
+      { title: "The full estate, if you want it", text: "Multiple groups and families can stay at the same time. For complete privacy, the full estate can be booked for your guests, your stage and your dinner." },
       { title: "The mountains do the decorating", text: "Pine forest and open sky give you a backdrop no banquet hall can match, so the stage needs less styling to look beautiful on camera." },
       { title: "A proper Pakistani wedding dinner", text: "Karahi, biryani, BBQ and desserts, set for your guest count in the quote, with live stations and heated service for cool mountain evenings." },
       { title: "Family stays on the property", text: "Villa rooms mean the families can get ready on site, elderly relatives can rest before the reception, and nobody drives the hill road at night." },
@@ -414,15 +422,15 @@ const eventDetails: Record<string, {
     ]
   },
   category: "Weddings & Ceremonies",
-  capacity: "About 20 to 120 guests. The estate is booked for one group at a time. The indoor and lawn limit is confirmed with the date.",
-  location: "Himalaya Villas & Resorts, near Bhurban, Murree Hills",
+  capacity: "Matched to your guest count. Multiple groups and families can stay at the same time. The indoor and lawn limit is confirmed with the date.",
+  location: "Himalaya Villas and Resort, near Bhurban, Murree Hills",
   priceFrom: "Quoted for the event. There is no catalogue price.",
   sections: [
     {
       heading: "Why Choose Murree for a Walima",
       paragraphs: [
         "Murree suits Walima receptions for practical reasons as well as scenic ones.",
-        "Travel is manageable. Murree is roughly 60 to 70 km from Islamabad, and the drive typically takes about two hours depending on traffic and the route. Guests from Islamabad and Rawalpindi can arrive for the afternoon or evening and return the same night, or stay over.",
+        "Travel is manageable. Murree is roughly 60 to 70 km from Islamabad, and the drive typically takes about 1 hour 20 minutes depending on traffic and the route. Guests from Islamabad and Rawalpindi can arrive for the afternoon or evening and return the same night, or stay over.",
         "The setting does the decorating. Pine forest and mountain views mean the venue needs less styling to look good on camera.",
         "The climate is cooler. Summer Walimas are much more comfortable here than in the plains, which matters for elderly guests and for guests in formal clothes.",
         "It works as a family trip. Many families turn the Walima into a two-day gathering, with arrival and settling in one day and the reception the next."
@@ -431,7 +439,7 @@ const eventDetails: Record<string, {
     {
       heading: "Our Walima Venue",
       paragraphs: [
-        "Himalaya Villas is a private villa estate at Mohra Iswal near Kashmiri Bazar, Bhurban, about 60 km from Islamabad."
+        "Himalaya Villas is a villa estate at Mohra Iswal near Kashmiri Bazar, Bhurban, about 60 km from Islamabad."
       ],
       bullets: [
         "A private wedding space surrounded by pine forest and mountain views",
@@ -548,7 +556,7 @@ const eventDetails: Record<string, {
   cta: {
     heading: "Plan Your Walima in the Murree Hills",
     body:
-      "A Walima works best when the setting supports the celebration instead of competing with it. If you would like to see the property, check dates or discuss a package, contact the Himalaya Villas & Resorts team, and we will help you plan around your guest list, season and budget.",
+      "A Walima works best when the setting supports the celebration instead of competing with it. If you would like to see the property, check dates or discuss a package, contact the Himalaya Villas and Resort team, and we will help you plan around your guest list, season and budget.",
     whatsapp: "+92 304 567 9000"
   },
   faqs: [
@@ -560,7 +568,7 @@ const eventDetails: Record<string, {
     {
       question: "What makes a Valima at Himalaya Villas different from a city banquet hall?",
       answer:
-        "The estate hosts one celebration at a time, so there is no other wedding party beside yours. You get a mountain and pine-forest backdrop, indoor and lawn options, and villa rooms so the families can stay on the property instead of driving back at night."
+        "Multiple groups and families can stay at the same time, and for complete privacy, families can book the full estate. You get a mountain and pine-forest backdrop, indoor and lawn options, and villa rooms so the families can stay on the property instead of driving back at night."
     },
     {
       question: "Can we hold the Nikah and the Walima at the same venue?",
@@ -570,7 +578,7 @@ const eventDetails: Record<string, {
     {
       question: "How many guests can you host for a Walima?",
       answer:
-        "About 20 to 120 guests. The indoor and lawn limit for your date is confirmed in the quote."
+        "The space is matched to your guest count. The indoor and lawn limit for your date is confirmed in the quote."
     },
     {
       question: "Can we hold the Walima outdoors?",
@@ -590,7 +598,7 @@ const eventDetails: Record<string, {
     {
       question: "Is accommodation available for the families?",
       answer:
-        "Yes. The estate has twelve villas. How many guests can stay depends on which villas are booked with the event."
+        "Yes. The estate has 22 rooms across 3 villas and 4 apartments, for about 60 to 70 overnight guests. How many guests can stay depends on which rooms and villas are booked with the event."
     },
     {
       question: "Is Murree suitable for a winter Walima?",
@@ -618,14 +626,14 @@ const eventDetails: Record<string, {
     image: "/assets/engagement-hero-1.jpg",
     category: "Weddings & Ceremonies",
     intro: [
-      "Himalaya Villas & Resorts is a premier engagement ceremony venue in Bhurban, Murree, offering families a private, scenic, and fully managed setting for their ring ceremony. Surrounded by cedar forests and panoramic Himalayan views, our estate creates a beautiful and peaceful atmosphere for celebrating this special family occasion. Whether you are planning an intimate gathering or a larger celebration, our elegant halls, spacious villas, and outdoor spaces offer the kind of flexibility few engagement party venues can match, with options for different guest counts and event styles.",
-      "We make your engagement celebration easy with support for venue setup, seating, decor, accommodation, and event management. Choose a hall or villa based on your guest count, space, and budget. With scenic mountain views, comfortable facilities, and professional service, Himalaya Villas & Resorts is an ideal setting for a memorable ring ceremony in Bhurban, Murree.",
+      "Himalaya Villas and Resort is a premier engagement ceremony venue in Bhurban, Murree, offering families a private, scenic, and fully managed setting for their ring ceremony. Surrounded by cedar forests and panoramic Himalayan views, our estate creates a beautiful and peaceful atmosphere for celebrating this special family occasion. Whether you are planning an intimate gathering or a larger celebration, our elegant halls, spacious villas, and outdoor spaces offer the kind of flexibility few engagement party venues can match, with options for different guest counts and event styles.",
+      "We make your engagement celebration easy with support for venue setup, seating, decor, accommodation, and event management. Choose a hall or villa based on your guest count, space, and budget. With scenic mountain views, comfortable facilities, and professional service, Himalaya Villas and Resort is an ideal setting for a memorable ring ceremony in Bhurban, Murree.",
       "What you get with an engagement ceremony at Himalaya Villas:",
     ],
     introLinks: [
       {
         paragraph: 1,
-        text: "Himalaya Villas & Resorts",
+        text: "Himalaya Villas and Resort",
         href: "/",
       },
     ],
@@ -771,7 +779,7 @@ const eventDetails: Record<string, {
     faqs: [
       {
         question: "Is villa accommodation included in the package?",
-        answer: "No, it's booked separately from PKR 16,500/night. You can bundle it with your hall booking or book only the venue."
+        answer: "No, it's booked separately from PKR 16,000/night. You can bundle it with your hall booking or book only the venue."
       },
       {
         question: "How early should I book?",
@@ -993,8 +1001,12 @@ const eventDetails: Record<string, {
   "corporate-retreat-packages": {
     title: "Corporate Retreat Packages",
     h1: "Luxury Corporate Retreat in Bhurban, Murree",
+    metaTitle: "Corporate Retreat Venue in Bhurban, Murree | Himalaya Villas",
+    metaDescription:
+      "Corporate retreats in Bhurban, Murree, 1 hr 20 min from Islamabad. Conference hall PKR 30,000 a day, 22 rooms, meals and team activities.",
+    capacity: "Overnight retreats take up to 60 to 70 guests across 22 rooms. This is a villa estate, not a convention hall.",
     description: "Team offsites with private villas, meeting space, and guided activities in the hills.",
-    longDescription: "Private corporate retreats in Bhurban, Murree: villas, a meeting room, all meals and team activities for one group at a time, under two hours from Islamabad. Get a quote.",
+    longDescription: "Private corporate retreats in Bhurban, Murree: villas, a meeting room, all meals and team activities, about 1 hour 20 minutes from Islamabad. Multiple groups and families can stay at the same time. Get a quote.",
     features: [
       "Private villa accommodation for your team",
       "Meeting room with presentation setup",
@@ -1010,13 +1022,15 @@ const eventDetails: Record<string, {
     landing: {
       eventLabel: "corporate retreat",
       kicker: "Corporate Retreats · Bhurban, Murree",
+      openingAnswer:
+        "Himalaya Villas and Resort is a corporate retreat venue in Bhurban, Murree, about 1 hour 20 minutes by road from Islamabad. Teams meet in the conference hall (PKR 30,000 per day), stay in 22 rooms for up to 60 to 70 guests, eat from the in-house kitchen, and use the trails and lawns for team activities.",
       heroText:
-        "Take your team out of the office to a private estate in the pine forest. Villas, a meeting room, all meals and team activities in one booking, under two hours from Islamabad.",
+        "Take your team out of the office to a hillside estate in the Bhurban pine forest. Rooms, a conference hall, meals and team activities in one booking, about 1 hour 20 minutes from Islamabad.",
       heroPoints: [
-        "Exclusive use of the estate for your team",
+        "22 rooms and a conference hall on one property",
         "Villas, meeting room and meals in one quote",
         "Trails, bonfires and lawn team challenges",
-        "Under 2 hours by road from Islamabad",
+        "About 1 hr 20 min by road from Islamabad",
       ],
       formKey: "corporate-retreat",
       formHeading: "Plan Your Team Retreat",
@@ -1025,15 +1039,15 @@ const eventDetails: Record<string, {
       guestLabel: "Team size",
       guestOptions: ["Up to 15", "15 – 30", "30 – 50", "50 – 80", "80+", "Not sure yet"],
       facts: [
-        { value: "1 group", label: "at a time, fully private" },
+        { value: "60–70", label: "overnight guests" },
         { value: "10 – 50", label: "people, a typical team" },
-        { value: "12 villas", label: "for overnight stays" },
-        { value: "~2 hrs", label: "by road from Islamabad" },
+        { value: "22 rooms", label: "for overnight stays" },
+        { value: "1 hr 20 min", label: "by road from Islamabad" },
       ],
       highlightsKicker: "Why Himalaya Villas",
       highlightsHeading: "Why teams come to the hills, and come back",
       highlights: [
-        { title: "No shared lobbies, no outside guests", text: "The estate hosts one group at a time, so your sessions, meals and evenings stay private and free of distractions." },
+        { title: "Everything on one property", text: "Your sessions run in the conference hall, with meals, trails and evening bonfires on the same property, so the team stays together from start to finish." },
         { title: "Work and downtime in one place", text: "Move from a morning workshop to a forest walk without getting back in the car. The meeting room and villas are on the same property." },
         { title: "Meals handled in-house", text: "Breakfast, working lunches, tea breaks and a team dinner by the bonfire, planned around your agenda and your team's dietary needs." },
         { title: "Rooms for the whole team", text: "Villa accommodation keeps everyone together overnight, which is where much of the real team bonding happens." },
@@ -1047,14 +1061,14 @@ const eventDetails: Record<string, {
       whatsapp: "+92 304 567 9000",
     },
     intro: [
-      "Himalaya Villas & Resorts gives your team a private estate in Bhurban for a corporate retreat that balances focused work with real time away from the office. Set among pine forest a short drive from Islamabad, the estate is booked for one group at a time, so your sessions, meals, and evenings stay entirely your own.",
+      "Himalaya Villas and Resort gives your team a hillside estate in Bhurban for a corporate retreat that balances focused work with real time away from the office. Set among pine forest about 1 hour 20 minutes from Islamabad, it lets your team meet, eat and stay on one property. Teams that want the whole property to themselves can book the full estate.",
       "Whether you are planning a two-day company offsite for a leadership group or a longer corporate offsite with the whole department, our team handles accommodation, meeting setup, catering, and activities under a single booking. For organisations comparing the best corporate retreat locations in the north, the combination of privacy, mountain air, and easy access is what sets Bhurban apart.",
     ],
     sections: [
       {
         heading: "Why the Hills Work for Your Team",
         paragraphs: [
-          "A corporate retreat Murree hosts feels different from a hotel conference: there are no shared lobbies, no outside guests, and no city noise between sessions. Among corporate retreat venues in the region, the estate stands out for pairing a working meeting space with private villas, so your team can move from a morning workshop to a forest walk without getting back in the car.",
+          "A corporate retreat Murree hosts feels different from a hotel conference: your team stays in private villas, away from city noise between sessions, and for complete privacy, teams can book the full estate. Among corporate retreat venues in the region, the estate stands out for pairing a working meeting space with private villas, so your team can move from a morning workshop to a forest walk without getting back in the car.",
           "For HR and admin teams shortlisting corporate retreat locations, Bhurban offers cool summers, quiet surroundings, and a setting that encourages people to switch off their screens. It is equally suited to staff retreats that reward a whole department and to executive retreats where a smaller leadership group needs room to think.",
         ],
       },
@@ -1089,44 +1103,41 @@ const eventDetails: Record<string, {
         paragraphs: [
           "We offer corporate event packages that combine accommodation, meeting space, meals, and activities into a single quote, so your finance team receives one clear proposal. Our all inclusive corporate retreats cover everything from arrival tea to the final group dinner, while more flexible bookings let you choose only the elements you need.",
           "Beyond retreats, the estate is one of the more distinctive corporate event venues near the capital, hosting luxury corporate events such as leadership dinners and award evenings, as well as outdoor corporate events on the lawn when the weather allows.",
+          "The conference hall is PKR 30,000 per day, rooms start from PKR 16,000 per night with breakfast for two, and group rates are available for corporate bookings.",
         ],
       },
       {
         heading: "Getting Here from Islamabad and Beyond",
         paragraphs: [
-          "For teams based in the capital, this is a practical company retreat Islamabad offices can reach by road in under two hours, with no flights or long transfers. Groups from Lahore and Karachi usually fly into Islamabad and continue by road, which makes Bhurban a convenient base for a nationwide corporate retreat Pakistan teams can attend together.",
+          "For teams based in the capital, this is a practical company retreat Islamabad offices can reach by road in about 1 hour 20 minutes, with no flights or long transfers. Groups from Lahore and Karachi usually fly into Islamabad and continue by road, which makes Bhurban a convenient base for a nationwide corporate retreat Pakistan teams can attend together.",
           "Whether you call it a corporate trip Murree weekend or a formal team retreat Bhurban programme, our coordinator will build the schedule around your objectives, headcount, and budget.",
         ],
       },
     ],
     faqs: [
       {
-        question: "How many people can join a company retreat at Himalaya Villas?",
-        answer: "Most groups are between 10 and 50 people, with villa arrangements and activities scaled to your headcount. The estate hosts one group at a time.",
+        question: "Where can we hold a corporate retreat near Islamabad?",
+        answer: "Himalaya Villas and Resort in Bhurban, Murree is about 1 hour 20 minutes by road from Islamabad, with a conference hall, 22 rooms and meals on one property.",
       },
       {
-        question: "What makes Bhurban one of the better company retreat locations near Islamabad?",
-        answer: "Its cooler climate, forest setting, and short drive from the capital. A corporate offsite Murree-side gives your team a genuine change of scene without losing a full day to travel.",
+        question: "How much does the conference hall cost?",
+        answer: "PKR 30,000 per day. Rooms start from PKR 16,000 per night with breakfast for two.",
       },
       {
-        question: "Which activities work best for team building Murree programmes?",
-        answer: "Guided trails, outdoor challenges, bonfire sessions, and cooking activities are the most popular. We tailor each team building retreat to your goals, whether that is collaboration, leadership development, or simply rewarding your people.",
+        question: "How many people can stay overnight?",
+        answer: "Up to 60 to 70 guests across 22 rooms. Most retreat groups are between 10 and 50 people.",
       },
       {
-        question: "How do you compare with other company retreat venues?",
-        answer: "Most venues offer either good meeting space or a great setting. We combine both, with private villas, in-house catering, and an events team that cares about corporate team bonding as much as logistics.",
+        question: "What team activities are available?",
+        answer: "Trails, evening bonfires and team challenges on the lawn, planned around your programme.",
       },
       {
-        question: "Can you host a senior-level executive retreat Pakistan leadership teams would expect?",
-        answer: "Yes. Smaller leadership groups can book private villas with dedicated meeting space, discreet service, and a tailored agenda for a focused, comfortable offsite.",
+        question: "Do you offer corporate rates?",
+        answer: "Yes. Group rates are available for corporate bookings. Send your dates and team size for a proposal.",
       },
       {
-        question: "What equipment does the meeting room have?",
-        answer: "The meeting room is set up for presentations. Tell us what your sessions need, such as a screen, microphones, video calls or flip charts, and the proposal confirms exactly what is in place for your dates.",
-      },
-      {
-        question: "How is a corporate retreat priced?",
-        answer: "Each retreat is quoted for the group. The proposal covers villas, meeting space, meals and activities based on your dates, team size and programme, so there are no catalogue rates. Send your dates and headcount through the form for availability and a proposal.",
+        question: "How do teams from Lahore and Karachi get there?",
+        answer: "Most fly into Islamabad and continue by road, about 1 hour 20 minutes.",
       },
     ],
   },
@@ -1178,8 +1189,8 @@ const eventDetails: Record<string, {
     image: "/assets/award1.webp",
     category: "Corporate Events",
     intro: [
-      "Recognising your team's achievements deserves an evening that feels special. Himalaya Villas & Resorts hosts award ceremonies and gala nights on a private hillside estate in Bhurban, with a dedicated stage, refined dining, and a coordination team that keeps the programme running to time.",
-      "Whether it is a formal corporate dinner for senior leadership or a celebratory annual company party for the whole team, the estate is booked for one organisation at a time, so the evening belongs entirely to your guests.",
+      "Recognising your team's achievements deserves an evening that feels special. Himalaya Villas and Resort hosts award ceremonies and gala nights on a hillside estate in Bhurban, with a dedicated stage, refined dining, and a coordination team that keeps the programme running to time.",
+      "Whether it is a formal corporate dinner for senior leadership or a celebratory annual company party for the whole team, the conference hall or the full estate can be booked so the evening stays private to your guests.",
     ],
     sections: [
       {
@@ -1195,7 +1206,7 @@ const eventDetails: Record<string, {
       {
         heading: "A Private Setting for Your Gala",
         paragraphs: [
-          "As a corporate dinner venue, the estate offers something city hotels rarely can: mountain air, complete privacy, and guest villas for those who would rather stay overnight than drive back late. Unlike most banquet halls for corporate events, the evening can begin with welcome refreshments on the lawn before moving indoors for dinner and the awards.",
+          "As a corporate dinner venue, the estate offers something city hotels rarely can: mountain air, a private setting when you book the full estate, and guest villas for those who would rather stay overnight than drive back late. Unlike most banquet halls for corporate events, the evening can begin with welcome refreshments on the lawn before moving indoors for dinner and the awards.",
           "For organisations comparing corporate party venues near Islamabad, that combination of privacy, scenery, and in-house service is what makes Bhurban stand out.",
         ],
       },
@@ -1240,7 +1251,7 @@ const eventDetails: Record<string, {
     image: "/assets/conference1.webp",
     category: "Corporate Events",
     intro: [
-      "Himalaya Villas & Resorts offers a private conference venue in the hills of Bhurban, a short drive from Islamabad. Booked for one organisation at a time, the estate gives your delegates a calm, distraction-free setting, with comfortable villa rooms just steps away from the sessions.",
+      "Himalaya Villas and Resort offers a private conference venue in the hills of Bhurban, a short drive from Islamabad. With the conference hall, or the full estate for complete privacy, the estate gives your delegates a calm, distraction-free setting, with comfortable villa rooms just steps away from the sessions.",
       "From leadership meetings and training days to corporate seminars, our team handles room setup, presentation equipment, catering, and accommodation, so you can focus on the agenda rather than the logistics.",
     ],
     sections: [
@@ -1381,9 +1392,16 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/celebrations3.jpg",
     category: "Family & Social Celebrations",
+    h1: "Milestone Birthday Venue in Bhurban, Murree",
+    openingAnswer:
+      "Himalaya Villas and Resort hosts milestone birthdays, from a 30th or 50th to a parent's 60th, in Bhurban, Murree, about 1 hour 20 minutes from Islamabad. Parties use the lawn, the indoor hall or the Private Hall, with in-house catering, and guests can stay overnight in 22 rooms from PKR 16,000 a night with breakfast for two.",
+    capacity: "Tell us your guest count and we will confirm whether the lawn, the hall or both suit your date. Overnight, the estate sleeps 60 to 70 guests across 22 rooms.",
+    enquire: {
+      text: "Send the date, guest count and whether you want the lawn or an indoor setup. The price is quoted for that event. This page does not publish a catalogue rate. Rooms for guests who stay start from PKR 16,000 per night with breakfast for two, and the full estate is PKR 229,000 per night.",
+    },
     intro: [
-      "Some birthdays deserve more than a dinner reservation. Himalaya Villas & Resorts hosts milestone celebrations — a 30th, 40th, or 50th, a parent's 60th, or a child's first birthday — on a private hillside estate in Bhurban, where your family and friends have the space entirely to themselves.",
-      "Unlike crowded birthday party places in the city, the estate is booked for one celebration at a time, with a lawn, an indoor hall, and villas for guests who want to stay the night.",
+      "Some birthdays deserve more than a dinner reservation. Himalaya Villas and Resort hosts milestone celebrations — a 30th, 40th, or 50th, a parent's 60th, or a child's first birthday — on a hillside estate in Bhurban, about 1 hour 20 minutes from Islamabad, with a lawn, an indoor hall and 22 rooms for guests who stay the night.",
+      "Unlike crowded birthday party places in the city, you celebrate in the hills, with rooms on the same property for guests who want to stay the night. For complete privacy, the full estate can be booked.",
     ],
     sections: [
       {
@@ -1416,26 +1434,22 @@ const eventDetails: Record<string, {
     ],
     faqs: [
       {
-        question: "How are you different from other birthday party venues?",
-        answer: "Most venues offer a room for a few hours. Here you get a private estate, in-house catering and décor, and villas on site, so the celebration can continue over a whole weekend.",
+        question: "Where can we celebrate a milestone birthday near Islamabad?",
+        answer: "Himalaya Villas and Resort in Bhurban, Murree, about 1 hour 20 minutes by road from Islamabad, with a lawn, an indoor hall and rooms on the same property.",
       },
       {
-        question: "What birthday themes do you offer?",
-        answer: "We offer themes for all ages including princess parties, superhero themes, vintage celebrations, and elegant adult birthday themes. All themes are fully customizable."
+        question: "Can guests stay overnight?",
+        answer: "Yes. Rooms start from PKR 16,000 per night with breakfast for two, and up to 60 to 70 guests can stay across 22 rooms.",
       },
       {
-        question: "How many guests can attend birthday celebrations?",
-        answer: "Our birthday venues on the estate — the lawn, the indoor hall, and the Private Hall — suit around 20 to 100 guests depending on the package, from intimate gatherings to larger celebrations."
+        question: "How much does a birthday party cost?",
+        answer: "Each party is quoted on date, guest count, menu and décor. Send your details on WhatsApp to +92 304 567 9000 for a written quote.",
       },
       {
-        question: "Do you provide birthday cakes and decorations?",
-        answer: "Yes, we include custom birthday cakes, themed decorations, balloons, and party favors. All decorations are tailored to your chosen theme."
+        question: "Can you arrange the cake, décor and entertainment?",
+        answer: "Tell us what you have in mind and we will tell you what can be arranged for your date.",
       },
-      {
-        question: "What entertainment options are available for birthday parties?",
-        answer: "We offer magicians, face painters, DJs, live bands, and character performers. Entertainment is selected based on age group and preferences."
-      }
-    ]
+    ],
   },
   "eid-gatherings-family-reunions": {
     title: "Eid Gatherings & Family Reunions",
@@ -1451,9 +1465,16 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/outdoor-celebrations.jpg",
     category: "Family & Social Celebrations",
+    h1: "Eid Gathering & Family Reunion Venue in Bhurban, Murree",
+    openingAnswer:
+      "Himalaya Villas and Resort hosts Eid gatherings and family reunions in Bhurban, Murree, about 1 hour 20 minutes from Islamabad. Families book rooms, whole villas or apartments, with up to 60 to 70 guests staying across 22 rooms, and the in-house kitchen prepares traditional Eid meals. Breakfast for two is included with every room.",
+    capacity: "Tell us your guest count and we will confirm whether the lawn, the hall or both suit your date. Overnight, the estate sleeps 60 to 70 guests across 22 rooms.",
+    enquire: {
+      text: "Send the date, guest count and whether you want the lawn or an indoor setup. The price is quoted for that event. This page does not publish a catalogue rate. Rooms for guests who stay start from PKR 16,000 per night with breakfast for two, and the full estate is PKR 229,000 per night.",
+    },
     intro: [
-      "Eid is when families come together, and few settings make that easier than a private estate in the hills. Himalaya Villas & Resorts hosts Eid gatherings and family reunions in Bhurban, with spacious villas, family-style catering, and a team that looks after the details so everyone can simply enjoy being together.",
-      "From an intimate Eid party with close relatives to a full weekend reunion across several villas, the estate is booked for one family group at a time.",
+      "Eid is when families come together, and few settings make that easier than an estate in the hills, about 1 hour 20 minutes from Islamabad. Himalaya Villas and Resort hosts Eid gatherings and family reunions in Bhurban, with spacious villas, family-style catering, and a team that looks after the details so everyone can simply enjoy being together.",
+      "From an intimate Eid party with close relatives to a full weekend reunion across several villas and apartments, the estate sleeps 60 to 70 guests across 22 rooms. Families who want the property to themselves can book the full estate.",
     ],
     sections: [
       {
@@ -1475,22 +1496,26 @@ const eventDetails: Record<string, {
     ],
     faqs: [
       {
-        question: "How many family members can stay in the villas for Eid?",
-        answer: "Our villas can accommodate 8-20 family members depending on the villa size. We offer multiple interconnected villas for larger families."
+        question: "Where can our family spend Eid near Islamabad?",
+        answer: "Himalaya Villas and Resort in Bhurban, Murree, about 1 hour 20 minutes by road from Islamabad.",
       },
       {
-        question: "What special Eid arrangements do you provide?",
-        answer: "We provide Eid prayer arrangements, special festive decorations, traditional Eid meals, and gift exchange setups for the entire family."
+        question: "How many family members can stay?",
+        answer: "Up to 60 to 70 across 22 rooms. The Himalaya Luxury Villa has 4 bedrooms and the Rakaposhi Villa has 5, with up to 3 guests per room.",
       },
       {
-        question: "Can you accommodate multi-generational family reunions?",
-        answer: "Yes, our facilities are designed for all ages with accessible rooms, quiet areas for elderly family members, and activity spaces for children."
+        question: "When is Eid in 2027?",
+        answer: "Eid-ul-Fitr is expected around 9 to 10 March 2027 and Eid-ul-Adha around 16 to 17 May 2027, depending on the moon sighting.",
       },
       {
-        question: "What catering options are available for Eid gatherings?",
-        answer: "We offer traditional Eid feasts including biryani, karahi, sweets, and special Eid dishes. All meals can be customized to family preferences."
-      }
-    ]
+        question: "Do you serve Eid meals?",
+        answer: "Yes. Our in-house kitchen prepares traditional Eid meals for the family.",
+      },
+      {
+        question: "How much does an Eid stay cost?",
+        answer: "Rooms start from PKR 16,000 per night with breakfast for two. The Himalaya Apartment is PKR 60,000, the Rakaposhi Villa PKR 70,000, the Himalaya Luxury Villa PKR 99,000, and the full estate PKR 229,000 per night.",
+      },
+    ],
   },
   "baby-showers-gender-reveal": {
     title: "Baby Showers & Gender Reveal",
@@ -1540,8 +1565,8 @@ const eventDetails: Record<string, {
     image: "/assets/services-events-real.jpg",
     category: "Family & Social Celebrations",
     intro: [
-      "Graduation marks years of hard work, and it deserves a celebration to match. Himalaya Villas & Resorts hosts graduation parties on a private hillside estate in Bhurban, where graduates, families, and friends can celebrate together in calm mountain surroundings.",
-      "Unlike busy party venues in the city, the estate hosts one celebration at a time, so your guests enjoy the lawn, the hall, and the views without sharing them with strangers.",
+      "Graduation marks years of hard work, and it deserves a celebration to match. Himalaya Villas and Resort hosts graduation parties on a hillside estate in Bhurban, where graduates, families, and friends can celebrate together in calm mountain surroundings.",
+      "Unlike busy party venues in the city, your guests enjoy the lawn, the hall, and the views, and for complete privacy, families can book the full estate.",
     ],
     sections: [
       {
@@ -1554,8 +1579,8 @@ const eventDetails: Record<string, {
       {
         heading: "Gatherings of Every Size",
         paragraphs: [
-          "For close family and a few classmates, the Private Hall and villa lounges are among the most comfortable small party venues in the region. For bigger celebrations, the whole estate works as one of the more spacious party event venues near the capital, hosting up to 150 guests.",
-          "Because the estate is booked exclusively, it also serves as one of the most relaxed private party venues for families who want the day to feel personal rather than public.",
+          "For close family and a few classmates, the Private Hall and villa lounges are among the most comfortable small party venues in the region. For bigger celebrations, the full estate works as one of the more spacious party event venues near the capital, hosting up to 150 guests.",
+          "Booked as a full estate, it also serves as one of the most relaxed private party venues for families who want the day to feel personal rather than public.",
         ],
       },
       {
@@ -1767,7 +1792,7 @@ const eventDetails: Record<string, {
     faqs: [
       {
         question: "What adventure activities are available?",
-        answer: "We offer rock climbing, zip-lining, hiking, mountain biking, and water sports. All activities are supervised by certified instructors."
+        answer: "We offer rock climbing, hiking and mountain biking. All activities are supervised by certified instructors."
       },
       {
         question: "Are adventure activities suitable for beginners?",
@@ -1915,39 +1940,6 @@ const eventDetails: Record<string, {
       }
     ]
   },
-  "spa-relaxation-escapes": {
-    title: "Spa & Relaxation Escapes",
-    description: "Rejuvenating body and mind with holistic comfort.",
-    longDescription: "Rejuvenate your body and mind with our spa and relaxation escapes. Experience holistic comfort through professional spa treatments and wellness therapies.",
-    features: [
-      "In-villa relaxation for the group in residence",
-      "A quiet lawn and villa setting",
-      "Meal times arranged with the stay",
-      "One group on the estate at a time",
-      "Fitness camps and healing courses are not a standing service",
-      "Ask in the enquiry if you want an outside therapist"
-    ],
-    image: "/assets/amenities-interior-real.jpg",
-    category: "Wellness & Retreats",
-    faqs: [
-      {
-        question: "What spa treatments are available?",
-        answer: "We offer massages, facials, body treatments, hydrotherapy, and wellness consultations. All treatments use organic and natural products."
-      },
-      {
-        question: "Are spa therapists certified and experienced?",
-        answer: "Yes, all our therapists are certified professionals with extensive experience in various massage and wellness techniques."
-      },
-      {
-        question: "How long are spa treatment sessions?",
-        answer: "Treatments range from 30-minute express sessions to 2-hour comprehensive treatments. We also offer half-day and full-day spa packages."
-      },
-      {
-        question: "Can spa treatments be customized for specific needs?",
-        answer: "Absolutely! Our therapists customize treatments based on your preferences, health conditions, and wellness goals."
-      }
-    ]
-  },
   "health-fitness-camps": {
     title: "Health & Fitness Camps",
     description: "Active wellness programs with guided outdoor workouts.",
@@ -1965,7 +1957,7 @@ const eventDetails: Record<string, {
     faqs: [
       {
         question: "What fitness activities are included in the camps?",
-        answer: "Our fitness camps include yoga, strength training, cardio workouts, hiking, swimming, and group fitness classes suitable for all levels."
+        answer: "Our fitness camps include yoga, strength training, cardio workouts, hiking, and group fitness classes suitable for all levels."
       },
       {
         question: "Are personal trainers available during fitness camps?",
@@ -1982,70 +1974,95 @@ const eventDetails: Record<string, {
     ]
   },
   "holistic-healing-programs": {
-    title: "Holistic Healing Programs",
-    description: "Balanced healing experiences for stress-free recovery.",
-    longDescription: "Experience balanced healing with our holistic programs. Designed for stress-free recovery through integrated wellness approaches and natural therapies.",
+    title: "Quiet Mountain Retreats",
+    description: "Unhurried stays in the pine forest for a proper rest.",
+    longDescription: "Take a quiet break in the mountains. Stay in a room, a whole villa, or the full estate at Himalaya Villas and Resort in Bhurban, about 1 hour 20 minutes from Islamabad, and spend your days on forest walks and your evenings by the bonfire or at the outdoor cinema.",
     features: [
-      "Holistic therapy sessions",
-      "Natural healing methods",
-      "Stress management techniques",
-      "Energy balancing practices",
-      "Nutritional counseling",
-      "Mind-body integration"
+      "Rooms, whole villas, or the full estate",
+      "Breakfast for two included with every room",
+      "Forest walks around Bhurban",
+      "Bonfire evenings",
+      "Full outdoor cinema setup on the estate",
+      "Quiet, unhurried pace"
     ],
     image: "/assets/philosophy-interior.jpg",
     category: "Wellness & Retreats",
     faqs: [
       {
-        question: "What holistic healing modalities do you offer?",
-        answer: "We offer Reiki, acupuncture, aromatherapy, sound healing, crystal therapy, and energy balancing sessions with certified practitioners."
+        question: "What does a quiet retreat stay include?",
+        answer: "Your room or villa with breakfast for two included per room. Executive rooms start at PKR 16,000 per night, Luxury rooms are PKR 27,000, and whole villas run PKR 70,000 to 99,000."
       },
       {
-        question: "Are holistic healing practitioners certified?",
-        answer: "Yes, all our practitioners are certified and experienced in their respective modalities. They maintain professional standards and ethics."
+        question: "Can a group book a retreat together?",
+        answer: "Yes. Groups can book several rooms, a whole villa, or the full estate (22 rooms, 60 to 70 guests) at PKR 229,000 per night. The full estate is the only option where your group has the property to itself."
       },
       {
-        question: "How many sessions are recommended for optimal results?",
-        answer: "We recommend initial assessment followed by 3-5 sessions for most conditions. Chronic issues may require longer treatment plans."
+        question: "Is there a conference hall for workshops or group sessions?",
+        answer: "Yes. Our conference hall is available at PKR 30,000 per day."
       },
       {
-        question: "Can holistic healing be combined with conventional medicine?",
-        answer: "Yes, our holistic programs complement conventional medicine. We encourage consulting with healthcare providers for integrated care."
+        question: "How do I book?",
+        answer: "Message us on WhatsApp at +92 304 567 9000 with your dates and group size."
       }
     ]
   },
   "luxury-honeymoon-packages": {
-    title: "Luxury Honeymoon Packages",
-    description: "Private and romantic stays with premium amenities.",
-    longDescription: "Celebrate your new beginning with our luxury honeymoon packages. Enjoy private and romantic stays with premium amenities in the most beautiful mountain settings.",
+    title: "Honeymoon Stay in Bhurban, Murree",
+    h1: "Honeymoon Stay in Bhurban, Murree",
+    metaTitle: "Honeymoon Stay in Bhurban, Murree | Himalaya Villas",
+    metaDescription:
+      "A honeymoon stay in the Bhurban hills, about 1 hr 20 min from Islamabad. Luxury rooms from PKR 27,000 a night with breakfast for two.",
+    description: "A quiet couples' stay in the pine forest, about 1 hour 20 minutes from Islamabad.",
+    longDescription:
+      "Himalaya Villas and Resort offers honeymoon stays in Bhurban, Murree, about 1 hour 20 minutes from Islamabad. Couples choose a Luxury room from PKR 27,000 a night or the Himalaya Luxury Villa with its own private garden, set in pine forest with mountain views. Breakfast for two is included every morning; lunch and dinner come from the in-house kitchen at menu rates.",
     features: [
-      "Private villa accommodations",
-      "Romantic decor setup",
-      "Couples spa treatments",
-      "Private dining experiences",
-      "Romantic excursions",
-      "Butler service available"
+      "Luxury room or villa for your dates",
+      "Breakfast for two every morning",
+      "Mountain and pine-forest views",
+      "Lawns and forest walks on the property",
+      "In-house restaurant for lunch and dinner",
     ],
     image: "/assets/villa-honeymoon-real.jpg",
     category: "Wellness & Retreats",
+    capacityHeading: "Rooms and rates",
+    capacity:
+      "Luxury room: from PKR 27,000 per night. Himalaya Luxury Villa (4 bedrooms, private gardens): PKR 99,000 per night. Breakfast for two is included; each extra guest is PKR 1,200.",
+    facilities:
+      "You stay at the estate in Mohra Iswal, near Kashmiri Bazar, Bhurban. The lawns, forest walks and the in-house restaurant are all on the property, so there is no need to drive anywhere once you arrive.",
+    seasonalLimits: [
+      "May to September: mild days and cool evenings. July and August can bring heavy rain, so an outdoor plan needs an indoor backup.",
+      "October and November: clear days and cold evenings. Plan heating after sunset.",
+      "December to February: cold days, often with snow. Pack warm clothes.",
+      "March and April: the weather changes quickly. Keep a backup plan.",
+    ],
+    enquire: {
+      text: "Send your dates on WhatsApp, or book your room online.",
+      whatsappText: "Hi, we'd like to book a honeymoon stay at Himalaya Villas. Dates:",
+    },
+    bookStayHref: "/book/stay",
+    guideLinks: [
+      { href: "/villas", title: "Our villas" },
+      { href: "/accommodations/rooms", title: "Rooms and rates" },
+      { href: "/guides/getting-here", title: "Getting here" },
+    ],
     faqs: [
       {
-        question: "What is included in the luxury honeymoon package?",
-        answer: "Our package includes private villa, couples spa treatments, romantic dinners, sunset activities, a welcome cake and mocktails, and personalized butler service."
+        question: "What is included in a honeymoon stay?",
+        answer: "Your room or villa and breakfast for two every morning. Lunch and dinner are served by our in-house kitchen at menu rates.",
       },
       {
-        question: "Can honeymoon packages be customized?",
-        answer: "Yes, we customize every aspect including activities, dining preferences, decorations, and special surprises based on the couple's preferences."
+        question: "How much does a honeymoon stay cost?",
+        answer: "A Luxury room starts from PKR 27,000 per night with breakfast for two. The Himalaya Luxury Villa, with four bedrooms and private gardens, is PKR 99,000 per night.",
       },
       {
-        question: "What romantic activities are available for honeymooners?",
-        answer: "We offer private dinners, couples massages, sunset cruises, stargazing nights, and adventure activities designed for couples."
+        question: "How far is Himalaya Villas from Islamabad?",
+        answer: "About 1 hour 20 minutes by road. The estate is at Mohra Iswal, near Kashmiri Bazar in Bhurban.",
       },
       {
-        question: "How long are honeymoon packages?",
-        answer: "Packages range from 3 nights to 2 weeks. We recommend minimum 5 nights to fully enjoy all the romantic experiences and relaxation."
-      }
-    ]
+        question: "How do we book?",
+        answer: "Message us on WhatsApp at +92 304 567 9000 with your dates, or book online at himalayavillas.com/book/stay.",
+      },
+    ],
   }
 };
 
@@ -2055,7 +2072,7 @@ async function baseMetadata({ params }: { params: Promise<{ slug: string }> }): 
   
   if (!event) {
     return createPageMetadata({
-      title: "Event Not Found | Himalaya Villas & Resort",
+      title: "Event Not Found | Himalaya Villas and Resort",
       description: "The requested event could not be found.",
       path: `/events/${slug}`,
     });
@@ -2078,6 +2095,42 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
   return withEditedPageSeo(`/events/${slug}`, await baseMetadata(props));
 }
 
+/** Event pages whose FAQ is also published as FAQPage structured data. */
+const FAQ_SCHEMA_SLUGS = new Set([
+  "corporate-retreat-packages",
+  "luxury-honeymoon-packages",
+  "milestone-birthdays",
+  "eid-gatherings-family-reunions",
+]);
+
+/** Main event pages, linked from every event page's related block. */
+const MAIN_EVENT_LINKS = [
+  { href: "/events/nikah-wedding-reception", title: "Nikah & Wedding Reception Venue in Bhurban, Murree" },
+  { href: "/events/corporate-retreat-packages", title: "Corporate Retreat Venue in Bhurban, Murree" },
+  { href: "/events/luxury-honeymoon-packages", title: "Honeymoon Stay in Bhurban, Murree" },
+  { href: "/events/milestone-birthdays", title: "Milestone Birthday Venue in Bhurban, Murree" },
+  { href: "/events/eid-gatherings-family-reunions", title: "Eid Gathering & Family Reunion Venue in Bhurban, Murree" },
+];
+
+const STAY_LINKS = [
+  { href: "/accommodations/rooms", title: "Rooms from PKR 16,000 a night, breakfast for two included" },
+  { href: "/accommodations/suites", title: "Suites at Himalaya Villas and Resort" },
+  { href: "/villas", title: "Whole villas and apartments for families and groups" },
+];
+
+/** Related event pages (the main event pages first, then the same category) plus accommodation pages. */
+function relatedEventAndStayLinks(slug: string, category: string) {
+  const sameCategory = Object.entries(eventDetails)
+    .filter(([s, d]) => d.category === category && s !== slug && !isLegacyRedirectSource(`/events/${s}`))
+    .map(([s, d]) => ({ href: `/events/${s}`, title: d.h1 ?? d.title }));
+  const events: { href: string; title: string }[] = [];
+  for (const link of [...MAIN_EVENT_LINKS.filter((l) => l.href !== `/events/${slug}`), ...sameCategory]) {
+    if (events.length >= 6) break;
+    if (!events.some((e) => e.href === link.href)) events.push(link);
+  }
+  return [...events, ...STAY_LINKS];
+}
+
 export default async function EventPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const event = eventDetails[slug];
@@ -2088,23 +2141,34 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
     event.capacity && !event.capacity.includes("[")
       ? event.capacity
       : event.category.startsWith("Corporate") || event.category.startsWith("Music")
-        ? "One group at a time, typically up to about 120 guests. This is a villa estate, not a convention hall or a public venue."
-        : "One group at a time. Most gatherings are planned for about 20 to 120 guests. The indoor and lawn limit for the date is confirmed in the quote.";
-  const seasonalLimits = [
+        ? "Multiple groups and families can stay at the same time, typically up to about 120 guests. This is a villa estate, not a convention hall or a public venue."
+        : "Multiple groups and families can stay at the same time. The space is matched to your guest count. The indoor and lawn limit for the date is confirmed in the quote.";
+  const seasonalLimits = event.seasonalLimits ?? [
     "May to September: mild days and cool evenings. July and August can bring heavy rain, so an outdoor plan needs an indoor backup.",
     "October and November: clear days and cold evenings. Plan heating after sunset.",
     "December to February: hold the gathering indoors. Snow can slow the road, so ask guests to travel earlier in the day.",
     "March and April: the weather changes quickly. Keep a backup plan.",
   ];
   const enquiryUrl = `${SITE_CONTACT.whatsappUrl}?text=${encodeURIComponent(
-    `Event enquiry: ${event.title}. Date, guest count, and indoor or outdoor preference.`,
+    event.enquire?.whatsappText ?? `Event enquiry: ${event.title}. Date, guest count, and indoor or outdoor preference.`,
   )}`;
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
     name: event.title,
     serviceType: event.category,
-    description: event.longDescription,
+    description: event.openingAnswer ?? event.landing?.openingAnswer ?? event.longDescription,
+    provider: RESORT_REF,
+    ...(slug === "corporate-retreat-packages"
+      ? {
+          offers: {
+            "@type": "Offer",
+            name: "Conference hall, per day",
+            price: "30000",
+            priceCurrency: "PKR",
+          },
+        }
+      : {}),
     image: absoluteUrl(event.image),
     url: absoluteUrl(`/events/${slug}`),
     areaServed: {
@@ -2115,9 +2179,8 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
 
   const eventGuides = (
     <RelatedGuides
-      heading="Planning guides"
-      guides={featuredGuides(["events-and-celebrations"], slug)}
-      hub={{ href: guideHubPath("events-and-celebrations"), title: "Events and Celebrations" }}
+      heading={event.guideLinks ? "Planning guides" : "Related events and stays"}
+      guides={event.guideLinks ?? relatedEventAndStayLinks(slug, event.category)}
     />
   );
 
@@ -2134,7 +2197,23 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
 
     return (
       <>
-        <JsonLd items={[{ id: `event-${slug}`, data: jsonLd }]} />
+        <JsonLd
+          items={[
+            { id: `event-${slug}`, data: jsonLd },
+            {
+              id: `event-${slug}-faq`,
+              data: {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: event.faqs.map((faq) => ({
+                  "@type": "Question",
+                  name: faq.question,
+                  acceptedAnswer: { "@type": "Answer", text: faq.answer },
+                })),
+              },
+            },
+          ]}
+        />
         <NikahWeddingPage
           event={{
             title: event.title,
@@ -2164,6 +2243,24 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
     <div className={`min-h-screen bg-white ${landing ? "pb-16 lg:pb-0" : ""}`}>
       <JsonLd items={[{ id: `event-${slug}`, data: jsonLd }]} />
 
+      {FAQ_SCHEMA_SLUGS.has(slug) && (
+        <JsonLd
+          items={[
+            {
+              id: `event-${slug}-faq`,
+              data: {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: event.faqs.map((faq) => ({
+                  "@type": "Question",
+                  name: faq.question,
+                  acceptedAnswer: { "@type": "Answer", text: faq.answer },
+                })),
+              },
+            },
+          ]}
+        />
+      )}
       {landing ? (
         <>
           {/* Ad landing hero: headline + proof points + lead form above the fold */}
@@ -2186,6 +2283,9 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                 <h1 className="font-display max-w-2xl text-4xl leading-[1.08] text-white md:text-6xl">
                   {event.h1 ?? event.title}
                 </h1>
+                {landing.openingAnswer && (
+                  <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">{landing.openingAnswer}</p>
+                )}
                 <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">{landing.heroText}</p>
                 <ul className="mt-7 grid max-w-xl gap-3 sm:grid-cols-2">
                   {landing.heroPoints.map((point) => (
@@ -2298,7 +2398,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                   {event.h1 ?? event.title}
                 </h1>
                 <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto">
-                  {event.description}
+                  {event.openingAnswer ?? event.description}
                 </p>
               </div>
             </div>
@@ -2371,13 +2471,14 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
 
                 <div className="mt-12 space-y-8 rounded-2xl border border-[#e5e1d8] bg-[#faf7f1] p-6 md:p-8">
                   <div>
-                    <h3 className="font-display text-2xl text-neutral-900 mb-3">Capacity</h3>
+                    <h3 className="font-display text-2xl text-neutral-900 mb-3">{event.capacityHeading ?? "Capacity"}</h3>
                     <p className="text-gray-600 leading-relaxed">{capacity}</p>
                   </div>
                   <div>
                     <h3 className="font-display text-2xl text-neutral-900 mb-3">Facilities</h3>
                     <p className="text-gray-600 leading-relaxed">
-                      The gathering uses the villa estate at Mohra Iswal, Bhurban: the lawn, indoor space, villa rooms for guests who stay, and in-house coordination. Sound, décor and catering are confirmed in the quote rather than sold as a fixed package.
+                      {event.facilities ??
+                        "The gathering uses the villa estate at Mohra Iswal, Bhurban: the lawn, indoor space, villa rooms for guests who stay, and in-house coordination. Sound, décor and catering are confirmed in the quote rather than sold as a fixed package."}
                     </p>
                   </div>
                   <div>
@@ -2391,7 +2492,8 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                   <div>
                     <h3 className="font-display text-2xl text-neutral-900 mb-3">Enquire</h3>
                     <p className="text-gray-600 leading-relaxed mb-4">
-                      Send the date, guest count and whether you want the lawn or an indoor setup. The price is quoted for that event. This page does not publish a catalogue rate.
+                      {event.enquire?.text ??
+                        "Send the date, guest count and whether you want the lawn or an indoor setup. The price is quoted for that event. This page does not publish a catalogue rate."}
                     </p>
                     <div className="flex flex-wrap gap-3">
                       {landing && (
@@ -2401,6 +2503,14 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                         >
                           Get a Quote
                         </a>
+                      )}
+                      {event.bookStayHref && (
+                        <Link
+                          href={event.bookStayHref}
+                          className="inline-flex items-center rounded-lg bg-[#1c1914] px-5 py-3 text-sm font-semibold text-white hover:bg-black"
+                        >
+                          Book your stay
+                        </Link>
                       )}
                       <a
                         href={enquiryUrl}
@@ -2500,6 +2610,25 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                     guestLabel={landing.guestLabel}
                     guestOptions={landing.guestOptions}
                   />
+                </div>
+              ) : event.bookStayHref ? (
+                <div className="lg:sticky lg:top-24 rounded-2xl border border-[#eadfcd] bg-white p-6 shadow-sm md:p-8">
+                  <h3 className="font-display text-2xl text-neutral-900">Book your stay</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-gray-600">
+                    Choose your check-in date, number of nights and room (Luxury room or Himalaya Luxury Villa).
+                  </p>
+                  <Link
+                    href={event.bookStayHref}
+                    className="mt-6 inline-flex w-full items-center justify-center rounded-lg bg-[#1c1914] px-5 py-3 text-sm font-semibold text-white hover:bg-black"
+                  >
+                    Check availability
+                  </Link>
+                  <a
+                    href={enquiryUrl}
+                    className="mt-3 inline-flex w-full items-center justify-center rounded-lg bg-[#c9a55b] px-5 py-3 text-sm font-semibold text-[#1b261b] hover:bg-[#ebd59f]"
+                  >
+                    WhatsApp {SITE_CONTACT.phoneDisplay}
+                  </a>
                 </div>
               ) : (
                 <EventQuoteForm />

@@ -80,7 +80,7 @@ export default function NikahPage() {
             <Image
               key={slide}
               src={slide}
-              alt="Nikah setup at Himalaya Villas & Resorts"
+              alt="Nikah setup at Himalaya Villas and Resort"
               fill
               priority={idx === 0}
               sizes="100vw"

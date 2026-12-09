@@ -5,7 +5,7 @@ import { AuthPageShell } from "@/components/AuthPageShell";
 const signupPageSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Sign Up | Himalaya Villas & Resort",
+  "name": "Sign Up | Himalaya Villas and Resort",
   "description": "Create your Himalaya Villas account to start booking luxury villas, managing reservations, and accessing exclusive member benefits.",
   "url": "https://himalayavillas.com/signup",
   "dateModified": "2024-01-01"
@@ -21,7 +21,7 @@ export default function SignupPage() {
           href="/"
           className="font-sans text-[12px] font-semibold uppercase tracking-[0.2em] text-[#e8dfd0] transition-colors hover:text-white"
         >
-          ← Himalaya Villas & Resorts
+          ← Himalaya Villas and Resort
         </Link>
       }
       headerEnd={

@@ -261,7 +261,7 @@ export default function ExperienceClient({ chapters }: ExperienceClientProps) {
         <div className="overflow-hidden">
           <div className="reveal-line text-center">
             <span className="block font-display  text-4xl text-primary">24/7</span>
-            <span className="block text-[10px] tracking-[0.15em] uppercase text-ink-soft/60 mt-1">Butler Service</span>
+            <span className="block text-[10px] tracking-[0.15em] uppercase text-ink-soft/60 mt-1">Guest Service</span>
           </div>
         </div>
       </div>
@@ -356,7 +356,7 @@ export default function ExperienceClient({ chapters }: ExperienceClientProps) {
               { to: 2300, suffix: "m", label: "Elevation above sea" },
               { to: 0, suffix: "", label: "Shared walls", note: "Zero. Truly." },
               { to: 4, suffix: "+", label: "Private balconies" },
-              { to: 24, suffix: "/7", label: "On-call butler" },
+              { to: 24, suffix: "/7", label: "On-call staff" },
             ].map((s, i) => (
               <div key={i} className="border-t border-rule pt-8">
                 <p className="font-display  text-5xl md:text-6xl text-primary leading-none">

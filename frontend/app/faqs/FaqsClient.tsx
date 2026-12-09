@@ -33,7 +33,7 @@ const CATEGORIES: Category[] = [
     faqs: [
       {
         question: "What is special in Bhurban?",
-        answer: "Bhurban is Pakistan's most elevated luxury destination, perched at 5,000+ feet in the Murree Hills with dense pine forests and panoramic Himalayan views — just 45 minutes from Islamabad. What sets Bhurban apart is the rare combination of mountain cool, natural grandeur, and world-class hospitality infrastructure. Among Bhurban's properties, Himalaya Villas stands alone as the only private villa resort — offering genuine seclusion, named-room personalisation, and a curated experience that a hotel floor can never replicate.",
+        answer: "Bhurban is Pakistan's most elevated luxury destination, perched at 5,000+ feet in the Murree Hills with dense pine forests and panoramic Himalayan views — about 1 hour 20 minutes from Islamabad. What sets Bhurban apart is the rare combination of mountain cool, natural grandeur, and world-class hospitality infrastructure. Among Bhurban's properties, Himalaya Villas stands alone as the only private villa resort — offering genuine seclusion, named-room personalisation, and a curated experience that a hotel floor can never replicate.",
         cta: "Reserve your private mountain villa — WhatsApp: +92 304 567 9000"
       },
       {
@@ -63,7 +63,7 @@ const CATEGORIES: Category[] = [
       },
       {
         question: "Which city is Bhurban near?",
-        answer: "Bhurban is located in the Murree Tehsil of Rawalpindi District, Punjab, Pakistan. It sits at approximately 5,000 feet above sea level in the Murree Hills — around 55 km from Islamabad (roughly 45–60 minutes by road via the Murree Expressway) and approximately 270 km from Lahore (3.5–4 hours). Himalaya Villas is situated directly in Bhurban, with detailed route guidance provided upon booking confirmation.",
+        answer: "Bhurban is located in the Murree Tehsil of Rawalpindi District, Punjab, Pakistan. It sits at approximately 5,000 feet above sea level in the Murree Hills — around 55 km from Islamabad (about 1 hour 20 minutes by road via the Murree Expressway) and approximately 270 km from Lahore (3.5–4 hours). Himalaya Villas is situated directly in Bhurban, with detailed route guidance provided upon booking confirmation.",
         cta: "We can also arrange a private transfer from Islamabad — WhatsApp: +92 304 567 9000"
       },
       {
@@ -124,7 +124,7 @@ const CATEGORIES: Category[] = [
       },
       {
         question: "What room types are available at premium Bhurban resorts?",
-        answer: "Himalaya Villas offers three villa configurations: a Premier Mountain Villa (ideal for couples and solo travellers), a Family Villa (accommodating families of 4–6 with separate living and sleeping areas), and a Grand Villa (our largest offering, suitable for extended families or groups of up to 10 guests requiring a single private property). All villas include private balconies or terraces, premium furnishings, en-suite bathrooms, climate control, and daily housekeeping. Specific villa details are available via our website or by contacting our reservations team.",
+        answer: "Himalaya Villas offers 22 rooms across 3 villas, 3 apartments and a separate apartment: individual luxury and executive rooms (up to 3 guests per room), the Himalaya Apartment (2 bedrooms), the Rakaposhi Villa (5 executive rooms) and the Himalaya Luxury Villa (4 bedrooms with private gardens). Rooms, suites, whole villas or the full estate can be booked, and multiple groups and families can stay at the same time. All villas include private balconies or terraces, premium furnishings, en-suite bathrooms, climate control, and daily housekeeping. Specific villa details are available via our website or by contacting our reservations team.",
         cta: "View villa options and check availability — WhatsApp: +92 304 567 9000"
       }
     ]
@@ -162,8 +162,8 @@ const CATEGORIES: Category[] = [
       },
       {
         question: "How do I book a Bhurban resort stay for a family reunion?",
-        answer: "Himalaya Villas accommodates extended family groups through full-property exclusive bookings — the entire property reserved for one family, with complete privacy, dedicated staff, and customised catering for groups of 15 to 60 guests. Family reunion packages include welcome arrangements, catered meals across all days, coordinated activity options, and a private dining setup for the group. These events require enquiry at least 6–8 weeks in advance. Contact our events team for a full proposal including pricing, inclusions, and available dates.",
-        cta: "Enquire about exclusive family bookings — WhatsApp: +92 304 567 9000"
+        answer: "Himalaya Villas accommodates extended family groups across whole villas and rooms — multiple groups and families can stay at the same time — and families that want the whole estate to themselves can book the full estate (PKR 229,000 per night), with dedicated staff and customised catering for up to 60 to 70 overnight guests. Family reunion packages include welcome arrangements, catered meals across all days, coordinated activity options, and a private dining setup for the group. These events require enquiry at least 6–8 weeks in advance. Contact our events team for a full proposal including pricing, inclusions, and available dates.",
+        cta: "Enquire about family and full-estate bookings — WhatsApp: +92 304 567 9000"
       },
       {
         question: "How do I reserve a suite for an anniversary celebration at a Bhurban resort?",
@@ -172,7 +172,7 @@ const CATEGORIES: Category[] = [
       },
       {
         question: "What are the best Bhurban resorts for honeymooners?",
-        answer: "Himalaya Villas is Bhurban's foremost honeymoon destination. Our Honeymoon Sanctuary package is a fully curated experience: a private suite with mountain views, a candlelit romantic dinner, spa treatments for two, handwritten welcome amenities, and dedicated concierge attention throughout your stay. We intentionally limit our villa inventory to ensure privacy — you will not share your experience with hundreds of hotel guests. Availability for prime dates fills several weeks in advance. Contact us as early as possible to reserve your preferred dates.",
+        answer: "Himalaya Villas is Bhurban's foremost honeymoon destination. Our Honeymoon Sanctuary is built around the Luxury Suite (PKR 35,000 per night, breakfast for two included) with mountain views, a candlelit romantic dinner, a bonfire evening for two, handwritten welcome amenities, and dedicated concierge attention throughout your stay. We intentionally limit our villa inventory to ensure privacy — you will not share your experience with hundreds of hotel guests. Availability for prime dates fills several weeks in advance. Contact us as early as possible to reserve your preferred dates.",
         cta: "Reserve your honeymoon suite — WhatsApp: +92 304 567 9000"
       }
     ]
@@ -185,7 +185,7 @@ const CATEGORIES: Category[] = [
     faqs: [
       {
         question: "How do I get to Himalaya Villas, Bhurban from Islamabad?",
-        answer: "Himalaya Villas is located in Bhurban, approximately 55 km from Islamabad. The recommended route is via the Murree Expressway — a dual-carriageway that takes approximately 45 to 60 minutes in regular traffic. Detailed gate access instructions and a property location pin are shared with all guests upon booking confirmation. For guests who prefer not to self-drive, our concierge can arrange a private luxury vehicle transfer from any Islamabad location, including Islamabad International Airport. Transfer booking requires 24 hours' advance notice.",
+        answer: "Himalaya Villas is located in Bhurban, approximately 55 km from Islamabad. The recommended route is via the Murree Expressway — a dual-carriageway; the drive takes about 1 hour 20 minutes in regular traffic. Detailed gate access instructions and a property location pin are shared with all guests upon booking confirmation. For guests who prefer not to self-drive, our concierge can arrange a private luxury vehicle transfer from any Islamabad location, including Islamabad International Airport. Transfer booking requires 24 hours' advance notice.",
         cta: "Arrange a private transfer — WhatsApp: +92 304 567 9000"
       },
       {
@@ -200,7 +200,7 @@ const CATEGORIES: Category[] = [
       },
       {
         question: "Where can I find contact and reservation details for Himalaya Villas?",
-        answer: "Himalaya Villas reservations are available 7 days a week between 9:00 AM and 10:00 PM. WhatsApp / Phone: +92 304 567 9000 | Email: reservations [at] himalayavillas.com | Website: www.himalayavillas.com | Location: Bhurban, Murree, Rawalpindi District, Punjab, Pakistan. For corporate enquiries, event bookings, or full-property exclusive reservations, direct your message to the WhatsApp number above and specify the nature of your enquiry. Our team responds within 15 minutes during business hours.",
+        answer: "Himalaya Villas reservations are available 7 days a week between 9:00 AM and 10:00 PM. WhatsApp / Phone: +92 304 567 9000 | Email: reservations [at] himalayavillas.com | Website: www.himalayavillas.com | Location: Bhurban, Murree, Rawalpindi District, Punjab, Pakistan. For corporate enquiries, event bookings, or full-estate reservations, direct your message to the WhatsApp number above and specify the nature of your enquiry. Our team responds within 15 minutes during business hours.",
         cta: "Contact us now — WhatsApp: +92 304 567 9000"
       }
     ]
@@ -213,12 +213,12 @@ const CATEGORIES: Category[] = [
     faqs: [
       {
         question: "What is the average cost of a weekend stay at a premium Bhurban resort?",
-        answer: "Premium weekend stays at Bhurban's leading properties range from PKR 35,000 to PKR 80,000+ per night depending on the property, room type, and season. At Himalaya Villas, private villa rates begin from PKR 45,000 per night with inclusions that go well beyond a standard hotel room — private terrace with mountain views, premium furnishings, and personalised service as standard. Direct bookings with Himalaya Villas include complimentary inclusions not available through OTAs. Contact us for current package rates and availability.",
+        answer: "Premium weekend rates at Bhurban's leading properties vary by property, room type, and season, so check with each property directly. At Himalaya Villas, luxury rooms begin from PKR 27,000 per night and whole villas from PKR 70,000 with inclusions that go well beyond a standard hotel room — private terrace with mountain views, premium furnishings, and personalised service as standard. Direct bookings with Himalaya Villas include complimentary inclusions not available through OTAs. Contact us for current package rates and availability.",
         cta: "Get our best direct rate — WhatsApp: +92 304 567 9000"
       },
       {
         question: "Which Bhurban resorts offer seasonal promotional packages?",
-        answer: "Himalaya Villas releases curated seasonal packages aligned with Pakistan's key travel occasions: Eid holidays, summer peak season, long weekends, and winter getaways. Our seasonal packages bundle villa stays with dining, spa credits, and experience add-ons at rates that are not available on OTAs. To receive early access to seasonal packages before public announcement, contact us to be added to our priority guest list. Packages for Eid and peak summer typically sell out 3–4 weeks in advance.",
+        answer: "Himalaya Villas releases curated seasonal packages aligned with Pakistan's key travel occasions: Eid holidays, summer peak season, long weekends, and winter getaways. Our seasonal packages bundle villa stays with dining, outdoor cinema evenings, and experience add-ons at rates that are not available on OTAs. To receive early access to seasonal packages before public announcement, contact us to be added to our priority guest list. Packages for Eid and peak summer typically sell out 3–4 weeks in advance.",
         cta: "Join our priority guest list — WhatsApp: +92 304 567 9000"
       },
       {
@@ -241,8 +241,8 @@ const CATEGORIES: Category[] = [
       },
       {
         question: "Can I book the entire Himalaya Villas estate for a destination wedding?",
-        answer: "Yes, Himalaya Villas is frequently booked exclusively for intimate mountain weddings. By reserving the entire estate, you ensure absolute privacy for your guests and total freedom in utilizing our outdoor gardens, terraces, and dining spaces. Our culinary team will work with you to design bespoke menus for multiple days of celebrations.",
-        cta: "Request an exclusive estate wedding proposal — WhatsApp: +92 304 567 9000"
+        answer: "Yes. Multiple groups and families can usually stay at Himalaya Villas at the same time, but wedding parties that want the whole estate to themselves can book the full estate (PKR 229,000 per night). Reserving the full estate gives your guests full privacy and total freedom in utilizing our outdoor gardens, terraces, and dining spaces. Our culinary team will work with you to design bespoke menus for multiple days of celebrations.",
+        cta: "Request a full-estate wedding proposal — WhatsApp: +92 304 567 9000"
       }
     ]
   },
@@ -286,12 +286,12 @@ const CATEGORIES: Category[] = [
     id: "services",
     title: "Services",
     icon: <ConciergeBell className="w-8 h-8 text-primary" />,
-    desc: "Dining, transfers, spa & concierge offerings",
+    desc: "Dining, transfers, outdoor cinema & concierge offerings",
     faqs: [
       {
-        question: "Which resorts in Bhurban offer spa and wellness packages?",
-        answer: "Himalaya Villas offers a curated wellness experience for guests seeking genuine restoration alongside their mountain retreat. Our spa services include therapeutic massage, body treatments, and couples' wellness sessions — all available in a private, unhurried environment that prioritises your comfort over volume. Wellness packages can be added to any villa booking.",
-        cta: "Book a spa package — WhatsApp: +92 304 567 9000"
+        question: "Which resorts in Bhurban offer wellness and relaxation stays?",
+        answer: "Himalaya Villas offers a quiet, unhurried mountain retreat for guests seeking genuine restoration: private villas and rooms, guided nature trails through the pine forest, bonfire evenings and an outdoor cinema on the estate — all in an environment that prioritises your comfort over volume.",
+        cta: "Plan a relaxing stay — WhatsApp: +92 304 567 9000"
       },
       {
         question: "What vegetarian and halal food options are available at Bhurban resorts?",
@@ -305,7 +305,7 @@ const CATEGORIES: Category[] = [
       },
       {
         question: "Are there Bhurban resorts offering adventure sports equipment and facilities?",
-        answer: "Himalaya Villas concierge can arrange mountain biking, zip-lining access, trekking equipment, and local adventure activities through our curated partner network in the Murree Hills and surrounding areas. Rather than operating these facilities in-house, we pre-vet and arrange trusted local adventure operators, coordinate your session times, and manage logistics.",
+        answer: "Himalaya Villas concierge can arrange mountain biking, trekking equipment, and local adventure activities through our curated partner network in the Murree Hills and surrounding areas. Rather than operating these facilities in-house, we pre-vet and arrange trusted local adventure operators, coordinate your session times, and manage logistics.",
         cta: "Plan your adventure itinerary with us — WhatsApp: +92 304 567 9000"
       },
       {

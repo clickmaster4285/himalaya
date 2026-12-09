@@ -38,7 +38,7 @@ const faqSchema = {
       "name": "How much does a guest house cost in Murree per night?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In 2026, basic guest house rooms in Murree cost PKR 3,000–6,000 on off-peak weekdays and quality family-run rooms PKR 7,000–14,000. Whole cottages run PKR 15,000–30,000 midweek, rising to PKR 50,000–90,000 on peak dates. Private villa estates in Bhurban start around PKR 45,000 for the whole property."
+        "text": "Guest house rates in Murree vary widely by category, season and day of the week: basic rooms are the cheapest, quality family-run rooms and whole cottages cost more, and prices rise sharply on snowfall weekends and holidays. Always confirm the current rate directly with the property. At Himalaya Villas, an Executive Room is PKR 16,000 per night and whole villas are PKR 70,000 (Rakaposhi Villa) or PKR 99,000 (Himalaya Luxury Villa)."
       }
     },
     {
@@ -46,7 +46,7 @@ const faqSchema = {
       "name": "Which is the best guest house in Murree?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For the category's core promise — privacy and home-like space — the standard is set by Himalaya Villas in Bhurban, a twelve-villa private estate booked by one group at a time with exclusive use of its grounds and amenities. For budget solo or couple stays, the family-run guest houses of Jhika Gali and Kuldana offer the best value."
+        "text": "For the category's core promise — privacy and home-like space — the standard is set by Himalaya Villas in Bhurban, a private estate of 22 rooms across 3 villas, 3 apartments and a separate apartment, where multiple groups and families can stay at the same time. For budget solo or couple stays, the family-run guest houses of Jhika Gali and Kuldana offer the best value."
       }
     },
     {
@@ -86,7 +86,7 @@ const faqSchema = {
       "name": "Are there guest houses in Murree for large families or groups?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Whole cottages sleep one family of six to eight. Larger gatherings — multiple families or fifteen-plus friends — typically outgrow single properties and split across buildings. The whole-estate alternative, such as Himalaya Villas' twelve-villa private estate in Bhurban, keeps the entire group on one private property."
+        "text": "Whole cottages sleep one family of six to eight. Larger gatherings — multiple families or fifteen-plus friends — typically outgrow single properties and split across buildings. The whole-estate alternative, such as booking the full estate at Himalaya Villas in Bhurban (22 rooms across 3 villas, 3 apartments and a separate apartment), keeps the entire group on one private property."
       }
     },
     {
@@ -94,7 +94,7 @@ const faqSchema = {
       "name": "Is a private guest house in Murree available with full privacy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Whole-cottage rentals offer building-level privacy but share lanes and viewpoints with neighbours. Full privacy — private grounds, trails, and amenities with no other guests — exists at estate level: Himalaya Villas in Bhurban admits one group at a time across its entire twelve-villa property."
+        "text": "Whole-cottage rentals offer building-level privacy but share lanes and viewpoints with neighbours. Villa-level privacy with estate grounds, trails, and amenities exists at Himalaya Villas in Bhurban, where multiple groups and families can stay at the same time across its 22 rooms in 3 villas, 3 apartments and a separate apartment."
       }
     }
   ]
@@ -238,7 +238,7 @@ export default function GuestHouseMurreePage() {
                 Bhurban and Kashmiri Bazar
               </h3>
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                Bhurban is where the category climbs upmarket. Alongside the area's hotels, the ridges around Kashmiri Bazar and Mohra Iswal hold Murree's premium cottages and private villa estates — properties that take the guest house promise of privacy and scale it up to whole buildings and, in one case, an entire gated estate. If your search for a guest house is really a search for seclusion, Bhurban is where the search ends.
+                Bhurban is where the category climbs upmarket. Alongside the area's hotels, the ridges around Kashmiri Bazar and Mohra Iswal hold Murree's premium cottages and private villa estates — properties that take the guest house promise of privacy and scale it up to whole buildings and, in one case, a gated estate of private villas. If your search for a guest house is really a search for seclusion, Bhurban is where the search ends.
               </p>
               
               {/* Internal Links */}
@@ -327,50 +327,11 @@ export default function GuestHouseMurreePage() {
       <section className="bg-[#F6F1EA] py-12 sm:py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
           <h2 className="font-display text-2xl sm:text-3xl md:text-4xl text-neutral-900 mb-6">
-            Guest House Rates in Murree: Real 2026 Prices
+            Guest House Rates in Murree: What Drives the Price
           </h2>
           <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed mb-8">
-            Guest house pricing in Murree is less standardised than hotel pricing — the same property can quote three different rates to three different callers. These ranges reflect what bookings actually close at.
+            Guest house pricing in Murree is less standardised than hotel pricing — the same property can quote three different rates to three different callers. Rates move with the category (basic rooms, quality family-run rooms, whole cottages, private villa estates), the day of the week and the season, so always get a written quote for your exact dates.
           </p>
-
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm sm:text-base md:text-lg border-collapse">
-              <thead>
-                <tr className="bg-[#c9a55b] text-white">
-                  <th className="px-4 py-3 text-left font-medium">Category</th>
-                  <th className="px-4 py-3 text-left font-medium">Off-peak weekday</th>
-                  <th className="px-4 py-3 text-left font-medium">Season weekend</th>
-                  <th className="px-4 py-3 text-left font-medium">Peak</th>
-                </tr>
-              </thead>
-              <tbody className="bg-white divide-y divide-[#eadfce]">
-                <tr>
-                  <td className="px-4 py-3 font-medium text-neutral-800">Basic rooms</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 3,000–6,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 6,000–12,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 12,000–20,000</td>
-                </tr>
-                <tr className="bg-[#F6F1EA]">
-                  <td className="px-4 py-3 font-medium text-neutral-800">Quality family-run</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 7,000–14,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 14,000–25,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 25,000–40,000</td>
-                </tr>
-                <tr>
-                  <td className="px-4 py-3 font-medium text-neutral-800">Whole cottages</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 15,000–30,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 30,000–55,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 50,000–90,000</td>
-                </tr>
-                <tr className="bg-[#F6F1EA]">
-                  <td className="px-4 py-3 font-medium text-neutral-800">Private villa estates</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 45,000–80,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 70,000–120,000</td>
-                  <td className="px-4 py-3 text-neutral-700">PKR 100,000–180,000+</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
 
           <div className="mt-6 p-6 bg-white border border-[#eadfce] rounded-lg">
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
@@ -464,21 +425,21 @@ export default function GuestHouseMurreePage() {
           </h2>
           <div className="space-y-4">
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              Judge the category by its own promise — privacy, space, home-like comfort, food on your schedule, a place that feels like yours — and the property that delivers it most completely in the Murree Hills is Himalaya Villas, a cedar estate of twelve private villas at Mohra Iswal near Kashmiri Bazar, Bhurban.
+              Judge the category by its own promise — privacy, space, home-like comfort, food on your schedule, a place that feels like yours — and the property that delivers it most completely in the Murree Hills is Himalaya Villas, a cedar estate of 3 private villas, 3 apartments and a separate apartment (22 rooms) at Mohra Iswal near Kashmiri Bazar, Bhurban.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              What separates it from every guest house in this guide is structural, not cosmetic: the estate hosts one group at a time. A booking doesn't reserve a room or even a villa — it closes the gates. The villas, the café, the bonfire terrace, the BBQ areas, the children's play area, and the private hiking trails all belong to your group alone for the length of the stay, because no other guests are admitted. It is the guest house ideal — a house in the hills that is genuinely yours — executed at the scale of an entire estate.
+              What separates it from every guest house in this guide is structural, not cosmetic: multiple groups and families can stay at the same time, each in its own rooms, villa or apartment behind the estate gates — and groups that want the whole estate to themselves can book the full estate. Around them, the café, the bonfire terrace, the BBQ areas, the children's play area, and the private hiking trails are estate facilities shared with the other families staying. It is the guest house ideal — a house in the hills that is genuinely yours — set within a private, staffed estate.
             </p>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              It also removes the category's classic risks, the ones the eight-point checklist exists to catch. Heating, hot water, and backup power are built to residential standards across all twelve villas. The kitchen and dining run to your family's timings, not a menu board's. There is a named team on the grounds around the clock, and the booking itself is a single WhatsApp conversation with a confirmed written record — the exact process this guide recommends, run properly.
+              It also removes the category's classic risks, the ones the eight-point checklist exists to catch. Heating, hot water, and backup power are built to residential standards across all 3 villas, 3 apartments and a separate apartment. The kitchen and dining run to your family's timings, not a menu board's. There is a named team on the grounds around the clock, and the booking itself is a single WhatsApp conversation with a confirmed written record — the exact process this guide recommends, run properly.
             </p>
             <div className="bg-white p-6 rounded-lg border border-[#eadfce]">
               <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-                <strong>The comparison to make is arithmetic.</strong> A three-family gathering needs three good cottages at PKR 30,000–55,000 each on a season weekend — PKR 90,000 to 165,000 per night, split across three buildings, three hosts, and three sets of unknowns. The whole of Himalaya Villas, with every family in its own villa on one private estate, prices into the same bracket. Same money; categorically different trip.
+                <strong>The comparison to make is practical.</strong> A three-family gathering usually needs three good cottages on a season weekend — split across three buildings, three hosts, and three sets of unknowns. At Himalaya Villas, each family can take its own whole unit on one private estate — the Himalaya Apartment (PKR 60,000), Rakaposhi Villa (PKR 70,000) or the Himalaya Luxury Villa (PKR 99,000) — or the group can book the full estate at PKR 229,000. One estate, one host, one set of standards; categorically different trip.
               </p>
             </div>
             <p className="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
-              If your Murree plan involves a group, an occasion, or simply a strong preference for not sharing the mountain with strangers, check open dates before comparing anything else.
+              If your Murree plan involves a group, an occasion, or simply a strong preference for a private villa over a shared hotel corridor, check open dates before comparing anything else.
             </p>
           </div>
           
@@ -521,7 +482,7 @@ export default function GuestHouseMurreePage() {
                 How much does a guest house cost in Murree per night?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                In 2026, basic guest house rooms in Murree cost PKR 3,000–6,000 on off-peak weekdays and quality family-run rooms PKR 7,000–14,000. Whole cottages run PKR 15,000–30,000 midweek, rising to PKR 50,000–90,000 on peak dates. Private villa estates in Bhurban start around PKR 45,000 for the whole property.
+                Guest house rates in Murree vary widely by category, season and day of the week: basic rooms are the cheapest, quality family-run rooms and whole cottages cost more, and prices rise sharply on snowfall weekends and holidays. Always confirm the current rate directly with the property. At Himalaya Villas, an Executive Room is PKR 16,000 per night and whole villas are PKR 70,000 (Rakaposhi Villa) or PKR 99,000 (Himalaya Luxury Villa).
               </p>
             </div>
 
@@ -530,7 +491,7 @@ export default function GuestHouseMurreePage() {
                 Which is the best guest house in Murree?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                For the category's core promise — privacy and home-like space — the standard is set by Himalaya Villas in Bhurban, a twelve-villa private estate booked by one group at a time with exclusive use of its grounds and amenities. For budget solo or couple stays, the family-run guest houses of Jhika Gali and Kuldana offer the best value.
+                For the category's core promise — privacy and home-like space — the standard is set by Himalaya Villas in Bhurban, a private estate of 22 rooms across 3 villas, 3 apartments and a separate apartment, where multiple groups and families can stay at the same time. For budget solo or couple stays, the family-run guest houses of Jhika Gali and Kuldana offer the best value.
               </p>
             </div>
 
@@ -575,7 +536,7 @@ export default function GuestHouseMurreePage() {
                 Are there guest houses in Murree for large families or groups?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Whole cottages sleep one family of six to eight. Larger gatherings — multiple families or fifteen-plus friends — typically outgrow single properties and split across buildings. The whole-estate alternative, such as Himalaya Villas' twelve-villa private estate in Bhurban, keeps the entire group on one private property.
+                Whole cottages sleep one family of six to eight. Larger gatherings — multiple families or fifteen-plus friends — typically outgrow single properties and split across buildings. The whole-estate alternative, such as booking the full estate at Himalaya Villas in Bhurban (22 rooms across 3 villas, 3 apartments and a separate apartment), keeps the entire group on one private property.
               </p>
             </div>
 
@@ -584,7 +545,7 @@ export default function GuestHouseMurreePage() {
                 Is a private guest house in Murree available with full privacy?
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-                Whole-cottage rentals offer building-level privacy but share lanes and viewpoints with neighbours. Full privacy — private grounds, trails, and amenities with no other guests — exists at estate level: Himalaya Villas in Bhurban admits one group at a time across its entire twelve-villa property.
+                Whole-cottage rentals offer building-level privacy but share lanes and viewpoints with neighbours. Villa-level privacy with estate grounds, trails, and amenities exists at Himalaya Villas in Bhurban, where multiple groups and families can stay at the same time across its 22 rooms in 3 villas, 3 apartments and a separate apartment.
               </p>
             </div>
           </div>

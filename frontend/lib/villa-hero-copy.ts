@@ -8,7 +8,7 @@ export function villaCardDescriptionOverride(slug: string): string | null {
     return "Two bedrooms and a shared living area — enough space for everyone to breathe, with mountain views from every window.";
   }
   if (s === "rakaposhi-single-executive") {
-    return "Our most accessible luxury option — private terrace, mountain views, and breakfast included from PKR 16,500/night.";
+    return "Our most accessible luxury option — private terrace, mountain views, and breakfast included from PKR 16,000/night.";
   }
   return null;
 }

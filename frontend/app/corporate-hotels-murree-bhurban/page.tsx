@@ -40,9 +40,9 @@ const corporateHotelSchema = {
   "serviceType": "Corporate Accommodation",
   "offers": {
     "@type": "Offer",
-    "price": "85000",
+    "price": "16000",
     "priceCurrency": "PKR",
-    "description": "Corporate hotel packages starting from PKR 85,000 per night"
+    "description": "Executive rooms from PKR 16,000 per night; conference hall PKR 30,000 per day; full estate PKR 229,000 per night"
   },
   "areaServed": {
     "@type": "Place",
@@ -56,83 +56,72 @@ export default function CorporateHotelsMurreeBhurbanPage() {
   const corporateHotels = [
     {
       id: "executive",
-      name: "Executive Business Hotel",
-      description: "Premium business hotel with state-of-the-art conference facilities and executive accommodations for corporate professionals.",
-      price: "85,000",
-      originalPrice: "110,000",
+      name: "Executive Room",
+      description: "Rakaposhi Single Executive Room for individual team members, with breakfast for two included. Extra guests PKR 1,200 each.",
+      price: "PKR 16,000",
+      unit: "per night",
       image: "/assets/villa-presidential.jpg",
       features: [
-        "Executive Boardroom",
-        "High-Speed WiFi",
-        "Business Center",
-        "24/7 Room Service",
-        "Airport Transfer",
-        "Dedicated Staff"
+        "Breakfast for Two Included",
+        "Up to 3 Guests per Room",
+        "Mountain Views"
       ],
       icon: <Building className="w-6 h-6" />,
-      rooms: "50 Executive Rooms",
-      capacity: "100 Guests",
-      rating: "4.9/5"
+      rooms: "Per room",
+      capacity: "Up to 3 guests",
+      rating: "4.8/5"
     },
     {
       id: "conference",
-      name: "Conference Center Hotel",
-      description: "Full-service conference hotel with multiple meeting rooms, banquet halls, and comprehensive event management services.",
-      price: "120,000",
-      originalPrice: "150,000",
+      name: "Conference Hall",
+      description: "Our conference hall for meetings, workshops and presentations, bookable alongside rooms, villas or the full estate.",
+      price: "PKR 30,000",
+      unit: "per day",
       image: "/assets/conference1.webp",
       features: [
-        "5 Conference Halls",
-        "AV Equipment",
-        "Catering Services",
-        "Event Planning",
-        "Parking for 100 Cars",
-        "Technical Support"
+        "Full-Day Hire",
+        "Book with Rooms or Villas",
+        "Outdoor Cinema Setup on the Estate"
       ],
       icon: <Monitor className="w-6 h-6" />,
-      rooms: "80 Conference Rooms",
-      capacity: "500 Guests",
+      rooms: "Conference hall",
+      capacity: "Ask for your group size",
       rating: "4.8/5"
     },
     {
       id: "luxury",
-      name: "Luxury Corporate Resort",
-      description: "Ultra-luxury resort with premium amenities, spa facilities, and exclusive services for high-level corporate delegations.",
-      price: "180,000",
-      originalPrice: "220,000",
+      name: "Full Estate",
+      description: "All 22 rooms across 3 villas, 3 apartments and a separate apartment for 60 to 70 overnight guests: the only option where your team has the estate to itself.",
+      price: "PKR 229,000",
+      unit: "per night",
       image: "/assets/murree-luxury-resort.jpg",
       features: [
-        "Presidential Suites",
-        "Private Meeting Spaces",
-        "Butler Service",
-        "Executive Spa",
-        "Helicopter Pad",
-        "VIP Security"
+        "22 Rooms",
+        "3 Villas and 4 Apartments",
+        "60 to 70 Overnight Guests",
+        "Breakfast for Two per Room"
       ],
       icon: <Award className="w-6 h-6" />,
-      rooms: "30 Luxury Suites",
-      capacity: "60 VIP Guests",
-      rating: "5.0/5"
+      rooms: "22 rooms",
+      capacity: "60 to 70 guests",
+      rating: "4.8/5"
     },
     {
       id: "budget",
-      name: "Corporate Budget Hotel",
-      description: "Affordable corporate accommodation with essential business facilities and comfortable rooms for corporate teams on budget.",
-      price: "45,000",
-      originalPrice: "60,000",
+      name: "Rakaposhi Villa",
+      description: "A whole villa of 5 executive rooms for smaller teams, with breakfast for two included with every room.",
+      price: "PKR 70,000",
+      unit: "per night",
       image: "/assets/villa-alpine.jpg",
       features: [
-        "Standard Business Rooms",
-        "Basic WiFi",
-        "Meeting Room Access",
-        "Continental Breakfast",
-        "Parking Available",
-        "24/7 Reception"
+        "5 Executive Rooms",
+        "Whole-Villa Booking",
+        "Breakfast for Two per Room"
       ],
       icon: <Briefcase className="w-6 h-6" />,
-      rooms: "40 Budget Rooms",
-      capacity: "80 Guests",
-      rating: "4.5/5"
+      rooms: "5 executive rooms",
+      capacity: "Up to 3 guests per room",
+      rating: "4.8/5"
     }
   ];
 
@@ -264,8 +253,8 @@ export default function CorporateHotelsMurreeBhurbanPage() {
             <div className="text-sm">Corporate Events</div>
           </div>
           <div>
-            <div className="text-3xl font-bold text-blue-300 mb-2">1</div>
-            <div className="text-sm">Group at a Time</div>
+            <div className="text-3xl font-bold text-blue-300 mb-2">22</div>
+            <div className="text-sm">Rooms on the Estate</div>
           </div>
           <div>
             <div className="text-3xl font-bold text-blue-300 mb-2">24/7</div>
@@ -318,9 +307,6 @@ export default function CorporateHotelsMurreeBhurbanPage() {
                     fill
                     className="object-cover"
                   />
-                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-semibold">
-                    <span className="text-blue-600">Save {Math.round((1 - parseInt(hotel.price.replace(',', '')) / parseInt(hotel.originalPrice.replace(',', ''))) * 100)}%</span>
-                  </div>
                 </div>
                 <div className="p-6">
                   <div className="flex items-center gap-3 mb-3">
@@ -328,8 +314,8 @@ export default function CorporateHotelsMurreeBhurbanPage() {
                     <h3 className="text-xl font-bold text-neutral-900">{hotel.name}</h3>
                   </div>
                   <div className="mb-4">
-                    <div className="text-2xl font-bold text-blue-600 mb-1">PKR {hotel.price}</div>
-                    <div className="text-sm text-neutral-500 line-through">{hotel.originalPrice}</div>
+                    <div className="text-2xl font-bold text-blue-600 mb-1">{hotel.price}</div>
+                    <div className="text-sm text-neutral-500">{hotel.unit}</div>
                   </div>
                   <p className="text-neutral-600 text-sm mb-4">{hotel.description}</p>
                   <div className="flex justify-between text-xs text-neutral-500">

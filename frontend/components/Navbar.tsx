@@ -2,10 +2,12 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
-import { Menu, X, ChevronDown, ChevronRight, ArrowRight } from "lucide-react";
+import { Menu, X, ChevronDown, ChevronRight, ArrowRight, Phone } from "lucide-react";
 import NavAuth from "@/components/NavAuth";
-import { buildWhatsAppBookingUrl } from "@/lib/whatsapp";
+import { buildWhatsAppTextUrl, getHeaderContactForPath } from "@/lib/whatsapp";
+import { SITE_CONTACT, telHref } from "@/lib/site-contact";
 import LiveWeatherBadge from "@/components/LiveWeatherBadge";
 
 const logo = "/assets/himalaya-logo.png";
@@ -92,6 +94,9 @@ const Navbar = ({ theme = "dark", solid = false }: NavbarProps) => {
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
   const dropdownTimeout = useRef<NodeJS.Timeout | null>(null);
+
+  const pathname = usePathname();
+  const headerContact = getHeaderContactForPath(pathname);
 
   const isLight = theme === "light";
   const textColor = isLight ? "text-gray-700" : "text-white";
@@ -220,7 +225,7 @@ const Navbar = ({ theme = "dark", solid = false }: NavbarProps) => {
             <Image
               src={logo}
               unoptimized
-              alt="Himalaya Villas & Resorts"
+              alt="Himalaya Villas and Resort"
               width={160}
               height={160}
               priority
@@ -355,7 +360,7 @@ const Navbar = ({ theme = "dark", solid = false }: NavbarProps) => {
             <Image
               src={logo}
               unoptimized
-              alt="Himalaya Villas & Resorts"
+              alt="Himalaya Villas and Resort"
               width={160}
               height={160}
               priority
@@ -416,7 +421,7 @@ const Navbar = ({ theme = "dark", solid = false }: NavbarProps) => {
             <Image
               src={logo}
               unoptimized
-              alt="Himalaya Villas & Resorts"
+              alt="Himalaya Villas and Resort"
               width={120}
               height={120}
               className="h-9 w-9 sm:h-10 sm:w-10 object-contain"
@@ -513,15 +518,29 @@ const Navbar = ({ theme = "dark", solid = false }: NavbarProps) => {
             <NavAuth variant={isLight ? "dark" : "hero"} />
           </div>
 
-          <a
-            href={buildWhatsAppBookingUrl("a private villa tour")}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-2 w-auto min-w-[180px] sm:min-w-[200px] px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-medium tracking-wider uppercase bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 rounded-sm text-center"
-            onClick={() => setMobileOpen(false)}
-          >
-            Request Private Tour
-          </a>
+          <div className="mt-2 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+            <a
+              href={buildWhatsAppTextUrl(headerContact.whatsappMessage)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-auto min-w-[180px] sm:min-w-[200px] px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-medium tracking-wider uppercase bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 rounded-sm text-center"
+              onClick={() => setMobileOpen(false)}
+            >
+              Request Private Tour
+            </a>
+            {headerContact.showPhone && (
+              <a
+                href={telHref()}
+                className={`inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-medium tracking-wider border rounded-sm transition-all duration-300 ${
+                  isLight ? "border-black/30 text-black hover:bg-black/5" : "border-white/40 text-white hover:bg-white/10"
+                }`}
+                onClick={() => setMobileOpen(false)}
+              >
+                <Phone className="w-4 h-4" aria-hidden="true" />
+                {SITE_CONTACT.phoneDisplay}
+              </a>
+            )}
+          </div>
         </div>
       </div>
     </>

@@ -4,7 +4,7 @@ import { getAllVillaSlugsForSitemap } from "@/lib/seo/fetch-villa-slugs";
 import { getAllArticleSitemapRouteDefs, getBlogSitemapRouteDefs, getStaticSitemapRouteDefs } from "@/lib/seo/sitemap-routes";
 import { isExcludedFromSitemap } from "@/lib/seo/sitemap-filter";
 
-const DEFAULT_LASTMOD = new Date("2026-04-19");
+const DEFAULT_LASTMOD = new Date("2026-12-09");
 
 function toAbsolute(path: string): string {
   const origin = getSiteOrigin();

@@ -234,7 +234,7 @@ export default function DestinationWeddingFlow() {
                           <p className="mt-2 text-[11px] text-neutral-400">{p.guests}</p>
                           <p className="mt-4 text-[10px] uppercase tracking-widest text-neutral-500">Package Price</p>
                           <p className="mt-1 font-display text-xl text-neutral-900">
-                            PKR {p.price.toLocaleString()}
+                            On request
                           </p>
                           <p className="mt-4 text-[10px] uppercase tracking-widest text-neutral-500">
                             Package Includes:
@@ -311,10 +311,10 @@ export default function DestinationWeddingFlow() {
                       <p className="font-display text-[15px] text-neutral-900">Customize Your Package</p>
                       <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
                         {[
-                          { name: "Extra Photography Hour", price: "PKR 10,000" },
-                          { name: "Drone Coverage", price: "PKR 25,000" },
-                          { name: "Fireworks Display", price: "PKR 50,000" },
-                          { name: "Live Band", price: "PKR 35,000" },
+                          { name: "Extra Photography Hour", price: "On request" },
+                          { name: "Drone Coverage", price: "On request" },
+                          { name: "Fireworks Display", price: "On request" },
+                          { name: "Live Band", price: "On request" },
                         ].map((a) => (
                           <div
                             key={a.name}
@@ -395,7 +395,7 @@ export default function DestinationWeddingFlow() {
                               <p className="text-[12px] text-neutral-600 mt-1">{pkg.guests}</p>
                             </div>
                           </div>
-                          <p className="font-display text-[#c9a55b]">PKR {packagePrice.toLocaleString()}</p>
+                          <p className="font-display text-[#c9a55b]">On request</p>
                         </div>
                         <div className="mt-4 grid grid-cols-2 gap-2 text-[11px] text-neutral-600">
                           {pkg.features.slice(0, 4).map((f) => (
@@ -458,7 +458,7 @@ export default function DestinationWeddingFlow() {
                         <p className="text-[12px] font-medium text-neutral-800 mb-3">Bank Details:</p>
                         {[
                           ["Bank Name", "Himalaya Hotel Ltd"],
-                          ["Account Title", "Himalaya Villas & Resorts"],
+                          ["Account Title", "Himalaya Villas and Resort"],
                           ["Account Number", "1234567890"],
                           ["IBAN", "PK123HIMA0001234567890"],
                         ].map(([k, v]) => (
@@ -523,7 +523,7 @@ export default function DestinationWeddingFlow() {
                       <h2 className="mt-8 font-display text-4xl md:text-[44px] italic text-neutral-800">
                         Booking Request Received!
                       </h2>
-                      <p className="mt-3 text-[13px] text-neutral-600">Thank you for choosing Himalaya Villas & Resorts</p>
+                      <p className="mt-3 text-[13px] text-neutral-600">Thank you for choosing Himalaya Villas and Resort</p>
                       <div className="mt-6 inline-block rounded-md bg-[#1a1d1a] px-6 py-2.5">
                         <span className="text-[11px] text-white tracking-wide">
                           Booking Reference: {bookingRef}
@@ -616,22 +616,22 @@ export default function DestinationWeddingFlow() {
                         <div className="mt-6 space-y-2 text-[12px] text-white/90">
                           <div className="flex justify-between">
                             <span>Package Price</span>
-                            <span>PKR {packagePrice.toLocaleString()}</span>
+                            <span>On request</span>
                           </div>
                           <div className="flex justify-between">
                             <span>Additional Services</span>
-                            <span>PKR {addOnTotal.toLocaleString()}</span>
+                            <span>On request</span>
                           </div>
                         </div>
                         <div className="mt-6 pt-4 border-t border-white/10 flex justify-between items-end">
                           <span className="text-[11px] uppercase tracking-widest text-white/70">Total Amount</span>
-                          <span className="font-display text-2xl text-[#c9a55b]">PKR {weddingTotal.toLocaleString()}</span>
+                          <span className="font-display text-2xl text-[#c9a55b]">On request</span>
                         </div>
                       </>
                     )}
                     {step < 5 && (
                       <p className="mt-6 text-[11px] text-white/50">
-                        Complete your booking details to see the total cost
+                        Pricing is quoted with your booking
                       </p>
                     )}
                   </div>

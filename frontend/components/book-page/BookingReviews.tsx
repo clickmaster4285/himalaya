@@ -34,7 +34,7 @@ export default function BookingReviews() {
             <span className="block italic text-[#c9a55b] font-light mt-1">Booking Murree Hotels With Us</span>
           </h2>
           <p className="mt-6 text-[14px] md:text-[15px] text-white/70 leading-relaxed font-light max-w-2xl">
-            Notes from stays at the estate. Himalaya Villas does not publish a star rating or a review score.
+            Notes from stays at the estate. Himalaya Villas is rated 4.8 on Google from over 270 reviews.
           </p>
         </div>
 

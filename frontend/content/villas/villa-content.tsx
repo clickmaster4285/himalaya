@@ -168,7 +168,7 @@ const rakaposhiSingleExecutiveSeoContent: RoomSeoContent = {
       blocks: [
         {
           type: "paragraph",
-          text: "The Rakaposhi Single Executive Room is an executive-category room inside Rakaposhi Villa at Himalaya Villas & Resorts, set in the Bhurban hills of Murree. It's built for guests who want a quiet, well-appointed room in Murree without the scale or noise of a full villa stay — ideal for a solo business trip, a short couple's getaway, or anyone who simply wants a comfortable room with a mountain view.",
+          text: "The Rakaposhi Single Executive Room is an executive-category room inside Rakaposhi Villa at Himalaya Villas and Resort, set in the Bhurban hills of Murree. It's built for guests who want a quiet, well-appointed room in Murree without the scale or noise of a full villa stay — ideal for a solo business trip, a short couple's getaway, or anyone who simply wants a comfortable room with a mountain view.",
         },
       ],
     },
@@ -258,7 +258,7 @@ const rakaposhiSingleExecutiveSeoContent: RoomSeoContent = {
         {
           type: "bullets",
           items: [
-            "Breakfast for 2 is already built into the PKR 16,500 nightly rate, so there's no separate meal cost to plan for.",
+            "Breakfast for 2 is already built into the PKR 16,000 nightly rate, so there's no separate meal cost to plan for.",
             "The king bed and executive linens put it a tier above a standard single room in Murree, without pricing it as a full suite.",
             "Mountain and garden views come standard, not as a paid upgrade.",
             "24/7 room service and daily housekeeping mean the room stays comfortable throughout the stay, not just at check-in.",
@@ -325,7 +325,7 @@ const rakaposhiSingleExecutiveSeoContent: RoomSeoContent = {
       blocks: [
         {
           type: "paragraph",
-          text: "The Rakaposhi Single Executive Room is priced at PKR 16,500 per night, breakfast for 2 included. Room booking can be done directly through Himalaya Villas via WhatsApp, where guests can confirm availability, ask about current offers, and review the booking process before paying.",
+          text: "The Rakaposhi Single Executive Room is priced at PKR 16,000 per night, breakfast for 2 included. Room booking can be done directly through Himalaya Villas via WhatsApp, where guests can confirm availability, ask about current offers, and review the booking process before paying.",
         },
       ],
     },
@@ -363,7 +363,7 @@ const luxuryCompleteVillaSeoContent: RoomSeoContent = {
         },
         {
           type: "paragraph",
-          text: "At Himalaya Villas & Resorts, \"complete\" isn't a marketing word. It means the villa comes with everything: private chef, housekeeping, heated interiors, a dedicated caretaker, and 24/7 support, so the only thing you plan is what time to wake up to the mountain view.",
+          text: "At Himalaya Villas and Resort, \"complete\" isn't a marketing word. It means the villa comes with everything: private chef, housekeeping, heated interiors, a dedicated caretaker, and 24/7 support, so the only thing you plan is what time to wake up to the mountain view.",
         },
       ],
     },
@@ -399,9 +399,9 @@ const luxuryCompleteVillaSeoContent: RoomSeoContent = {
           type: "bullets",
           items: [
             "Multi-generational family trips. Complete Villas typically have 3–6 bedrooms with independent living areas, so grandparents get quiet and privacy while kids have room to run.",
-            "Destination celebrations. Anniversaries, proposals, and small milestone gatherings work well here because you get an entire property, not a shared hotel floor.",
+            "Destination celebrations. Anniversaries, proposals, and small milestone gatherings work well here because you get an entire villa, not a shared hotel floor.",
             "Remote workers extending a trip. With private Wi-Fi, a quiet workspace, and no shared common areas, a \"workation\" is genuinely workable, not just marketed as one.",
-            "Privacy-focused travelers. No lobby, no shared elevators, no other guests walking past your door — the villa is the only thing on the property during your stay.",
+            "Privacy-focused travelers. No lobby, no shared elevators, no other guests walking past your door — the villa is yours alone during your stay.",
           ],
         },
       ],
@@ -464,7 +464,7 @@ const luxuryCompleteVillaSeoContent: RoomSeoContent = {
       ],
     },
     {
-      heading: "Why Choose Himalaya Villas & Resorts",
+      heading: "Why Choose Himalaya Villas and Resort",
       blocks: [
         {
           type: "paragraph",
@@ -560,12 +560,12 @@ export const collections: Collection[] = [
         name: "Single Executive Room",
         h1: "Rakaposhi Single Executive Room",
         seoTitle:
-          "Rakaposhi Single Executive Room in Murree - Himalaya Villas & Resorts",
+          "Rakaposhi Single Executive Room in Murree - Himalaya Villas and Resort",
         metaDescription:
           "Book the Rakaposhi Single Executive Room at Himalaya Villas, Murree – private bathroom, free Wi-Fi & heating. Comfortable stay, best rates. Reserve now!",
         description:
           "Refined executive room with king bed and warm ambient lighting.",
-        price: "16,500",
+        price: "16,000",
         images: imagePaths['rakaposhi-single-executive'],
         collection: "Rakaposhi Villa",
         longDescription:
@@ -590,7 +590,7 @@ export const collections: Collection[] = [
         name: "Executive Suite",
         description:
           "Two rooms with a private TV lounge — space to gather and unwind.",
-        price: "30,000",
+        price: "45,000",
         images: imagePaths['rakaposhi-executive-suite'],
         collection: "Rakaposhi Villa",
         longDescription:
@@ -618,7 +618,7 @@ export const collections: Collection[] = [
         images: imagePaths['rakaposhi-complete-villa'],
         collection: "Rakaposhi Villa",
         longDescription:
-          "Take over the entire Rakaposhi Villa — five executive rooms, shared lounges, and private gardens, reserved exclusively for your group. Ideal for reunions, retreats, and celebrations that deserve a whole villa to themselves. Booking the Complete Villa means the entire property, top to bottom, is yours alone for the duration of your stay — no shared corridors, no other guests, just your group moving freely between five executive bedrooms, multiple shared lounges, and the villa's private gardens. It's a setup that suits gatherings where the time spent together matters as much as the individual rooms: extended families reuniting after time apart, groups of friends marking a milestone, or teams looking for a retreat setting away from the usual conference room. Each of the five executive rooms carries the villa's signature warm, layered interiors, so no matter who ends up where, everyone gets the same standard of comfort. The shared lounges give the group natural gathering points throughout the day, while the private gardens offer a quieter outdoor space for morning walks or evening conversations under the Bhurban sky. With room for up to ten adults and five extra mattresses if the group runs larger, the Complete Villa scales generously without losing the intimate, homely character that defines Rakaposhi Villa as a whole — making it one of the more requested options for groups who want both space and exclusivity in one booking.",
+          "Take over the entire Rakaposhi Villa — five executive rooms, shared lounges, and private gardens, reserved exclusively for your group. Ideal for reunions, retreats, and celebrations that deserve a whole villa to themselves. Booking the Complete Villa means the entire villa, top to bottom, is yours alone for the duration of your stay — no shared corridors, no other guests, just your group moving freely between five executive bedrooms, multiple shared lounges, and the villa's private gardens. It's a setup that suits gatherings where the time spent together matters as much as the individual rooms: extended families reuniting after time apart, groups of friends marking a milestone, or teams looking for a retreat setting away from the usual conference room. Each of the five executive rooms carries the villa's signature warm, layered interiors, so no matter who ends up where, everyone gets the same standard of comfort. The shared lounges give the group natural gathering points throughout the day, while the private gardens offer a quieter outdoor space for morning walks or evening conversations under the Bhurban sky. With room for up to ten adults and five extra mattresses if the group runs larger, the Complete Villa scales generously without losing the intimate, homely character that defines Rakaposhi Villa as a whole — making it one of the more requested options for groups who want both space and exclusivity in one booking.",
         highlights: [
           "Exclusive use of the whole villa",
           "Five executive rooms",
@@ -693,7 +693,7 @@ export const collections: Collection[] = [
         name: "Luxury Suite (1 & 2)",
         description:
           "A bedroom paired with a private sitting area under a chandelier.",
-        price: "50,000",
+        price: "35,000",
         images: imagePaths['luxury-suite'],
         collection: "Himalaya Luxury Villas",
         longDescription:
@@ -716,7 +716,7 @@ export const collections: Collection[] = [
         tag: "WHOLE VILLA",
         name: "Complete Villa",
         h1: "Luxury Complete Villas in the Himalayas",
-        seoTitle: "Book Luxury Complete Villa - Himalaya Villas & Resorts",
+        seoTitle: "Book Luxury Complete Villa - Himalaya Villas and Resort",
         metaDescription:
           "Book Luxury Complete Villas in the Himalayas — private chef, 24/7 staff, mountain views. Limited villas available. Reserve yours today!",
         description:
@@ -725,7 +725,7 @@ export const collections: Collection[] = [
         images: imagePaths['luxury-complete-villa'],
         collection: "Himalaya Luxury Villas",
         longDescription:
-          "Reserve the entire flagship villa — four luxurious bedrooms, private gardens, and unbroken mountain vistas. Designed for milestone celebrations, family gatherings, and weekends where the whole villa is yours. As the flagship of the entire Himalaya Villas & Resorts collection, the Complete Villa is built to be the setting for occasions that call for more than just a room — birthdays, anniversaries, reunions, or simply a family wanting an entire weekend where every corner of the property belongs to them. All four luxury bedrooms carry the same refined finish found in the individual Luxury Single and Suite rooms, so no matter which bedroom a guest ends up in, the standard of comfort stays consistent throughout. Beyond the bedrooms, the villa opens into multiple shared lounges and private gardens, giving large groups the flexibility to spread out during the day — some reading in the garden, others gathered in a lounge — before naturally regrouping for meals or evenings together. The unbroken mountain vistas that surround the property are a constant throughout the stay, visible from nearly every shared space and several of the bedrooms themselves, tying the whole villa together with a single, sweeping backdrop. With capacity for up to eight adults and four extra mattresses, it's sized for genuinely large gatherings, while still retaining the warmth and detail that define the Himalaya Luxury Villas name — making it less a large hotel booking and more like renting out a private family estate in the mountains for the weekend.",
+          "Reserve the entire flagship villa — four luxurious bedrooms, private gardens, and unbroken mountain vistas. Designed for milestone celebrations, family gatherings, and weekends where the whole villa is yours. As the flagship of the entire Himalaya Villas and Resort collection, the Complete Villa is built to be the setting for occasions that call for more than just a room — birthdays, anniversaries, reunions, or simply a family wanting an entire weekend where every corner of the property belongs to them. All four luxury bedrooms carry the same refined finish found in the individual Luxury Single and Suite rooms, so no matter which bedroom a guest ends up in, the standard of comfort stays consistent throughout. Beyond the bedrooms, the villa opens into multiple shared lounges and private gardens, giving large groups the flexibility to spread out during the day — some reading in the garden, others gathered in a lounge — before naturally regrouping for meals or evenings together. The unbroken mountain vistas that surround the property are a constant throughout the stay, visible from nearly every shared space and several of the bedrooms themselves, tying the whole villa together with a single, sweeping backdrop. With capacity for up to eight adults and four extra mattresses, it's sized for genuinely large gatherings, while still retaining the warmth and detail that define the Himalaya Luxury Villas name — making it less a large hotel booking and more like renting out a private family estate in the mountains for the weekend.",
         highlights: [
           "Exclusive use of the whole villa",
           "Four luxury bedrooms",

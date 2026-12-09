@@ -2,8 +2,43 @@ import { SITE_CONTACT } from "@/lib/site-contact";
 import { format } from "date-fns";
 
 export function buildWhatsAppBookingUrl(villaName?: string): string {
-  const message = villaName ? `I want to book ${villaName}` : "I want to book a stay at Himalaya Villas & Resorts";
+  const message = villaName ? `I want to book ${villaName}` : "I want to book a stay at Himalaya Villas and Resort";
   return `${SITE_CONTACT.whatsappUrl}?text=${encodeURIComponent(message)}`;
+}
+
+export function buildWhatsAppTextUrl(message: string): string {
+  return `${SITE_CONTACT.whatsappUrl}?text=${encodeURIComponent(message)}`;
+}
+
+const EVENT_PATH =
+  /^\/(events|weddings|wedding-venue-near-islamabad|corporate|corporate-retreats|music|family-celebrations|live-music-venue-murree)(\/|$)/;
+
+/**
+ * Header WhatsApp pre-filled message and tap-to-call visibility by page type.
+ * Phone link shows on stay pages plus the Honeymoon, Birthdays and Eid pages.
+ */
+export function getHeaderContactForPath(pathname: string | null): {
+  whatsappMessage: string;
+  showPhone: boolean;
+} {
+  const path = pathname || "/";
+  if (path.includes("honeymoon")) {
+    return {
+      whatsappMessage: "Hi, we'd like to book a honeymoon stay at Himalaya Villas. Dates:",
+      showPhone: true,
+    };
+  }
+  if (EVENT_PATH.test(path)) {
+    return {
+      whatsappMessage:
+        "Hi, I'd like a quote for an event at Himalaya Villas. Event, date and guest count:",
+      showPhone: /birthday|(^|[/-])eid([/-]|$)/.test(path),
+    };
+  }
+  return {
+    whatsappMessage: "Hi, I'd like to check room availability at Himalaya Villas. Dates:",
+    showPhone: true,
+  };
 }
 
 export function buildWhatsAppAvailabilityUrl(
@@ -12,7 +47,7 @@ export function buildWhatsAppAvailabilityUrl(
   guests?: string
 ): string {
   const message = `
-I want to check availability at Himalaya Villas & Resorts.
+I want to check availability at Himalaya Villas and Resort.
 
 Check-in: ${checkIn ? format(checkIn, "PPP") : "Not selected"}
 Check-out: ${checkOut ? format(checkOut, "PPP") : "Not selected"}
@@ -61,7 +96,7 @@ export function buildWhatsAppVillaBookingUrl(villa: {
   const message = `
 Hello,
 
-I would like to book the following accommodation at Himalaya Villas & Resorts.
+I would like to book the following accommodation at Himalaya Villas and Resort.
 
 Villa/Room: ${villa.name}
 Category: ${villa.tag}
@@ -97,7 +132,7 @@ export function buildWhatsAppVillaEnquiryUrl(villa: {
   const message = `
 Hello,
 
-I would like to enquire about the following accommodation at Himalaya Villas & Resorts.
+I would like to enquire about the following accommodation at Himalaya Villas and Resort.
 
 Villa/Room: ${villa.name}
 Category: ${villa.tag}

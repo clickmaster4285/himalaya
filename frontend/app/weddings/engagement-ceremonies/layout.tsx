@@ -3,7 +3,7 @@ import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
 const baseMetadata: Metadata = createPageMetadata({
-  title: "Engagement Ceremonies | Himalaya Villas & Resort",
+  title: "Engagement Ceremonies | Himalaya Villas and Resort",
   description: "Plan beautiful engagement ceremonies with stunning floral stages. Our engagement ceremonies offer memorable ring exchanges in a private mountain setting.",
   path: "/weddings/engagement-ceremonies",
 });

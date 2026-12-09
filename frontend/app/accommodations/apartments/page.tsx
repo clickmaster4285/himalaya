@@ -2,6 +2,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { SITE_CONTACT, telHref } from "@/lib/site-contact";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -146,27 +147,13 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Hotel",
-      "@id": `${SITE}/#hotel`,
-      name: "Himalaya Villas and Resort",
-      url: `${SITE}/`,
-      description:
-        "Himalaya Villas and Resort provides short-stay accommodation in Bhurban, Murree.",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Bhurban",
-        addressRegion: "Punjab",
-        addressCountry: "PK",
-      },
-    },
-    {
       "@type": "CollectionPage",
       "@id": `${PAGE_URL}/#webpage`,
       url: `${PAGE_URL}/`,
       name: "Apartments in Murree for Short Stays at Himalaya Villas and Resort",
       description: META_DESCRIPTION,
       isPartOf: { "@id": `${SITE}/accommodations#webpage` },
-      about: { "@id": `${SITE}/#hotel` },
+      about: { "@id": `${SITE}/#resort` },
       breadcrumb: { "@id": `${PAGE_URL}/#breadcrumb` },
       hasPart: { "@id": `${PAGE_URL}/#faq` },
     },
@@ -175,7 +162,7 @@ const jsonLd = {
       "@id": `${SITE}/accommodations#webpage`,
       url: `${SITE}/accommodations`,
       name: "Accommodations at Himalaya Villas and Resort",
-      about: { "@id": `${SITE}/#hotel` },
+      about: { "@id": `${SITE}/#resort` },
     },
     {
       "@type": "BreadcrumbList",
@@ -244,6 +231,10 @@ export default function ApartmentsPage() {
             <h1 className="font-display text-4xl md:text-6xl leading-tight mb-6 animate-[fadeUp_0.8s_ease-out_0.1s_both]">
               Apartments in Murree for Short Stays at Himalaya Villas and Resort
             </h1>
+
+            <p className="text-sm md:text-base text-white/85 max-w-3xl mb-6 animate-[fadeUp_0.8s_ease-out_0.15s_both]">
+              Rated 4.8 on Google from over 270 guest reviews · About 1 hour 20 minutes from Islamabad · Breakfast for two included
+            </p>
 
             {/* Paragraph 1 */}
             <p className="text-lg md:text-xl text-white/90 max-w-3xl mb-6 animate-[fadeUp_0.8s_ease-out_0.2s_both]">
@@ -413,6 +404,9 @@ visiting Murree. Browse our{" "}
                         >
                           Book Now
                         </Link>
+                        <a href={telHref()} className="inline-block px-5 py-2.5 border border-[#c9a55b] text-[#8b6914] text-xs font-semibold rounded-lg hover:bg-[#c9a55b]/10 transition-colors" aria-label="Call Himalaya Villas on {SITE_CONTACT.phoneDisplay}">
+                          Call {SITE_CONTACT.phoneDisplay}
+                        </a>
                       </div>
                     </div>
                   </div>
@@ -504,6 +498,21 @@ visiting Murree. Browse our{" "}
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="occasions-heading" className="bg-[#faf7f1] px-6 py-12">
+        <div className="mx-auto max-w-6xl">
+          <h2 id="occasions-heading" className="font-display text-2xl text-neutral-900 md:text-3xl">
+            Plan an occasion
+          </h2>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+            <li><Link href="/events/nikah-wedding-reception" className="block rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-neutral-800 hover:border-[#c9a55b] hover:text-[#8b6914]">Nikah venue in Bhurban, Murree</Link></li>
+            <li><Link href="/events/corporate-retreat-packages" className="block rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-neutral-800 hover:border-[#c9a55b] hover:text-[#8b6914]">Corporate retreat venue near Islamabad</Link></li>
+            <li><Link href="/events/luxury-honeymoon-packages" className="block rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-neutral-800 hover:border-[#c9a55b] hover:text-[#8b6914]">Honeymoon stay in Bhurban, Murree</Link></li>
+            <li><Link href="/events/milestone-birthdays" className="block rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-neutral-800 hover:border-[#c9a55b] hover:text-[#8b6914]">Birthday party venue near Islamabad</Link></li>
+            <li><Link href="/events/eid-gatherings-family-reunions" className="block rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-neutral-800 hover:border-[#c9a55b] hover:text-[#8b6914]">Eid gathering venue in Bhurban</Link></li>
+          </ul>
         </div>
       </section>
 

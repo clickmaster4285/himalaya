@@ -259,7 +259,7 @@ export default function DiningExperienceFlow() {
                           <p className="mt-1 text-[12px] text-neutral-500">{d.sub}</p>
                           <p className="mt-4 text-[10px] uppercase tracking-widest text-neutral-500">Package Price</p>
                           <p className="mt-1 text-[14px] font-semibold text-neutral-900">
-                            PKR {d.price.toLocaleString()} / person
+                            On request
                           </p>
                         </button>
                       ))}
@@ -307,7 +307,7 @@ export default function DiningExperienceFlow() {
                           <p className="mt-1 text-[12px] text-neutral-400">{m.sub}</p>
                           <div className="mt-3 h-px bg-[#eadfce]" />
                           <p className="mt-3 text-[10px] uppercase tracking-widest text-neutral-400">Package Price</p>
-                          <p className="mt-1 text-[13px] text-neutral-800">+ PKR {m.add.toLocaleString()} / person</p>
+                          <p className="mt-1 text-[13px] text-neutral-800">Priced on request</p>
                         </button>
                       ))}
                     </div>
@@ -423,7 +423,7 @@ export default function DiningExperienceFlow() {
                       <div className="mt-6 border border-[#eadfce] bg-[#f5f0e6] px-6 py-5 space-y-2">
                         {[
                           ["Bank Name", "Himalaya Bank Ltd"],
-                          ["Account Title", "Himalaya Villas & Resorts"],
+                          ["Account Title", "Himalaya Villas and Resort"],
                           ["Account Number", "1234567890"],
                           ["IBAN", "PK12HIMA0001234567890"],
                         ].map(([k, v]) => (
@@ -488,7 +488,7 @@ export default function DiningExperienceFlow() {
                       <h2 className="mt-8 font-display text-4xl md:text-[44px] italic text-neutral-800">
                         Booking Request Received!
                       </h2>
-                      <p className="mt-3 text-[13px] text-neutral-600">Thank you for choosing Himalaya Villas & Resorts</p>
+                      <p className="mt-3 text-[13px] text-neutral-600">Thank you for choosing Himalaya Villas and Resort</p>
                       <div className="mt-6 inline-block rounded-sm bg-[#1a1d1b] px-6 py-2.5">
                         <span className="text-[11px] text-white tracking-wide">Booking Reference: {bookingRef}</span>
                       </div>
@@ -581,7 +581,7 @@ export default function DiningExperienceFlow() {
                     </div>
                     {step < 5 && (
                       <p className="mt-6 text-[11px] text-white/50">
-                        Complete your booking details to see the total cost
+                        Pricing is quoted with your booking
                       </p>
                     )}
                   </div>

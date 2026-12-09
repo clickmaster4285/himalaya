@@ -6,7 +6,7 @@ import { withoutDeletedPaths } from "@/lib/erp-deleted-pages-server";
 import fs from "fs";
 import path from "path";
 
-const DEFAULT_LASTMOD = "2026-07-31";
+const DEFAULT_LASTMOD = "2026-12-09";
 
 export const revalidate = 300;
 

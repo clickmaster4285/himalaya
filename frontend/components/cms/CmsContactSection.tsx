@@ -64,7 +64,7 @@ export default function CmsContactSection({ data, layout }: { data: Data; layout
         </div>
         {data.image && (
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm">
-            <Image src={data.image} alt={data.heading || "Himalaya Villas & Resorts"} fill unoptimized={isExternal(data.image)} sizes="(min-width: 768px) 45vw, 90vw" className="object-cover" />
+            <Image src={data.image} alt={data.heading || "Himalaya Villas and Resort"} fill unoptimized={isExternal(data.image)} sizes="(min-width: 768px) 45vw, 90vw" className="object-cover" />
           </div>
         )}
       </div>

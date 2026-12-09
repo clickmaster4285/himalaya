@@ -121,7 +121,7 @@ export default function BlogsPageClient({
           >
             Bhurban & Murree Travel Blog
             <span className="block bg-gradient-to-r from-[#f0e6d4] via-[#c9a55b] to-[#e8d4a8] bg-clip-text text-transparent">
-              Himalaya Villas & Resorts
+              Himalaya Villas and Resort
             </span>
           </motion.h1>
 

@@ -191,16 +191,6 @@ export default function GuestHouseMurreePage() {
             </p>
           </div>
           
-          {/* Internal Link to Hotel Rooms */}
-          <div className="mt-6 pt-6 border-t border-[#eadfce]">
-            <p className="text-sm sm:text-base text-neutral-700">
-              <span className="font-medium">Compare with:</span>{" "}
-              <Link href="/hotel-rooms-in-murree" className="text-[#8b6914] underline underline-offset-4 hover:text-[#6d5210] transition-colors">
-                Hotel rooms in Murree
-              </Link>
-              {" "}— see how hotels stack up against guest houses for different travel styles.
-            </p>
-          </div>
         </div>
       </section>
 
@@ -245,9 +235,6 @@ export default function GuestHouseMurreePage() {
               <div className="mt-4 flex flex-wrap gap-4">
                 <Link href="/pc-hotel-bhurban-alternative" className="text-sm sm:text-base text-[#8b6914] underline underline-offset-4 hover:text-[#6d5210] transition-colors">
                   PC Hotel Bhurban alternative →
-                </Link>
-                <Link href="/hotels-in-bhurban" className="text-sm sm:text-base text-[#8b6914] underline underline-offset-4 hover:text-[#6d5210] transition-colors">
-                  Bhurban area guide →
                 </Link>
               </div>
             </div>

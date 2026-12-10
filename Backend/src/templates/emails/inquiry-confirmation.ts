@@ -76,7 +76,7 @@ export function buildInquiryConfirmationEmail(payload: InquiryEmailPayload) {
       or message us on WhatsApp.
     </p>
     <p style="margin:24px 0 0;">
-      <a href="${escapeHtml(siteUrl)}/hotels-in-bhurban" style="display:inline-block;background:#1a3d2e;color:#ffffff;text-decoration:none;padding:12px 24px;border-radius:6px;font-size:15px;">View Bhurban villas</a>
+      <a href="${escapeHtml(siteUrl)}/villas" style="display:inline-block;background:#1a3d2e;color:#ffffff;text-decoration:none;padding:12px 24px;border-radius:6px;font-size:15px;">View Bhurban villas</a>
     </p>
     <p style="margin:24px 0 0;color:#6b5d4f;">Warm regards,<br /><strong>The Himalaya Villas Team</strong></p>`;
 

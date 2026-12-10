@@ -85,16 +85,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
     coverImage: "/assets/blog-villas-bhurban-murree-luxury-featured.png",
   },
   {
-    slug: "best-family-hotels-in-murree",
-    title: "Best Family Hotels in Murree - Himalaya Villas and Resort",
-    headline: "Best Family Hotels in Murree: Why Himalaya Villas in Bhurban Is Worth a Closer Look",
-    excerpt:
-      "Looking for the best family hotels in Murree? Stay at Himalaya Villas, Bhurban — private villas, mountain views & parking. Book direct, best rates.",
-    date: "2026-09-08",
-    readMinutes: 14,
-    coverImage: "/assets/blog-family-tour-featured-banner.png",
-  },
-  {
     slug: "family-apartments-murree-booking-guide",
     title: "Family Apartments in Murree – Booking Guide - Himalaya villas",
     headline: "Apartments for Family Stay in Murree",
@@ -193,16 +183,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
     readMinutes: 8,
     coverImage: "/images/blogs/choose-villa-1.jpg",
   },
-  {
-  slug: "best-resorts-in-murree-for-2-day-weekend-trip",
-  title: "Best Resorts in Murree for 2-Day Weekend Trip - Himalaya Villas and Resort",
-  headline: "Resorts in Murree for 2-Day Weekend Trip",
-  excerpt:
-    "Planning a quick Murree getaway? Learn how to choose where to stay, what to see in two days, what it costs, and why Himalaya Villas and Resort suits a weekend escape.",
-  date: "2026-04-24",
-  readMinutes: 9,
-  coverImage: "/images/blogs/best-weekend-trip.jpg",
-},
 
 {
   slug: "what-makes-a-resort-family-friendly-in-murree",
@@ -293,16 +273,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
   date: "2026-04-24",
   readMinutes: 11,
   coverImage: "/assets/wedding-reception-murree.png",
-},
-{
-  slug: "resorts-in-murree-pakistan-2026-guide",
-  title: "Best Resorts in Murree Pakistan 2026 - Himalaya Villas and Resort",
-  headline: "Best Resorts in Murree, Pakistan, in 2026",
-  excerpt:
-    "Stay in a private villa in Murree instead of a crowded hotel room. Space, privacy, and proper heating for families, couples, and groups in 2026",
-  date: "2026-04-24",
-  readMinutes: 13,
-  coverImage: "/assets/murree-resorts.png",
 },
 {
   slug: "where-to-stay-in-murree-with-family",

@@ -9,10 +9,10 @@ const baseMetadata: Metadata = {
     title: "Luxury Hotel Murree - 5-Star Premium Accommodation at Himalaya Villas",
     description: "Experience ultimate luxury at our 5-star hotel in Murree with premium suites, fine dining, and world-class amenities at Himalaya Villas Bhurban.",
     type: "website",
-    url: "https://himalayavillas.com/hotels-in-bhurban",
+    url: "https://himalayavillas.com/hotels-in-murree-pakistan",
   },
   alternates: {
-    canonical: "https://himalayavillas.com/hotels-in-bhurban",
+    canonical: "https://himalayavillas.com/hotels-in-murree-pakistan",
   },
 };
 

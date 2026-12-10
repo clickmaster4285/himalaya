@@ -46,11 +46,6 @@ function publishArticle(article: Article): Article {
     metaDescription: stripLiveClaim(article.metaDescription),
   };
 
-  if (article.slug === "murree-wedding-cost-guide") {
-    next.title = "Murree and Bhurban Wedding Cost Guide";
-    next.metaDescription =
-      "What a destination wedding in Murree or Bhurban costs, from full-estate booking and functions to catering. A budgeting guide from Himalaya Villas.";
-  }
 
   if (article.slug === "things-to-do-in-murree") {
     next.title = "Things to Do in Murree";

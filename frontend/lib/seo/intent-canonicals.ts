@@ -18,7 +18,7 @@ export type IntentFamily = {
 export const INTENT_FAMILIES: IntentFamily[] = [
   {
     id: "hotels-resorts",
-    canonical: "/hotels-in-bhurban",
+    canonical: "/hotels-in-murree-pakistan",
     sources: [
       "/best-hotels-murree-pakistan",
       "/best-hotels-in-murree-pakistan",
@@ -30,15 +30,13 @@ export const INTENT_FAMILIES: IntentFamily[] = [
       "/luxury-hotels-in-muree",
       "/blogs/best-hotels-in-murree-pakistan-2026-guide",
       "/blogs/luxury-hotels-and-villas-in-murree-2026-guide",
-      "/blogs/resorts-in-murree-pakistan-2026-guide",
       "/murree-resort-guide",
       "/murree-best-hotel-guide",
-      "/hotels-in-murree-pakistan",
     ],
   },
   {
     id: "weather",
-    canonical: "/murree-weather",
+    canonical: "/best-time-to-visit-murree",
     sources: [
       "/murree-weather-july",
       "/murree-weather-guide",
@@ -90,10 +88,8 @@ export const INTENT_FAMILIES: IntentFamily[] = [
   },
   {
     id: "audience-family",
-    canonical: "/family-villa-bhurban-murree",
+    canonical: "/family-hotels-murree",
     sources: [
-      "/family-hotels-murree",
-      "/blogs/best-family-hotels-in-murree",
       "/blogs/best-hotel-in-murree-for-family-vacations",
       "/blogs/where-to-stay-in-murree-with-family",
       "/blogs/what-makes-a-resort-family-friendly-in-murree",
@@ -112,7 +108,7 @@ export const INTENT_FAMILIES: IntentFamily[] = [
   },
   {
     id: "bhurban-reference",
-    canonical: "/hotels-in-bhurban",
+    canonical: "/hotels-in-murree-pakistan",
     sources: ["/bhurban-murree-reference-2026", "/bhurban-insider-guide-2026"],
   },
   {

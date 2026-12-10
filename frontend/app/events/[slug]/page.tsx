@@ -2406,12 +2406,15 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
         </>
       )}
 
+      {/* Desktop: everything after the hero sits beside a quote form that stays in view down to the footer. */}
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_400px]">
+      <div className="min-w-0">
       {/* Main Content */}
       <section className="py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <div className="grid grid-cols-1 gap-12">
             {/* Left Content */}
-            <div className="lg:col-span-2">
+            <div>
               <div className="prose prose-lg max-w-none">
                 <h2 className="font-display text-3xl md:text-4xl text-neutral-900 mb-6">
                   About This Experience
@@ -2595,10 +2598,10 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
               </div>
             </div>
 
-            {/* Right Sidebar - Form */}
-            <div className="lg:col-span-1">
+            {/* Mobile form (desktop uses the sticky aside below) */}
+            <div className="lg:hidden">
               {landing ? (
-                <div className="lg:sticky lg:top-24">
+                <div>
                   <EventLeadForm
                     id="inquiry-form"
                     source={`event-section-${landing.formKey}`}
@@ -2612,7 +2615,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                   />
                 </div>
               ) : event.bookStayHref ? (
-                <div className="lg:sticky lg:top-24 rounded-2xl border border-[#eadfcd] bg-white p-6 shadow-sm md:p-8">
+                <div className="rounded-2xl border border-[#eadfcd] bg-white p-6 shadow-sm md:p-8">
                   <h3 className="font-display text-2xl text-neutral-900">Book your stay</h3>
                   <p className="mt-3 text-sm leading-relaxed text-gray-600">
                     Choose your check-in date, number of nights and room (Luxury room or Himalaya Luxury Villa).
@@ -2631,7 +2634,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                   </a>
                 </div>
               ) : (
-                <div className="lg:sticky lg:top-24">
+                <div>
                   <EventQuoteForm />
                 </div>
               )}
@@ -2734,6 +2737,46 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
       </section>
 
       {eventGuides}
+      </div>
+      <aside aria-label="Request a quote" className="hidden border-l border-[#eadfcd] bg-white px-6 lg:block">
+        <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto py-8">
+          {landing ? (
+            <EventLeadForm
+              id="inquiry-form-desktop"
+              source={`event-sidebar-${landing.formKey}`}
+              eventLabel={landing.eventLabel}
+              variant="section"
+              heading="Get Your Quote"
+              subheading="Date, numbers and anything you have in mind. We reply with availability and one clear quote."
+              submitLabel={landing.submitLabel}
+              guestLabel={landing.guestLabel}
+              guestOptions={landing.guestOptions}
+            />
+          ) : event.bookStayHref ? (
+            <div className="rounded-2xl border border-[#eadfcd] bg-white p-6 shadow-sm">
+              <h3 className="font-display text-2xl text-neutral-900">Book your stay</h3>
+              <p className="mt-3 text-sm leading-relaxed text-gray-600">
+                Choose your check-in date, number of nights and room (Luxury room or Himalaya Luxury Villa).
+              </p>
+              <Link
+                href={event.bookStayHref}
+                className="mt-6 inline-flex w-full items-center justify-center rounded-lg bg-[#1c1914] px-5 py-3 text-sm font-semibold text-white hover:bg-black"
+              >
+                Check availability
+              </Link>
+              <a
+                href={enquiryUrl}
+                className="mt-3 inline-flex w-full items-center justify-center rounded-lg bg-[#c9a55b] px-5 py-3 text-sm font-semibold text-[#1b261b] hover:bg-[#ebd59f]"
+              >
+                WhatsApp {SITE_CONTACT.phoneDisplay}
+              </a>
+            </div>
+          ) : (
+            <EventQuoteForm id="inquiry-desktop" />
+          )}
+        </div>
+      </aside>
+      </div>
       <Footer />
       {landing && <EventMobileCtaBar eventLabel={landing.eventLabel} />}
     </div>

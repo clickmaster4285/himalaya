@@ -195,6 +195,7 @@ const Navbar = ({ theme = "dark", solid = false }: NavbarProps) => {
   return (
     <>
       <nav
+        data-erp-locked=""
         className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-3 sm:px-4 md:px-6 lg:px-8 xl:px-12 2xl:px-20 transition-all duration-500 ${
           solid || scrolled || mobileOpen
             ? `py-2 md:py-3 ${solid ? "bg-[#171511] shadow-lg" : backdropColor}`

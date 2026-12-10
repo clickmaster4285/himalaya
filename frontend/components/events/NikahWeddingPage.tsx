@@ -193,6 +193,9 @@ export default function NikahWeddingPage({
         </div>
       </section>
 
+      {/* Desktop: everything after the hero sits beside a quote form that stays in view down to the footer. */}
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_400px]">
+        <div className="min-w-0">
       <section className="border-b border-[#eadfcd] bg-white">
         <div className="mx-auto grid max-w-7xl grid-cols-2 gap-y-6 px-6 py-8 md:grid-cols-4 md:py-10">
           {quickFacts.map(({ icon: Icon, value, label }) => (
@@ -366,8 +369,8 @@ export default function NikahWeddingPage({
 
       <section id="inquiry" className="bg-white py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-6">
-          <div className="grid gap-12 lg:grid-cols-3">
-            <div className="lg:col-span-2">
+          <div className="grid gap-12 lg:grid-cols-1">
+            <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Packages</p>
               <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-4xl">
                 What&apos;s Included in Our Nikah &amp; Wedding Packages
@@ -398,8 +401,8 @@ export default function NikahWeddingPage({
                 </p>
               </div>
             </div>
-            <div className="lg:col-span-1">
-              <div className="lg:sticky lg:top-24">
+            <div className="lg:hidden">
+              <div>
                 <EventLeadForm
                   id="inquiry-form"
                   source="event-section-nikah"
@@ -524,6 +527,21 @@ export default function NikahWeddingPage({
       )}
 
       {children}
+        </div>
+
+        <aside aria-label="Request a Nikah quote" className="hidden border-l border-[#eadfcd] bg-white px-6 lg:block">
+          <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto py-8">
+            <EventLeadForm
+              id="inquiry-form-desktop"
+              source="event-sidebar-nikah"
+              eventLabel={EVENT_LABEL}
+              variant="section"
+              heading="Request Your Nikah Quote"
+              subheading="One quote for the venue, menu, décor and rooms, based on your date and guest count."
+            />
+          </div>
+        </aside>
+      </div>
 
       <Footer />
       <EventMobileCtaBar eventLabel={EVENT_LABEL} />

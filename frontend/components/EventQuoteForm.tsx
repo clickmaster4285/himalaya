@@ -4,7 +4,7 @@ import { useState } from "react";
 import { CheckCircle, AlertCircle } from "lucide-react";
 import { submitInquiry } from "@/lib/submit-inquiry-client";
 
-const EventQuoteForm = () => {
+const EventQuoteForm = ({ id = "inquiry" }: { id?: string } = {}) => {
   const [formData, setFormData] = useState({
     fullName: '',
     phoneNumber: '',
@@ -106,7 +106,7 @@ const EventQuoteForm = () => {
   };
 
   return (
-    <div id="inquiry" className="w-full max-w-2xl rounded-2xl bg-white p-6 md:p-8 shadow-2xl lg:mr-0">
+    <div id={id} className="w-full max-w-2xl rounded-2xl bg-white p-6 md:p-8 shadow-2xl lg:mr-0">
       <h2 className="font-display text-2xl text-neutral-900">Get Event Quote</h2>
       <p className="mt-2 text-sm text-neutral-600">Share the date, guest count and what you want to host. The events team will reply with a quote.</p>
 

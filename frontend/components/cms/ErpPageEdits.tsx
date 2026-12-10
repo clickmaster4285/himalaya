@@ -117,6 +117,11 @@ type Styled = HTMLElement | SVGElement;
 // because copies only exist once their sectionDuplicate step has run.
 type Resolved = { edit: ErpEdit; el: Styled | null; target?: Styled | null };
 
+/** Areas the ERP may never change: marked data-erp-locked (Navbar, Footer). */
+const LOCKED = '[data-erp-locked]';
+const isLocked = (el: Element | null | undefined) => !!el?.closest(LOCKED);
+const warnedLocked = new Set<string>();
+
 function query(selector: string): Styled | null {
   try {
     const el = document.querySelector(selector);
@@ -138,6 +143,13 @@ function resolveAll(edits: ErpEdit[]): { resolved: Resolved[]; missing: number }
   for (const edit of edits) {
     const el = resolve(edit.selector);
     const target = edit.type === 'sectionMove' ? resolve(edit.target) : undefined;
+    // Shared site chrome (header, footer) is the same on every page: a per-page
+    // edit there only breaks it. Skipped, and not counted as missing.
+    if (isLocked(el) || isLocked(target)) {
+      if (!warnedLocked.has(edit.selector)) warn('skipped an edit on a locked area (header/footer)', edit.selector);
+      warnedLocked.add(edit.selector);
+      continue;
+    }
     if (!found(edit.selector, el) || (edit.type === 'sectionMove' && !found(edit.target, target!))) {
       missing++;
       continue;
@@ -345,6 +357,28 @@ function coveredTop(node: HTMLElement, child: Element): number {
   }
   return covered;
 }
+
+/** False when the element takes no space (display: none on it or an ancestor). */
+const isRendered = (el: Element) => el.getClientRects().length > 0;
+
+const MEDIA = 'img,picture,video,iframe,svg,canvas,input,button,select,textarea,embed,object';
+
+/** True when the element shows text or media. */
+const hasContent = (el: Element) => !!el.textContent?.trim() || el.matches(MEDIA) || !!el.querySelector(MEDIA);
+
+/** An element whose every child is hidden and that has no text of its own. */
+function isHusk(node: Element): boolean {
+  for (const child of node.childNodes) {
+    if (child.nodeType === Node.TEXT_NODE && child.textContent?.trim()) return false;
+    if (!(child instanceof Element) || !isRendered(child)) continue;
+    // CSS background images (hero photos) count as content.
+    if (hasContent(child) || getComputedStyle(child).backgroundImage !== 'none') return false;
+  }
+  return true;
+}
+
+/** <main>, or a top-level page wrapper: never hidden as a leftover. */
+const isPageRoot = (node: Element) => node === document.body || node.tagName === 'MAIN' || node.parentElement === document.body;
 
 /** Top of the content around the child: it and the in-flow elements before it. */
 function contentTop(child: Element): number {
@@ -608,19 +642,36 @@ class EditSession {
     for (const entry of gaps) {
       const { node } = entry;
       if (!node.isConnected || !node.contains(entry.child)) continue;
+      // A hidden element (display: none on it or an ancestor, e.g. after a
+      // sectionRemove) reports top 0, which reads as content that jumped
+      // thousands of pixels upwards and used to give the footer a min-height
+      // of ~1,000,000px. Nothing hidden can have lost its top gap.
+      if (!isRendered(node) || !isRendered(entry.child)) continue;
       if (node.style.getPropertyPriority('height') === 'important' && node.style.height !== 'auto') continue;
       const lostNow = () => entry.gap - (contentTop(entry.child) - node.getBoundingClientRect().top);
+      const minHeight = [node.style.getPropertyValue('min-height'), node.style.getPropertyPriority('min-height')] as const;
       let grew = false;
+      // Never stretch a box by more than one screen in total, whatever is measured.
+      const limit = node.getBoundingClientRect().height + window.innerHeight;
       // Centred content only moves down by half the extra height.
       let factor = 1;
       for (let tries = 0; tries < 4; tries++) {
         const lost = lostNow();
         const height = parseFloat(getComputedStyle(node).height);
-        if (lost <= 1 || !Number.isFinite(height)) break;
+        // A real hero only loses about a header's height; more is a bad measurement.
+        if (lost <= 1 || lost > window.innerHeight || !Number.isFinite(height)) break;
         const add = Math.ceil(lost * factor);
-        this.setStyle(node, 'min-height', `${height + add}px`);
+        if (height >= limit) break;
+        this.setStyle(node, 'min-height', `${Math.min(height + add, limit)}px`);
         const moved = lost - lostNow();
-        if (moved <= 0.5) break;
+        if (moved <= 0.5) {
+          // Growing didn't bring the content down: not a centred hero, so undo it.
+          if (!grew) {
+            if (minHeight[0]) node.style.setProperty('min-height', minHeight[0], minHeight[1]);
+            else node.style.removeProperty('min-height');
+          }
+          break;
+        }
         grew = true;
         factor = Math.min(add / moved, 4);
       }
@@ -713,7 +764,11 @@ class EditSession {
       this.editElement(live, edit);
       if (changesText(edit)) this.grow.push([live, before]);
     }
-    // 4. Changed text and added sections may no longer fit a fixed-height box
+    // 4. No empty leftovers: text edited down to nothing, and boxes (columns,
+    //    cards, copies) whose content was all removed, would otherwise still
+    //    take their padding and grid cell and show as blank space.
+    this.hideLeftovers(resolved);
+    // 5. Changed text and added sections may no longer fit a fixed-height box
     //    (e.g. a hero). Measured again once images and web fonts have loaded.
     this.makeRoom();
     if (!this.grow.length) return;
@@ -722,6 +777,29 @@ class EditSession {
     };
     if (document.readyState !== 'complete') window.addEventListener('load', again, { once: true });
     document.fonts?.ready.then(again).catch(() => {});
+  }
+
+  private hideLeftovers(resolved: Resolved[]) {
+    const emptied = new Set<Element>();
+    for (const [el] of this.grow) {
+      if (el.isConnected && isRendered(el) && !hasContent(el)) {
+        this.setStyle(el, 'display', 'none');
+        emptied.add(el);
+      }
+    }
+    for (const { edit, el } of resolved) {
+      if (edit.type !== 'sectionRemove') continue;
+      const live = el ?? query(edit.selector);
+      if (live?.isConnected) emptied.add(live);
+    }
+    // Walk up from each emptied element while the parent has nothing left to show.
+    for (const start of emptied) {
+      let node = start.parentElement;
+      for (let depth = 0; node && depth < 4 && !isPageRoot(node) && !isLocked(node); depth++, node = node.parentElement) {
+        if (!isRendered(node) || !isHusk(node) || getComputedStyle(node).backgroundImage !== 'none') break;
+        this.setStyle(node as Styled, 'display', 'none');
+      }
+    }
   }
 
   revert() {

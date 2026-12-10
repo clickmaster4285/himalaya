@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE_CONTACT, telHref } from "@/lib/site-contact";
 
 const GOLD = "hsl(36 45% 55%)";
 
@@ -51,6 +52,16 @@ const FOOTER_COLUMNS = [
   },
 ];
 
+const CONTACT_ITEMS = [
+  {
+    label: "Himalaya Villas, Bhourban, near Kashmiri Bazar, off Morha, Murree, 47190",
+    href: SITE_CONTACT.googleMapsUrl,
+    external: true,
+  },
+  { label: "0304 5679000", href: telHref() },
+  { label: "contact@himalayavillas.com", href: "mailto:contact@himalayavillas.com" },
+];
+
 const SOCIALS = [
   {
     label: "YouTube",
@@ -73,6 +84,7 @@ const Footer = () => {
   return (
     <>
       <footer
+        data-erp-locked=""
         className="relative py-16 md:py-20 px-8 md:px-16 overflow-hidden"
         style={{ background: "hsl(160 15% 14%)" }}
       >
@@ -149,7 +161,7 @@ const Footer = () => {
         </div>
 
         {/* Link columns */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-10 lg:gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-10 lg:gap-8">
           {FOOTER_COLUMNS.map((col) => (
             <div key={col.title}>
               <h4 className="text-[11px] tracking-[0.25em] uppercase mb-6 font-body font-semibold" style={{ color: GOLD }}>
@@ -170,6 +182,27 @@ const Footer = () => {
               </ul>
             </div>
           ))}
+
+          {/* Contact Info */}
+          <div className="col-span-2 sm:col-span-1">
+            <h4 className="text-[11px] tracking-[0.25em] uppercase mb-6 font-body font-semibold" style={{ color: GOLD }}>
+              Contact Info
+            </h4>
+            <ul className="space-y-3">
+              {CONTACT_ITEMS.map((item) => (
+                <li key={item.label}>
+                  <a
+                    href={item.href}
+                    {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    className="text-sm leading-6 font-body transition-colors hover:text-white wrap-break-word"
+                    style={{ color: "hsl(0 0% 100% / 0.55)" }}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
         {/* Bottom Bar */}

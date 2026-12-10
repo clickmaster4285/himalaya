@@ -13,13 +13,13 @@ const baseMetadata: Metadata = {
     "Looking for the best hotels in Murree Pakistan? Discover why discerning guests choose Himalaya Villas in Bhurban — private villas, panoramic views, in-villa dining. About 1 hour 20 minutes from Islamabad.",
   authors: [{ name: "Himalaya Villas and Resort" }],
   alternates: {
-    canonical: "https://himalayavillas.com/hotels-in-bhurban",
+    canonical: "https://himalayavillas.com/hotels-in-murree-pakistan",
   },
   openGraph: {
     title: "Best Hotels in Murree Pakistan | Himalaya Villas, Bhurban",
     description: "The definitive guide to staying in Murree — hotel comparisons, decision framework, and why private villa accommodation in Bhurban is the choice serious travellers make.",
     type: "website",
-    url: "https://himalayavillas.com/hotels-in-bhurban",
+    url: "https://himalayavillas.com/hotels-in-murree-pakistan",
   }
 };
 
@@ -62,7 +62,7 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://himalayavillas.com"},
-    {"@type": "ListItem", "position": 2, "name": "Murree Hotels Guide", "item": "https://himalayavillas.com/hotels-in-bhurban"}
+    {"@type": "ListItem", "position": 2, "name": "Murree Hotels Guide", "item": "https://himalayavillas.com/hotels-in-murree-pakistan"}
   ]
 };
 
@@ -496,7 +496,7 @@ export default function BestHotelsMurreePage() {
           </div>
 
           <div className="mt-16 flex flex-wrap justify-center gap-8">
-            <Link href="/book-murree-hotel" className="text-[#c9a55b] font-bold text-lg hover:underline flex items-center gap-2">
+            <Link href="/book" className="text-[#c9a55b] font-bold text-lg hover:underline flex items-center gap-2">
               → Book your stay now
             </Link>
             <Link href="/murree-hotel-packages" className="text-[#c9a55b] font-bold text-lg hover:underline flex items-center gap-2">

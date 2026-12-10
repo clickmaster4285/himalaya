@@ -570,9 +570,7 @@ export default function HolidayHomesMurreeClient() {
                 body: (
                   <>
                     Nine kilometres below Murree town at around 1,900 metres,{" "}
-                    <Link href="/hotels-in-bhurban" className="hh-link">
-                      Bhurban
-                    </Link>{" "}
+                    Bhurban{" "}
                     is the quietest of the developed pockets and the one where
                     most of the better-built private houses sit. Cedar and pine
                     cover the slopes; the ridge looks east across the Jhelum valley
@@ -828,9 +826,7 @@ export default function HolidayHomesMurreeClient() {
               <li>
                 <strong className="text-gray-900">Solo travellers and couples on a budget.</strong>{" "}
                 You will pay for a whole house you cannot fill. A{" "}
-                <Link href="/hotel-rooms-in-murree" className="hh-link">
-                  room in a well-run guest house
-                </Link>{" "}
+                room in a well-run guest house{" "}
                 on Kashmir Point costs a fraction of it and puts you closer to the
                 town.
               </li>

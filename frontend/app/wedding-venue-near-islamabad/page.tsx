@@ -496,7 +496,7 @@ export default function WeddingVenuePage() {
                             Several of Pakistan&apos;s leading wedding photographers have cited Himalaya Villas as the location that produces their best-received work.
                         </p>
                         <div className="mt-8">
-                            <Link href="/book-murree-hotel" className="inline-flex items-center gap-2 text-[#c9a55b] font-bold hover:underline">
+                            <Link href="/book" className="inline-flex items-center gap-2 text-[#c9a55b] font-bold hover:underline">
                                 <Camera className="w-5 h-5" /> Book your wedding venue →
                             </Link>
                         </div>

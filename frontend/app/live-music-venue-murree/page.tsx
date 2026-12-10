@@ -313,19 +313,6 @@ export default function LiveMusicVenuePage() {
                 a written clause, and the person who enforces the rule at
                 10:30pm on a Saturday is not the person who sold you the room.
               </p>
-              {/* Internal Link */}
-              <div className="mt-4 pt-4 border-t border-[#eadfce]">
-                <p className="text-sm sm:text-base text-neutral-700">
-                  <span className="font-medium">Compare with:</span>{" "}
-                  <Link
-                    href="/hotel-rooms-in-murree"
-                    className="text-[#8b6914] underline underline-offset-4 hover:text-[#6d5210] transition-colors"
-                  >
-                    Hotel rooms in Murree
-                  </Link>{" "}
-                  — understand the broader hotel landscape in the hills.
-                </p>
-              </div>
             </div>
 
             <div>
@@ -460,19 +447,6 @@ export default function LiveMusicVenuePage() {
                 account for the fact that the accommodation and the venue are
                 the same line item.
               </p>
-              {/* Internal Link */}
-              <div className="mt-4 pt-4 border-t border-[#eadfce]">
-                <p className="text-sm sm:text-base text-neutral-700">
-                  <span className="font-medium">Explore:</span>{" "}
-                  <Link
-                    href="/bhurban-resorts"
-                    className="text-[#8b6914] underline underline-offset-4 hover:text-[#6d5210] transition-colors"
-                  >
-                    Bhurban resorts
-                  </Link>{" "}
-                  — discover more about the premium accommodation in the area.
-                </p>
-              </div>
             </div>
           </div>
         </div>

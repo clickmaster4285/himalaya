@@ -28,7 +28,6 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
   // Spa pages removed: spa treatments are not offered.
   { source: "/events/spa-relaxation-escapes", destination: "/experience", permanent: true },
   { source: "/mountain-spa-bhurban", destination: "/experience", permanent: true },
-  { source: "/in-villa-spa-bhurban", destination: "/experience", permanent: true },
   // Placeholder villa units that never existed.
   { source: "/villas/alpine-family-lodge", destination: "/accommodations", permanent: true },
   { source: "/villas/presidential-suite", destination: "/accommodations", permanent: true },

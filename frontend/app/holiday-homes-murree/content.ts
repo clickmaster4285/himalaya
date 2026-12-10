@@ -235,7 +235,7 @@ export const BREADCRUMB_SCHEMA = {
       "@type": "ListItem",
       position: 2,
       name: "Murree Travel Guides",
-      item: "https://himalayavillas.com/hotels-in-bhurban",
+      item: "https://himalayavillas.com/guides",
     },
     {
       "@type": "ListItem",

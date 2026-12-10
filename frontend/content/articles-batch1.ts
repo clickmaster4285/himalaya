@@ -26,9 +26,6 @@ const article03Villa = "/images/articles/article03-villa.jpg";
 const article03View = "/images/articles/article03-view.jpg";
 
 // Article 05 - Luxury Villas in Bhurban Murree — Private Estate S
-const article05Hero = "/images/articles/article05-hero.jpg";
-const article05Villa = "/images/articles/article05-villa.jpg";
-const article05View = "/images/articles/article05-view.jpg";
 
 // Article 06 - Wedding Venues in Bhurban Murree — Private Mountai
 const article06Hero = "/images/articles/article06-hero.jpg";
@@ -71,14 +68,8 @@ const article15Villa = "/images/articles/article15-villa.jpg";
 const article15View = "/images/articles/article15-view.jpg";
 
 // Article 16 - Family Villa Bhurban Murree — Private Estate for F
-const article16Hero = "/images/articles/article16-hero.jpg";
-const article16Villa = "/images/articles/article16-villa.jpg";
-const article16View = "/images/articles/article16-view.jpg";
 
 // Article 17 - In-Villa Dining Bhurban — Private Chef Experiences
-const article17Hero = "/images/articles/article17-hero.jpg";
-const article17Villa = "/images/articles/article17-villa.jpg";
-const article17View = "/images/articles/article17-view.jpg";
 
 // Article 18 - Murree Snowfall Season — When It Snows, What to Ex
 const article18Hero = "/images/articles/article18-hero.jpg";
@@ -111,9 +102,6 @@ const article24Villa = "/images/articles/article24-villa.jpg";
 const article24View = "/images/articles/article24-view.jpg";
 
 // Article 25 - Bhurban vs Murree — Which Is Better for Your Stay?
-const article25Hero = "/images/articles/article25-hero.jpg";
-const article25Villa = "/images/articles/article25-villa.jpg";
-const article25View = "/images/articles/article25-view.jpg";
 
 // Article 27 - Private Villa for 4 Guests Bhurban — Couples and S
 const article27Hero = "/images/articles/article27-hero.jpg";
@@ -184,9 +172,6 @@ const article53Villa = "/images/articles/article53-villa.jpg";
 const article53View = "/images/articles/article53-view.jpg";
 
 // Article 54 - Hotels Near Pindi Point Murree — Accommodation Gui
-const article54Hero = "/images/articles/article54-hero.jpg";
-const article54Villa = "/images/articles/article54-villa.jpg";
-const article54View = "/images/articles/article54-view.jpg";
 
 // Article 57 - Bhurban to Naran — Route Guide for Extended Mounta
 const article57Hero = "/images/articles/article57-hero.jpg";
@@ -209,9 +194,6 @@ const article67Villa = "/images/articles/article67-villa.jpg";
 const article67View = "/images/articles/article67-view.jpg";
 
 // Article 68 - Murree and Bhurban Wedding Cost Guide — Budgeting 
-const article68Hero = "/images/articles/article68-hero.jpg";
-const article68Villa = "/images/articles/article68-villa.jpg";
-const article68View = "/images/articles/article68-view.jpg";
 
 // Article 69 - Friends Group Trip to Bhurban Murree — Planning Gu
 const article69Hero = "/images/articles/article69-hero.jpg";
@@ -249,9 +231,6 @@ const article93Villa = "/images/articles/article93-villa.jpg";
 const article93View = "/images/articles/article93-view.jpg";
 
 // Article 94 - Best Mountain View Accommodation Near Islamabad — 
-const article94Hero = "/images/articles/article94-hero.jpg";
-const article94Villa = "/images/articles/article94-villa.jpg";
-const article94View = "/images/articles/article94-view.jpg";
 
 // Article 95 - Murree and Bhurban for Solo Travellers — A Practic
 const article95Hero = "/images/articles/article95-hero.jpg";
@@ -324,9 +303,6 @@ const article111Villa = "/images/articles/article111-villa.jpg";
 const article111View = "/images/articles/article111-view.jpg";
 
 // Article 112 - Local Markets and Bazaars Near Bhurban — Shopping 
-const article112Hero = "/images/articles/article112-hero.jpg";
-const article112Villa = "/images/articles/article112-villa.jpg";
-const article112View = "/images/articles/article112-view.jpg";
 
 // Article 113 - Bhurban for Pakistani-Canadians — Visiting from Ca
 const article113Hero = "/images/articles/article113-hero.jpg";
@@ -349,9 +325,6 @@ const article117Villa = "/images/articles/article117-villa.jpg";
 const article117View = "/images/articles/article117-view.jpg";
 
 // Article 118 - Affordable Villa in Bhurban — Best Value Options U
-const article118Hero = "/images/articles/article118-hero.jpg";
-const article118Villa = "/images/articles/article118-villa.jpg";
-const article118View = "/images/articles/article118-view.jpg";
 
 // Article 119 - Bhurban vs Naran — Two Mountain Destinations Compa
 const article119Hero = "/images/articles/article119-hero.jpg";
@@ -415,11 +388,9 @@ const article140View = "/images/articles/article140-view.jpg";
 const article141Hero = "/images/articles/article141-hero.jpg";
 const article141Villa = "/images/articles/article141-villa.jpg";
 const article141View = "/images/articles/article141-view.jpg";
+const article142Hero = "/images/articles/article142-hero.jpg";
 
 // Article 142 - Murree Resort with Private Garden — The Bhurban Al
-const article142Hero = "/images/articles/article142-hero.jpg";
-const article142Villa = "/images/articles/article142-villa.jpg";
-const article142View = "/images/articles/article142-view.jpg";
 
 // Article 143 - Eid ul Adha in Bhurban Murree — Mountain Celebrati
 const article143Hero = "/images/articles/article143-hero.jpg";
@@ -465,11 +436,9 @@ const article161View = "/images/articles/article161-view.jpg";
 const article163Hero = "/images/articles/article163-hero.jpg";
 const article163Villa = "/images/articles/article163-villa.jpg";
 const article163View = "/images/articles/article163-view.jpg";
+const article164Hero = "/images/articles/article164-hero.jpg";
 
 // Article 164 - Bhurban Accommodation with Separate Bedroom for Gr
-const article164Hero = "/images/articles/article164-hero.jpg";
-const article164Villa = "/images/articles/article164-villa.jpg";
-const article164View = "/images/articles/article164-view.jpg";
 
 // Article 165 - Murree Trip Budget — How Much Does a Bhurban Mount
 const article165Hero = "/images/articles/article165-hero.jpg";
@@ -487,9 +456,6 @@ const article177Villa = "/images/articles/article177-villa.jpg";
 const article177View = "/images/articles/article177-view.jpg";
 
 // Article 179 - Bhurban for Lahore Families — The Long Weekend Mou
-const article179Hero = "/images/articles/article179-hero.jpg";
-const article179Villa = "/images/articles/article179-villa.jpg";
-const article179View = "/images/articles/article179-view.jpg";
 
 // Article 180 - Murree and Bhurban in September — Early Autumn Gui
 const article180Hero = "/images/articles/article180-hero.jpg";
@@ -676,9 +642,6 @@ const article265View = "/images/articles/article265-view.jpg";
 const article276Hero = "/images/articles/article276-hero.jpg";
 
 // Article 277 - Nathia Gali Resort vs Bhurban — Choosing Your Galy
-const article277Hero = "/images/articles/article277-hero.jpg";
-const article277Villa = "/images/articles/article277-villa.jpg";
-const article277View = "/images/articles/article277-view.jpg";
 
 // Article 278 - PC Bhurban Charges Per Night — What You Pay and th
 const article278Hero = "/images/articles/article278-hero.jpg";
@@ -711,9 +674,6 @@ const article285Villa = "/images/articles/article285-villa.jpg";
 const article285View = "/images/articles/article285-view.jpg";
 
 // Article 296 - Hotel One Bhurban Murree — Honest Review and Priva
-const article296Hero = "/images/articles/article296-hero.jpg";
-const article296Villa = "/images/articles/article296-villa.jpg";
-const article296View = "/images/articles/article296-view.jpg";
 
 // Article 297 - /chinar-bhurban-guide ~900 words
 const article297Hero = "/images/articles/article297-hero.jpg";
@@ -736,9 +696,6 @@ const article300Villa = "/images/articles/article300-villa.jpg";
 const article300View = "/images/articles/article300-view.jpg";
 
 // Article 301 - Opulent Hotel Bhurban — What It Is and the Private
-const article301Hero = "/images/articles/article301-hero.jpg";
-const article301Villa = "/images/articles/article301-villa.jpg";
-const article301View = "/images/articles/article301-view.jpg";
 
 // Article 302 - Murree PC Bhurban Rates — What They Cost and What 
 const article302Hero = "/images/articles/article302-hero.jpg";
@@ -873,9 +830,6 @@ const article384Villa = "/images/articles/article384-villa.jpg";
 const article384View = "/images/articles/article384-view.jpg";
 
 // Article 396 - Murree Temperature — The Month-by-Month Complete W
-const article396Hero = "/images/articles/article396-hero.jpg";
-const article396Villa = "/images/articles/article396-villa.jpg";
-const article396View = "/images/articles/article396-view.jpg";
 
 // Article 397 - Murree Snowfall — The Complete Guide to When, How 
 const article397Hero = "/images/articles/article397-hero.jpg";
@@ -893,14 +847,8 @@ const article399Villa = "/images/articles/article399-villa.jpg";
 const article399View = "/images/articles/article399-view.jpg";
 
 // Article 400 - Grand Taj Hotel Murree — Guide and the Bhurban Alt
-const article400Hero = "/images/articles/article400-hero.jpg";
-const article400Villa = "/images/articles/article400-villa.jpg";
-const article400View = "/images/articles/article400-view.jpg";
 
 // Article 401 - Nathia Gali Resort — Complete Guide and Bhurban Al
-const article401Hero = "/images/articles/article401-hero.jpg";
-const article401Villa = "/images/articles/article401-villa.jpg";
-const article401View = "/images/articles/article401-view.jpg";
 
 // Article 402 - Metropole Hotel Murree — Guide and the Private Vil
 const article402Hero = "/images/articles/article402-hero.jpg";
@@ -934,9 +882,6 @@ const article419Villa = "/images/articles/article419-villa.jpg";
 const article419View = "/images/articles/article419-view.jpg";
 
 // Article 422 - Bhurban for Rawalpindi Families — The 40-Minute Mo
-const article422Hero = "/images/articles/article422-hero.jpg";
-const article422Villa = "/images/articles/article422-villa.jpg";
-const article422View = "/images/articles/article422-view.jpg";
 
 // Article 423 - Murree Bhurban Itinerary — 2 Days, 3 Days, and 5 D
 const article423Hero = "/images/articles/article423-hero.jpg";
@@ -945,9 +890,6 @@ const article423View = "/images/articles/article423-view.jpg";
 const article425View = "/images/articles/article425-view.jpg";
 
 // Article 441 - Bhurban for Faisalabad Families — The Mountain Wee
-const article441Hero = "/images/articles/article441-hero.jpg";
-const article441Villa = "/images/articles/article441-villa.jpg";
-const article441View = "/images/articles/article441-view.jpg";
 
 // Article 444 - Bhurban Murree Visa Guide for International Visito
 const article444Hero = "/images/articles/article444-hero.jpg";
@@ -970,9 +912,6 @@ const article476Villa = "/images/articles/article476-villa.jpg";
 const article476View = "/images/articles/article476-view.jpg";
 
 // Article 477 - Bhurban for Multan Visitors — The Mountain's Furth
-const article477Hero = "/images/articles/article477-hero.jpg";
-const article477Villa = "/images/articles/article477-villa.jpg";
-const article477View = "/images/articles/article477-view.jpg";
 
 // Article 478 - Murree Resort Guide — The Complete 2026 Overview
 const article478Hero = "/images/articles/article478-hero.jpg";
@@ -1020,9 +959,6 @@ const article504Villa = "/images/articles/article504-villa.jpg";
 const article504View = "/images/articles/article504-view.jpg";
 
 // Article 505 - Murree Temperature Today — Live Weather Reference 
-const article505Hero = "/images/articles/article505-hero.jpg";
-const article505Villa = "/images/articles/article505-villa.jpg";
-const article505View = "/images/articles/article505-view.jpg";
 
 // Article 506 - /chinar-club-bhurban-guide ~1,000w
 const article506Hero = "/images/articles/article506-hero.jpg";
@@ -1045,9 +981,6 @@ const article509Villa = "/images/articles/article509-villa.jpg";
 const article509View = "/images/articles/article509-view.jpg";
 
 // Article 510 - Bhurban Apartments — Guide to Self-Catering Stays 
-const article510Hero = "/images/articles/article510-hero.jpg";
-const article510Villa = "/images/articles/article510-villa.jpg";
-const article510View = "/images/articles/article510-view.jpg";
 
 // Article 513 - Murree Day Trip from Islamabad — Can You Do It and
 const article513Hero = "/images/articles/article513-hero.jpg";
@@ -1060,9 +993,6 @@ const article514Villa = "/images/articles/article514-villa.jpg";
 const article514View = "/images/articles/article514-view.jpg";
 
 // Article 515 - Bhurban Golf Club — The Cedar Forest Mountain Cour
-const article515Hero = "/images/articles/article515-hero.jpg";
-const article515Villa = "/images/articles/article515-villa.jpg";
-const article515View = "/images/articles/article515-view.jpg";
 
 // Article 516 - Murree Weather — Live Reference, Forecast Guide an
 const article516Hero = "/images/articles/article516-hero.jpg";
@@ -1105,9 +1035,6 @@ const article526Villa = "/images/articles/article526-villa.jpg";
 const article526View = "/images/articles/article526-view.jpg";
 
 // Article 527 - Hotels at Murree Mall Road — Complete 2026 Rate an
-const article527Hero = "/images/articles/article527-hero.jpg";
-const article527Villa = "/images/articles/article527-villa.jpg";
-const article527View = "/images/articles/article527-view.jpg";
 
 // Article 528 - /current-murree-weather
 const article528Hero = "/images/articles/article528-hero.jpg";
@@ -1120,9 +1047,6 @@ const article530Villa = "/images/articles/article530-villa.jpg";
 const article530View = "/images/articles/article530-view.jpg";
 
 // Article 532 - Murree and Bhurban from Karachi — The Farthest Tra
-const article532Hero = "/images/articles/article532-hero.jpg";
-const article532Villa = "/images/articles/article532-villa.jpg";
-const article532View = "/images/articles/article532-view.jpg";
 
 // Article 533 - Patriata Chairlift Bhurban — The Complete 2026 Vis
 const article533Hero = "/images/articles/article533-hero.jpg";
@@ -1165,9 +1089,6 @@ const article549Villa = "/images/articles/article549-villa.jpg";
 const article549View = "/images/articles/article549-view.jpg";
 
 // Article 551 - Nathia Gali Weather — Live Check, Forecast Guide a
-const article551Hero = "/images/articles/article551-hero.jpg";
-const article551Villa = "/images/articles/article551-villa.jpg";
-const article551View = "/images/articles/article551-view.jpg";
 
 // Article 553 - Lahore to Murree Bhurban — Distance, Route and Com
 const article553Hero = "/images/articles/article553-hero.jpg";
@@ -1235,9 +1156,6 @@ const article576Villa = "/images/articles/article576-villa.jpg";
 const article576View = "/images/articles/article576-view.jpg";
 
 // Article 577 - Hotels in Nathia Gali — 2026 Accommodation Guide a
-const article577Hero = "/images/articles/article577-hero.jpg";
-const article577Villa = "/images/articles/article577-villa.jpg";
-const article577View = "/images/articles/article577-view.jpg";
 
 // Article 578 - Elites Hotel Nathiagali — Guide and the Bhurban Pr
 const article578Hero = "/images/articles/article578-hero.jpg";
@@ -1280,9 +1198,6 @@ const article585Villa = "/images/articles/article585-villa.jpg";
 const article585View = "/images/articles/article585-view.jpg";
 
 // Article 587 - Nathia Gali Weather Today — Live Check and Plannin
-const article587Hero = "/images/articles/article587-hero.jpg";
-const article587Villa = "/images/articles/article587-villa.jpg";
-const article587View = "/images/articles/article587-view.jpg";
 
 // Article 588 - Murree Hill Station Heritage — The 170-Year Story 
 const article588Hero = "/images/articles/article588-hero.jpg";
@@ -1315,9 +1230,6 @@ const article594Villa = "/images/articles/article594-villa.jpg";
 const article594View = "/images/articles/article594-view.jpg";
 
 // Article 595 - Bhurban Villa vs Apartment — Which Should You Book
-const article595Hero = "/images/articles/article595-hero.jpg";
-const article595Villa = "/images/articles/article595-villa.jpg";
-const article595View = "/images/articles/article595-view.jpg";
 
 // Article 596 - Mushkpuri Top Weather — Live Check and Complete Hi
 const article596Hero = "/images/articles/article596-hero.jpg";
@@ -1340,9 +1252,6 @@ const article606Villa = "/images/articles/article606-villa.jpg";
 const article606View = "/images/articles/article606-view.jpg";
 
 // Article 608 - Hotel One Bhurban Murree — Guide and the Private C
-const article608Hero = "/images/articles/article608-hero.jpg";
-const article608Villa = "/images/articles/article608-villa.jpg";
-const article608View = "/images/articles/article608-view.jpg";
 
 // Article 610 - /things-to-do-near-islamabad
 const article610Hero = "/images/articles/article610-hero.jpg";
@@ -1380,9 +1289,6 @@ const article623Villa = "/images/articles/article623-villa.jpg";
 const article623View = "/images/articles/article623-view.jpg";
 
 // Article 624 - Bhurban Murree from Rawalpindi — The Complete Day 
-const article624Hero = "/images/articles/article624-hero.jpg";
-const article624Villa = "/images/articles/article624-villa.jpg";
-const article624View = "/images/articles/article624-view.jpg";
 
 // Article 625 - Galiyat Hotels — Complete Accommodation Guide for 
 const article625Hero = "/images/articles/article625-hero.jpg";
@@ -1390,9 +1296,6 @@ const article625Villa = "/images/articles/article625-villa.jpg";
 const article625View = "/images/articles/article625-view.jpg";
 
 // Article 626 - Murree Restaurants — The Complete 2026 Dining Guid
-const article626Hero = "/images/articles/article626-hero.jpg";
-const article626Villa = "/images/articles/article626-villa.jpg";
-const article626View = "/images/articles/article626-view.jpg";
 
 // Article 627 - /things-to-do-murree-pakistan
 const article627Hero = "/images/articles/article627-hero.jpg";
@@ -1495,9 +1398,6 @@ const article647Villa = "/images/articles/article647-villa.jpg";
 const article647View = "/images/articles/article647-view.jpg";
 
 // Article 648 - Bhurban Villas Murree — The Complete Alternative G
-const article648Hero = "/images/articles/article648-hero.jpg";
-const article648Villa = "/images/articles/article648-villa.jpg";
-const article648View = "/images/articles/article648-view.jpg";
 
 // Article 649 - Murree Weather Live — The Best Sources and What Th
 const article649Hero = "/images/articles/article649-hero.jpg";
@@ -1551,9 +1451,6 @@ const article659Villa = "/images/articles/article659-villa.jpg";
 const article659View = "/images/articles/article659-view.jpg";
 
 // Article 660 - Himalaya Villas is Not a Hotel — Why This Matters
-const article660Hero = "/images/articles/article660-hero.jpg";
-const article660Villa = "/images/articles/article660-villa.jpg";
-const article660View = "/images/articles/article660-view.jpg";
 
 // Article 661 - /presidential-suite-himalaya-villas-bhurban presid
 const article661Hero = "/images/articles/article661-hero.jpg";
@@ -1576,14 +1473,8 @@ const article664Villa = "/images/articles/article664-villa.jpg";
 const article664View = "/images/articles/article664-view.jpg";
 
 // Article 665 - Bhurban Murree Villas — The Direct Booking Guide a
-const article665Hero = "/images/articles/article665-hero.jpg";
-const article665Villa = "/images/articles/article665-villa.jpg";
-const article665View = "/images/articles/article665-view.jpg";
 
 // Article 666 - Hotel One Murree — Guide and the Private Cedar Est
-const article666Hero = "/images/articles/article666-hero.jpg";
-const article666Villa = "/images/articles/article666-villa.jpg";
-const article666View = "/images/articles/article666-view.jpg";
 
 // Article 667 - Monal Murree — Menu, Location and the Cedar Garden
 const article667Hero = "/images/articles/article667-hero.jpg";
@@ -2272,116 +2163,6 @@ export const article03: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 05 - Luxury Villas in Bhurban Murree — Private Estate Stays Near Islamabad
-// ============================================
-export const article05: Article = {
-  slug: "luxury-villa-bhurban-murree",
-  title: "Luxury Villa in Bhurban Murree – Book Your Stay",
-  metaDescription:
-    "Experience the finest luxury villas in Bhurban Murree with stunning mountain views, premium amenities, and peaceful surroundings. Perfect for families and couples. Book your villa now!",
-  keywords:
-    "luxury villas bhurban murree, luxury villa bhurban, villas in murree, private villa near islamabad, bhurban villas and apartments, villa bhurban",
-  eyebrow: "Template B — Spoke Page | Cluster 4: Private Villas",
-  h1: "Luxury Villas in Bhurban Murree — Private Estate Stays Near Islamabad",
-  heroTagline:
-    "luxury villas bhurban murree, luxury villa bhurban, villas in murree, private villa near islamabad, bhurban villas and apartments, villa bhurban",
-  heroImage: article05Hero,
-  blocks: [
-   
-    {
-      type: "callout-qa",
-      question: "Is there a luxury private villa in Bhurban Murree?",
-      answer: "Yes. Himalaya Villas and Resort in Mohra Iswal, Bhurban, is the only fully private luxury villa estate in the Bhurban area. The property has 22 rooms across 3 villas, 3 apartments and a separate apartment — ranging from the Executive room (PKR 16,000/night) to the four-bedroom Himalaya Luxury Villa with private gardens (PKR 99,000/night). Multiple groups and families can stay at the same time; groups that want the whole estate to themselves can book the full estate (PKR 229,000/night). It is 47km from Islamabad (about 1 hour 20 minutes), 0.5km from Pearl Continental Bhurban. The demand for private villa accommodation near Islamabad has grown as a specific category of Pakistani traveller has emerged: guests who have outgrown the hotel model, who want the mountain experience but not the hotel corrido...",
-    },
-    {
-      type: "section",
-      heading: "Himalaya Luxury Villa — The Flagship",
-      paragraphs: [
-        "Rate: PKR 99,000 per night",
-        "Bedrooms: 4, with private gardens",
-        "Breakfast for two included with every room; up to 3 guests per room (extra guests PKR 1,200 each)",
-        "The Himalaya Luxury Villa is the estate's top-tier unit: four bedrooms, private gardens and mountain views, booked as a whole villa for one family or group.",
-      ],
-      image: {
-        src: article05Villa,
-        alt: "Himalaya Luxury Villa — The Flagship",
-      },
-    },
-    {
-      type: "section",
-      heading: "Rakaposhi Villa, Himalaya Apartment and Individual Rooms",
-      paragraphs: [
-        "Rakaposhi Villa (5 executive rooms): PKR 70,000 per night — suited to larger families and groups",
-        "Himalaya Apartment (2 bedrooms): PKR 60,000 per night — suited to small families",
-        "Luxury room: PKR 27,000 per night — suited to couples",
-        "Executive room: PKR 16,000 per night — suited to solo travellers and budget stays",
-        "Unlike hotel rooms in a corridor, a whole villa or apartment gives a family a shared indoor space combined with individual bedroom privacy.",
-      ],
-      image: {
-        src: article05View,
-        alt: "Rakaposhi Villa, Himalaya Apartment and Individual Rooms",
-      },
-    },
-  
-  
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Himalaya Villas and Resort offers full estate bookings",
-      text: "Multiple groups and families can stay at Himalaya Villas at the same time. For events where the entire guest list wants the property to itself — a wedding where extended family stays together, a corporate retreat where the team occupies a single estate — groups can book the full estate (PKR 229,000 per night).",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-    {
-      type: "section",
-      heading: "Practical Information",
-      paragraphs: [
-        "Location: Mohra Iswal, near Kashmiri Bazar, Bhurban, Murree 47190",
-        "From Islamabad: 47km — about 1 hour 20 minutes via Murree Expressway",
-        "From Rawalpindi: 38km — approximately 40 minutes",
-        "From Lahore: 340km — 3 hours 30 minutes via M-2 motorway",
-      ],
-      image: {
-        src: article05View,
-        alt: "Practical Information",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        { q: "What is the price of a private villa in Bhurban?", a: "Rates at Himalaya Villas range from PKR 16,000/night (Executive room) and PKR 27,000/night (Luxury room) to PKR 60,000 (Himalaya Apartment), PKR 70,000 (Rakaposhi Villa) and PKR 99,000/night (Himalaya Luxury Villa). The full estate is PKR 229,000 per night." },
-        { q: "Can I bring my own food to the villa?", a: "Yes. Guests are welcome to bring their own provisions. In-villa dining service is also available — pre-arranged menus via WhatsApp before arrival. Kitchen facilities available in certain villa configurations." },
-        { q: "Is Himalaya Villas child-friendly?", a: "Yes. The private outdoor spaces — terraces, garden, fire pit — give children outdoor space without road traffic or crowds. The Himalaya Apartment, Rakaposhi Villa and Himalaya Luxury Villa are recommended for families with multiple children." },
-      ],
-    },
- {
-  type: "related",
-  heading: "📎 Related Pages — Explore More",
-  items: [
-    {
-      href: "/villas",
-      label: "Full villa portfolio with individual descriptions",
-    },
-    {
-      href: "/pc-hotel-bhurban-alternative",
-      label: "Private villa vs PC Hotel comparison",
-    },
-    {
-      href: "/events",
-      label: "Weddings and events at Himalaya Villas",
-    },
-    {
-      href: "/things-to-do-in-murree",
-      label: "Activity guide for Bhurban guests",
-    },
-  ],
-},
-  
-  ],
-};
 
 // ============================================
 // ARTICLE 06 - Wedding Venues in Bhurban Murree — Private Mountain Celebrations
@@ -2481,7 +2262,6 @@ export const article06: Article = {
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Murree" },
         { href: "/events", label: "Full events overview including corporate and private celebrations" },
         { href: "/villas", label: "Guest accommodation options for the wedding party" },
-        { href: "/luxury-villa-bhurban-murree", label: "Full villa estate information" },
         { href: "/things-to-do-in-murree", label: "Activities for wedding weekend guests" },
       ],
     },
@@ -2605,7 +2385,6 @@ export const article07: Article = {
       heading: "📎 Related Pages — Explore More",
       items: [
         { href: "/events", label: "Full events and corporate offerings" },
-        { href: "/luxury-villa-bhurban-murree", label: "Full property details for corporate clients" },
         { href: "/villas", label: "Accommodation for team members" },
         { href: "/things-to-do-in-murree", label: "Team activities in Bhurban and Murree" },
       ],
@@ -2773,10 +2552,6 @@ export const article09: Article = {
       {
         href: "/hotels-in-bhurban-murree",
         label: "Complete accommodation guide for Bhurban",
-      },
-      {
-        href: "/luxury-villa-bhurban-murree",
-        label: "Private villa details",
       },
       {
         href: "/things-to-do-in-murree",
@@ -2952,10 +2727,6 @@ export const article10: Article = {
     type: "related",
     heading: "📎 Related Pages — Explore More",
     items: [
-      {
-        href: "/luxury-villa-bhurban-murree",
-        label: "Full villa estate details",
-      },
       {
         href: "/villas",
         label: "Complete villa portfolio",
@@ -3643,361 +3414,6 @@ export const article14: Article = {
 // ARTICLE 15 - imported from ./articles/article15-best-time-to-visit-murree.ts
 // ============================================
 
-// ============================================
-// ARTICLE 16 - Family Villa Bhurban Murree — Private Estate for Families of 6 to 20
-// ============================================
-export const article16: Article = {
-  slug: "family-villa-bhurban-murree",
-  title: "Family Villa Bhurban Murree — Private Estate for Families of 6 to 20",
-  metaDescription:
-    "family villa bhurban murree, family hotel murree (320/mo), best hotel murree for family, family stay bhurban, family resort near islamabad, group accommodation bhurban",
-  keywords:
-    "family villa bhurban murree, family hotel murree (320/mo), best hotel murree for family, family stay bhurban, family resort near islamabad, group accommodation bhurban",
-  eyebrow: "Template B — Spoke | Cluster 10: Family & Group Travel",
-  h1: "Family Villa Bhurban Murree — Private Estate for Families of 6 to 20",
-  heroTagline:
-    "family villa bhurban murree, family hotel murree (320/mo), best hotel murree for family, family stay bhurban, family resort near islamabad, group accommodation bhurban",
-  heroImage: article16Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is the best family accommodation in Bhurban Murree?",
-      answer:
-        "Himalaya Villas and Resort is the best family accommodation option in Bhurban. Families can book the Himalaya Apartment (2 bedrooms, PKR 60,000/night), the Rakaposhi Villa (5 executive rooms, PKR 70,000/night) or the Himalaya Luxury Villa (4 bedrooms, private gardens, PKR 99,000/night). Multiple groups and families can stay at the same time, each in its own villa, giving children private outdoor space without crowded hotel facilities.",
-    },
-
-    {
-      type: "section",
-      heading:
-        "Family Villa Bhurban Murree — Private Estate for Families of 6 to 20",
-      paragraphs: [
-        "The Pakistani family holiday to Murree has a specific grammar: multiple generations travelling together, children who need space to play without adult supervision, grandparents who need accessible rooms without stairs, teenagers who need separate space from their parents, parents who need a kitchen for early mornings.",
-        "A hotel room does not accommodate this grammar. A private villa does.",
-        "Himalaya Villas and Resort accommodates Pakistani families in the configuration they actually travel in — not in the hotel format the accommodation market provides by default.",
-      ],
-      image: {
-        src: article16Villa,
-        alt: "Family Villa Bhurban Murree",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Family Villa Problem with Standard Hotels",
-      paragraphs: [
-        "When a family of 10 books Murree accommodation, the standard hotel option looks like this:",
-        "3 separate rooms on the same corridor — connected by a hotel hallway, not a shared lounge",
-        "Children in one room, parents in another, grandparents in a third — no common space except the dining room, shared with all other hotel guests",
-        "The shared outdoor space is the hotel garden — available to every guest",
-        "Meals happen in the hotel restaurant on the hotel schedule, not the family's",
-        "This is how families have stayed in hotels for decades. It is functional. It is not the mountain family experience that the stay was intended to provide.",
-      ],
-      image: {
-        src: article16View,
-        alt: "Standard Hotel Problem for Families",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "How Himalaya Villas Solves the Family Configuration",
-      paragraphs: [
-        "The family villas at Himalaya Villas are designed around how Pakistani families actually travel together:",
-        "",
-        "Himalaya Apartment — For Small Families",
-        "Rate: PKR 60,000 per night",
-        "Bedrooms: 2",
-        "Best for: A couple with children, or a small family group",
-        "",
-        "Rakaposhi Villa — For Larger Families",
-        "Rate: PKR 70,000 per night",
-        "Bedrooms: 5 executive rooms",
-        "Best for: Multi-generational families, cousins gathering, extended family groups",
-        "",
-        "Himalaya Luxury Villa — The Top-Tier Family Villa",
-        "Rate: PKR 99,000 per night",
-        "Bedrooms: 4, with private gardens",
-        "Best for: Large families who want the estate's flagship villa",
-        "Breakfast for two is included with every room; up to 3 guests per room, with extra guests at PKR 1,200 each.",
-      ],
-      image: {
-        src: article16Villa,
-        alt: "How Himalaya Villas Solves Family Configuration",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Full Estate Booking for Very Large Families",
-      paragraphs: [
-        "For family groups of 15–30 or more — the large joint family gathering, the multi-family reunion, the extended Eid holiday booking where three families travel together — booking several villas, or the full estate, at Himalaya Villas is the accommodation model that works.",
-        "The estate's 22 rooms across 3 villas, 3 apartments and a separate apartment accommodate 60 to 70 overnight guests",
-        "Each sub-family group gets its own villa — privacy within a shared estate",
-        "With a full estate booking, all outdoor spaces — the cedar garden, the fire pit, the dining pavilion, the terraces — belong to the family group",
-        "In-villa dining arranged for the full group: a shared family dinner in the cedar garden, or separate meals served to each villa simultaneously",
-      ],
-      image: {
-        src: article16View,
-        alt: "Full Estate Booking for Large Families",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "What Makes a Family Stay at Himalaya Villas Different",
-      paragraphs: [
-        "Outdoor Space Children Can Actually Use",
-        "Hotel outdoor spaces are shared. At Himalaya Villas, each villa has its own private terrace and garden space. Children can play on the garden terrace, explore the cedar path between the villas, and move freely outdoors in a calm, enclosed estate.",
-        "",
-        "Morning Flexibility",
-        "The single most appreciated feature for families with young children: in-villa dining on the family's schedule. Breakfast at 6:30am because a toddler woke early. Second breakfast at 9am because a teenager appeared. The kitchen and in-villa dining arrangement at Himalaya Villas accommodates family meal rhythms that a hotel restaurant cannot.",
-        "",
-        "Room for Every Generation",
-        "When a large family includes grandparents, booking individual rooms (Executive room PKR 16,000, Luxury room PKR 27,000) alongside a family villa keeps the whole group on one private estate within walking distance of each other. Ask on WhatsApp which rooms best suit elderly guests.",
-      ],
-      image: {
-        src: article16Villa,
-        alt: "What Makes Family Stay Different",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Family Activities from Bhurban",
-      paragraphs: [
-        "Morning forest walks: accessible directly from the property gate — flat enough for children aged 5 and above",
-        "Patriata Chairlift (15 minutes): the chairlift ride is the classic family activity in the Bhurban hills — suitable for children 4 and above",
-        "Snowfall season: the private garden at Himalaya Villas is the safest, most private snowball fight venue available within about 1 hour 20 minutes of Islamabad",
-        "Evening bonfire: the fire pit garden accommodates the full family for an outdoor dinner — the most requested family memory from Himalaya Villas",
-        "Mall Road day trip (20 minutes): dried fruit shopping, kashmiri chai, and souvenir browsing — the classic family Murree morning excursion",
-      ],
-      image: {
-        src: article16View,
-        alt: "Family Activities from Bhurban",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "What is the maximum family size Himalaya Villas can accommodate?",
-          a: "The full estate at Himalaya Villas (PKR 229,000 per night) accommodates 60 to 70 overnight guests across 22 rooms. For a single family villa booking, the Rakaposhi Villa (5 executive rooms, PKR 70,000) or the Himalaya Luxury Villa (4 bedrooms, PKR 99,000) suits larger families. Multiple villas can be booked together for larger family groups.",
-        },
-        {
-          q: "Is Himalaya Villas safe for young children?",
-          a: "Yes. The property is a private estate without public road access. The outdoor spaces — terraces, garden, cedar paths — are enclosed and private. The property regularly accommodates families with young children. The absence of crowded hotel grounds makes it calmer for young children than a standard hotel environment.",
-        },
-        {
-          q: "Is there a kitchen in the family villas?",
-          a: "Kitchen facilities are available in certain villa configurations. In-villa dining is also available for all villas — pre-arranged menus prepared and served within the villa. For families who want to cook their own meals (particularly for young children with specific dietary needs), this should be discussed at the booking stage via WhatsApp.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading:
-        "Book a Family Villa",
-      text:
-        "Contact Himalaya Villas and Resort directly for availability, pricing, and full estate bookings.",
-      buttonLabel:
-        "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote:
-        "Direct bookings receive the best available rate and priority response.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/events/eid-gatherings-family-reunions", label: "Eid stay in Murree" },
-        {
-          href: "/villas",
-          label: "Full villa portfolio including family configurations",
-        },
-        {
-          href: "/luxury-villa-bhurban-murree",
-          label: "Full estate overview",
-        },
-        {
-          href: "/things-to-do-in-murree",
-          label: "Family activities in Bhurban and Murree",
-        },
-        {
-          href: "/murree-in-summer",
-          label: "Summer family travel guide",
-        },
-      ],
-    },
-  ],
-};
-// ============================================
-// ARTICLE 17 - In-Villa Dining Bhurban — Private Chef Experiences at Himalaya Villas
-// ============================================
-export const article17: Article = {
-  slug: "in-villa-dining-bhurban",
-  title: "In-Villa Dining Bhurban — Private Chef Experiences at Himalaya Villas",
-  metaDescription:
-    "in villa dining bhurban, private chef bhurban murree, in villa dining murree, dining bhurban murree, private dining bhurban pakistan",
-  keywords:
-    "in villa dining bhurban, private chef bhurban murree, in villa dining murree, dining bhurban murree, private dining bhurban pakistan",
-  eyebrow: "Template B — Spoke | Cluster 11: Dining & In-Villa Experiences",
-  h1: "In-Villa Dining Bhurban — Private Chef Experiences at Himalaya Villas",
-  heroTagline:
-    "in villa dining bhurban, private chef bhurban murree, in villa dining murree, dining bhurban murree, private dining bhurban pakistan",
-  heroImage: article17Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Is in-villa dining available at Himalaya Villas Bhurban?",
-      answer:
-        "Yes. Himalaya Villas and Resort offers in-villa dining for all guests — meals prepared and served within the villa on a pre-arranged basis. Guests specify their preferred meals, dietary requirements, timing, and serving location (private terrace, dining pavilion, or indoor) via WhatsApp before arrival. This is a private dining arrangement available for breakfast, lunch, dinner, and special occasion meals. There is no public restaurant at the property — all dining is for staying guests only.",
-    },
-
-    {
-      type: "section",
-      heading:
-        "In-Villa Dining in Bhurban — Private Mountain Dining at Himalaya Villas",
-      paragraphs: [
-        "The difference between a hotel restaurant and in-villa dining at Himalaya Villas is not a matter of menu quality — it is a matter of who the meal belongs to.",
-        "A hotel restaurant serves all its guests simultaneously in a shared space. In-villa dining at Himalaya Villas serves one group, in their private space, on their schedule, according to their preferences.",
-        "This matters most at the edges of the day. Breakfast at 6:30am before a forest walk, when the hotel restaurant doesn't open until 8am. Dinner at 9:30pm after a long bonfire evening, when the hotel restaurant closed at 10pm but the kitchen was clearing tables at 9. In-villa dining moves on your schedule, not the property's.",
-      ],
-      image: {
-        src: article17Villa,
-        alt: "In-Villa Dining Bhurban",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "How In-Villa Dining Works at Himalaya Villas",
-      paragraphs: [
-        "WhatsApp the property at +92 304 567 9000 before arrival — ideally 24–48 hours ahead",
-        "Specify: which meals you want arranged (breakfast daily / dinner on night 2 / BBQ on the last evening)",
-        "Note dietary requirements — halal is standard; vegetarian, vegan, allergen-specific menus are accommodated on advance notice",
-        "Specify serving location: private terrace, outdoor dining pavilion, indoor dining room, or the garden fire pit area",
-        "Confirm timing preferences: breakfast at 7:30am, dinner at 8pm — or flexible, letting the property know your likely arrival time from a day trip",
-      ],
-      image: {
-        src: article17View,
-        alt: "How In-Villa Dining Works",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Signature Dining Experiences",
-      paragraphs: [
-        "Sunrise Terrace Breakfast",
-        "Mornings on the estate bring the light over the Murree ridge. Breakfast served on the terrace at 6:30–7am: fresh fruit, hot paratha, Kashmiri kehwa, and eggs prepared as requested. The temperature at this hour in Bhurban runs 10–14°C in summer, 2–8°C in autumn and winter. The combination of warm food, cold mountain air, and the light coming over the ridge is the most described experience in Himalaya Villas guest reviews.",
-        "",
-        "Private Terrace Dinner",
-        "An evening meal served on the private terrace with the Murree hills visible in the dimming light and the temperature at 12–18°C through late evening. The default arrangement for special occasion dinners: a table set on the terrace, candles, and a menu agreed in advance. Pakistani cuisine served to its natural habitat — outdoors, in cool mountain air, with the cedar forest as the ambient backdrop.",
-        "Common occasion choices: anniversary dinners, honeymoon first-night dinners, family gathering dinners on the first or last evening of a stay.",
-        "",
-        "Outdoor Fire Pit BBQ",
-        "The fire pit at Himalaya Villas — set in the cedar garden — is the most requested group dining arrangement at the property. An outdoor BBQ evening: a fire built in the central pit, seating arranged for the group, grilled meats and bread prepared over the coals. Temperature in the autumn and winter evenings when this is most popular: 5–15°C. The combination of fire warmth, cool mountain air, and the specific smell of cedar smoke is what many returning guests name as the experience that brings them back.",
-        "",
-        "In-Villa Mehndi Night Catering",
-        "For wedding parties staying at Himalaya Villas for a mehndi or dholki function, the in-villa dining arrangement scales to event catering. The kitchen team prepares Pakistani festive food — biryani, karahi, daig preparations — for groups of 30–80. This is not a hotel catering package — it is coordinated through the WhatsApp booking channel with specific menu discussion and service arrangements for the function format.",
-      ],
-      image: {
-        src: article17Villa,
-        alt: "Signature Dining Experiences",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "What to Expect — The Practical Details",
-      items: [
-        {
-          label: "Cuisine",
-          value: "Primarily Pakistani — desi breakfast, traditional lunch and dinner menus. Lighter continental breakfast options available on request.",
-        },
-        {
-          label: "Dietary Requirements",
-          value: "All food prepared to halal standard. Vegetarian meals available. Allergen-specific requirements should be communicated at booking.",
-        },
-        {
-          label: "Timing",
-          value: "Flexible. Specify preferred times at booking. Same-day timing changes can be accommodated with reasonable notice.",
-        },
-        {
-          label: "Cost",
-          value: "In-villa dining charges are separate from villa rate. Discuss at booking stage — pricing depends on menu and group size.",
-        },
-        {
-          label: "How to Arrange",
-          value: "WhatsApp +92 304 567 9000. Ideally 24–48 hours before arrival for the best preparation.",
-        },
-      ],
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Can I arrange in-villa dining if I book through Airbnb or Booking.com?",
-          a: "Yes. In-villa dining is arranged directly through WhatsApp regardless of the booking channel. If you book through an OTA, contact Himalaya Villas via WhatsApp (+92 304 567 9000) after booking to arrange dining preferences.",
-        },
-        {
-          q: "Is the food halal at Himalaya Villas?",
-          a: "Yes. All food prepared at Himalaya Villas and Resort is halal standard. This is the default and does not need to be specified. Specific halal certification or prayer-time scheduling requirements should be communicated at the booking stage.",
-        },
-        {
-          q: "Can I have a private birthday dinner at Himalaya Villas?",
-          a: "Yes. Birthday dinners, anniversary dinners, and celebration meals are regularly arranged. The typical format is: a specific menu agreed via WhatsApp, candles and basic setup provided, dinner served on the private terrace or in the dining pavilion. Special decoration requirements (balloons, flowers, cake) should be discussed at booking — some can be arranged in-house, others may require pre-ordering from Murree town.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading:
-        "Arrange Your Private Dining Experience ",
-      text:
-        "Contact Himalaya Villas and Resort directly to arrange your in-villa dining experience.",
-      buttonLabel:
-        "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote:
-        "Direct bookings receive the best available rate and priority response.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/events/milestone-birthdays", label: "Birthday venue in Murree" },
-        { href: "/events/luxury-honeymoon-packages", label: "Honeymoon near Islamabad" },
-        {
-          href: "/villas",
-          label: "Browse villa options and outdoor dining spaces",
-        },
-        {
-          href: "/luxury-villa-bhurban-murree",
-          label: "Full property and amenity details",
-        },
-        {
-          href: "/wedding-venues-bhurban-murree",
-          label: "Wedding catering and event dining",
-        },
-        {
-          href: "/things-to-do-in-murree",
-          label: "Other in-villa and outdoor experiences",
-        },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 18 - Murree Snowfall Season — When It Snows, What to Expect, Best Spots
@@ -4189,10 +3605,6 @@ export const article18: Article = {
         {
           href: "/villas",
           label: "Browse winter-equipped villa options",
-        },
-        {
-          href: "/luxury-villa-bhurban-murree",
-          label: "Full property details",
         },
         {
           href: "/things-to-do-in-murree",
@@ -4780,16 +4192,8 @@ export const article22: Article = {
           label: "PC Hotel vs Himalaya Villas",
         },
         {
-          href: "/family-villa-bhurban-murree",
-          label: "Family villa options at Himalaya Villas",
-        },
-        {
           href: "/villas",
           label: "Browse all villa types",
-        },
-        {
-          href: "/luxury-villa-bhurban-murree",
-          label: "Full estate overview",
         },
       ],
     },
@@ -5234,230 +4638,6 @@ export const article24: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 25 - Bhurban vs Murree — Which Is Better for Your Stay?
-// ============================================
-export const article25: Article = {
-  slug: "bhurban-vs-murree",
-  title: "Bhurban vs Murree — Which Is Better for Your Stay?",
-  metaDescription:
-    "bhurban murree (12,100/mo), bhurban vs murree, is bhurban better than murree, bhurban murree difference, murree bhurban which is better",
-  keywords:
-    "bhurban murree (12,100/mo), bhurban vs murree, is bhurban better than murree, bhurban murree difference, murree bhurban which is better",
-  eyebrow: "Template B — Comparison Spoke | Cluster 8: Location Guides",
-  h1: "Bhurban vs Murree — Which Is Better for Your Stay?",
-  heroTagline:
-    "bhurban murree (12,100/mo), bhurban vs murree, is bhurban better than murree, bhurban murree difference, murree bhurban which is better",
-  heroImage: article25Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Is Bhurban better than Murree for accommodation?",
-      answer:
-        "Bhurban and Murree are 11 kilometres apart in the same mountain range, so the comparison is about character rather than location. Murree town (Mall Road) is the tourist centre — crowded in peak season, walking access to the bazaar and chairlifts, altitude of 6,500 feet. Bhurban is 11km east and 300 feet higher at 6,800 feet — significantly quieter, denser pine forest, less traffic, and home to the area's two premium accommodation options: PC Hotel Bhurban and Himalaya Villas and Resort. For families and groups wanting peace and privacy, Bhurban is better. For first-time visitors wanting the classic Murree bazaar experience, Mall Road is the right base.",
-    },
-
-    {
-      type: "section",
-      heading: "Bhurban vs Murree — Which Is Better for Your Stay?",
-      paragraphs: [
-        "This comparison comes up in every conversation about Murree accommodation. The question is asked by guests who know both names but are not sure which to choose for their specific stay. It is asked by families planning a weekend escape, by corporate teams researching retreat venues, and by diaspora guests returning to Pakistan who have heard that 'Bhurban is where serious people stay'.",
-        "The honest answer is that the comparison depends entirely on what you are looking for. This guide gives you the information to make the right choice.",
-      ],
-      image: {
-        src: article25Villa,
-        alt: "Bhurban vs Murree",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Geography: What Makes Them Different",
-      paragraphs: [
-        "Murree town and Bhurban are in the same mountain range, connected by a single road, and separated by 11 kilometres. The Bhurban road branches east from Murree town's outer area and climbs slightly before levelling into the Bhurban plateau. The elevation difference is modest (300 feet) but the character difference is significant.",
-        "Murree town is the original hill station: the Mall Road bazaar, the colonial-era buildings, the chairlifts at Pindi Point and Kashmir Point, the restaurants, the souvenir shops, and the tourist infrastructure that has grown around the hill station since the British era.",
-        "Bhurban is the residential hill township that grew up around PC Hotel Bhurban: quieter, forested, with significantly less commercial development.",
-      ],
-      image: {
-        src: article25View,
-        alt: "The Geography",
-      },
-    },
-
-    {
-      type: "comparison",
-      heading: "Head-to-Head Comparison",
-      columns: ["Factor", "Murree Town (Mall Road)", "Bhurban"],
-      rows: [
-        {
-          feature: "Elevation",
-          a: "~6,500 feet",
-          b: "~6,800 feet",
-        },
-        {
-          feature: "Distance from Islamabad",
-          a: "55km — ~1 hour",
-          b: "47km — about 1 hour 20 minutes",
-        },
-        {
-          feature: "Forest density",
-          a: "Partially cleared for development",
-          b: "Dense cedar and pine forest intact",
-        },
-        {
-          feature: "Peak-season traffic",
-          a: "Very high on Mall Road",
-          b: "Moderate — Bhurban road is quieter",
-        },
-        {
-          feature: "Bazaar / shopping access",
-          a: "Walking distance — Mall Road",
-          b: "20-minute drive to Mall Road",
-        },
-        {
-          feature: "Chairlift access",
-          a: "On-site — Pindi Point, Kashmir Point",
-          b: "15-20 minute drive to both",
-        },
-        {
-          feature: "Accommodation quality",
-          a: "Mix — from guesthouses to 4-star hotels",
-          b: "Two premium options: PC Bhurban + HV",
-        },
-        {
-          feature: "Privacy for groups",
-          a: "Limited — shared hotel facilities",
-          b: "Private villas; full estate bookable at HV",
-        },
-        {
-          feature: "Best for",
-          a: "First-timers, bazaar enthusiasts, couples",
-          b: "Families, groups, privacy, corporate offsites",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "When to Choose Murree Town (Mall Road)",
-      paragraphs: [
-        "Murree Mall Road is the right base when:",
-        "This is your first Murree visit and you want the full bazaar experience within walking distance",
-        "You specifically want to be able to walk to Kashmir Point and the chairlifts without a drive",
-        "You are travelling as a couple and want the energy of a mountain town rather than the quiet of a forested estate",
-        "You are on a limited budget and a Mall Road hotel room fits your requirements",
-      ],
-      image: {
-        src: article25Villa,
-        alt: "When to Choose Murree Town",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "When to Choose Bhurban",
-      paragraphs: [
-        "Bhurban is the right choice when:",
-        "You have been to Murree before and want a fundamentally different — quieter, more private — experience",
-        "You are travelling with family (6+) and need private outdoor space that a Mall Road hotel cannot provide",
-        "You want to avoid peak-season Mall Road traffic and noise while maintaining access to the bazaar (20-minute drive)",
-        "You are booking a private event — wedding, corporate offsite, family reunion — requiring a full private estate",
-        "You value the forest setting, the intact pine canopy, and the specific atmosphere of the Bhurban hills over the bazaar energy of Murree town",
-      ],
-      image: {
-        src: article25View,
-        alt: "When to Choose Bhurban",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Accommodation: Where Bhurban Has the Clear Advantage",
-      paragraphs: [
-        "The accommodation comparison is where Bhurban unambiguously wins for guests with higher standards. Murree town has a large number of hotels across a wide price range — the quality distribution is wide, and the premium end is limited. Bhurban has two credible premium properties:",
-        "Pearl Continental Hotel Bhurban — Pakistan's benchmark luxury hotel in the hills. 162 rooms, international standard, Marriott Bonvoy.",
-        "Himalaya Villas and Resort — the only private estate in the Bhurban area. 22 rooms across 3 villas, 3 apartments and a separate apartment, where multiple groups and families can stay at the same time; PKR 27,000–99,000/night, full estate PKR 229,000/night. The property that has no equivalent in Murree town.",
-        "There is no private villa estate option anywhere on Mall Road. There is no full-estate villa booking anywhere in Murree town. If a private estate experience is part of what you are looking for, the choice is not Bhurban vs Murree — it is Bhurban by necessity.",
-      ],
-      image: {
-        src: article25Villa,
-        alt: "Accommodation Advantage",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Practical Compromise",
-      paragraphs: [
-        "For guests who want both — the Mall Road experience and the Bhurban quiet — the answer is to stay in Bhurban and visit Mall Road as a day trip. This is what most Himalaya Villas guests do: 20 minutes to Kashmir Point and Mall Road in the morning, 20 minutes back for lunch on the private terrace. The Mall Road experience is available; the Mall Road noise and traffic are optional.",
-      ],
-      image: {
-        src: article25View,
-        alt: "The Practical Compromise",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is Bhurban part of Murree?",
-          a: "Bhurban is a separate township in the Murree Hills, approximately 11km east of Murree town. Administratively it is within the Murree tehsil and is commonly described as being 'in Murree' — but the character, road access, and atmosphere are distinct from Murree town's Mall Road area.",
-        },
-        {
-          q: "Does it snow more in Bhurban or Murree?",
-          a: "Bhurban receives slightly more snowfall accumulation than Murree Mall Road due to its marginally higher elevation (6,800 feet vs ~6,500 feet) and denser forest cover, which holds snow on the canopy and forest floor for longer after a fall. Both areas receive snowfall in the same weather events; the Bhurban forest experience of snowfall is considered more dramatic than the Mall Road experience.",
-        },
-        {
-          q: "Is Bhurban quieter than Murree?",
-          a: "Yes, significantly. Mall Road Murree during peak season (July–August) carries heavy tourist traffic, crowd density comparable to a busy market, and noise levels unsuitable for guests seeking a mountain retreat. The Bhurban road carries local residential and hotel traffic — a fraction of Mall Road volume. Himalaya Villas' private estate model means guests on the property hear no traffic and no crowds regardless of the season.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading:
-        "Stay in the Better Bhurban — Book Himalaya Villas Today",
-      text:
-        "Contact Himalaya Villas and Resort directly for availability, pricing, and full estate bookings.",
-      buttonLabel:
-        "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote:
-        "Direct bookings receive the best available rate and priority response.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        {
-          href: "/hotels-in-bhurban-murree",
-          label: "Full Bhurban accommodation guide",
-        },
-        {
-          href: "/bhurban-murree-all-distances",
-          label: "Route and distance guide",
-        },
-        {
-          href: "/kashmir-point-murree-guide",
-          label: "What to do on a Mall Road day trip",
-        },
-        {
-          href: "/murree-mall-road-guide",
-          label: "Mall Road guide for Bhurban guests",
-        },
-        {
-          href: "/villas",
-          label: "Browse villa options at Himalaya Villas",
-        },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 28 - Eid Holiday Package Bhurban Murree — Private Estate Stay for Eid
@@ -5619,14 +4799,6 @@ export const article28: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        {
-          href: "/luxury-villa-bhurban-murree",
-          label: "Full estate details",
-        },
-        {
-          href: "/family-villa-bhurban-murree",
-          label: "Family Eid accommodation",
-        },
         {
           href: "/murree-in-summer",
           label: "Summer Eid weather guide",
@@ -7183,10 +6355,6 @@ export const article37: Article = {
           label: "All events including corporate and private celebrations",
         },
         {
-          href: "/luxury-villa-bhurban-murree",
-          label: "Full estate details",
-        },
-        {
           href: "/villas",
           label: "Guest accommodation for the wedding party",
         },
@@ -7902,10 +7070,6 @@ export const article43: Article = {
           label: "Browse rooms and villas",
         },
         {
-          href: "/luxury-villa-bhurban-murree",
-          label: "Full estate details",
-        },
-        {
           href: "/murree-in-autumn",
           label: "Best season for couples",
         },
@@ -8513,191 +7677,11 @@ export const article53: Article = {
           href: "/murree-in-autumn",
           label: "Best season for clear views",
         },
-        {
-          href: "/luxury-villa-bhurban-murree",
-          label: "Estate overview",
-        },
       ],
     },
   ],
 };
 
-// ============================================
-// ARTICLE 54 - Hotels Near Pindi Point Murree — Accommodation Guide
-// ============================================
-export const article54: Article = {
-  slug: "hotels-near-pindi-point-murree",
-  title: "Hotels Near Pindi Point, Murree - Book a Villa Nearby",
-  metaDescription:
-    "Searching for hotels near Pindi Point, Murree? Book a private luxury villa in nearby Bhurban with mountain views and full privacy. Reserve your stay today. ",
-  keywords:
-    "hotels near pindi point murree, pindi point murree hotel, accommodation near pindi point, hotel near pindi point chairlift",
-  eyebrow: "Template B — Location + Commercial Spoke | Cluster 1: Hotels & Accommodation",
-  h1: "Hotels Near Pindi Point Murree — Accommodation Guide",
-  heroTagline:
-    "hotels near pindi point murree, pindi point murree hotel, accommodation near pindi point, hotel near pindi point chairlift",
-  heroImage: article54Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What hotels are near Pindi Point Murree?",
-      answer:
-        "Pindi Point is located on the upper Mall Road ridge in Murree town at approximately 7,500 feet. Hotels in this immediate area include various Mall Road properties such as Lockwood Hotel (5,400 monthly searches) within walking distance. For guests wanting premium accommodation near Pindi Point without Mall Road congestion, Himalaya Villas and Resort in Bhurban is 14km away (25 minutes) and offers a private estate alternative — quieter, with private outdoor space, while still being a short drive from Pindi Point's viewpoint and chairlift.",
-    },
-
-    {
-      type: "section",
-      heading: "Hotels Near Pindi Point Murree — Accommodation Guide 2026",
-      paragraphs: [
-        "Pindi Point sits at the highest point of Murree's main viewpoint ridge, and guests searching for 'hotels near Pindi Point' are typically looking for one of two things: walking-distance Mall Road accommodation for convenience, or quality accommodation within a reasonable drive that doesn't sacrifice the Pindi Point experience for a quieter stay.",
-        "This guide addresses both: what's available immediately around Pindi Point, and why Bhurban — a short drive away — is the recommended alternative for guests prioritising accommodation quality and privacy.",
-      ],
-      image: {
-        src: article54Villa,
-        alt: "Hotels Near Pindi Point",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Accommodation Directly Near Pindi Point",
-      paragraphs: [
-        "The immediate Pindi Point / upper Mall Road area has several hotels and guesthouses within walking distance of the viewpoint and chairlift. These properties offer:",
-        "Walking access to Pindi Point and the chairlift — no drive required",
-        "Mall Road proximity for shopping and food",
-        "Standard hotel room configurations — shared facilities, hotel-format rooms",
-        "Exposure to Mall Road peak-season crowds and traffic",
-        "",
-        "Lockwood Hotel (5,400 monthly searches) is among the more recognised properties in this area — see the dedicated comparison at /lockwood-hotel-murree-alternative for a full assessment of Mall Road hotel options versus the Bhurban private estate alternative.",
-      ],
-      image: {
-        src: article54View,
-        alt: "Accommodation Near Pindi Point",
-      },
-    },
-
-    {
-      type: "callout-qa",
-      question: "How far is Himalaya Villas from Pindi Point?",
-      answer:
-        "Himalaya Villas and Resort in Bhurban is approximately 14km from Pindi Point — a 25-minute drive via the Bhurban road to Murree town, then Mall Road to the Pindi Point area. The property offers private villa accommodation, with a full estate option for groups, at a quieter and more forested setting than the Mall Road area immediately surrounding Pindi Point.",
-    },
-
-    {
-      type: "section",
-      heading: "The Bhurban Alternative — 14km from Pindi Point",
-      paragraphs: [
-        "For guests whose priority is visiting Pindi Point as part of a broader Murree experience — rather than staying within walking distance of it specifically — Bhurban offers materially better accommodation at a 25-minute remove. The trade-off: a short drive instead of a walk, in exchange for private outdoor space, quieter surroundings, and (at Himalaya Villas) a private villa of your own.",
-      ],
-      image: {
-        src: article54Villa,
-        alt: "Bhurban Alternative",
-      },
-    },
-
-    {
-      type: "comparison",
-      heading: "Comparison: Mall Road/Pindi Point Area vs Bhurban",
-      columns: ["Factor", "Mall Road / Pindi Point Area Hotels", "Himalaya Villas, Bhurban"],
-      rows: [
-        {
-          feature: "Distance to Pindi Point",
-          a: "Walking distance (0–1km)",
-          b: "14km — 25-minute drive",
-        },
-        {
-          feature: "Property type",
-          a: "Hotel (shared facilities)",
-          b: "Private villa estate",
-        },
-        {
-          feature: "Surroundings",
-          a: "Mall Road — busy, especially peak season",
-          b: "Bhurban — quiet, forested",
-        },
-        {
-          feature: "Outdoor space",
-          a: "Limited / shared",
-          b: "Private terraces, garden, fire pit",
-        },
-        {
-          feature: "Rate range",
-          a: "Varies by hotel and season",
-          b: "PKR 60,000–99,000/villa/night",
-        },
-        {
-          feature: "Best for",
-          a: "Guests prioritising walking access",
-          b: "Guests prioritising privacy and quality",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "Recommended Approach",
-      paragraphs: [
-        "For most guests, the recommended pattern is: stay in Bhurban, visit Pindi Point as a morning excursion. This delivers the Pindi Point experience — the viewpoint, the chairlift, the panorama — without requiring overnight accommodation in the busiest part of Murree. A typical morning: depart Bhurban at 7:30am, reach Pindi Point area by 7:50am, viewpoint and chairlift experience until 10am, continue to Kashmir Point or Mall Road, return to Bhurban by midday.",
-      ],
-      image: {
-        src: article54View,
-        alt: "Recommended Approach",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Can I walk to Pindi Point if I stay in Bhurban?",
-          a: "No — Bhurban is 14km from Pindi Point, not walkable for a day visit. A 25-minute drive is required. This is the standard pattern for Himalaya Villas guests: drive to the Murree viewpoints as a morning excursion, return to the private estate for the rest of the day.",
-        },
-        {
-          q: "Is there a hotel directly at Pindi Point?",
-          a: "There are guesthouses and smaller hotels in the immediate Pindi Point / upper Mall Road area, though the viewpoint itself does not have hotel development directly on it. Properties in this area are subject to Mall Road's peak-season crowd and traffic conditions.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading:
-        "Stay in Bhurban — Pindi Point is 25 Minutes Away",
-      text:
-        "Contact Himalaya Villas and Resort directly for availability, pricing, and full estate bookings.",
-      buttonLabel:
-        "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote:
-        "Direct bookings receive the best available rate and priority response.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        {
-          href: "/pindi-point-murree-guide",
-          label: "Pindi Point complete visitor guide",
-        },
-        {
-          href: "/kashmir-point-murree-guide",
-          label: "Kashmir Point guide",
-        },
-        {
-          href: "/lockwood-hotel-murree-alternative",
-          label: "Lockwood vs Himalaya Villas",
-        },
-        {
-          href: "/villas",
-          label: "Browse villa options at Himalaya Villas",
-        },
-      ],
-    },
-  ],
-};
 
 
 export const article57: Article = {
@@ -9023,10 +8007,6 @@ export const article58: Article = {
         {
           href: "/bhurban-murree-all-distances",
           label: "Airport to Bhurban route guide",
-        },
-        {
-          href: "/luxury-villa-bhurban-murree",
-          label: "Full estate overview",
         },
         {
           href: "/bhurban-murree-complete-guide",
@@ -9478,16 +8458,8 @@ export const article66: Article = {
       heading: "📎 Explore More",
       items: [
         {
-          href: "/luxury-villa-bhurban-murree",
-          label: "Full estate overview",
-        },
-        {
           href: "/villas",
           label: "Browse villa options",
-        },
-        {
-          href: "/in-villa-dining-bhurban",
-          label: "In-villa dining details",
         },
         {
           href: "/pc-hotel-bhurban-alternative",
@@ -9652,10 +8624,6 @@ export const article67: Article = {
         { href: "/events/milestone-birthdays", label: "Birthday party venue near Islamabad" },
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Murree" },
         {
-          href: "/in-villa-dining-bhurban",
-          label: "Full in-villa dining guide",
-        },
-        {
           href: "/mehndi-dholki-venue-bhurban",
           label: "Event catering for mehndi/dholki",
         },
@@ -9668,181 +8636,6 @@ export const article67: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 68 - Murree and Bhurban Wedding Cost Guide — Budgeting a Mountain Destination Wedding
-// ============================================
-export const article68: Article = {
-  slug: "murree-wedding-cost-guide",
-  title: "Private Chef in Bhurban, Murree—Book Your Villa Stay ",
-  metaDescription:
-    "Enjoy a private chef during your stay in Bhurban, Murree—fresh, home-style meals cooked just for you in your own luxury villa. Book your stay!",
-  keywords:
-    "murree wedding cost, bhurban wedding price, destination wedding cost murree, mountain wedding budget pakistan, wedding venue price bhurban",
-  eyebrow: "Template B — Events Commercial Spoke | Cluster 5: Weddings & Events",
-  h1: "Murree and Bhurban Wedding Cost Guide — Budgeting a Mountain Destination Wedding",
-  heroTagline:
-    "murree wedding cost, bhurban wedding price, destination wedding cost murree, mountain wedding budget pakistan, wedding venue price bhurban",
-  heroImage: article68Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "How much does a destination wedding in Bhurban or Murree cost?",
-      answer:
-        "A destination wedding at Himalaya Villas and Resort in Bhurban depends on guest count, number of functions (mehndi, nikkah, walima), and whether guests stay overnight. As a guide: a full estate booking (accommodation for the wedding party across 22 rooms) is PKR 229,000 per night; event space usage for the cedar garden and dining pavilion is included in estate bookings; catering is quoted separately based on guest count and menu. For an accurate quote, WhatsApp +92 304 567 9000 with guest count, number of functions, and preferred dates.",
-    },
-
-    {
-      type: "section",
-      heading:
-        "Murree and Bhurban Wedding Cost Guide — Budgeting a Mountain Destination Wedding",
-      paragraphs: [
-        "Wedding cost questions are among the most common enquiries for any venue, and the honest answer is always 'it depends' — but that answer is unhelpful without the framework for understanding what it depends on. This guide breaks down the cost components of a Bhurban destination wedding so couples and families can build their own estimate and have an informed conversation with the venue.",
-      ],
-      image: {
-        src: article68Villa,
-        alt: "Wedding Cost Guide",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Cost Components",
-      paragraphs: [
-        "1. Accommodation (Full Estate Booking)",
-        "The base cost is the full estate booking — all 22 rooms across 3 villas, 3 apartments and a separate apartment for the duration of the wedding stay (typically 2-3 nights covering pre-wedding functions through the main event and a recovery morning). The full estate is PKR 229,000 per night. Wedding parties that don't need the whole estate can book individual villas instead, as multiple groups and families can stay at the same time.",
-        "",
-        "2. Event Space Usage",
-        "The cedar garden, fire pit area, and dining pavilion are included as part of the full estate booking — there is no separate 'venue rental' fee distinct from the accommodation cost, since booking the estate includes access to all its spaces for events.",
-        "",
-        "3. Catering",
-        "Catering is quoted separately based on: number of guests (the overnight wedding party vs. day guests who attend only the ceremony/reception), number of functions requiring catering (mehndi night, nikkah, walima dinner), and menu complexity. Catering for 30-50 overnight guests across multiple functions is a different cost than catering for a single reception with 100 day guests.",
-        "",
-        "4. Decor and Setup",
-        "Himalaya Villas provides basic event setup (seating, fire pit preparation, lighting in shared areas). For elevated decor — floral arrangements, stage setups, specific theming — external event decorators are typically engaged separately. The property can coordinate access for external vendors but decor costs are generally a separate line item from the venue/accommodation cost.",
-        "",
-        "5. Additional Services",
-        "Photography/videography: typically engaged separately by the family",
-        "Entertainment (dhol players, musicians, DJ): can be arranged via the property's network or independently",
-        "Transport for day guests: guests attending only specific functions (not staying overnight) need transport arrangements to/from Bhurban",
-      ],
-      image: {
-        src: article68View,
-        alt: "Cost Components",
-      },
-    },
-
-    {
-      type: "comparison",
-      heading: "Cost Comparison — Bhurban vs Other Wedding Venue Types",
-      columns: ["Venue Type", "Typical Cost Structure", "What's Included"],
-      rows: [
-        {
-          feature: "Banquet hall (Islamabad/Lahore)",
-          a: "Per-head catering + hall rental",
-          b: "Hall, basic catering, standard decor packages",
-        },
-        {
-          feature: "5-star hotel wedding (PC Bhurban etc.)",
-          a: "Per-head catering + hall/ballroom rental",
-          b: "Hotel ballroom, hotel catering, hotel-standard service",
-        },
-        {
-          feature: "Himalaya Villas full estate booking",
-          a: "Estate accommodation (includes event space) + catering quoted separately",
-          b: "Full private estate for 2-3 days, all outdoor/event spaces, overnight accommodation for wedding party",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "Questions to Ask When Getting a Quote",
-      paragraphs: [
-        "The key difference: a banquet hall or hotel ballroom is rented for hours, with guests dispersing afterward. A Himalaya Villas full estate booking includes overnight accommodation for the wedding party across the full event duration — the cost reflects a multi-day private property booking rather than an hours-long venue rental. For families planning a multi-function wedding weekend (mehndi, nikkah, walima across 2-3 days) where close family stays together throughout, this changes the cost comparison meaningfully — the venue and the accommodation are the same line item.",
-        "",
-        "Questions to Ask When Getting a Quote",
-        "What is the guest count for each function — and how many of those guests are staying overnight vs. attending only that function?",
-        "How many functions need to be catered (mehndi, nikkah, walima, etc.)?",
-        "What season/dates — peak season (Eid, summer) carries different pricing than off-peak",
-        "Are there specific decor or setup requirements beyond the property's standard arrangements?",
-        "Will external vendors (photographers, decorators, musicians) need property access — and are there any logistics considerations for this?",
-      ],
-      image: {
-        src: article68Villa,
-        alt: "Questions to Ask",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Getting an Accurate Quote",
-      paragraphs: [
-        "How: WhatsApp +92 304 567 9000 with: total guest count (and breakdown of overnight vs. day guests), number of functions, preferred dates, and any specific requirements.",
-        "Timeline: The property typically responds with an initial quote framework within business hours; a detailed proposal may take longer depending on complexity.",
-        "Booking lead time: Wedding bookings should be confirmed 2-3 months in advance for standard dates, 4-6 months for peak season (Eid periods, summer).",
-      ],
-      image: {
-        src: article68View,
-        alt: "Getting an Accurate Quote",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is a Bhurban wedding more expensive than a city hotel wedding?",
-          a: "It depends on what's being compared. A city hotel ballroom rental for a single evening is a different cost structure than a multi-day full estate booking that includes accommodation for the wedding party. For families planning multiple functions over 2-3 days where the family stays together, the full estate booking can be cost-comparable or more efficient than booking a hotel ballroom for each function plus separate hotel rooms for the family.",
-        },
-        {
-          q: "Does the quote include accommodation for all wedding guests?",
-          a: "A full estate booking includes accommodation across 22 rooms — sufficient for the core wedding party and close family (60 to 70 overnight guests). Guests beyond this capacity, or day guests who don't need overnight accommodation, are catered for at the events but would need separate accommodation arrangements (e.g., at PC Hotel Bhurban, 0.5km away) if they require overnight stays.",
-        },
-        {
-          q: "Can we do a site visit before booking?",
-          a: "Yes — site visits can be arranged via WhatsApp. Seeing the cedar garden, fire pit area, dining pavilion, and villa configurations in person is recommended for wedding bookings given the scale of the commitment.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading:
-        "Get a Wedding Quote ",
-      text:
-        "Contact Himalaya Villas and Resort directly for availability, pricing, and full estate bookings.",
-      buttonLabel:
-        "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote:
-        "Direct bookings receive the best available rate and priority response.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/events/milestone-birthdays", label: "Birthday venue in Murree" },
-        { href: "/events/luxury-honeymoon-packages", label: "Honeymoon in Murree" },
-        { href: "/events/nikah-wedding-reception", label: "Wedding reception venue near Islamabad" },
-        {
-          href: "/wedding-venues-bhurban-murree",
-          label: "Full wedding venue guide",
-        },
-        {
-          href: "/mehndi-dholki-venue-bhurban",
-          label: "Mehndi and dholki functions",
-        },
-        {
-          href: "/events/eid-gatherings-family-reunions",
-          label: "Comparable full-estate booking for reference",
-        },
-      ],
-    },
-  ],
-};
 
 
 // ============================================
@@ -10106,7 +8899,6 @@ export const article71: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Private estate vs hotel comparison" },
       ],
@@ -10499,7 +9291,6 @@ export const article74: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/bhurban-for-couples-maldives-alternative", label: "Maldives alternative comparison" },
         { href: "/villas", label: "Browse villa options" },
       ],
@@ -10889,7 +9680,6 @@ export const article77: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Eid gathering venue in Bhurban" },
-        { href: "/family-villa-bhurban-murree", label: "Family villa guide" },
         { href: "/bhurban-for-elderly-guests", label: "Accessibility guide" },
         { href: "/villas", label: "Browse family villa options" },
       ],
@@ -10996,7 +9786,6 @@ export const article78: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/in-villa-dining-bhurban", label: "Full in-villa dining guide" },
         { href: "/galyat-produce-murree-hills", label: "Local produce guide" },
       ],
     },
@@ -11821,7 +10610,6 @@ export const article85: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Private estate vs hotel comparison" },
         { href: "/villas", label: "Browse villa options" },
       ],
@@ -12307,7 +11095,6 @@ export const article90: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/nathia-gali-day-trip-from-bhurban", label: "Nathia Gali day trip guide" },
-        { href: "/bhurban-vs-murree", label: "Bhurban vs Murree comparison" },
         { href: "/ayubia-national-park-from-bhurban", label: "Pipeline Track connecting both destinations" },
         { href: "/things-to-do-in-murree", label: "Full activity guide" },
         { href: "/villas", label: "Book your Bhurban base" },
@@ -12569,7 +11356,6 @@ export const article92: Article = {
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Bhurban" },
         { href: "/wedding-venues-bhurban-murree", label: "Full wedding venue guide" },
         { href: "/mehndi-dholki-venue-bhurban", label: "Mehndi and dholki functions" },
-        { href: "/murree-wedding-cost-guide", label: "Wedding cost guide" },
       ],
     },
   ],
@@ -12689,7 +11475,6 @@ export const article93: Article = {
         { href: "/wedding-venues-bhurban-murree", label: "Full wedding venue guide" },
         { href: "/walima-venue-bhurban", label: "Walima reception guide" },
         { href: "/mehndi-dholki-venue-bhurban", label: "Mehndi and dholki functions" },
-        { href: "/murree-wedding-cost-guide", label: "Wedding cost guide" },
       ],
     },
   ],
@@ -12699,130 +11484,6 @@ export const article93: Article = {
 // ARTICLE 94 - Best Mountain View Accommodation Near Islamabad — Bhurban Guide
 // ============================================
 
-export const article94: Article = {
-  slug: "best-mountain-view-hotel-near-islamabad",
-  title: "Best Mountain View Stay Near Islamabad - Book Today",
-  metaDescription:
-    "Skip standard hotels near Islamabad — book a private luxury villa in Bhurban with the best mountain views and complete privacy instead. Reserve your stay now.",
-  keywords:
-    "best mountain view hotel near islamabad, hotel mountain view islamabad, mountain view accommodation islamabad, best view hotel murree islamabad",
-  eyebrow: "Template C — Commercial Spoke | Cluster 1: Hotels",
-  h1: "Best Mountain View Accommodation Near Islamabad — Bhurban Guide",
-  heroTagline:
-    "The best mountain view accommodation near Islamabad is in Bhurban, 47km northeast (about 1 hour 20 minutes). Two options: Himalaya Villas and Resort (from PKR 16,000 for an executive room to PKR 99,000 for the four-bedroom Himalaya Luxury Villa with private gardens) — a private mountain estate with views of the Murree ridge; and Pearl Continental Hotel Bhurban (rates vary by room and season — check with the hotel) — 5-star chain hotel with mountain-facing room options.",
-  heroImage: article94Hero,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is the best mountain view hotel or villa near Islamabad?",
-      answer:
-        "The best mountain view accommodation near Islamabad is in Bhurban, 47km northeast (about 1 hour 20 minutes). Two options: Himalaya Villas and Resort (from PKR 16,000 for an executive room to PKR 99,000 for the four-bedroom Himalaya Luxury Villa with private gardens) — a private mountain estate with views of the Murree ridge; and Pearl Continental Hotel Bhurban (rates vary by room and season — check with the hotel) — 5-star chain hotel with mountain-facing room options. Both are within 0.5km of each other on the Bhurban road.",
-    },
-
-    {
-      type: "section",
-      heading: "Best Mountain View Accommodation Near Islamabad — Bhurban Guide",
-      paragraphs: [
-        "'Mountain view' is the most commonly cited accommodation priority after price for guests searching for Islamabad-area mountain stays. The Murree hills deliver mountain views at every property — but the quality, orientation, and privacy of the view varies significantly between a hotel room window and a private panoramic balcony on a hillside estate.",
-      ],
-      image: {
-        src: article94Villa,
-        alt: "Best Mountain View Accommodation Near Islamabad",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "The Best Private Mountain Views — Himalaya Villas",
-      items: [
-        {
-          label: "Himalaya Luxury Villa",
-          value: "Rate: PKR 99,000/night | 4 bedrooms with private gardens and mountain views | Best time: Dawn light on the ridge and October mornings (clearest air of the year)",
-        },
-        {
-          label: "Rakaposhi Villa",
-          value: "Rate: PKR 70,000/night | 5 executive rooms | Mountain views across the Murree hills",
-        },
-        {
-          label: "Individual rooms and suites",
-          value: "Executive room PKR 16,000 | Luxury room or Attic Room PKR 27,000 | Luxury Suite PKR 35,000 | Rakaposhi Executive Suite PKR 45,000 | Breakfast for two included with every room",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "The Hotel Mountain View — PC Hotel Bhurban",
-      paragraphs: [
-        "Pearl Continental Hotel Bhurban offers mountain-facing room options across its 162 rooms. The hotel's position in Bhurban gives comparable orientation to Himalaya Villas. For guests who want a hotel room with a mountain view (rather than a private villa with a private terrace view), PC Bhurban is the correct choice.",
-      ],
-      image: {
-        src: article94View,
-        alt: "PC Hotel Bhurban Mountain View",
-      },
-    },
-
-    {
-      type: "comparison",
-      heading: "View Quality Comparison",
-      columns: ["View Type", "Property", "Notes"],
-      rows: [
-        {
-          feature: "Private villa with gardens",
-          a: "Himalaya Luxury Villa, Himalaya Villas",
-          b: "The view from your own villa and private gardens",
-        },
-        {
-          feature: "Whole villa or apartment",
-          a: "Rakaposhi Villa or Himalaya Apartment, Himalaya Villas",
-          b: "Mountain forest views shared only with your group",
-        },
-        {
-          feature: "Hotel room mountain view",
-          a: "PC Hotel Bhurban",
-          b: "Shared hotel property; room window orientation varies",
-        },
-      ],
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is the mountain view better from Bhurban or Mall Road Murree?",
-          a: "Bhurban's hillside position gives better unobstructed view quality than most Mall Road hotels. The Himalaya Villas estate sits at 6,800 feet with no building obstructions in the sightline. Kashmir Point and Pindi Point (Murree viewpoints) are marginally higher (7,500 feet) but are public viewpoints shared with all visitors rather than private accommodation views.",
-        },
-        {
-          q: "What direction does the best mountain view face in Bhurban?",
-          a: "The northeast-facing views catch the Murree ridge and morning light. The west-facing views capture the afternoon and sunset light. The southeast-facing views catch the valley and, on clear days, the distant Islamabad plain.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book the Best Mountain View in Bhurban ",
-      text: "Contact us to book your mountain view villa.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/villa-with-mountain-view-bhurban", label: "Mountain view villa detail" },
-        { href: "/villas", label: "Full villa portfolio" },
-        { href: "/pc-hotel-bhurban-alternative", label: "PC Hotel comparison" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 95 - Murree and Bhurban for Solo Travellers — A Practical Guide
@@ -13380,7 +12041,6 @@ export const article100: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/family-villa-bhurban-murree", label: "Family villa guide" },
         { href: "/villas", label: "Full villa portfolio" },
         { href: "/bhurban-altitude-climate-guide", label: "Altitude information" },
       ],
@@ -14073,7 +12733,6 @@ export const article106: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/pc-hotel-bhurban-alternative", label: "PC Hotel detailed comparison" },
-        { href: "/luxury-villa-bhurban-murree", label: "Full estate overview" },
         { href: "/villas", label: "Browse all villa types" },
       ],
     },
@@ -14722,121 +13381,6 @@ export const article111: Article = {
 // ARTICLE 112 - Local Markets and Bazaars Near Bhurban — Shopping Guide
 // ============================================
 
-export const article112: Article = {
-  slug: "bhurban-local-market-guide",
-  title: "Local Markets and Bazaars Near Bhurban — Shopping Guide",
-  metaDescription:
-    "bhurban local market, shopping near bhurban murree, bhurban bazaar, local shopping murree bhurban, dried fruit market murree",
-  keywords:
-    "bhurban local market, shopping near bhurban murree, bhurban bazaar, local shopping murree bhurban, dried fruit market murree",
-  eyebrow: "Template C — Local Guide | Cluster 8: Location Guides",
-  h1: "Local Markets and Bazaars Near Bhurban — Shopping Guide",
-  heroTagline:
-    "The main shopping destination from Bhurban is Murree Mall Road, 11km away (20 minutes). Mall Road offers Kashmiri dried fruits and nuts, handicrafts, embroidered shawls, and general retail. A smaller local market exists in Bhurban village itself — basic provisions, local produce.",
-  heroImage: article112Hero,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Where can I shop near Bhurban Murree?",
-      answer:
-        "The main shopping destination from Bhurban is Murree Mall Road, 11km away (20 minutes). Mall Road offers Kashmiri dried fruits and nuts, handicrafts, embroidered shawls, and general retail. A smaller local market exists in Bhurban village itself — basic provisions, local produce. For more specialised shopping (Galyat honey, local crafts), Nathia Gali bazaar (30km, 45 minutes) is recommended. Major retail (clothing, electronics) requires a trip to Rawalpindi or Islamabad.",
-    },
-
-    {
-      type: "section",
-      heading: "Local Markets and Bazaars Near Bhurban — Shopping Guide",
-      paragraphs: [
-        "Bhurban itself has limited commercial infrastructure — the primary residential township with a small local market rather than a shopping destination. The shopping experiences worth making the trip for are on Mall Road (20 minutes) and in Nathia Gali (45 minutes).",
-      ],
-      image: {
-        src: article112Villa,
-        alt: "Local Markets and Bazaars Near Bhurban",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "Mall Road Murree — Primary Shopping Destination",
-      items: [
-        {
-          label: "Dried Fruits and Nuts",
-          value: "Kashmiri dried fruits and nuts are the most recommended Mall Road purchase. Walnuts, almonds, dried apricots, pine nuts, and dried figs from the Kashmiri mountain supply chain are available fresher and at better quality on Mall Road than in Rawalpindi or Islamabad market equivalents. Bargaining is standard — the opening price is rarely the final price. Best vendors are the permanent stalls rather than the mobile carts.",
-        },
-        {
-          label: "Kashmiri Handicrafts",
-          value: "Embroidered shawls (Pashmina-mix and wool), papier-mâché items, wooden decorative pieces, and embroidered tablecloths are the main handicraft categories. Quality varies significantly between vendors — inspect closely, particularly for Pashmina authenticity. Dedicated handicraft shops carry better-quality stock than multi-product stalls.",
-        },
-        {
-          label: "Kashmiri Chai and Street Food",
-          value: "The pink salt-and-milk tea (kashmiri chai) and grilled corn (bhutta) are as much an experience as a purchase — this is the consumable version of Mall Road shopping. Best bought from the permanent established vendors rather than the most accessible street carts.",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "Nathia Gali Bazaar — The Speciality Buy",
-      paragraphs: [
-        "Nathia Gali is the recommended destination for Galyat mountain honey — produced from the wildflowers and fruit trees of the sub-alpine Galyat forest. The local vendors in the Nathia Gali bazaar stock honey that is specific to this ecosystem; it has a distinct flavour profile from commercial Pakistani honey. This is the most recommended Nathia Gali purchase. Available from small shops on the main village street.",
-      ],
-      image: {
-        src: article112View,
-        alt: "Nathia Gali Bazaar — The Speciality Buy",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Bhurban Local Market",
-      paragraphs: [
-        "Bhurban village has a small local market — primarily stocked with basic provisions (packaged goods, soft drinks, phone credit, vegetables) for local residents. It is not a tourist shopping destination but is useful for guests needing basic provisions during their stay without driving to Murree town.",
-        "Location: Bhurban village — 5 minutes from Himalaya Villas by car",
-        "Best for: Provisions and basics only — not craft shopping",
-      ],
-      image: {
-        src: article112Villa,
-        alt: "Bhurban Local Market",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Are there ATMs in Bhurban?",
-          a: "No. The nearest ATMs are in Murree town (11km, 20 minutes from Bhurban). Major Pakistani banks (HBL, UBL, MCB) have ATM branches on or near Mall Road Murree. Bring sufficient cash for local purchases before arriving in Bhurban.",
-        },
-        {
-          q: "Can I bargain at Mall Road shops?",
-          a: "Yes. Bargaining is standard practice at Mall Road craft and dried fruit stalls. The initial price is almost always negotiable. Fixed-price shops (recognisable by price labels) do not bargain. Food vendors (bhutta, chai) typically have fixed prices that are not negotiated.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Stay in Bhurban — Mall Road is 20 Minutes Away ",
-      text: "Contact us to book your stay.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/murree-mall-road-guide", label: "Full Mall Road guide" },
-        { href: "/nathia-gali-day-trip-from-bhurban", label: "Nathia Gali shopping and bazaar" },
-        { href: "/things-to-do-in-murree", label: "Full Bhurban activity guide" },
-        { href: "/villas", label: "Book Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 113 - Bhurban for Pakistani-Canadians — Visiting from Canada Guide
@@ -14954,7 +13498,6 @@ export const article113: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-diaspora-guide", label: "Full diaspora visitor guide" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -15077,7 +13620,6 @@ export const article114: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Full estate overview" },
         { href: "/villas", label: "Browse villa options for long stays" },
         { href: "/murree-bhurban-diaspora-guide", label: "Diaspora long stay guide" },
       ],
@@ -15338,7 +13880,6 @@ export const article117: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-in-summer", label: "Full summer guide (June-August)" },
-        { href: "/murree-weather", label: "July weather comparison" },
         { href: "/best-time-to-visit-murree", label: "Full seasonal guide" },
         { href: "/villas", label: "Browse August availability" },
       ],
@@ -15350,135 +13891,6 @@ export const article117: Article = {
 // ARTICLE 118 - Affordable Villa in Bhurban — Best Value Options Under PKR 50,000
 // ============================================
 
-export const article118: Article = {
-  slug: "affordable-villa-bhurban",
-  title: "Affordable Villa in Bhurban — Best Value Options",
-  metaDescription:
-    "affordable villa bhurban, cheap villa bhurban murree, villa bhurban on a budget, budget villa bhurban, best value villa murree",
-  keywords:
-    "affordable villa bhurban, cheap villa bhurban murree, villa bhurban on a budget, budget villa bhurban, best value villa murree",
-  eyebrow: "Template C — Commercial Spoke | Cluster 9: Packages & Pricing",
-  h1: "Affordable Villa in Bhurban — Best Value Options",
-  heroTagline:
-    "The most affordable stay at Himalaya Villas and Resort in Bhurban is the Executive room — PKR 16,000 per night with breakfast for two included. Other good-value options are a Luxury room or Attic Room (PKR 27,000), the Luxury Suite (PKR 35,000) or the Rakaposhi Executive Suite (PKR 45,000).",
-  heroImage: article118Hero,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is the most affordable private villa in Bhurban Murree?",
-      answer:
-        "The most affordable stay at Himalaya Villas and Resort in Bhurban is the Executive room — PKR 16,000 per night with breakfast for two included. Other good-value options are a Luxury room or Attic Room (PKR 27,000), the Luxury Suite (PKR 35,000) or the Rakaposhi Executive Suite (PKR 45,000). The most affordable whole unit is the two-bedroom Himalaya Apartment at PKR 60,000. For comparison: a family of 6 at a Murree hotel typically needs a 3-room booking with shared facilities.",
-    },
-
-    {
-      type: "section",
-      heading: "Affordable Villa in Bhurban Murree — Best Value Options",
-      paragraphs: [
-        "The private villa model is often perceived as a premium-only product — and at its upper end (Himalaya Luxury Villa at PKR 99,000/night), it is. But Himalaya Villas' entry points — individual rooms and suites from PKR 16,000 — deliver the private estate experience at a rate that is directly comparable to a multi-room hotel booking for the same number of guests.",
-      ],
-      image: {
-        src: article118Villa,
-        alt: "Affordable Villa in Bhurban",
-      },
-    },
-
-    {
-      type: "comparison",
-      heading: "The Value Calculation",
-      columns: ["Scenario", "Murree Hotel", "Himalaya Villas", "Difference"],
-      rows: [
-        {
-          feature: "Family of 6, 2 nights",
-          a: "3 rooms at the hotel's own rates x 2 nights",
-          b: "Himalaya Apartment, PKR 60,000/night x 2",
-          c: "Comparable total — HV adds a private 2-bedroom apartment and in-villa dining flexibility",
-        },
-        {
-          feature: "Couple, 2 nights",
-          a: "1 room at the hotel's own rate x 2 nights",
-          b: "Executive room PKR 16,000 or Luxury room PKR 27,000/night x 2",
-          c: "Comparable or lower — breakfast for two included",
-        },
-      ],
-    },
-
-    {
-      type: "facts",
-      heading: "Best Value Options",
-      items: [
-        {
-          label: "Executive Room — The Most Affordable",
-          value: "Rate: PKR 16,000 per night — the property's lowest rate | Breakfast for two included | Up to 3 guests (extra guests PKR 1,200 each) | Best for: Solo travellers, couples and budget-conscious travellers who still want the private estate experience",
-        },
-        {
-          label: "Luxury Room or Attic Room",
-          value: "Rate: PKR 27,000 per night | Breakfast for two included | Best for: Couples",
-        },
-        {
-          label: "Luxury Suite",
-          value: "Rate: PKR 35,000 per night | Bedroom with a private sitting area | Best for: Couples wanting more space",
-        },
-        {
-          label: "Rakaposhi Executive Suite",
-          value: "Rate: PKR 45,000 per night | Two rooms with a private TV lounge | Best for: Small families and groups",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "What 'Affordable' Delivers at Himalaya Villas",
-      paragraphs: [
-        "Even at the entry price points, the Himalaya Villas experience is structurally different from any Murree hotel stay at any rate:",
-        "A private estate rather than a hotel block (multiple groups and families can stay at the same time)",
-        "Breakfast for two included with every room",
-        "In-villa dining at the group's schedule rather than a restaurant's service hours",
-        "Access to the cedar garden fire pit for the evening",
-        "Central heating — the Bhurban winter experience without cold rooms",
-      ],
-      image: {
-        src: article118View,
-        alt: "What 'Affordable' Delivers at Himalaya Villas",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is the Executive room worth it compared to a Murree hotel?",
-          a: "Yes, for the right guest profile. The Executive room at PKR 16,000/night is priced as an entry-level room but delivers a structurally different experience: a private mountain estate rather than a hotel block, with breakfast for two included. For couples and solo travellers who have stayed at Mall Road hotels before and want something different, it is the most accessible upgrade.",
-        },
-        {
-          q: "Do the affordable rooms at Himalaya Villas include breakfast?",
-          a: "Yes. Breakfast for two is included with every room. Extra guests (up to 3 per room) are PKR 1,200 each. Other in-villa meals can be pre-arranged via WhatsApp.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book the Most Affordable Bhurban Villa ",
-      text: "Contact us to book your affordable villa stay.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/villas", label: "Full villa portfolio with rates" },
-        { href: "/booking-villa-bhurban-faq", label: "OTA vs direct booking comparison" },
-        { href: "/luxury-villa-bhurban-murree", label: "Full estate overview" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 119 - Bhurban vs Naran — Two Mountain Destinations Compared
@@ -16184,7 +14596,6 @@ export const article123: Article = {
         { href: "/events/nikah-wedding-reception", label: "Wedding reception venue near Islamabad" },
         { href: "/events", label: "Full events at Himalaya Villas" },
         { href: "/wedding-venues-bhurban-murree", label: "Wedding events guide" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
       ],
     },
   ],
@@ -16555,7 +14966,6 @@ export const article129: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -16759,7 +15169,6 @@ export const article131: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Private estate vs hotel comparison" },
         { href: "/villas", label: "Browse villa options" },
       ],
@@ -17179,7 +15588,6 @@ export const article135: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/in-villa-dining-bhurban", label: "Full in-villa dining guide" },
         { href: "/galyat-produce-murree-hills", label: "Local produce guide" },
         { href: "/islamabad-food-scene-bhurban-dining", label: "Islamabad food scene guide" },
       ],
@@ -17287,7 +15695,6 @@ export const article136: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
         { href: "/murree-bhurban-trip-cost", label: "Pricing and value guide" },
       ],
@@ -17746,7 +16153,6 @@ export const article139: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat model" },
       ],
     },
@@ -18054,126 +16460,6 @@ export const article141: Article = {
 // ARTICLE 142 - Murree Resort with Private Garden — The Bhurban Alternative to Hotel Grounds
 // ============================================
 
-export const article142: Article = {
-  slug: "murree-resort-private-garden",
-  title: "Murree Resort with Private Garden — The Bhurban Alternative to Hotel Grounds",
-  metaDescription:
-    "murree resort private garden, murree villa private garden, private garden resort bhurban, hotel private garden murree, resort garden murree near islamabad",
-  keywords:
-    "murree resort private garden, murree villa private garden, private garden resort bhurban, hotel private garden murree, resort garden murree near islamabad",
-  eyebrow: "Template C — Feature Commercial Spoke | Cluster 1: Hotels",
-  h1: "Murree Resort with Private Garden — The Bhurban Alternative to Hotel Grounds",
-  heroTagline:
-    "The Himalaya Luxury Villa at Himalaya Villas and Resort in Bhurban has four bedrooms and private gardens for the villa's occupants, at PKR 99,000 per night. A private villa with its own gardens is rare in the Bhurban accommodation market.",
-  heroImage: article142Hero,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Is there a resort or villa with a private garden in Murree or Bhurban?",
-      answer:
-        "Yes. The Himalaya Luxury Villa at Himalaya Villas and Resort in Bhurban has four bedrooms and private gardens for the villa's occupants, at PKR 99,000 per night. A private villa with its own gardens is rare in the Bhurban accommodation market. Himalaya Villas also has the shared cedar garden (fire pit, dining pavilion), which is available to all staying guests; groups that want it to themselves can book the full estate. Location: Mohra Iswal, Bhurban, 47km from Islamabad.",
-    },
-
-    {
-      type: "section",
-      heading: "Murree Resort with Private Garden — The Bhurban Private Estate Alternative",
-      paragraphs: [
-        "The 'private garden' feature is one of the most searched accommodation preferences for mountain stays, and understandably: hotel grounds are shared, which means no outdoor space belongs to any single guest. For families with children, for couples who want to sit outside without strangers nearby, and for groups who want to eat outdoors privately, a garden that belongs to the villa is a genuine differentiator.",
-        "In the Murree hills accommodation market, private garden access is rare. Most properties are hotel-format (shared grounds) or basic guesthouses (no significant outdoor space). The Himalaya Luxury Villa at Himalaya Villas is the specific exception.",
-      ],
-      image: {
-        src: article142Villa,
-        alt: "Murree Resort with Private Garden",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "The Himalaya Luxury Villa — Private Gardens",
-      items: [
-        {
-          label: "Rate",
-          value: "PKR 99,000 per night",
-        },
-        {
-          label: "Bedrooms",
-          value: "4 bedrooms; breakfast for two included per room",
-        },
-        {
-          label: "Garden",
-          value: "Private gardens for the villa's occupants",
-        },
-        {
-          label: "Best for",
-          value: "Families with young children (children can play outdoors in a contained space), couples wanting private al-fresco dining, groups wanting private outdoor gathering without hotel grounds sharing.",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "What the Private Garden Delivers",
-      paragraphs: [
-        "Children's outdoor play: the private gardens let children play outdoors in the family's own space. The mountain air and outdoor environment — without the strangers of a hotel grounds area — is the family outdoor experience the hotel model cannot provide.",
-        "Private al-fresco dining: a table in the private garden, food served by the in-villa kitchen, the estate visible beyond the garden boundary. This is the outdoor dining experience without sharing the space with other guests.",
-        "Morning garden time: tea and breakfast in the private garden in the morning sun. The specific small pleasure of eating outdoors in mountain air in a space that belongs to the group — the difference between a hotel terrace (shared) and a private garden (yours).",
-      ],
-      image: {
-        src: article142View,
-        alt: "What the Private Garden Delivers",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Cedar Garden — Shared Estate Space",
-      paragraphs: [
-        "Beyond the Himalaya Luxury Villa's private gardens, Himalaya Villas' cedar garden — the fire pit garden and shared outdoor gathering space — is available to all staying guests. Multiple groups and families can stay at the same time, so the cedar garden is a shared estate facility.",
-        "For groups booking the full estate, all outdoor spaces — including the cedar garden — are exclusively theirs for the duration. This effectively extends the private garden concept across the entire estate's outdoor landscape.",
-      ],
-      image: {
-        src: article142Villa,
-        alt: "The Cedar Garden — Shared Estate Space",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Can children play in the Himalaya Luxury Villa's gardens?",
-          a: "Yes, with supervision. The estate has no public road access. The gardens are not designed as a play area with playground equipment.",
-        },
-        {
-          q: "Can I eat dinner in the private gardens of the Himalaya Luxury Villa?",
-          a: "Yes. In-villa dining can be served in the private garden — arrange via WhatsApp at booking. A table and seating are set up in the garden for the meal; the kitchen serves food directly to the garden.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book the Private Garden Villa ",
-      text: "Contact us to book your private garden villa.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/family-villa-bhurban-murree", label: "Family villa overview" },
-        { href: "/in-villa-dining-bhurban", label: "Private garden dining guide" },
-        { href: "/villas", label: "Full villa portfolio" },
-      ],
-    },
-  ],
-};
 
 
 // ============================================
@@ -18773,7 +17059,6 @@ export const article149: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Full estate overview" },
         { href: "/villas", label: "Browse all villas" },
         { href: "/villa-with-mountain-view-bhurban", label: "Mountain view villa guide" },
       ],
@@ -19515,7 +17800,6 @@ export const article156: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/villas", label: "Browse villa options" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
       ],
     },
   ],
@@ -19671,7 +17955,6 @@ export const article157: Article = {
       items: [
         { href: "/murree-in-summer", label: "Full summer guide" },
         { href: "/best-time-to-visit-murree", label: "Seasonal comparison" },
-        { href: "/murree-weather", label: "July comparison" },
         { href: "/villas", label: "Browse June availability" },
       ],
     },
@@ -19921,7 +18204,6 @@ export const article160: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Eid gathering venue in Bhurban" },
-        { href: "/family-villa-bhurban-murree", label: "Family villa guide" },
         { href: "/nathia-gali-day-trip-from-bhurban", label: "Nathia Gali day trip" },
         { href: "/murree-vs-nathia-gali", label: "Full Murree vs Nathia Gali comparison" },
         { href: "/villas", label: "Browse family villa options" },
@@ -20210,7 +18492,6 @@ export const article163: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-in-october", label: "Full October guide" },
-        { href: "/family-villa-bhurban-murree", label: "Family villa options" },
         { href: "/things-to-do-in-murree", label: "Activity guide for all ages" },
         { href: "/villas", label: "Browse autumn availability" },
       ],
@@ -20222,118 +18503,6 @@ export const article163: Article = {
 // ARTICLE 164 - Bhurban Accommodation with Separate Bedroom for Grandparents
 // ============================================
 
-export const article164: Article = {
-  slug: "bhurban-villa-grandparents-room",
-  title: "Bhurban Accommodation with Separate Bedroom for Grandparents",
-  metaDescription:
-    "villa with separate bedroom grandparents bhurban, bhurban accommodation grandparents, bhurban multi generational villa, separate room elderly bhurban murree",
-  keywords:
-    "villa with separate bedroom grandparents bhurban, bhurban accommodation grandparents, bhurban multi generational villa, separate room elderly bhurban murree",
-  eyebrow: "Template C — pSEO Feature Spoke | Clusters 4 & 10: Villas + Family",
-  h1: "Bhurban Accommodation with Separate Bedroom for Grandparents",
-  heroTagline:
-    "A good multi-generational configuration at Himalaya Villas and Resort for families with grandparents is: a Luxury room (PKR 27,000) or Luxury Suite (PKR 35,000) for grandparents, combined with the two-bedroom Himalaya Apartment (PKR 60,000) for parents and children. Rooms are sold individually, so grandparents get their own room on the same estate.",
-  heroImage: article164Hero,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Which Bhurban villa has a separate bedroom suitable for grandparents?",
-      answer:
-        "A good multi-generational configuration at Himalaya Villas and Resort for families with grandparents is: a Luxury room (PKR 27,000) or Luxury Suite (PKR 35,000) for grandparents, combined with the two-bedroom Himalaya Apartment (PKR 60,000) for parents and children. Rooms are sold individually, so grandparents get their own room on the same estate. Combined rate: PKR 87,000-95,000/night, with breakfast for two included per room. Ask on WhatsApp which available room best suits limited mobility.",
-    },
-
-    {
-      type: "section",
-      heading: "Bhurban Villa with Separate Bedroom for Grandparents — Multi-Generational Family Configuration",
-      paragraphs: [
-        "Multi-generational Pakistani family holidays have a specific challenge that hotel rooms on the same corridor do not solve: grandparents need accessible accommodation (no stairs, ground-floor outdoor access), parents need space for young children, and teenagers want independence. The private villa model at Himalaya Villas solves this by allowing different generations to have their own villa while sharing the estate's outdoor spaces.",
-      ],
-      image: {
-        src: article164Villa,
-        alt: "Bhurban Accommodation with Separate Bedroom for Grandparents",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "The Recommended Configuration",
-      items: [
-        {
-          label: "For Grandparents — Luxury Room or Luxury Suite",
-          value: "Rate: PKR 27,000/night (Luxury room) or PKR 35,000/night (Luxury Suite, bedroom + private sitting area) | Breakfast for two included | Ask on WhatsApp which available room best suits limited mobility",
-        },
-        {
-          label: "For Parents and Children — Himalaya Apartment",
-          value: "Rate: PKR 60,000/night | Capacity: 2 bedrooms, up to 3 guests per room (extra guests PKR 1,200 each) | On the same estate — close enough for shared meals and gatherings, separate enough for privacy",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "What the Configuration Provides",
-      paragraphs: [
-        "Grandparents' independence: their own room gives grandparents their own space and their own schedule",
-        "Family space: the Himalaya Apartment gives parents and children two bedrooms of their own",
-        "Shared gathering space: the cedar garden and fire pit are available to the full family — all generations gathered in the shared outdoor estate space for meals and evenings",
-        "Dining flexibility: in-villa dining can be served separately to each villa at different times (grandparents eating at 7pm, children eating at 6pm, parents eating later) or together in the cedar garden",
-      ],
-      image: {
-        src: article164View,
-        alt: "What the Configuration Provides",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Alternative — One Villa for All Generations Together",
-      paragraphs: [
-        "For multi-generational families where all generations want to share one villa: the Rakaposhi Villa (5 executive rooms, PKR 70,000/night) or the Himalaya Luxury Villa (4 bedrooms, private gardens, PKR 99,000/night) accommodates the full family in one villa. Discuss stairs and mobility needs on WhatsApp before booking.",
-      ],
-      image: {
-        src: article164Villa,
-        alt: "Alternative — One Villa for All Generations Together",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is Himalaya Villas accessible for wheelchair users?",
-          a: "The rooms are not specifically designed for wheelchair access (doorways, bathroom configurations). Guests with specific wheelchair requirements should contact the property via WhatsApp to discuss exact accessibility needs before booking.",
-        },
-        {
-          q: "Can a room and an apartment be booked together?",
-          a: "Yes — combining a Luxury room or Luxury Suite with the Himalaya Apartment is a direct booking (WhatsApp +92 304 567 9000). Combined rate PKR 87,000-95,000/night. This is not an available configuration through OTA platforms — direct booking only.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book the Multi-Generational Family Configuration ",
-      text: "Contact us to book your multi-generational stay.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/events/eid-gatherings-family-reunions", label: "Eid stay in Murree" },
-        { href: "/family-villa-bhurban-murree", label: "Family villa overview" },
-        { href: "/bhurban-for-elderly-guests", label: "Accessibility guide" },
-        { href: "/villas", label: "Full villa portfolio" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 165 - Murree Trip Budget — How Much Does a Bhurban Mountain Stay Actually Cost?
@@ -20484,10 +18653,8 @@ export const article165: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/affordable-villa-bhurban", label: "Budget villa options" },
         { href: "/booking-villa-bhurban-faq", label: "Booking FAQ" },
         { href: "/villas", label: "Browse all villa rates" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
       ],
     },
   ],
@@ -20744,15 +18911,6 @@ export const article167: Article = {
       buttonHref: "https://himalayavillas.com",
       footnote: "WhatsApp: +92 304 567 9000",
     },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/in-villa-dining-bhurban", label: "Full in-villa dining guide" },
-        { href: "/bhurban-local-market-guide", label: "Local produce guide" },
-      ],
-    },
   ],
 };
 
@@ -20964,7 +19122,6 @@ export const article169: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
         { href: "/events/eid-gatherings-family-reunions", label: "Eid package guide" },
       ],
@@ -21486,15 +19643,6 @@ export const article174: Article = {
       buttonHref: "https://himalayavillas.com",
       footnote: "WhatsApp: +92 304 567 9000",
     },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/in-villa-dining-bhurban", label: "In-villa dining guide" },
-        { href: "/bhurban-local-market-guide", label: "Local market guide" },
-      ],
-    },
   ],
 };
 
@@ -21880,169 +20028,6 @@ export const article177: Article = {
 // ARTICLE 179 - Bhurban for Lahore Families — The Long Weekend Mountain Guide
 // ============================================
 
-export const article179: Article = {
-  slug: "bhurban-for-lahore-families",
-  title: "Bhurban for Lahore Families — The Long Weekend Mountain Guide",
-  metaDescription:
-    "bhurban for lahore families, lahore to bhurban family trip, bhurban murree from lahore, lahore family mountain trip bhurban",
-  keywords:
-    "bhurban for lahore families, lahore to bhurban family trip, bhurban murree from lahore, lahore family mountain trip bhurban",
-  eyebrow: "Template B — Location + Commercial Spoke | Cluster 8: Location Guides",
-  h1: "Bhurban for Lahore Families — The Long Weekend Mountain Guide",
-  heroTagline:
-    "Bhurban is 330km from Lahore — approximately 4 hours 5 minutes via the M-2 Motorway to Islamabad and then the Murree Expressway. For a 3-night stay (Thursday evening to Sunday), the drive is proportionate and the return is worthwhile. At 6,800 feet, Bhurban is 20-25°C cooler than Lahore in summer.",
-  heroImage: article179Hero,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Is Bhurban a good destination for families from Lahore?",
-      answer:
-        "Yes. Bhurban is 330km from Lahore — approximately 4 hours 5 minutes via the M-2 Motorway to Islamabad and then the Murree Expressway. For a 3-night stay (Thursday evening to Sunday), the drive is proportionate and the return is worthwhile. At 6,800 feet, Bhurban is 20-25°C cooler than Lahore in summer. Himalaya Villas and Resort in Bhurban is the recommended family accommodation — private villa with garden, in-villa dining, and the private villa estate that makes the investment in the 4-hour drive meaningful.",
-    },
-
-    {
-      type: "section",
-      heading: "Bhurban Murree for Lahore Families — The Long Weekend Mountain Guide",
-      paragraphs: [
-        "Lahore families form one of Himalaya Villas' most significant booking segments. The logic is straightforward: Lahore's summer (40-44°C) is more extreme than Islamabad's, making the temperature differential from the plains to Bhurban even more dramatic. And the M-2 Motorway — Pakistan's finest road — makes the 280km Lahore-to-Islamabad section a genuinely comfortable drive rather than an ordeal.",
-      ],
-      image: {
-        src: article179Villa,
-        alt: "Bhurban for Lahore Families",
-      },
-    },
-
-    {
-      type: "comparison",
-      heading: "The Journey from Lahore",
-      columns: ["Leg", "Distance", "Drive Time", "Notes"],
-      rows: [
-        {
-          feature: "Lahore to Islamabad Toll Plaza (M-2)",
-          a: "280km",
-          b: "2 hr 45 min",
-          c: "Excellent motorway; rest stops at Kallar Kahar",
-        },
-        {
-          feature: "Islamabad Toll to Bhurban",
-          a: "47km",
-          b: "about 1 hr 20 min",
-          c: "Murree Expressway then Bhurban road",
-        },
-        {
-          feature: "Total Lahore to Himalaya Villas",
-          a: "~330km",
-          b: "~4 hr 5 min",
-          c: "Door to the estate in normal traffic",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "Traffic Strategy for Lahore Families",
-      paragraphs: [
-        "Thursday evening departure (9pm onwards): arrive Bhurban by 12:30-1am — heavy for families with young children, but avoids all traffic. The Friday morning wake-up in the cedar forest makes it worthwhile.",
-        "Friday very early morning (4-5am): arrive Bhurban by 7:30-8am — the children sleep in the car, wake in the mountains. The best logistics for families with children under 10.",
-        "Friday morning departure (8am): arrive Bhurban by 11:30am. Avoids Thursday night driving but encounters some M-2 Friday traffic from midday. Manageable with the 8am departure.",
-        "Return on Sunday: depart Bhurban by 2pm to avoid the Sunday evening M-2 congestion approaching Lahore from the north. The 5-6pm Lahore arrival with this plan is comfortable.",
-      ],
-      image: {
-        src: article179View,
-        alt: "Traffic Strategy for Lahore Families",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Why 3 Nights Is the Right Length for Lahore",
-      paragraphs: [
-        "A 2-night Bhurban trip from Lahore (Friday morning to Sunday) is possible but marginal — you arrive Friday midday, lose a travel day, and have effectively 1.5 days at the destination before the Sunday return drive. 3 nights (Thursday or early Friday to Sunday) gives 2 full days at Bhurban plus the transit days, which is the minimum for the 3.5-hour drive to feel worthwhile.",
-        "4 nights (Thursday to Monday) is the recommended format for Lahore families: a long weekend school-holiday trip that uses the full Monday before returning to school Tuesday, giving 3 full days at the property.",
-      ],
-      image: {
-        src: article179Villa,
-        alt: "Why 3 Nights Is the Right Length for Lahore",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Bhurban Experience for Lahore Families",
-      paragraphs: [
-        "Lahore families visiting Bhurban for the first time consistently note one specific experience: the temperature arrival. Lahore at 42°C in July is genuinely oppressive; Bhurban at 22°C on the same day is a physical transformation. Children who have been visibly wilting in Lahore's summer arrive at the cedar forest and immediately become more active — the temperature alone justifies the drive.",
-        "Beyond the temperature: the private outdoor space at Himalaya Villas, the forest walks, the Patriata Chairlift, and the Ayubia Pipeline Track are experiences with no Lahore equivalent at any distance. Lahore families returning to Himalaya Villas describe it as the trip the whole family looks forward to most — which reflects the specific value of the mountain private estate experience rather than anything available closer to home.",
-      ],
-      image: {
-        src: article179View,
-        alt: "The Bhurban Experience for Lahore Families",
-      },
-    },
-
-    {
-      type: "comparison",
-      heading: "Villa Recommendations for Lahore Families",
-      columns: ["Family Size", "Recommended Villa", "Rate", "Why"],
-      rows: [
-        {
-          feature: "4 (2 adults + 2 children)",
-          a: "Rakaposhi Executive Suite or Himalaya Apartment",
-          b: "PKR 45,000-60,000/night",
-          c: "Two rooms with TV lounge, or a 2-bedroom apartment; manageable rate",
-        },
-        {
-          feature: "6 (parents + children + grandparents)",
-          a: "Himalaya Apartment",
-          b: "PKR 60,000/night",
-          c: "2 bedrooms; up to 3 guests per room",
-        },
-        {
-          feature: "8-10 (extended family)",
-          a: "Rakaposhi Villa or Himalaya Luxury Villa",
-          b: "PKR 70,000-99,000/night",
-          c: "5 executive rooms, or 4 bedrooms with private gardens",
-        },
-      ],
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is the M-2 toll open at night for a Thursday evening departure from Lahore?",
-          a: "Yes. The M-2 operates 24 hours. Overnight driving on the M-2 is safe and significantly faster than daytime driving due to minimal traffic.",
-        },
-        {
-          q: "Can I fuel up between Lahore and Bhurban on the M-2?",
-          a: "Yes. Petrol stations are available along the M-2 at service plazas including Kallar Kahar. Fill up before the Bhurban road — limited fuel availability in Bhurban itself.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book Bhurban from Lahore ",
-      text: "Contact us to book your Lahore family stay.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/bhurban-murree-all-distances", label: "Full Lahore route guide" },
-        { href: "/family-villa-bhurban-murree", label: "Family villa overview" },
-        { href: "/murree-in-summer", label: "Summer temperature guide" },
-        { href: "/villas", label: "Browse family villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 180 - Murree and Bhurban in September — Early Autumn Guide
@@ -22302,7 +20287,6 @@ export const article181: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon in Murree" },
-        { href: "/affordable-villa-bhurban", label: "Budget villa options" },
         { href: "/murree-bhurban-trip-cost", label: "Full cost breakdown" },
       ],
     },
@@ -22688,7 +20672,6 @@ export const article184: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -22959,7 +20942,6 @@ export const article186: Article = {
         { href: "/events/milestone-birthdays", label: "Birthday party venue near Islamabad" },
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Bhurban" },
         { href: "/wedding-venues-bhurban-murree", label: "Full wedding venue guide" },
-        { href: "/murree-wedding-cost-guide", label: "Wedding cost breakdown" },
         { href: "/walima-venue-bhurban", label: "Walima guide" },
         { href: "/nikkah-venue-bhurban", label: "Nikkah ceremony guide" },
         { href: "/mehndi-dholki-venue-bhurban", label: "Mehndi functions" },
@@ -23885,7 +21867,6 @@ export const article195: Article = {
       items: [
         { href: "/rawalpindi-to-murree-bhurban", label: "Rawalpindi route guide" },
         { href: "/villas", label: "Browse villa options" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
       ],
     },
   ],
@@ -23991,7 +21972,6 @@ export const article196: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -25526,7 +23506,6 @@ export const article208: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/in-villa-dining-bhurban", label: "Full in-villa dining guide" },
         { href: "/galyat-produce-murree-hills", label: "Local produce guide" },
       ],
     },
@@ -26142,7 +24121,6 @@ export const article214: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -26324,7 +24302,6 @@ export const article216: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -26760,7 +24737,6 @@ export const article220: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Family reunion venue near Islamabad" },
-        { href: "/family-villa-bhurban-murree", label: "Family villa guide" },
         { href: "/bhurban-for-elderly-guests", label: "Accessibility for grandparents" },
         { href: "/villas", label: "Browse family villa options" },
       ],
@@ -27911,7 +25887,6 @@ export const article232: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-murree-complete-guide", label: "Complete Bhurban guide" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -28956,7 +26931,6 @@ export const article241: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Eid gathering venue in Bhurban" },
-        { href: "/family-villa-bhurban-murree", label: "Family accommodation guide" },
         { href: "/villas", label: "Browse full estate" },
       ],
     },
@@ -30098,7 +28072,6 @@ export const article253: Article = {
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Eid gathering venue in Bhurban" },
         { href: "/extended-family-reunion-bhurban", label: "Extended family reunion guide" },
-        { href: "/family-villa-bhurban-murree", label: "Family villa guide" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -30185,7 +28158,6 @@ export const article254: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-murree-complete-guide", label: "Complete Bhurban guide" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -30495,7 +28467,6 @@ export const article257: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-murree-all-distances", label: "Islamabad distance detail" },
-        { href: "/bhurban-for-lahore-families", label: "Lahore family guide" },
         { href: "/karachi-summer-escape-mountains", label: "Karachi guide" },
         { href: "/rawalpindi-bhurban-mountain-guide", label: "Rawalpindi guide" },
       ],
@@ -31526,7 +29497,6 @@ export const article269: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/pakistan-tourism-overnight-economy", label: "Tourism economy guide" },
-        { href: "/bhurban-local-market-guide", label: "Local market guide" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -32102,129 +30072,6 @@ export const article275: Article = {
 // ARTICLE 277 - Nathia Gali Resort vs Bhurban — Choosing Your Galyat Base
 // ============================================
 
-export const article277: Article = {
-  slug: "nathia-gali-resort-vs-bhurban",
-  title: "Nathia Gali Resort vs Bhurban — Choosing Your Galyat Base",
-  metaDescription:
-    "nathia gali resort, nathia gali vs bhurban, best resort nathia gali, nathia gali accommodation comparison, nathia gali or bhurban which is better",
-  keywords:
-    "nathia gali resort, nathia gali vs bhurban, best resort nathia gali, nathia gali accommodation comparison, nathia gali or bhurban which is better",
-  eyebrow: "Template C — Competitor Intercept + Comparison | Cluster 8: Location Guides",
-  h1: "Nathia Gali Resort vs Bhurban — Choosing Your Galyat Base",
-  heroTagline:
-    "Bhurban and Nathia Gali are 30km apart on the Galyat mountain chain — each has distinct advantages. Bhurban (6,800 feet, 47km from Islamabad) has Himalaya Villas and Resort (Pakistan's only private villa estate in the region) and PC Hotel Bhurban — the best accommodation in the Galyat. Nathia Gali (8,000 feet, 75km from Islamabad) is quieter, cooler, and has the Miranjani trekking option, but accommodation is guesthouse-standard — no equivalent to Himalaya Villas.",
-  heroImage: article277Hero,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Is Nathia Gali or Bhurban better for a mountain stay?",
-      answer:
-        "Bhurban and Nathia Gali are 30km apart on the Galyat mountain chain — each has distinct advantages. Bhurban (6,800 feet, 47km from Islamabad) has Himalaya Villas and Resort (Pakistan's only private villa estate in the region) and PC Hotel Bhurban — the best accommodation in the Galyat. Nathia Gali (8,000 feet, 75km from Islamabad) is quieter, cooler, and has the Miranjani trekking option, but accommodation is guesthouse-standard — no equivalent to Himalaya Villas. For premium accommodation, Bhurban. For altitude and trekking in basic accommodation, Nathia Gali.",
-    },
-
-    {
-      type: "section",
-      heading: "Nathia Gali Resort vs Bhurban — Choosing Your Galyat Mountain Base",
-      paragraphs: [
-        "The Nathia Gali vs Bhurban question is asked by guests who understand that the two are distinct locations on the same mountain chain and want to know which to base themselves in. The answer is almost always Bhurban — not because Nathia Gali is inferior as a landscape, but because the accommodation available at Bhurban has no equivalent at Nathia Gali.",
-      ],
-      image: {
-        src: article277Villa,
-        alt: "Nathia Gali vs Bhurban",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Galyat Chain — Understanding the Geography",
-      paragraphs: [
-        "The Galyat is a mountain chain running northeast from Bhurban through Ghora Gali, Changla Gali, Ayubia, and Nathia Gali into Abbottabad District. Each settlement sits higher than the previous: Bhurban at 6,800 feet, Ayubia at approximately 7,500 feet, and Nathia Gali at 8,000 feet. The drive from Bhurban to Nathia Gali takes 45 minutes — making a day trip from Bhurban to Nathia Gali entirely practical.",
-      ],
-      image: {
-        src: article277View,
-        alt: "The Galyat Chain",
-      },
-    },
-
-    {
-      type: "comparison",
-      heading: "Head-to-Head Comparison",
-      columns: ["Factor", "Bhurban", "Nathia Gali"],
-      rows: [
-        { feature: "Distance from Islamabad", a: "47km (about 1h 20m)", b: "75km (1h 15m)" },
-        { feature: "Elevation", a: "6,800 feet", b: "8,000 feet" },
-        { feature: "Premium accommodation", a: "Himalaya Villas (private estate) + PC Hotel", b: "TDCP guesthouses — no private estate" },
-        { feature: "Quietness", a: "Moderate (more developed)", b: "Very quiet — more remote feel" },
-        { feature: "Miranjani summit access", a: "Via Nathia Gali (45 min drive)", b: "Directly accessible — trail starts in town" },
-        { feature: "Pipeline Track access", a: "40 min drive to Ayubia start", b: "End point of Pipeline Track" },
-        { feature: "Best for trekkers", a: "Base for Ayubia day trip", b: "Direct trail access without transport" },
-        { feature: "Best for families", a: "Yes — private garden, ground floor access", b: "Guesthouses only — less family-appropriate" },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "The Accommodation Gap",
-      paragraphs: [
-        "The definitive factor in the Bhurban vs Nathia Gali decision is accommodation. Nathia Gali's resort accommodation consists primarily of TDCP huts and small private guesthouses — functional, sometimes characterful, but without the private villa estate model that Himalaya Villas provides. There is no Nathia Gali equivalent of the Rakaposhi Villa, or the cedar garden fire pit, or the Himalaya Luxury Villa with its private gardens.",
-        "For guests who prioritise accommodation quality, this gap is decisive. For guests who specifically want to base at the closest possible point to the Miranjani trail and are comfortable in guesthouse accommodation, Nathia Gali makes logistical sense.",
-      ],
-      image: {
-        src: article277Villa,
-        alt: "The Accommodation Gap",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Recommended Strategy — Bhurban Base with Nathia Gali Day Trip",
-      paragraphs: [
-        "For most visitors, the optimal strategy is to stay at Himalaya Villas in Bhurban and drive to Nathia Gali for the day (45 minutes). The Pipeline Track ends at Nathia Gali; the Governor's House loop walk and the Miranjani approach are accessible. Return to Bhurban for the evening at the private estate. You get both locations without the accommodation compromise.",
-      ],
-      image: {
-        src: article277View,
-        alt: "The Recommended Strategy",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Are there any luxury resorts at Nathia Gali?",
-          a: "Nathia Gali currently has no luxury resort or private villa estate accommodation equivalent to Himalaya Villas Bhurban. The TDCP huts and private guesthouses are the primary options. PC Hotel Bhurban (0.5km from Himalaya Villas in Bhurban) is the nearest international chain hotel to the Nathia Gali area.",
-        },
-        {
-          q: "How long does it take to drive from Bhurban to Nathia Gali?",
-          a: "30km, approximately 45 minutes via the Galyat road through Ghora Gali, Changla Gali, and Ayubia.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book the Bhurban Base for Your Galyat Exploration ",
-      text: "Contact us to book your Galyat base.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/nathia-gali-day-trip-from-bhurban", label: "Nathia Gali day trip guide" },
-        { href: "/bhurban-murree-complete-guide", label: "Full Bhurban guide" },
-        { href: "/ayubia-national-park-from-bhurban", label: "Pipeline Track" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 278 - PC Bhurban Charges Per Night — What You Pay and the Private Villa Alternative
@@ -32493,7 +30340,6 @@ export const article279: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/affordable-villa-bhurban", label: "Most affordable villa options" },
         { href: "/booking-villa-bhurban-faq", label: "Booking process FAQ" },
         { href: "/villas", label: "Browse villas" },
       ],
@@ -33033,7 +30879,6 @@ export const article285: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-local-tips", label: "Local insider tips" },
-        { href: "/hotels-in-bhurban", label: "Key facts reference" },
         { href: "/bhurban-murree-complete-guide", label: "Full destination guide" },
         { href: "/villas", label: "Browse villas for your next visit" },
       ],
@@ -33141,7 +30986,6 @@ export const article286: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/bhurban-for-lahore-families", label: "Lahore to Bhurban guide" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -33648,7 +31492,6 @@ export const article292: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/bhurban-for-lahore-families", label: "Lahore to Bhurban guide" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -33984,143 +31827,6 @@ export const article295: Article = {
 // ARTICLE 296 - Hotel One Bhurban Murree — Honest Review and Private Villa Alternative
 // ============================================
 
-export const article296: Article = {
-  slug: "hotel-one-bhurban-murree",
-  title: "Hotel One Bhurban Murree — Honest Review and Private Villa Alternative",
-  metaDescription:
-    "hotel one bhurban murree, hotel one bhurban, hotel one murree bhurban, hotel one bhurban rates",
-  keywords:
-    "hotel one bhurban murree, hotel one bhurban, hotel one murree bhurban, hotel one bhurban rates",
-  eyebrow: "Template C — Competitor Intercept | Cluster 1: Hotels",
-  h1: "Hotel One Bhurban Murree — Honest Review and Private Villa Alternative",
-  heroTagline:
-    "Hotel One Bhurban is a mid-scale hotel brand (a Hashoo Group property, same parent company as Pearl Continental) located in Bhurban, Murree Hills. It offers budget-friendly hotel accommodation at a lower price point than PC Hotel Bhurban next door — positioning itself as the accessible alternative within the same estate. For guests seeking a private villa estate rather than a hotel room, Himalaya Villas and Resort (PKR 60,000–99,000/villa/night) offers a completely different accommodation model 0.5km from Hotel One Bhurban.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is Hotel One Bhurban Murree?",
-      answer:
-        "Hotel One Bhurban is a mid-scale hotel brand (a Hashoo Group property, same parent company as Pearl Continental) located in Bhurban, Murree Hills. It offers budget-friendly hotel accommodation at a lower price point than PC Hotel Bhurban next door — positioning itself as the accessible alternative within the same estate. For guests seeking a private villa estate rather than a hotel room, Himalaya Villas and Resort (PKR 60,000–99,000/villa/night) offers a completely different accommodation model 0.5km from Hotel One Bhurban.",
-    },
-
-    {
-      type: "section",
-      heading: "Hotel One Bhurban Murree — What to Know, and the Private Villa Alternative",
-      paragraphs: [
-        "Guests searching 'hotel one bhurban murree' are typically exploring the full range of Bhurban accommodation — from the premium PC Hotel to the mid-scale Hotel One, and everything in between. This page maps that full range and helps you identify which accommodation model fits your group.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Hotel One Bhurban",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Hotel One Bhurban — What It Offers",
-      paragraphs: [
-        "Hotel One Bhurban is a Hashoo Group property positioned as the value-tier option within the Bhurban hospitality market. It sits near PC Hotel Bhurban on the same ridge, giving guests access to the Bhurban elevation and proximity to Patriata Chairlift without the premium PC Hotel price tag.",
-        "For budget-conscious solo travellers or couples who want hotel infrastructure (front desk, daily housekeeping, hotel dining) at a moderate rate, Hotel One Bhurban serves this market well. Published rates vary — check hotelsone.com.pk directly for current availability.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Hotel One Bhurban — What It Offers",
-      },
-    },
-
-    {
-      type: "comparison",
-      heading: "The Three-Tier Bhurban Accommodation Market",
-      columns: ["Tier", "Property", "Model", "Best For"],
-      rows: [
-        {
-          feature: "Premium Private",
-          a: "Himalaya Villas and Resort",
-          b: "Private villa estate",
-          c: "Families, groups, events, couples wanting private outdoor space",
-        },
-        {
-          feature: "Premium Hotel",
-          a: "PC Hotel Bhurban (Marriott)",
-          b: "162-room 5-star hotel",
-          c: "Business travellers, Bonvoy members, solo guests wanting full hotel services",
-        },
-        {
-          feature: "Mid-Scale Hotel",
-          a: "Hotel One Bhurban",
-          b: "Budget hotel rooms",
-          c: "Budget-conscious travellers, solo guests, couples on tighter budget",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "Why Families Often Choose Himalaya Villas Over Hotel One",
-      paragraphs: [
-        "The per-person economics shift decisively for families and groups. A family of 6 at Hotel One Bhurban needs at minimum 2-3 hotel rooms — still a shared-building experience with no private outdoor space. At Himalaya Villas, the same family books the Rakaposhi Villa (5 executive rooms, PKR 70,000/night) and receives a whole private villa, in-villa dining, and no other guests on their outdoor spaces.",
-        "Private gardens: the Himalaya Luxury Villa (4 bedrooms, PKR 99,000/night) has private gardens for families with young children — Hotel One has no equivalent",
-        "In-villa dining at your schedule: no restaurant queue, no children waiting for food",
-        "Per-person rate for 8: Rakaposhi Villa at PKR 70,000 = PKR 8,750 per person per night — one private villa instead of 3 separate hotel rooms",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Why Families Choose Himalaya Villas",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "When Hotel One Is the Right Choice",
-      paragraphs: [
-        "Solo traveller or couple on a budget who specifically needs hotel-style services and a low per-room rate",
-        "Business traveller seeking the most economical Bhurban option with no group dynamics to manage",
-        "First-time Bhurban visitor wanting to explore before committing to the premium estate experience",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "When Hotel One Is the Right Choice",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is Hotel One Bhurban cheaper than PC Hotel?",
-          a: "Yes — Hotel One is positioned as the budget-tier option within the same Hashoo Group portfolio. PC Hotel Bhurban is the full 5-star product; Hotel One is the accessible mid-scale alternative. Rates should be confirmed directly at hotelsone.com.pk as they fluctuate seasonally.",
-        },
-        {
-          q: "How far is Hotel One Bhurban from Himalaya Villas?",
-          a: "Both properties are in Bhurban, approximately 0.5km from each other on the same ridge. The Patriata Chairlift is equidistant from both at approximately 3km.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book a Private Villa Instead ",
-      text: "Contact us to book your private villa.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/bhurban-private-estate-vs-pc-hotel", label: "PC Hotel vs Himalaya Villas" },
-        { href: "/affordable-villa-bhurban", label: "Most affordable villa option" },
-        { href: "/villas", label: "Browse all Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 297 - Chinar Bhurban — The Golf Estate and What Lies Beyond It
@@ -34597,135 +32303,6 @@ export const article299: Article = {
 // ARTICLE 301 - Opulent Hotel Bhurban — What It Is and the Private Estate Above It
 // ============================================
 
-export const article301: Article = {
-  slug: "opulent-hotel-bhurban",
-  title: "Opulent Hotel Bhurban — What It Is and the Private Estate Above It",
-  metaDescription:
-    "opulent hotel bhurban, opulent bhurban, opulent bhurban murree, opulent hotel bhurban murree",
-  keywords:
-    "opulent hotel bhurban, opulent bhurban, opulent bhurban murree, opulent hotel bhurban murree",
-  eyebrow: "Template C — Competitor Intercept | Cluster 1: Hotels",
-  h1: "Opulent Hotel Bhurban — What It Is and the Private Estate Above It",
-  heroTagline:
-    "Opulent Hotel Bhurban is a boutique hotel property in the Bhurban area. It is an independent hotel offering accommodation at a different price point and character than the major chain properties (PC Hotel, Hotel One). For guests considering Opulent Hotel Bhurban, the comparison point is: Himalaya Villas and Resort offers a private villa estate model (PKR 60,000–99,000/villa/night) that is structurally different from any hotel accommodation — private villas in cedar forest, not a shared hotel building.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is Opulent Hotel Bhurban?",
-      answer:
-        "Opulent Hotel Bhurban is a boutique hotel property in the Bhurban area. It is an independent hotel offering accommodation at a different price point and character than the major chain properties (PC Hotel, Hotel One). For guests considering Opulent Hotel Bhurban, the comparison point is: Himalaya Villas and Resort offers a private villa estate model (PKR 60,000–99,000/villa/night) that is structurally different from any hotel accommodation — private villas in cedar forest, not a shared hotel building.",
-    },
-
-    {
-      type: "section",
-      heading: "Opulent Hotel Bhurban — What It Is and the Private Estate Alternative",
-      paragraphs: [
-        "Opulent Hotel Bhurban appears in search results for Bhurban accommodation and attracts guests looking for a boutique or independent hotel alternative to the Hashoo Group properties (PC Hotel, Hotel One). This page maps the full Bhurban accommodation picture so you can make an informed comparison.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Opulent Hotel Bhurban",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Boutique Hotel vs Private Villa Question",
-      paragraphs: [
-        "Guests drawn to Opulent Hotel Bhurban are often attracted by the idea of a more intimate, less corporate accommodation experience than the large chain hotels. The boutique hotel model — fewer rooms, more personal service — is a legitimate and appealing category.",
-        "Himalaya Villas and Resort represents the next step above boutique: not a smaller hotel, but a fundamentally different model. No shared hotel building. No other guests on your villa's private terrace. 22 rooms across 3 villas, 3 apartments and a separate apartment in an estate.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Boutique Hotel vs Private Villa",
-      },
-    },
-
-    {
-      type: "comparison",
-      heading: "Full Bhurban Accommodation Comparison",
-      columns: ["Property", "Type", "Shared Areas", "Rate Range"],
-      rows: [
-        {
-          feature: "Himalaya Villas and Resort",
-          a: "Private villa estate",
-          b: "None — exclusive use per villa",
-          c: "PKR 60,000–99,000/villa/night",
-        },
-        {
-          feature: "PC Hotel Bhurban",
-          a: "5-star hotel chain",
-          b: "Full hotel public areas",
-          c: "Varies by room and season — check with the hotel",
-        },
-        {
-          feature: "Hotel One Bhurban",
-          a: "Mid-scale hotel chain",
-          b: "Full hotel public areas",
-          c: "Confirm at hotelsone.com.pk",
-        },
-        {
-          feature: "Opulent Hotel Bhurban",
-          a: "Independent boutique hotel",
-          b: "Hotel common areas",
-          c: "Confirm directly",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "What 'Private' Actually Means at Himalaya Villas",
-      paragraphs: [
-        "The private villa estate model at Himalaya Villas is not a marketing term — it is a structural fact. Each villa occupies its own building on the estate. The terrace belongs to your villa alone. Multiple groups and families can stay at the same time, each in its own villa. Your outdoor spaces are not visible from or accessible to other villas. This is the structural difference that no hotel — boutique or otherwise — can replicate.",
-        "The Himalaya Luxury Villa's private gardens: yours alone — not a shared rooftop or hotel lawn",
-        "The Rakaposhi Villa booked whole: 5 executive rooms for one group, not a hotel corridor",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "What 'Private' Actually Means",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "How does Opulent Hotel Bhurban compare to Himalaya Villas?",
-          a: "Opulent Hotel Bhurban is a boutique hotel — shared building, private rooms. Himalaya Villas is a private villa estate — villas, not hotel rooms, with multiple groups and families staying at the same time. For couples and families who want genuine privacy and exclusive outdoor spaces, the villa model is the clear upgrade regardless of individual room quality at either property.",
-        },
-        {
-          q: "What is the best boutique stay in Bhurban?",
-          a: "The closest experience to a luxury boutique in Bhurban is Himalaya Villas — not technically a boutique hotel but a private villa estate with 22 rooms across 3 villas, 3 apartments and a separate apartment, personalised in-villa dining, and pre-arrival concierge service. Contact +92 304 567 9000.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book the Private Estate — Above the Boutique Hotel Category ",
-      text: "Contact us to book your private estate stay.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/hotels-in-bhurban-murree", label: "Full Bhurban hotel comparison" },
-        { href: "/bhurban-private-estate-vs-pc-hotel", label: "PC Hotel vs Himalaya Villas" },
-        { href: "/villas", label: "Browse all Himalaya Villas" },
-        { href: "/booking-villa-bhurban-faq", label: "Booking FAQ" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 302 - Murree PC Bhurban Rates — What They Cost and What the Villa Costs
@@ -35825,7 +33402,6 @@ export const article310: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-murree-complete-guide", label: "Complete Bhurban guide" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -35916,7 +33492,6 @@ export const article311: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/in-villa-dining-bhurban", label: "Full in-villa dining guide" },
         { href: "/galyat-produce-murree-hills", label: "Local produce guide" },
         { href: "/villas", label: "Browse villa options" },
       ],
@@ -35928,87 +33503,6 @@ export const article311: Article = {
 // GUEST POST 312 - Bhurban Real Estate and the Mountain Tourism Economy — Why the Private Estate Model Wins
 // ============================================
 
-export const article312: Article = {
-  slug: "bhurban-real-estate-private-estate-model",
-  title: "Bhurban Real Estate and the Mountain Tourism Economy — Why the Private Estate Model Wins",
-  metaDescription:
-    "bhurban real estate, private estate model pakistan, mountain property investment, bhurban tourism economy, villa estate investment",
-  keywords:
-    "bhurban real estate, private estate model pakistan, mountain property investment, bhurban tourism economy, villa estate investment",
-  eyebrow: "Guest Post | Pakistan Real Estate / Property Investment | ~950w",
-  h1: "Bhurban Real Estate and the Mountain Tourism Economy — Why the Private Estate Model Wins",
-  heroTagline:
-    "Pakistan's mountain real estate market has followed a predictable pattern over the past two decades: apartment towers on the Bhurban road, gated housing schemes on the Murree ridge, weekend retreat developments in the Galyat — all built on the assumption that the domestic demand for mountain property is primarily residential/investment rather than tourism hospitality. Himalaya Villas and Resort in Bhurban is the commercial counter-argument: a private villa estate operating on tourism hospitality terms, generating PKR 27,000-99,000 per room or villa per night, with 22 rooms across 3 villas, 3 apartments and a separate apartment in a cedar forest at 6,800 feet.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Why does the private estate tourism model outperform residential real estate in Bhurban?",
-      answer:
-        "A premium Bhurban apartment (2 bedrooms, cedar forest location, 1,200 sq ft) sold as residential property generates only modest monthly rental income. The same land footprint as a Himalaya Villas private villa generates PKR 60,000-99,000 per night in tourism revenue. The hospitality model generates several times the revenue from the same land. The commercial success of Himalaya Villas proves the HNW domestic market will pay PKR 60,000-99,000/night for a private cedar forest villa. The developers who build the Nathia Gali equivalent will be entering a market whose demand has been demonstrated by Bhurban's performance.",
-    },
-
-    {
-      type: "section",
-      heading: "Bhurban Real Estate and the Mountain Tourism Economy — Why the Private Estate Model Wins",
-      paragraphs: [
-        "Pakistan's mountain real estate market has followed a predictable pattern over the past two decades: apartment towers on the Bhurban road, gated housing schemes on the Murree ridge, weekend retreat developments in the Galyat — all built on the assumption that the domestic demand for mountain property is primarily residential/investment rather than tourism hospitality.",
-        "Himalaya Villas and Resort in Bhurban is the commercial counter-argument: a private villa estate operating on tourism hospitality terms, generating PKR 27,000-99,000 per room or villa per night, with 22 rooms across 3 villas, 3 apartments and a separate apartment in a cedar forest at 6,800 feet. The tourism hospitality model, it turns out, generates meaningfully more revenue per square metre than the weekend apartment model.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Bhurban Real Estate",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Revenue Comparison — Tourism Hospitality vs Residential",
-      paragraphs: [
-        "A premium Bhurban apartment (2 bedrooms, cedar forest location, 1,200 sq ft) sold as residential property generates only modest monthly rental income if rented. The same land footprint as a Himalaya Villas private villa generates PKR 60,000-99,000 per night in tourism revenue. The hospitality model generates several times the revenue from the same land.",
-        "The trade-off: hospitality requires active management, staffing, and ongoing guest experience investment. The residential investment requires minimal management. But for a developer who is willing to build the hospitality infrastructure, the Bhurban mountain market's private estate revenue premium over residential is substantial.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Revenue Comparison",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "What the Himalaya Villas Model Demonstrates",
-      paragraphs: [
-        "The commercial success of Himalaya Villas is a proof of concept for the Bhurban and broader Galyat real estate development community: the HNW domestic market will pay PKR 60,000-99,000/night for a private cedar forest villa. This price point, previously untested in Pakistani mountain hospitality, has been validated by real occupancy at real prices. The market exists. The demand is there.",
-        "The developers who build the Nathia Gali equivalent of Himalaya Villas — the private estate model at 8,000 feet, 30km further along the Galyat — will be entering a market whose demand has been demonstrated by Bhurban's performance.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "What the Himalaya Villas Model Demonstrates",
-      },
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Himalaya Villas and Resort — The Bhurban Private Villa Estate Model in Practice",
-      heading: "Experience the model that works.",
-      text: "Book your private estate stay.",
-      buttonLabel: "Visit himalayavillas.com",
-      buttonHref: "https://himalayavillas.com",
-      footnote: "WhatsApp: +92 304 567 9000",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/pakistan-real-estate-bhurban-investment", label: "Real estate investment guide" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
-        { href: "/villas", label: "Browse villa options" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // GUEST POST 313 - Pakistan's Women Entrepreneurs — The Mountain Mastermind Retreat
@@ -36188,7 +33682,6 @@ export const article314: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/mountain-architecture-pakistan-private-estate", label: "Mountain architecture guide" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -37005,7 +34498,6 @@ export const article329: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-diaspora-guide", label: "Diaspora visitor guide" },
-        { href: "/affordable-villa-bhurban", label: "Affordable villa options" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -37110,7 +34602,6 @@ export const article330: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-murree-complete-guide", label: "Complete Bhurban guide" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -37487,7 +34978,6 @@ export const article335: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/in-villa-dining-bhurban", label: "In-villa dining guide" },
         { href: "/galyat-produce-murree-hills", label: "Local produce guide" },
         { href: "/villas", label: "Browse villa options" },
       ],
@@ -37625,8 +35115,6 @@ export const article338: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Eid gathering venue in Bhurban" },
-        { href: "/family-villa-bhurban-murree", label: "Full family villa guide" },
-        { href: "/bhurban-for-lahore-families", label: "Lahore family guide" },
         { href: "/villas", label: "Browse family villas" },
       ],
     },
@@ -37786,7 +35274,6 @@ export const article340: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-complete-guide", label: "Full Bhurban guide" },
-        { href: "/nathia-gali-resort-vs-bhurban", label: "Nathia Gali vs Bhurban" },
         { href: "/bhurban-murree-kids-guide", label: "Kids guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -38135,7 +35622,6 @@ export const article348: Article = {
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
         { href: "/villas", label: "Browse villa options" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
       ],
     },
   ],
@@ -39574,7 +37060,6 @@ export const article364: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/hotels-in-bhurban", label: "Full reference guide" },
         { href: "/murree-bhurban-complete-guide", label: "Complete guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -40206,7 +37691,6 @@ export const article375: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/halal-travel-pakistan-mountain-estates", label: "Halal travel guide" },
-        { href: "/family-villa-bhurban-murree", label: "Family villa guide" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -40491,7 +37975,6 @@ export const article377: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/hotels-in-bhurban", label: "Key facts reference" },
         { href: "/murree-bhurban-faq", label: "Full FAQ" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -40990,7 +38473,6 @@ export const article386: Article = {
       items: [
         { href: "/events/milestone-birthdays", label: "Birthday venue in Murree" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -41483,7 +38965,6 @@ export const article392: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-murree-complete-guide", label: "Complete Bhurban guide" },
-        { href: "/nathia-gali-resort-vs-bhurban", label: "Nathia Gali vs Bhurban" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -41761,215 +39242,7 @@ export const article395: Article = {
 };
 
 /// ============================================
-// ARTICLE 396 - Murree Temperature — The Month-by-Month Complete Weather Guide
-// ============================================
-export const article396: Article = {
-  slug: "murree-temperature-guide",
-  title: "Murree Temperature — The Month-by-Month Complete Weather Guide",
-  metaDescription:
-    "murree temperature, murree temperature today, murree temperature now, bhurban murree temperature, murree temperature right now",
-  keywords:
-    "murree temperature, murree temperature today, murree temperature now, bhurban murree temperature, murree temperature right now",
-  eyebrow: "Seasonal Authority | Cluster 7 | ~1,000w",
-  h1: "Murree Temperature — The Month-by-Month Complete Weather Guide",
-  heroTagline:
-    "January (−5 to 10°C), April (8–20°C), July (15–25°C), October (5–18°C). Bhurban runs 1–2°C cooler than Murree town.",
-  heroImage: article396Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is the temperature in Murree right now?",
-      answer:
-        "Murree temperature varies significantly by season: January (−5 to 10°C), April (8–20°C), July (15–25°C), October (5–18°C). For live current temperature: check Google Search ('Murree weather'), pmd.gov.pk, or AccuWeather for real-time readings. Bhurban, 11km from Murree Mall Road and 500 feet higher, runs approximately 1–2°C cooler than Murree town at all times. The Himalaya Villas estate at 6,800 feet is always the coolest point in the Murree hills area.",
-    },
-    {
-      type: "section",
-      heading: "Murree temperature is the most-searched weather query in Pakistan's domestic tourism market",
-      paragraphs: [
-        "14,800 monthly searches for the term and its variants. Visitors planning trips, checking conditions before departure, or monitoring the snowfall window all converge on this single query. This page is the definitive guide to Murree and Bhurban temperature — by month, by season, and by what the temperature means for your visit.",
-      ],
-      image: {
-        src: article396View,
-        alt: "Murree Temperature Guide",
-      },
-    },
-    {
-      type: "comparison",
-      heading: "Murree and Bhurban Temperature — Month by Month",
-      columns: ["Month", "Murree Town (avg)", "Bhurban (avg)", "Overnight Low", "What It Feels Like"],
-      rows: [
-        {
-          feature: "January",
-          a: "-2 to 8°C",
-          b: "-3 to 6°C",
-          c: "-5 to -1°C",
-          d: "Winter cold. Snow possible and likely in the last 2 weeks. Fire pit essential.",
-        },
-        {
-          feature: "February",
-          a: "0 to 10°C",
-          b: "-1 to 8°C",
-          c: "-4 to 2°C",
-          d: "Late winter. Snow still possible early February. The cedar forest in bare-branch stillness.",
-        },
-        {
-          feature: "March",
-          a: "6 to 16°C",
-          b: "4 to 14°C",
-          c: "2 to 7°C",
-          d: "Early spring. Forest floor begins reawakening. First wildflowers on cedar path edges.",
-        },
-        {
-          feature: "April",
-          a: "10 to 20°C",
-          b: "8 to 18°C",
-          c: "5 to 11°C",
-          d: "Spring. Rhododendron at Ayubia weeks 2–4. The most underrated month.",
-        },
-        {
-          feature: "May",
-          a: "14 to 24°C",
-          b: "12 to 22°C",
-          c: "8 to 14°C",
-          d: "Late spring. Pre-summer pleasant. Easy availability. Green forest.",
-        },
-        {
-          feature: "June",
-          a: "17 to 26°C",
-          b: "15 to 24°C",
-          c: "11 to 16°C",
-          d: "Early summer. Comfortable. Islamabad already 38°C. The temperature escape begins.",
-        },
-        {
-          feature: "July",
-          a: "18 to 26°C",
-          b: "16 to 24°C",
-          c: "12 to 17°C",
-          d: "Peak summer. Monsoon afternoons (2–5pm rain most days). 20°C vs Islamabad 42°C.",
-        },
-        {
-          feature: "August",
-          a: "17 to 25°C",
-          b: "15 to 23°C",
-          c: "12 to 16°C",
-          d: "Monsoon continuing. Same pattern as July. Maximum green saturation.",
-        },
-        {
-          feature: "September",
-          a: "14 to 23°C",
-          b: "12 to 21°C",
-          c: "9 to 14°C",
-          d: "Post-monsoon. Green with clarity. Underrated — fewer crowds, excellent conditions.",
-        },
-        {
-          feature: "October",
-          a: "8 to 19°C",
-          b: "6 to 17°C",
-          c: "4 to 10°C",
-          d: "Autumn. The finest month. Amber colour against evergreen cedar. Fire pit season begins.",
-        },
-        {
-          feature: "November",
-          a: "4 to 13°C",
-          b: "2 to 11°C",
-          c: "0 to 5°C",
-          d: "Late autumn. Quiet. Bare-branch forest architecture visible. Very few visitors.",
-        },
-        {
-          feature: "December",
-          a: "0 to 10°C",
-          b: "-1 to 8°C",
-          c: "-3 to 3°C",
-          d: "Early December: quiet and cold. Late December: holiday spike. Snowfall possible from mid-month.",
-        },
-      ],
-    },
-    {
-      type: "section",
-      heading: "The Bhurban Temperature Advantage",
-      paragraphs: [
-        "Bhurban sits at 6,800 feet — approximately 500 feet higher than Murree Mall Road. The temperature difference is approximately 1–2°C at all times. This seems small but is perceptible on August afternoons (Murree at 27°C vs Bhurban at 25°C) and on January nights (Murree at 0°C vs Bhurban at -2°C). The specific Himalaya Villas estate, embedded in the forest rather than on the open ridge, also benefits from the forest microclimate — cooler in summer afternoons, slightly more sheltered in winter winds.",
-      ],
-      image: {
-        src: article396Villa,
-        alt: "Bhurban Temperature Advantage",
-      },
-    },
-    {
-      type: "section",
-      heading: "The Temperature Gap from Islamabad — Why It Matters",
-      paragraphs: [
-        "Islamabad's temperature by season: January 8–20°C, April 22–35°C, July 32–40°C, October 20–32°C. The Murree/Bhurban gap from Islamabad:",
-        "January: Islamabad 8–20°C vs Bhurban -3 to 6°C — Bhurban is 10–15°C colder. The specific cold that Islamabad residents experience nowhere else nearby.",
-        "July: Islamabad 32–40°C vs Bhurban 16–24°C — Bhurban is 16–20°C cooler. The single most significant domestic tourism driver in Pakistan.",
-        "October: Islamabad 20–32°C vs Bhurban 6–17°C — Bhurban is 15°C cooler. The pleasant mountain autumn while the plains are still hot.",
-      ],
-      image: {
-        src: article396View,
-        alt: "Temperature Gap from Islamabad",
-      },
-    },
-    {
-      type: "facts",
-      heading: "How to Check Murree Temperature Live",
-      items: [
-        {
-          label: "Google",
-          value: "search 'Murree weather' — the Google weather widget shows live temperature, 7-day forecast",
-        },
-        {
-          label: "Pakistan Meteorological Department",
-          value: "pmd.gov.pk — the official forecast for the Murree area",
-        },
-        {
-          label: "AccuWeather",
-          value: "search 'Bhurban, Pakistan' for 10-day detailed forecasts including hourly",
-        },
-        {
-          label: "Windy.com",
-          value: "wind and temperature map showing the Murree hills region in detail",
-        },
-      ],
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "What is the coldest month in Murree?",
-          a: "January is Murree's coldest month — average daytime temperature 0–8°C, overnight temperature -5 to -2°C. Bhurban is 1–2°C colder than Murree Mall Road. The estate at Himalaya Villas in January requires heavy winter clothing for the outdoor fire pit experience.",
-        },
-        {
-          q: "What temperature is Murree in summer?",
-          a: "Murree and Bhurban in July–August: 15–25°C daytime, 12–17°C overnight. This represents a 15–20°C temperature escape from Islamabad's 32–40°C summer peak. The specific coolness of the cedar forest in the morning (12–15°C at 6am in July) is the experience that most first-time summer visitors describe as a revelation.",
-        },
-        {
-          q: "What clothes should I pack for Murree?",
-          a: "January: heavy down jacket, thermals, waterproof boots, wool socks. April/October: mid-layer fleece, light jacket, comfortable walking shoes. July–August: light summer clothes for day activities, a fleece for evenings (it drops to 12–15°C after the monsoon rain clears at 5pm).",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book Your Temperature Escape at Bhurban ",
-      text: "Contact us to book your stay.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/best-time-to-visit-murree", label: "Full seasonal guide" },
-        { href: "/murree-weather", label: "Snowfall tracker" },
-        { href: "/bhurban-summer-activities", label: "Summer activity guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
+
 
 // ============================================
 // ARTICLE 397 - Murree Snowfall — The Complete Guide to When, How Much, and What to Do
@@ -42119,9 +39392,7 @@ export const article397: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-temperature-guide", label: "Full temperature guide" },
         { href: "/bhurban-snowfall-booking-guide", label: "Snowfall booking strategy" },
-        { href: "/murree-weather", label: "2026 snowfall tracker" },
         { href: "/villas", label: "Browse winter villas" },
       ],
     },
@@ -42425,220 +39696,6 @@ export const article399: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 400 - Grand Taj Hotel Murree — Guide and the Bhurban Alternative
-// ============================================
-export const article400: Article = {
-  slug: "grand-taj-hotel-murree-alternative",
-  title: "Grand Taj Hotel Murree — Guide and the Bhurban Alternative",
-  metaDescription:
-    "grand taj hotel murree, grand taj murree, taj hotel murree grand",
-  keywords:
-    "grand taj hotel murree, grand taj murree, taj hotel murree grand",
-  eyebrow: "Competitor Intercept | Cluster 1 | ~800w",
-  h1: "Grand Taj Hotel Murree — What to Know and the Bhurban Private Villa Alternative",
-  heroTagline:
-    "Grand Taj Hotel Murree draws 2,900 monthly searches. Private villa estate alternative: PKR 60,000–99,000/villa.",
-  heroImage: article400Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is Grand Taj Hotel Murree?",
-      answer:
-        "Grand Taj Hotel Murree is a hotel property in the Murree hills market. For guests considering Grand Taj who want exclusive private outdoor space, cedar forest setting, and in-villa dining, Himalaya Villas and Resort in Bhurban (11km from Murree, 20 min) is the private estate alternative — PKR 60,000–99,000/villa/night. WhatsApp +92 304 567 9000.",
-    },
-    {
-      type: "section",
-      heading: "Grand Taj Hotel Murree draws 2,900 monthly searches",
-      paragraphs: [
-        "Significant awareness in the Pakistani tourism market. Guests searching for Grand Taj are in the Murree hills accommodation market and deserve to know both what Grand Taj offers and what the private villa estate alternative provides.",
-      ],
-      image: {
-        src: article400View,
-        alt: "Grand Taj Hotel Murree",
-      },
-    },
-    {
-      type: "section",
-      heading: "Hotel vs Private Villa — The Key Difference",
-      paragraphs: [
-        "Grand Taj Hotel Murree, like all Murree hotel properties, operates on the shared-building hotel model: guests rent rooms within a building shared with all other guests, use common outdoor areas, and dine in the hotel restaurant. Himalaya Villas and Resort is structurally different: a private villa estate where multiple groups and families can stay at the same time, each in its own villa with private outdoor space.",
-        "The difference for families: a family of 6 at Grand Taj Murree needs 2-3 rooms. The same family at Himalaya Villas books the 2-bedroom Himalaya Apartment (PKR 60,000) or the Rakaposhi Villa (5 executive rooms, PKR 70,000) and receives a private unit — often at comparable or lower total cost.",
-        "The difference for couples: a couple at Grand Taj has a hotel room. A couple in the Himalaya Villas Luxury Suite (PKR 35,000/night, breakfast for two included) has a private estate around them.",
-        "The difference for events: Grand Taj's shared venues cannot replicate the private cedar garden estate for a birthday celebration, anniversary dinner, or small Nikah ceremony.",
-      ],
-      image: {
-        src: article400Villa,
-        alt: "Hotel vs Private Villa",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is Grand Taj Hotel in Bhurban or Murree?",
-          a: "Check the hotel's Booking.com listing or website for the current address. Himalaya Villas is in Bhurban (Mohra Iswal, Bhurban, 47190) — 11km from Murree Mall Road.",
-        },
-        {
-          q: "What are Grand Taj Hotel Murree rates?",
-          a: "For current Grand Taj Murree rates, check Booking.com directly. Himalaya Villas villa rates: PKR 60,000–99,000/villa/night  for availability.",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book the Private Estate Alternative ",
-      text: "Contact us to book your stay.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/movenpick-murree-alternative", label: "Mövenpick comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
-
-// ============================================
-// ARTICLE 401 - Nathia Gali Resort — Complete Guide and Bhurban Alternative
-// ============================================
-export const article401: Article = {
-  slug: "nathia-gali-resort-guide",
-  title: "Nathia Gali Resort — Complete Guide and Bhurban Alternative",
-  metaDescription:
-    "nathia gali resort, nathia gali hotel, nathia gali accommodation, nathia gali vs bhurban stay",
-  keywords:
-    "nathia gali resort, nathia gali hotel, nathia gali accommodation, nathia gali vs bhurban stay",
-  eyebrow: "Destination Authority | Cluster 8 | ~1,000w",
-  h1: "Nathia Gali Resort — The Complete Accommodation and Visitor Guide",
-  heroTagline:
-    "Nathia Gali draws 2,400 monthly searches. Mostly guesthouses. Bhurban: private villas 30km away.",
-  heroImage: article401Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What accommodation options are there at Nathia Gali?",
-      answer:
-        "Nathia Gali's accommodation market: primarily guesthouses and small hotels, the Governor's House (official accommodation, not publicly bookable), and various private homes available for short-term rental on Airbnb. Nathia Gali does not have a private villa estate equivalent to Himalaya Villas in Bhurban. For the premium private estate experience near Nathia Gali, Himalaya Villas in Bhurban (30km from Nathia Gali, 45 minutes) is the specific answer.",
-    },
-    {
-      type: "section",
-      heading: "Nathia Gali draws 2,400 monthly searches for its accommodation",
-      paragraphs: [
-        "Reflecting growing interest in the Galyat's quieter, higher-elevation alternative to Bhurban and Murree Mall Road. At 8,000 feet, Nathia Gali is the highest permanently inhabited settlement on the Galyat ridge, and its character is notably different from the busier Murree and Bhurban areas.",
-      ],
-      image: {
-        src: article401View,
-        alt: "Nathia Gali Resort",
-      },
-    },
-    {
-      type: "comparison",
-      heading: "Nathia Gali — What Makes It Different from Bhurban",
-      columns: ["Factor", "Nathia Gali", "Bhurban"],
-      rows: [
-        {
-          feature: "Elevation",
-          a: "~8,000 feet",
-          b: "~6,800 feet",
-        },
-        {
-          feature: "Character",
-          a: "Small, quiet hill town",
-          b: "More developed, hotel infrastructure",
-        },
-        {
-          feature: "Accommodation",
-          a: "Guesthouses, small hotels",
-          b: "Himalaya Villas (private villa estate) + PC Hotel + Hotel One",
-        },
-        {
-          feature: "Activities",
-          a: "Pipeline Track start, Governor's House, forest walks",
-          b: "Patriata Chairlift, Ayubia 40min, estate walks",
-        },
-        {
-          feature: "Distance from Islamabad",
-          a: "75km, 1h 15min",
-          b: "47km, 45min",
-        },
-        {
-          feature: "Crowd level (peak season)",
-          a: "Lower than Bhurban and Murree",
-          b: "Higher (more infrastructure = more visitors)",
-        },
-        {
-          feature: "Best for",
-          a: "Hikers, guesthouse-comfortable visitors wanting the quietest setting",
-          b: "Families, groups wanting premium accommodation and full activities",
-        },
-      ],
-    },
-    {
-      type: "section",
-      heading: "Nathia Gali Accommodation — What Actually Exists",
-      paragraphs: [
-        "Guesthouses: Nathia Gali's guesthouse market is the primary accommodation type — private homes and small hotels offering rooms at a range of rates. Quality varies significantly. Search Airbnb and Booking.com for 'Nathia Gali' for current listings and reviews.",
-        "Governor's House, Nathia Gali: The Governor of KPK's official summer residence in Nathia Gali is a historic colonial building set in the Galyat forest. Its grounds are occasionally accessible to the public on specific open days — confirm current access with the Governor's Secretariat. The Governor's House is not a commercial accommodation option.",
-        "Private Rentals: A number of private properties in Nathia Gali are listed on Airbnb as short-term rentals. These vary from basic farmhouses to more comfortable private homes. Search Airbnb for 'Nathia Gali' — filter by dates, review carefully before booking.",
-      ],
-      image: {
-        src: article401Villa,
-        alt: "Nathia Gali Accommodation",
-      },
-    },
-    {
-      type: "section",
-      heading: "The Bhurban Base for Nathia Gali Visits",
-      paragraphs: [
-        "Most visitors who want to experience Nathia Gali without staying in a guesthouse use Himalaya Villas in Bhurban as their base (30km from Nathia Gali, 45-minute drive) and visit Nathia Gali as a day trip. This configuration combines premium private villa accommodation with access to Nathia Gali's specific attractions — the Governor's House grounds, the Galyat trout streams, the Pipeline Track start, and the specific quiet of the higher-elevation forest.",
-      ],
-      image: {
-        src: article401View,
-        alt: "Bhurban Base for Nathia Gali",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is Nathia Gali better than Bhurban for a family trip?",
-          a: "Bhurban is generally better for families: Himalaya Villas' family units (including the Himalaya Luxury Villa with private gardens), the Patriata Chairlift 3km away, and the Ayubia Pipeline Track accessible in 40 minutes. Nathia Gali is appropriate for families with older children who are comfortable in guesthouses and want the quieter, higher-elevation experience.",
-        },
-        {
-          q: "What is the temperature difference between Nathia Gali and Bhurban?",
-          a: "Nathia Gali at 8,000 feet is typically 1–3°C cooler than Bhurban at 6,800 feet. In summer this is a meaningful additional cooling; in winter it means Nathia Gali receives snowfall earlier and more frequently than Bhurban.",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "How to Book",
-      heading: "Book Bhurban as Your Nathia Gali-Area Base ",
-      text: "Contact us to book your stay.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/bhurban-vs-naran-comparison", label: "Naran comparison" },
-        { href: "/bhurban-galyat-comparison", label: "Galyat comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 402 - Metropole Hotel Murree — Guide and the Private Villa Alternative
@@ -43841,7 +40898,6 @@ export const article416: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-snowfall-guide", label: "Snowfall complete guide" },
-        { href: "/murree-temperature-guide", label: "Temperature guide" },
         { href: "/villas", label: "Browse winter villas" },
       ],
     },
@@ -43979,7 +41035,6 @@ export const article417: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-october-activities", label: "October activity guide" },
-        { href: "/murree-temperature-guide", label: "Temperature guide" },
         { href: "/villas", label: "Browse October availability" },
       ],
     },
@@ -44094,7 +41149,6 @@ export const article419: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-temperature-guide", label: "Temperature guide" },
         { href: "/bhurban-summer-activities", label: "Summer activity guide" },
         { href: "/bhurban-monsoon-guide", label: "Monsoon guide" },
         { href: "/villas", label: "Browse July availability" },
@@ -44103,101 +41157,6 @@ export const article419: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 422 - Bhurban for Rawalpindi Families — The 40-Minute Mountain Weekend
-// ============================================
-export const article422: Article = {
-  slug: "bhurban-for-rawalpindi-families",
-  title: "Bhurban for Rawalpindi Families — The 40-Minute Mountain Weekend",
-  metaDescription:
-    "bhurban rawalpindi, rawalpindi to bhurban, rawalpindi bhurban family trip, bhurban from rawalpindi distance",
-  keywords:
-    "bhurban rawalpindi, rawalpindi to bhurban, rawalpindi bhurban family trip, bhurban from rawalpindi distance",
-  eyebrow: "Audience Geo | Cluster 10 | Template C — Audience Geo",
-  h1: "Bhurban for Rawalpindi Families — The 40-Minute Mountain Weekend",
-  heroTagline:
-    "Rawalpindi to Bhurban: 38km, 40 minutes via N-75. The closest accessible mountain estate from the twin cities.",
-  heroImage: article422Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "How far is Bhurban from Rawalpindi and is it worth the trip?",
-      answer:
-        "Rawalpindi to Bhurban: 38km, approximately 40 minutes via the N-75 Murree Expressway. Yes — absolutely worth the trip. For Rawalpindi families, Bhurban is the closest accessible mountain estate in Pakistan. Himalaya Villas and Resort (PKR 60,000-99,000/villa/night) is 40 minutes from Rawalpindi's main residential areas. This makes Bhurban the most accessible premium mountain destination from the twin cities.",
-    },
-    {
-      type: "section",
-      heading: "The Rawalpindi Advantage — Closer Than Islamabad",
-      paragraphs: [
-        "For Rawalpindi families, Bhurban has a geographic advantage over Islamabad families: 38km vs 47km. The mountain is closer. At 40 minutes from Pindi's main areas (Saddar, Commercial Market, Bahria Town), Bhurban is genuinely a same-evening option for spontaneous trips — though the Himalaya Villas private estate requires advance booking.",
-      ],
-      image: {
-        src: article422Villa,
-        alt: "Bhurban for Rawalpindi Families",
-      },
-    },
-    {
-      type: "section",
-      heading: "The Rawalpindi to Bhurban Route",
-      paragraphs: [
-        "Via N-75 Expressway: From Rawalpindi, take the Expressway toward Murree. The junction for Bhurban is before Murree town (well-signed). Total: 38km, 40 minutes.",
-        "Via Murree Road (old road): The older Murree Road route from Rawalpindi Cantt is scenic but significantly slower — not recommended for families with young children as the mountain road can be nauseating.",
-        "By Careem/Uber intercity: Both Careem and Uber intercity cover the Rawalpindi-to-Bhurban route. Enter Himalaya Villas, Mohra Iswal, Bhurban as the destination.",
-      ],
-      image: {
-        src: article422View,
-        alt: "Route from Rawalpindi to Bhurban",
-      },
-    },
-    {
-      type: "section",
-      heading: "Why Rawalpindi Families Keep Coming Back",
-      paragraphs: [
-        "The Rawalpindi family that discovers the private estate at Himalaya Villas tends to return. The specific combination — 40 minutes from home, private villa with private garden, children who do not want to leave the fire pit, dawn cedar forest walk that the family does together — creates the repeated mountain trip that most Rawalpindi families have not previously had access to in this format.",
-        "The Himalaya Luxury Villa (4 bedrooms, private gardens, PKR 99,000/night) is the specific Rawalpindi family villa — children playing in the private gardens, the mountain around all of it",
-        "The Thursday-evening-to-Saturday route is the optimal Rawalpindi family trip: arrive Thursday after 7pm (minimal traffic), two full days in the estate, return Saturday afternoon before the Expressway weekend return traffic builds",
-      ],
-      image: {
-        src: article422Villa,
-        alt: "Family Villa in Bhurban",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is there a toll on the Rawalpindi to Bhurban expressway?",
-          a: "The N-75 Murree Expressway has toll plazas — modest fees for standard vehicles. Check current toll rates at the plaza.",
-        },
-        {
-          q: "Which is closer to Bhurban — Rawalpindi or Islamabad?",
-          a: "Rawalpindi is slightly closer: 38km vs Islamabad's 47km. From Islamabad the drive is about 1 hour 20 minutes in normal conditions.",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "Book the Twin Cities Mountain Weekend",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Book your family stay at Himalaya Villas and Resort.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/events/eid-gatherings-family-reunions", label: "Family reunion venue near Islamabad" },
-        { href: "/bhurban-for-lahore-families", label: "Lahore family guide" },
-        { href: "/bhurban-murree-all-distances", label: "Full distance guide" },
-        { href: "/family-villa-bhurban-murree", label: "Family villa guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 423 - Murree Bhurban Itinerary — 2 Days, 3 Days, and 5 Days
@@ -44410,7 +41369,6 @@ export const article426: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/events-and-celebrations", label: "Designer retreat guide" },
-        { href: "/luxury-villa-bhurban-murree", label: "Estate overview" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -44573,7 +41531,6 @@ export const article428: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/weather-and-seasons", label: "Summer return guide" },
-        { href: "/family-villa-bhurban-murree", label: "Family villa options" },
         { href: "/villas", label: "Browse villa options" },
       ],
     },
@@ -45108,110 +42065,6 @@ export const article435: Article = {
   ],
 };
 
-
-
-
-
-// ============================================
-// ARTICLE 441 - Bhurban for Faisalabad Families — The Mountain Weekend Within Reach
-// ============================================
-export const article441: Article = {
-  slug: "bhurban-for-faisalabad-families",
-  title: "Bhurban for Faisalabad Families — The Mountain Weekend Within Reach",
-  metaDescription:
-    "bhurban from faisalabad, faisalabad to bhurban, bhurban faisalabad family trip, faisalabad bhurban weekend",
-  keywords:
-    "bhurban from faisalabad, faisalabad to bhurban, bhurban faisalabad family trip, faisalabad bhurban weekend",
-  eyebrow: "Audience Geo | Cluster 10 | ~800w",
-  h1: "Bhurban for Faisalabad Families — The Mountain Weekend Within Reach",
-  heroTagline:
-    "Faisalabad to Bhurban: 340km via the M-3 Motorway to the M-2, then N-75 Murree Expressway — approximately 4 hours 20 minutes. Yes, worth the trip for a 2-night minimum stay. Himalaya Villas and Resort (PKR 60,000-99,000/villa/night) provides the private estate at 6,800 feet that delivers the most complete temperature escape from Faisalabad's notorious summer heat (45+degrees C) to Bhurban's 18-24 degrees C in July-August.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "How do Faisalabad families get to Bhurban and is it worth the trip?",
-      answer:
-        "Faisalabad to Bhurban: 340km via the M-3 Motorway to the M-2, then N-75 Murree Expressway — approximately 4 hours 20 minutes. Yes, worth the trip for a 2-night minimum stay. Himalaya Villas and Resort (PKR 60,000-99,000/villa/night) provides the private estate at 6,800 feet that delivers the most complete temperature escape from Faisalabad's notorious summer heat (45+degrees C) to Bhurban's 18-24 degrees C in July-August.",
-    },
-
-    {
-      type: "section",
-      heading: "Bhurban for Faisalabad Families — The Mountain Weekend Within Reach",
-      paragraphs: [
-        "Faisalabad — Pakistan's third-largest city and its textile industrial capital — is the domestic city with arguably the most compelling case for the Bhurban mountain escape. The city sits in the Punjab plains at 500 feet elevation, with summer temperatures reaching 45-48 degrees C, some of the highest heat load of any major Pakistani city.",
-        "The Bhurban temperature escape for a Faisalabad family: PKR drive on Pakistan's best motorway infrastructure (M-3 to M-2 to N-75), arrive at a mountain estate at 6,800 feet in 18-24 degrees C, spend 2 nights in the private villa with the fire pit evening, and return to Faisalabad's heat with the mountain in recent memory.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Faisalabad Families at Bhurban",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Faisalabad to Bhurban Journey",
-      paragraphs: [
-        "Route: Faisalabad to Bhurban via M-3 Motorway (Faisalabad to Pindi Bhattian junction), M-2 Motorway (to Islamabad), N-75 Murree Expressway (to Bhurban junction), Bhurban approach road (7km).",
-        "Total distance: ~340km.",
-        "Total time: about 4 hours 20 minutes in normal traffic. Optimal departure: Thursday after 9pm (road at its quietest).",
-        "Road type: Motorway (M-3 + M-2) for 310km, then Expressway (N-75) for 23km, then mountain approach road for 7km. No difficult driving at any point.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Route from Faisalabad to Bhurban",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Why Faisalabad Families Are the Ideal Bhurban Visitor",
-      paragraphs: [
-        "The temperature differential: Faisalabad in July at 45 degrees C vs Bhurban at 20 degrees C = a 25-degree escape. This is the single most dramatic domestic temperature escape available to a Faisalabad family within a 4-hour drive. No other destination accessible from Faisalabad within that radius delivers a 25-degree temperature reduction.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Temperature Escape",
-      },
-    },
-
-    {
-      type: "callout-qa",
-      question: "Is the M-3 Motorway safe for night driving to Bhurban?",
-      answer:
-        "Yes — Pakistan's M-3 is a well-lit motorway. Night driving (Thursday 9pm departure) is the optimal approach to avoid traffic and arrive in time for morning activities. The N-75 after the motorway junction is a mountain expressway — drive with standard mountain road caution.",
-    },
-
-    {
-      type: "callout-qa",
-      question: "What is the best season for Faisalabad families to visit Bhurban?",
-      answer:
-        "July-August for the maximum temperature escape (45 degrees to 20 degrees C). October for the finest conditions (10-18 degrees C, autumn colour, easy booking). January for the snowfall experience.",
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book the Faisalabad Mountain Escape",
-      heading: "Himalaya Villas and Resort",
-      text: "Book Your Stay",
-      buttonLabel: "Visit himalayavillas.com",
-      buttonHref: "https://himalayavillas.com",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/bhurban-for-lahore-families", label: "Lahore family guide" },
-        { href: "/bhurban-murree-all-distances", label: "Distance guide" },
-        { href: "/bhurban-summer-activities", label: "Summer activities" },
-        { href: "/villas", label: "Browse family villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // GUEST POST 445 - Bhurban Murree Photography Spots for Instagram — The Definitive List
@@ -46977,7 +43830,6 @@ export const article476: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/nathia-gali-resort-guide", label: "Nathia Gali guide" },
         { href: "/bhurban-galyat-comparison", label: "Full Galyat comparison" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -46985,128 +43837,6 @@ export const article476: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 477 - Bhurban for Multan Visitors — The Mountain's Furthest Travellers
-// ============================================
-export const article477: Article = {
-  slug: "bhurban-from-multan",
-  title: "Bhurban for Multan Visitors — The Mountain's Furthest Travellers",
-  metaDescription:
-    "bhurban from multan, multan to bhurban, bhurban multan distance, bhurban trip from multan",
-  keywords:
-    "bhurban from multan, multan to bhurban, bhurban multan distance, bhurban trip from multan",
-  eyebrow: "Audience Geo | Cluster 10 | Template C — Audience Geo",
-  h1: "Bhurban for Multan Visitors — The Mountain's Furthest Travellers",
-  heroTagline:
-    "Multan to Bhurban: 430km, 4h45m. 25-28 degree temperature escape — the most dramatic in Pakistan. Minimum 3 nights recommended.",
-  heroImage: article477Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "How far is Multan from Bhurban and is it worth the trip?",
-      answer:
-        "Multan to Bhurban: approximately 430km via the M-4 Motorway to M-3, then M-2 Motorway to Islamabad, then N-75 Expressway to Bhurban. Total drive: approximately 5 hours 20 minutes. For Multan visitors, the minimum recommended stay is 3 nights to justify the journey. The temperature escape from Multan's 48-50 degrees C summer to Bhurban's 20 degrees C is the most dramatic domestic temperature escape available to any Pakistani city. Worth the trip: unambiguously yes for a 3+ night stay.",
-    },
-    {
-      type: "section",
-      heading: "Multan — Pakistan's Hottest Major City",
-      paragraphs: [
-        "Multan — Pakistan's hottest major city, with summer temperatures reaching 48-52 degrees C — has the most compelling case for the Bhurban mountain escape of any major Pakistani city. The 28-degree temperature reduction from Multan's summer peak to Bhurban's estate is the most dramatic domestic temperature escape accessible in Pakistan.",
-      ],
-      image: {
-        src: article477Villa,
-        alt: "Bhurban from Multan",
-      },
-    },
-    {
-      type: "section",
-      heading: "The Multan to Bhurban Route",
-      paragraphs: [
-        "Route: Multan to Bhurban via M-4 Motorway (Multan to Faisalabad area junction), M-3 (to M-2 junction), M-2 (to Islamabad interchange), N-75 Expressway (to Bhurban junction).",
-        "Total: ~430km, approximately 5 hours 20 minutes in normal traffic.",
-        "Best departure: Wednesday evening (arrive late Thursday night for a 4-night stay) or early Thursday morning (arrive by 2pm for a 3-night stay starting Thursday afternoon).",
-      ],
-      image: {
-        src: article477View,
-        alt: "Route from Multan to Bhurban",
-      },
-    },
-    {
-      type: "comparison",
-      heading: "The Multan Temperature Calculation",
-      columns: ["City", "July Average", "Bhurban July", "Temperature Escape"],
-      rows: [
-        {
-          feature: "Multan",
-          a: "45-50°C",
-          b: "18-24°C",
-          c: "25-28 degree escape — the most dramatic in Pakistan",
-        },
-        {
-          feature: "Islamabad",
-          a: "35-42°C",
-          b: "18-24°C",
-          c: "17-20 degree escape",
-        },
-        {
-          feature: "Lahore",
-          a: "38-44°C",
-          b: "18-24°C",
-          c: "20-22 degree escape",
-        },
-        {
-          feature: "Karachi",
-          a: "32-38°C",
-          b: "18-24°C",
-          c: "14-16 degree escape",
-        },
-      ],
-    },
-    {
-      type: "section",
-      heading: "The Multan Escape — A Physiological Reset",
-      paragraphs: [
-        "Multan's summer is the most extreme of Pakistan's major cities. The Bhurban estate at 20 degrees C is not just a break — it is a physiological reset that no other domestic destination within 5 hours of Multan can provide.",
-      ],
-      image: {
-        src: article477Villa,
-        alt: "Temperature Escape from Multan",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is the drive from Multan to Bhurban safe?",
-          a: "The Multan to Bhurban route is on Pakistan's best motorway network (M-4, M-3, M-2, N-75) for all but the final 7km mountain approach road. The motorway sections are well-maintained and safe. Drive the final N-75 and approach road with standard mountain road caution.",
-        },
-        {
-          q: "How many nights should Multan visitors stay at Bhurban?",
-          a: "3 nights minimum to justify the 4h45m drive. 4-5 nights optimally — this justifies the journey and allows the full Bhurban experience (dawn walks, Chairlift, Ayubia, fire pit evenings, and a proper rest day at the estate).",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "Book the Multan Escape",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Book your Multan mountain escape at Himalaya Villas and Resort.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/bhurban-murree-all-distances", label: "Distance guide" },
-        { href: "/bhurban-summer-activities", label: "Summer activities" },
-        { href: "/villas", label: "Browse family villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 478 - Murree Resort Guide — The Complete 2026 Overview
@@ -47425,8 +44155,6 @@ export const article480: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-murree-local-tips", label: "Insider tips" },
-        { href: "/hotels-in-bhurban", label: "Fire timing guide" },
-        { href: "/in-villa-dining-bhurban", label: "Outdoor dining guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -48093,7 +44821,6 @@ export const article494: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/family-villa-bhurban-murree", label: "Family villa guide" },
         { href: "/things-to-do-in-murree", label: "Children's activities" },
         { href: "/villas", label: "Browse villa options" },
       ],
@@ -48876,144 +45603,6 @@ export const article504: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 505 - Murree Temperature Today — Live Weather Reference and the Bhurban Experience
-// ============================================
-export const article505: Article = {
-  slug: "murree-temperature-today",
-  title: "Murree Temperature Today — Live Weather Reference and the Bhurban Experience",
-  metaDescription:
-    "murree temperature today, murree temperature now, murree temperature right now, today murree temperature, bhurban temperature today",
-  keywords:
-    "murree temperature today, murree temperature now, murree temperature right now, today murree temperature, bhurban temperature today",
-  eyebrow: "Seasonal Authority | Cluster 7 | Template C — Seasonal Commercial",
-  h1: "Murree Temperature Today — Live Reference and What It Means for Your Visit",
-  heroTagline:
-    "Live Murree temperature: check Google, pmd.gov.pk, or AccuWeather. Bhurban is 1-2°C cooler than Mall Road.",
-  heroImage: article505Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is Murree's temperature today?",
-      answer:
-        "For live Murree temperature right now: search 'Murree weather' on Google for the instant weather widget, or check pmd.gov.pk (Pakistan Meteorological Department), AccuWeather (search 'Murree Pakistan'), or timeanddate.com/weather/pakistan/murree. Bhurban — where Himalaya Villas is located, 11km from Murree Mall Road — runs approximately 1–2°C cooler than Murree town at any given time due to the slightly higher elevation (6,800 feet vs 7,500 feet). Himalaya Villas WhatsApp (+92 304 567 9000) can advise on current estate conditions for confirmed guests.",
-    },
-    {
-      type: "section",
-      heading: "The Temperature Search Intent",
-      paragraphs: [
-        "'Murree temperature today' and 'murree temperature now' together generate over 6,800 monthly searches — the real-time weather check query from people either currently in Murree, planning an imminent trip, or monitoring conditions for a booking decision. This page provides the live reference points and explains what the current temperature means for the Bhurban estate experience.",
-      ],
-      image: {
-        src: article505Villa,
-        alt: "Murree Temperature Today",
-      },
-    },
-    {
-      type: "facts",
-      heading: "Live Murree Temperature — Where to Check",
-      items: [
-        {
-          label: "Google",
-          value: "Type 'murree weather' in Google search — the weather card at the top shows current temperature, hourly forecast, and 7-day forecast. The fastest real-time check.",
-        },
-        {
-          label: "Pakistan Meteorological Department",
-          value: "pmd.gov.pk — the official Pakistan weather authority. The Murree/Galyat regional forecast is the most authoritative for planning decisions.",
-        },
-        {
-          label: "AccuWeather",
-          value: "Search 'Bhurban, Pakistan' at accuweather.com for the specific Bhurban estate location temperature (more precise than the Murree town weather for the Bhurban estate).",
-        },
-        {
-          label: "Windy.com",
-          value: "The mountain wind and temperature map showing the Murree-Bhurban ridge in detail — particularly useful for assessing the post-monsoon clearing windows.",
-        },
-      ],
-    },
-    {
-      type: "comparison",
-      heading: "What the Temperature Means for Your Himalaya Villas and Resort Experience",
-      columns: ["Current Temp (Murree)", "Himalaya Villas and Resort", "What It Means"],
-      rows: [
-        {
-          feature: "Below 0°C",
-          a: "-1 to -3°C",
-          b: "January winter conditions. Heavy winter clothing essential. Fire pit at maximum. Snowfall possible if cloud cover is present.",
-        },
-        {
-          feature: "0–8°C",
-          a: "−1 to 6°C",
-          b: "Classic Bhurban winter. Cedar paths frost-covered at dawn. Fire pit is the evening centrepiece. The estate at its most dramatic.",
-        },
-        {
-          feature: "8–15°C",
-          a: "6–13°C",
-          b: "Autumn or early spring conditions. Mid-layer fleece for outdoors. The finest temperature range for the dawn cedar walk — cool enough to feel genuinely mountain-cold.",
-        },
-        {
-          feature: "15–22°C",
-          a: "13–20°C",
-          b: "Transition season (April/May or September). Comfortable for all outdoor activities in light layers. The fire pit still pleasant in the evening.",
-        },
-        {
-          feature: "22–28°C",
-          a: "20–26°C",
-          b: "Peak summer conditions. Minimum 20°C temperature escape from Islamabad's heat. Monsoon afternoons likely if July–August.",
-        },
-        {
-          feature: "Above 30°C in Islamabad",
-          a: "18–25°C",
-          b: "Maximum heat escape logic — the Bhurban estate is 15–20°C cooler than Islamabad at its summer peak. The primary summer driver.",
-        },
-      ],
-    },
-    {
-      type: "section",
-      heading: "The Temperature Gap — Pakistan's Most Powerful Tourism Metric",
-      paragraphs: [
-        "The temperature gap between Islamabad and Bhurban is the single most commercially powerful metric in Pakistan's domestic mountain tourism. In July, Islamabad at 40°C and Bhurban at 20°C: the 20-degree differential is not abstract — it is the difference between the city that is physically hard to inhabit and the estate that is physically comfortable.",
-      ],
-      image: {
-        src: article505View,
-        alt: "Temperature Gap",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is Bhurban or Murree Mall Road cooler?",
-          a: "Bhurban is approximately 1–2°C cooler than Murree Mall Road due to its slightly higher elevation and the forest microclimate of the estate. The practical difference is small but perceptible on the hottest summer afternoons.",
-        },
-        {
-          q: "When is Murree hottest?",
-          a: "Murree's warmest month is July–August, with average daytime temperatures of 20–26°C. This is the 'hot' season for the mountain — but the Islamabad comparison (38–44°C at the same time) makes it feel cool. Murree never gets genuinely hot by Pakistan plains standards.",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "Check In to Himalaya Villas and Resort",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Book your private villa stay at Himalaya Villas and Resort.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/murree-temperature-guide", label: "Full temperature guide" },
-        { href: "/murree-snowfall-guide", label: "Snowfall guide" },
-        { href: "/best-time-to-visit-murree", label: "Full seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 
 // ============================================
@@ -49541,154 +46130,12 @@ export const article509: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Full PC Hotel vs HV comparison" },
-        { href: "/in-villa-dining-bhurban", label: "In-villa dining guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
 };
 
-// ============================================
-// ARTICLE 510 - Bhurban Apartments — Guide to Self-Catering Stays and the Villa Alternative
-// ============================================
-export const article510: Article = {
-  slug: "bhurban-apartments-guide",
-  title: "Bhurban Apartments — Guide to Self-Catering Stays and the Villa Alternative",
-  metaDescription:
-    "bhurban apartments, bhurban apartments for rent, bhurban hill apartments, bhurban crystal apartments, bhurban heights apartments",
-  keywords:
-    "bhurban apartments, bhurban apartments for rent, bhurban hill apartments, bhurban crystal apartments, bhurban heights apartments",
-  eyebrow: "Commercial | Cluster 1+4 | Template C — Commercial Guide",
-  h1: "Bhurban Apartments — Self-Catering Stays and the Private Villa Alternative",
-  heroTagline:
-    "Bhurban apartments: self-catering rentals. Himalaya Villas: exclusive-use private villas with in-villa dining.",
-  heroImage: article510Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Are there apartments to rent in Bhurban?",
-      answer:
-        "Yes — Bhurban has a significant apartment rental market alongside the hotels. Named apartment complexes in Bhurban include Bhurban Hill Apartments, Bhurban Crystal Apartments, Oakwood Apartments Bhurban, and various private apartment listings on Airbnb and Booking.com — check current listings for their rates. For the private villa estate experience with in-villa dining: Himalaya Villas and Resort offers 22 rooms across 3 villas, 3 apartments and a separate apartment — luxury rooms PKR 27,000/night, whole apartments from PKR 60,000 and whole villas PKR 70,000-99,000/night. WhatsApp +92 304 567 9000.",
-    },
-    {
-      type: "section",
-      heading: "The Bhurban Apartment Rental Market",
-      paragraphs: [
-        "The Bhurban apartment rental market draws 390+ monthly searches — reflecting a specific preference for self-catering accommodation in the Bhurban cedar forest, typically from families who want to cook their own food and stay for longer than a typical hotel stay.",
-      ],
-      image: {
-        src: article510Villa,
-        alt: "Bhurban Apartments",
-      },
-    },
-    {
-      type: "facts",
-      heading: "Named Bhurban Apartment Complexes",
-      items: [
-        {
-          label: "Bhurban Hill Apartments",
-          value: "One of the most-searched Bhurban apartment complexes, drawing 140+ monthly searches. Location on the Bhurban ridge; confirm current availability and contact on Airbnb or Booking.com.",
-        },
-        {
-          label: "Bhurban Crystal Apartments",
-          value: "Smaller search volume; confirm on Booking.com or Airbnb.",
-        },
-        {
-          label: "Oakwood Apartments Bhurban",
-          value: "Searchable on Google Maps for location and contact.",
-        },
-        {
-          label: "Bhurban Heights",
-          value: "Draws 210 monthly searches; confirm property type and current availability.",
-        },
-        {
-          label: "General self-catering on Airbnb",
-          value: "Search 'Bhurban Pakistan' on Airbnb for the full current listing of self-catering apartments and private homes.",
-        },
-      ],
-    },
-    {
-      type: "comparison",
-      heading: "Bhurban Apartment vs Himalaya Villas — The Key Differences",
-      columns: ["Factor", "Bhurban Self-Catering Apartment", "Himalaya Villas Private Villa"],
-      rows: [
-        {
-          feature: "Cooking",
-          a: "Self-catering kitchen",
-          b: "In-villa dining pre-arranged (no kitchen required)",
-        },
-        {
-          feature: "Rate",
-          a: "Varies — check current listings",
-          b: "PKR 60,000-99,000/villa/night",
-        },
-        {
-          feature: "Private outdoor space",
-          a: "Balcony (shared block, limited)",
-          b: "Exclusive private terrace or enclosed garden",
-        },
-        {
-          feature: "Cedar forest access",
-          a: "Depends on apartment location",
-          b: "From the estate gate — maintained paths",
-        },
-        {
-          feature: "Family of 8 suitability",
-          a: "May need 2 apartments",
-          b: "One family villa with private garden",
-        },
-        {
-          feature: "Fire pit",
-          a: "None",
-          b: "Cedar garden fire pit — included",
-        },
-      ],
-    },
-    {
-      type: "section",
-      heading: "When Bhurban Apartments Win the Value Calculation",
-      paragraphs: [
-        "For stays of 4+ nights where self-catering significantly reduces the total food cost, the apartment model can make financial sense — particularly for budget-conscious families who are comfortable cooking their own meals. A standard self-catering Bhurban apartment will usually cost less per night than the PKR 60,000/night Himalaya Villas Himalaya Apartment (2 bedrooms, breakfast for two included).",
-        "The Himalaya Villas advantage is structural: the private outdoor space (no apartment complex shares this), the in-villa dining arrangement, the cedar garden fire pit, and the estate's cedar forest path access. For the specific experience these deliver, there is no apartment equivalent.",
-      ],
-      image: {
-        src: article510View,
-        alt: "Value Calculation",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Which Bhurban apartment complex is best?",
-          a: "For current rankings and reviews of Bhurban apartment complexes, search Booking.com (filter by 'apartments' and 'Bhurban Pakistan') and sort by guest rating. Reviews from the past 12 months are the most reliable quality indicator.",
-        },
-        {
-          q: "Can I cook my own food at Himalaya Villas?",
-          a: "Himalaya Villas operates the in-villa dining model rather than self-catering kitchens. Guests who want to cook their own food should book a Bhurban self-catering apartment. For guests who want meals prepared at the estate: in-villa dining is pre-arranged at the booking stage.",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "Book the Private Villa Estate",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Book your private villa stay at Himalaya Villas and Resort.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/in-villa-dining-bhurban", label: "In-villa dining guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 513 - Murree Day Trip from Islamabad — Can You Do It and Should You?
@@ -49936,107 +46383,6 @@ export const article514: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 515 - Bhurban Golf Club — The Cedar Forest Mountain Course and Overnight Stay Guide
-// ============================================
-export const article515: Article = {
-  slug: "bhurban-golf-club-guide",
-  title: "Bhurban Golf Club — The Cedar Forest Mountain Course and Overnight Stay Guide",
-  metaDescription:
-    "bhurban golf club, golf hotel bhurban, chinar golf club bhurban murree, pc bhurban golf course, bhurban murree golf",
-  keywords:
-    "bhurban golf club, golf hotel bhurban, chinar golf club bhurban murree, pc bhurban golf course, bhurban murree golf",
-  eyebrow: "Niche Authority | Cluster 1+3 | Template C — Niche Authority",
-  h1: "Bhurban Golf Club — The Cedar Forest Mountain Course and the Private Villa Stay",
-  heroTagline:
-    "Chinar Golf Club: 6,800 feet, cedar forest fairways, mountain views. Himalaya Villas: 0.5km away for the overnight stay.",
-  heroImage: article515Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Where is the golf club in Bhurban and can I book a round?",
-      answer:
-        "The golf course in Bhurban is the Chinar Golf Club — operated as part of the PC Hotel Bhurban / Marriott complex on the Bhurban ridge. It is one of Pakistan's most scenic mountain golf courses, set in the cedar forest at 6,800 feet with mountain views across multiple holes. Booking a round: confirm tee-time availability and green fees at pchotels.com or by calling PC Hotel Bhurban directly. For the overnight private villa stay near the golf club: Himalaya Villas and Resort is 0.5km from PC Hotel on the same ridge. WhatsApp +92 304 567 9000.",
-    },
-    {
-      type: "section",
-      heading: "The Bhurban Golf Search",
-      paragraphs: [
-        "The Bhurban golf course draws searches under multiple terms — 'bhurban golf club', 'chinar golf club bhurban', 'golf hotel bhurban' — reflecting the combined interest of golfers who want both the game and the mountain overnight stay. The Chinar Golf Club's cedar forest setting makes it one of Pakistan's most distinctive mountain golf experiences.",
-      ],
-      image: {
-        src: article515Villa,
-        alt: "Bhurban Golf Club",
-      },
-    },
-    {
-      type: "facts",
-      heading: "Bhurban Golf — What Makes It Distinctive",
-      items: [
-        {
-          label: "Elevation",
-          value: "The course at 6,800 feet provides the altitude advantage that golfers know — the ball travels further in thin mountain air, and distances play differently from sea-level courses",
-        },
-        {
-          label: "Cedar forest setting",
-          value: "Fairways set in and around the mature deodar cedar forest — the cedar trees provide the natural hazards and the visual character that makes the Bhurban course memorable",
-        },
-        {
-          label: "Mountain views",
-          value: "The ridge-top position of the Bhurban golf course provides views across the Murree hills valley system from multiple holes",
-        },
-        {
-          label: "Accessibility",
-          value: "47km from Islamabad — the most accessible mountain golf course from the capital",
-        },
-      ],
-    },
-    {
-      type: "section",
-      heading: "The Golf + Private Estate Combination",
-      paragraphs: [
-        "The ideal Bhurban golf overnight: morning golf on the Chinar Golf Club cedar forest course (PC Hotel / Marriott property), afternoon rest at the private Himalaya Villas estate (0.5km from PC Hotel), evening cedar garden fire pit. This combination is available to anyone who books both the golf tee time through PC Hotel and the overnight villa at Himalaya Villas.",
-        "Golfers who stay at Himalaya Villas for the private estate experience and play the Chinar Golf Club during the day: the two properties' proximity makes this a natural combination. No shared booking platform exists for this — book PC Hotel golf separately (pchotels.com) and Himalaya Villas separately (WhatsApp +92 304 567 9000).",
-      ],
-      image: {
-        src: article515View,
-        alt: "Golf + Private Estate Combination",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "What are the green fees at Bhurban Golf Club?",
-          a: "Confirm current green fees and tee-time availability at pchotels.com or by calling PC Hotel Bhurban directly. Rates vary by day (weekday/weekend) and may be higher for non-members.",
-        },
-        {
-          q: "Is the Bhurban golf course open year-round?",
-          a: "The Chinar Golf Club at Bhurban is generally open year-round, with possible temporary closures after heavy snowfall in January-February. Confirm current status directly with PC Hotel Bhurban.",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "Book Himalaya Villas and Resort Near the Golf Club",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Book your private villa stay near the Chinar Golf Club.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/chinar-club-bhurban-guide", label: "Chinar Club full guide" },
-        { href: "/bhurban-private-estate-vs-pc-hotel", label: "PC Hotel comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 516 - Murree Weather — Live Reference, Forecast Guide and Bhurban Planning
@@ -50222,7 +46568,6 @@ export const article516: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-temperature-guide", label: "Month-by-month temperature guide" },
         { href: "/murree-snowfall-guide", label: "Snowfall planning guide" },
         { href: "/best-time-to-visit-murree", label: "Full seasonal guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -50339,9 +46684,7 @@ export const article517: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-weather", label: "Full weather guide" },
         { href: "/murree-snowfall-guide", label: "Snowfall guide" },
-        { href: "/murree-temperature-guide", label: "Temperature guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -50463,9 +46806,7 @@ export const article518: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-weather", label: "Full weather reference" },
         { href: "/murree-snowfall-guide", label: "Snowfall probability guide" },
-        { href: "/murree-temperature-guide", label: "Month-by-month temperatures" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -50618,7 +46959,6 @@ export const article519: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-weather", label: "Full weather guide" },
         { href: "/murree-snowfall-guide", label: "Complete snowfall guide" },
         { href: "/murree-in-january", label: "January guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -51200,7 +47540,6 @@ export const article526: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-weather", label: "Full weather guide" },
         { href: "/murree-snowfall-guide", label: "Snowfall guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -51208,151 +47547,6 @@ export const article526: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 527 - Hotels at Murree Mall Road — Complete 2026 Rate and Booking Guide
-// ============================================
-export const article527: Article = {
-  slug: "murree-mall-road-hotels-guide",
-  title: "Hotels at Murree Mall Road — Complete 2026 Rate and Booking Guide",
-  metaDescription:
-    "hotel at murree mall road, hotel murree mall road, hotel in murree mall road, murree mall road hotels rates, murree mall road hotels",
-  keywords:
-    "hotel at murree mall road, hotel murree mall road, hotel in murree mall road, murree mall road hotels rates, murree mall road hotels",
-  eyebrow: "Commercial Hub | Cluster 1 | Template A — Commercial Hub",
-  h1: "Hotels at Murree Mall Road — Complete 2026 Guide",
-  heroTagline:
-    "Mall Road hotels: 4,400+ monthly searches. Ramada, Hotel One, Cecil, Lockwood. Private villa alternative: Himalaya Villas, 20 min away.",
-  heroImage: article527Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What are the best hotels at Murree Mall Road?",
-      answer:
-        "Top hotels at Murree Mall Road 2026: Ramada by Wyndham Murree (premium, Wyndham Rewards, confirm at wyndhamhotels.com); Hotel One Mall Road (mid-scale, hotelsone.com.pk); Cecil Hotel Murree (established hill station hotel); Lockwood Hotel Murree (Mall Road proximity); various guesthouses and mid-range hotels (search Booking.com 'Murree Pakistan Mall Road'). For guests who want the private estate experience 20 minutes from Mall Road: Himalaya Villas and Resort in Bhurban (PKR 60,000-99,000/villa/night, WhatsApp +92 304 567 9000).",
-    },
-    {
-      type: "section",
-      heading: "The Mall Road Hotel Search Intent",
-      paragraphs: [
-        "'Hotel at Murree Mall Road' and its variants generate 4,400+ monthly searches — the most commercially valuable subset of Murree accommodation searches from guests who specifically want Mall Road proximity. This guide covers every significant Mall Road area hotel option and maps the trade-off between Mall Road access and the private estate experience.",
-      ],
-      image: {
-        src: article527Villa,
-        alt: "Hotels at Murree Mall Road",
-      },
-    },
-    {
-      type: "comparison",
-      heading: "The Mall Road Hotel Market — What Exists",
-      columns: ["Hotel", "Tier", "Location Relative to Mall Road", "Book Via", "Best For"],
-      rows: [
-        {
-          feature: "Ramada by Wyndham Murree",
-          a: "International brand (Wyndham)",
-          b: "Mall Road area",
-          c: "wyndhamhotels.com",
-          d: "Wyndham Rewards, Mall Road access",
-        },
-        {
-          feature: "Hotel One Mall Road",
-          a: "Mid-scale (Hashoo Group)",
-          b: "Mall Road vicinity",
-          c: "hotelsone.com.pk",
-          d: "Budget-tier Mall Road location",
-        },
-        {
-          feature: "Cecil Hotel Murree",
-          a: "Established hill station hotel",
-          b: "Mall Road area",
-          c: "Booking.com / direct",
-          d: "Heritage hill station name",
-        },
-        {
-          feature: "Lockwood Hotel Murree",
-          a: "Established hotel",
-          b: "Mall Road area",
-          c: "Booking.com / direct",
-          d: "Classic Mall Road hotel",
-        },
-        {
-          feature: "Metropole Hotel Murree",
-          a: "Established hotel",
-          b: "Murree area",
-          c: "Booking.com / direct",
-          d: "Mid-range Murree",
-        },
-        {
-          feature: "Various guesthouses",
-          a: "Budget",
-          b: "Throughout Mall Road area",
-          c: "Airbnb / Booking.com",
-          d: "Lowest budget, Mall Road walking distance",
-        },
-      ],
-    },
-    {
-      type: "section",
-      heading: "Mall Road Hotels vs Bhurban Private Estate — The Location Trade-Off",
-      paragraphs: [
-        "The Mall Road hotel's advantage is clear: walk out of the hotel to the kashmiri chai stall, the walnut vendor, and the Kashmir Point viewpoint in 5 minutes. No car needed for the Mall Road experience.",
-        "The Bhurban estate (Himalaya Villas) advantage is structural: the private outdoor space, the cedar forest from the gate, the fire pit in the private cedar garden, and the complete absence of shared hotel spaces. Mall Road is a 20-minute drive — an optional day-trip excursion rather than the immediate environment.",
-        "The decision is character of stay: Mall Road hotel guests are in the middle of the hill station bazaar. Himalaya Villas guests are in the cedar forest with the bazaar available as a day trip. Neither is wrong — they are different experiences.",
-      ],
-      image: {
-        src: article527View,
-        alt: "Mall Road Hotels vs Bhurban Private Estate",
-      },
-    },
-    {
-      type: "section",
-      heading: "Mall Road Hotel Rates — What to Expect",
-      paragraphs: [
-        "Mall Road hotel rates vary by tier and season — confirm current rates on Booking.com or with each hotel directly:",
-        "Ramada by Wyndham: international chain, seasonal pricing",
-        "Hotel One Mall Road: mid-range chain",
-        "Cecil, Lockwood, Metropole: heritage hotels (confirm on Booking.com)",
-        "Guesthouses: the lowest-cost tier",
-        "Himalaya Villas, Bhurban (20 min): PKR 60,000-99,000/villa/night — private estate, not hotel rooms",
-      ],
-      image: {
-        src: article527Villa,
-        alt: "Mall Road Hotel Rates",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Which Mall Road hotel is closest to Kashmir Point?",
-          a: "Kashmir Point is at the northern end of Mall Road — hotels on the northern Mall Road section (Cecil, Kashmir Point area guesthouses) are the closest walk. Confirm exact distances on Google Maps for current property locations.",
-        },
-        {
-          q: "Is there a 5-star hotel on Murree Mall Road?",
-          a: "No internationally accredited 5-star hotel is on the Murree Mall Road itself. PC Hotel Bhurban (Marriott, Pakistan's only Murree hills 5-star) is in Bhurban, 11km from Mall Road. Himalaya Villas is also in Bhurban.",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "Book Himalaya Villas and Resort 20 Min from Mall Road",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Book your private villa stay at Himalaya Villas and Resort.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/murree-hotel-booking-guide", label: "Booking guide" },
-        { href: "/bhurban-vs-murree-mall-road", label: "Location comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 528 - Current Murree Weather and News — Live Reference and Himalaya Villas and Resort Conditions
@@ -51451,7 +47645,6 @@ export const article528: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-weather", label: "Full weather reference" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -51598,7 +47791,6 @@ export const article530: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/bhurban-for-lahore-families", label: "Long-drive planning" },
         { href: "/murree-bhurban-complete-guide", label: "Full destination guide" },
         { href: "/murree-bhurban-trip-cost", label: "Cost comparison" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -51611,127 +47803,6 @@ export const article530: Article = {
 // ARTICLE 531 - Bhurban vs Murree Mall Road — Which Is the Better Base?
 // ============================================
 
-// ============================================
-// ARTICLE 532 - Murree and Bhurban from Karachi — The Farthest Travellers' Complete Guide
-// ============================================
-export const article532: Article = {
-  slug: "bhurban-from-karachi",
-  title: "Murree and Bhurban from Karachi — The Farthest Travellers' Complete Guide",
-  metaDescription:
-    "bhurban from karachi, karachi to murree bhurban, murree bhurban karachi visitors, karachi to bhurban",
-  keywords:
-    "bhurban from karachi, karachi to murree bhurban, murree bhurban karachi visitors, karachi to bhurban",
-  eyebrow: "Audience Geo | Cluster 10 | Template C — Audience Geo",
-  h1: "Murree and Bhurban from Karachi — The Complete Visit Guide",
-  heroTagline:
-    "Karachi to Bhurban: 1h 40min flight + 1h drive. 3-4 nights minimum. 14-20°C temperature escape.",
-  heroImage: article532Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "How do Karachi visitors get to Murree and Bhurban?",
-      answer:
-        "Karachi to Bhurban: approximately 1,200km by road (18–22 hours — not recommended as a single drive). Recommended approach: fly Karachi to Islamabad (PIA, Air Sial, or Airblue — 1h 40min flight). From Islamabad International Airport (BIAP) to Bhurban / Himalaya Villas: a 60 km drive by car. Total: fly into ISB, car to Bhurban. Minimum trip: 3 nights to justify the flights.",
-    },
-    {
-      type: "section",
-      heading: "Karachi — The Farthest Travellers",
-      paragraphs: [
-        "Karachi is Pakistan's largest city and the source of a significant portion of Pakistan's HNW domestic tourism. Karachi-based families who fly to Islamabad regularly are the natural market for Bhurban estate stays — the 60-minute Islamabad Airport to Himalaya Villas drive is trivial after a domestic flight.",
-        "For Karachi residents who have never been to the Murree hills: the specific revelation is the temperature. Karachi in July averages 32–38°C. Bhurban in July averages 18–24°C. The 14–20°C reduction in ambient temperature, the cedar forest, and the private estate environment: this is an experience that Karachi offers no domestic equivalent for.",
-      ],
-      image: {
-        src: article532Villa,
-        alt: "Karachi Visitors to Bhurban",
-      },
-    },
-    {
-      type: "comparison",
-      heading: "The Karachi to Bhurban Route",
-      columns: ["Step", "Detail", "Time", "Tip"],
-      rows: [
-        {
-          feature: "Karachi to ISB flight",
-          a: "PIA/Air Sial/Airblue from Karachi to Islamabad International (BIAP)",
-          b: "1h 40min",
-          c: "Book early — fares vary by airline and date",
-        },
-        {
-          feature: "BIAP to Himalaya Villas",
-          a: "Car from airport to Bhurban via N-75 Expressway",
-          b: "a 60 km drive",
-          c: "Taxi or Careem — confirm the fare before you set off",
-        },
-        {
-          feature: "Total journey",
-          a: "Door to the estate",
-          b: "Under 3 hours (including airport time)",
-          c: "Fly into ISB, then car to Bhurban",
-        },
-      ],
-    },
-    {
-      type: "section",
-      heading: "The Minimum Stay Recommendation for Karachi Visitors",
-      paragraphs: [
-        "Given the flight investment, a minimum 3-night stay at Himalaya Villas is the rational minimum for Karachi visitors. 4 nights is the optimal configuration:",
-        "Night 1 (arrival): estate fire pit evening. First encounter with the cedar forest.",
-        "Day 2: Patriata Chairlift (9am) + Ayubia Pipeline Track (afternoon).",
-        "Day 3: Murree Mall Road day trip — Kashmir Point, kashmiri chai, dried fruit shopping.",
-        "Day 4 (optional): Nathia Gali day trip OR full rest day at the estate.",
-        "Night 4 (departure morning): early departure to BIAP for return Karachi flight.",
-      ],
-      image: {
-        src: article532View,
-        alt: "Minimum Stay Recommendation",
-      },
-    },
-    {
-      type: "section",
-      heading: "The Karachi Temperature Comparison",
-      paragraphs: [
-        "The Karachi visitor's specific estate experience: Karachi at 34°C (July average) vs Bhurban at 20°C. A 14-degree reduction. In a country where most Karachi-based HNW families have the UAE beach holiday as their summer escape reference point (Dubai in July: 42°C — actually hotter than Karachi), the Bhurban estate at 20°C is a more dramatic temperature experience than many international summer escapes.",
-      ],
-      image: {
-        src: article532Villa,
-        alt: "Karachi Temperature Comparison",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "How often do flights run from Karachi to Islamabad?",
-          a: "Multiple airlines operate the Karachi-Islamabad route daily: PIA, Air Sial, Airblue, and Fly Jinnah typically have 6-10 daily departures. 1-hour 40-minute flight. Book at least 2-3 weeks ahead for peak season pricing.",
-        },
-        {
-          q: "Is Himalaya Villas worth the trip from Karachi?",
-          a: "For 3-4 nights: yes, unambiguously. The combination of the flight ease (1h 40min), the 60-minute airport-to-cedar-estate transfer, and the private estate at 20°C is a compelling domestic luxury weekend for Karachi's HNW families who have done the Dubai and Turkey circuits.",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "Book for Your Karachi Visit to Bhurban",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Book your private villa stay at Himalaya Villas and Resort.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/bhurban-for-lahore-families", label: "Lahore visitor guide" },
-        { href: "/bhurban-murree-all-distances", label: "Distance guide" },
-        { href: "/murree-bhurban-trip-cost", label: "Full cost breakdown" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 533 - Patriata Chairlift Bhurban — The Complete 2026 Visitor Guide
@@ -52431,7 +48502,6 @@ export const article548: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-mall-road-hotels-guide", label: "Full Mall Road hotels guide" },
         { href: "/bhurban-vs-murree-mall-road", label: "Location comparison" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -52443,303 +48513,11 @@ export const article548: Article = {
 // ARTICLE 550 - Murree Temperature — Month-by-Month Guide and Live Check
 // ============================================
 
-export const article550: Article = {
-  slug: "murree-temperature-guide",
-  title: "Murree Temperature — Month-by-Month Guide and Live Check",
-  metaDescription:
-    "murree temperature, murree temperature today, murree temperature now, murree temperature right now, today murree temperature",
-  keywords:
-    "murree temperature, murree temperature today, murree temperature now, murree temperature right now, today murree temperature",
-  eyebrow: "Guest Post | Weather Authority | Cluster 7: Seasonal | ~1,000w",
-  h1: "Murree Temperature — Live Check and Month-by-Month Guide",
-  heroTagline:
-    "Live Murree temperature: Google 'murree temperature today' — the instant weather card shows live temperature. AccuWeather search 'Bhurban Pakistan' for the Bhurban estate specific temperature. Bhurban (6,800 feet) runs 1-2°C cooler than Murree town (7,500 feet) at all times due to forest microclimate. The monthly temperature ranges: July-August: 16-26°C (day), 13-18°C (night). January: -4 to 8°C (day), -8 to 0°C (night). October: 8-18°C (day), 3-10°C (night) — the finest conditions of the year.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is Murree temperature right now?",
-      answer:
-        "Live Murree temperature: Google 'murree temperature today' — the instant weather card shows live temperature. AccuWeather search 'Bhurban Pakistan' for the Bhurban estate specific temperature. Bhurban (6,800 feet) runs 1-2°C cooler than Murree town (7,500 feet) at all times due to forest microclimate. The monthly temperature ranges: July-August: 16-26°C (day), 13-18°C (night). January: -4 to 8°C (day), -8 to 0°C (night). October: 8-18°C (day), 3-10°C (night) — the finest conditions of the year.",
-    },
-
-    {
-      type: "section",
-      heading: "Murree Temperature — Live Check and Month-by-Month Guide",
-      paragraphs: [
-        "'Murree temperature' generates 14,800 monthly searches — making it the single most-searched weather sub-query in the Murree market after the main weather cluster. This reflects the specific need of visitors and trip planners checking exact temperature numbers rather than general weather conditions.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Murree Temperature Guide",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Where to Check Live Murree Temperature",
-      paragraphs: [
-        "Google (fastest): type 'murree temperature now' — the live temperature card appears at the top with current conditions and 'feels like' reading.",
-        "AccuWeather 'Bhurban Pakistan': the most location-precise reading for the estate area — includes humidity, wind chill, and the realfeel temperature that reflects how cold or warm it actually feels.",
-        "Windy.com: the interactive temperature map showing the Bhurban ridge in real-time — particularly useful for seeing the valley vs ridgetop temperature difference.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Where to Check Live Temperature",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "Murree Temperature by Month — The Authoritative Table",
-      items: [
-        {
-          label: "January",
-          value: "Day: -2 to 8°C | Night: -8 to 0°C | Bhurban Feel: Sub-zero with windchill. Snowfall likely wks 3-4. | What to Wear: Heavy down jacket, thermals, waterproof boots, gloves",
-        },
-        {
-          label: "February",
-          value: "Day: 0 to 10°C | Night: -5 to 2°C | Bhurban Feel: Late winter. Warming slowly. | What to Wear: Down jacket, thermals, mid-layers",
-        },
-        {
-          label: "March",
-          value: "Day: 6 to 16°C | Night: -1 to 7°C | Bhurban Feel: Spring emerging. Rhododendron buds forming. | What to Wear: Fleece + light outer layer. Down for evenings.",
-        },
-        {
-          label: "April",
-          value: "Day: 10 to 20°C | Night: 3 to 12°C | Bhurban Feel: Spring. Rhododendron bloom wks 2-4. | What to Wear: Light jacket (day), fleece (evening)",
-        },
-        {
-          label: "May",
-          value: "Day: 14 to 24°C | Night: 8 to 16°C | Bhurban Feel: Warm spring. Green cedar saturating. | What to Wear: T-shirt (day), fleece (evening)",
-        },
-        {
-          label: "June",
-          value: "Day: 17 to 26°C | Night: 12 to 18°C | Bhurban Feel: Pre-monsoon. Islamabad already at 38°C. | What to Wear: Light layers. The escape begins.",
-        },
-        {
-          label: "July",
-          value: "Day: 18 to 26°C | Night: 14 to 19°C | Bhurban Feel: Monsoon. Rain 2-5pm daily. Morning clear. | What to Wear: Light clothes. Waterproof layer for afternoon.",
-        },
-        {
-          label: "August",
-          value: "Day: 17 to 25°C | Night: 13 to 18°C | Bhurban Feel: Monsoon continuing. Independence Day wk. | What to Wear: Same as July.",
-        },
-        {
-          label: "September",
-          value: "Day: 14 to 23°C | Night: 9 to 15°C | Bhurban Feel: Post-monsoon clearing. Best clarity of year. | What to Wear: Light layers. Fleece for evenings.",
-        },
-        {
-          label: "October",
-          value: "Day: 8 to 19°C | Night: 3 to 10°C | Bhurban Feel: BEST MONTH. Amber colour. Crystal clear. | What to Wear: Fleece + light outer layer. Down for evenings.",
-        },
-        {
-          label: "November",
-          value: "Day: 2 to 12°C | Night: -2 to 6°C | Bhurban Feel: Cool, quiet, bare-branch cedar forest. | What to Wear: Down jacket. Heavy fleece underneath.",
-        },
-        {
-          label: "December",
-          value: "Day: 0 to 10°C | Night: -4 to 3°C | Bhurban Feel: Cold. Snowfall possible late December. | What to Wear: Down jacket, thermals, gloves.",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "The Temperature Escape Calculation — Why Bhurban in Summer",
-      paragraphs: [
-        "Murree and Bhurban's temperature advantage over Pakistan's cities reaches its annual maximum in July and August. A comparison on a typical July afternoon at 3pm:",
-        "Islamabad: 40-44°C | Bhurban: 20-24°C | Reduction: ~20°C cooler",
-        "Lahore: 42-46°C | Bhurban: 20-24°C | Reduction: ~22°C cooler",
-        "Karachi: 32-36°C | Bhurban: 20-24°C | Reduction: ~12°C cooler",
-        "Rawalpindi: 40-44°C | Bhurban: 20-24°C | Reduction: ~20°C cooler",
-        "The 20°C reduction from Islamabad/Lahore to Bhurban is the temperature difference that drives Pakistan's largest domestic tourism movement every July-August. No international destination offers a 20°C reduction in an 80-minute drive.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Temperature Escape Calculation",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "FAQs About Murree Temperature",
-      items: [
-        {
-          q: "Is Murree cold in October?",
-          a: "October temperatures in Murree and Bhurban: 8-19°C daytime, 3-10°C at night. Not cold enough to prevent outdoor activities — perfect walking and hiking temperature. Evenings require a fleece or light down jacket. This temperature range is why October is the single best month for Bhurban.",
-        },
-        {
-          q: "How cold is Bhurban in January?",
-          a: "Bhurban in January: -4 to 8°C daytime, -8 to 0°C at night. Feels significantly colder with windchill — the perceived temperature can be -10 to -15°C on exposed ridge locations. Inside the cedar garden with the fire pit: the microclimate is considerably warmer.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book Around the Temperature",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/murree-weather", label: "Full weather guide" },
-        { href: "/murree-snowfall-guide", label: "Snowfall probability" },
-        { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 551 - Nathia Gali Weather — Live Check, Forecast Guide and Bhurban Planning
 // ============================================
 
-export const article551: Article = {
-  slug: "nathia-gali-weather-guide",
-  title: "Nathia Gali Weather — Live Check, Forecast Guide and Bhurban Planning",
-  metaDescription:
-    "nathia gali weather, nathia gali weather today, nathia gali weather 15 days, nathia gali weather forecast, ayubia weather today",
-  keywords:
-    "nathia gali weather, nathia gali weather today, nathia gali weather 15 days, nathia gali weather forecast, ayubia weather today",
-  eyebrow: "Guest Post | Weather Authority | Cluster 7: Seasonal | ~900w",
-  h1: "Nathia Gali Weather — Live Check, Forecast Guide and Bhurban Planning",
-  heroTagline:
-    "Live Nathia Gali weather: Google 'nathia gali weather today' — the weather card shows current conditions. AccuWeather search 'Nathia Gali Pakistan' for the specific location forecast. Nathia Gali sits at 8,000 feet — approximately 1,200 feet higher than Bhurban, so 1.5-2°C cooler at all times. Current Ayubia weather (for Pipeline Track planning): Google 'ayubia weather' — the Ayubia and Nathia Gali temperatures are nearly identical given the proximity.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is Nathia Gali weather today?",
-      answer:
-        "Live Nathia Gali weather: Google 'nathia gali weather today' — the weather card shows current conditions. AccuWeather search 'Nathia Gali Pakistan' for the specific location forecast. Nathia Gali sits at 8,000 feet — approximately 1,200 feet higher than Bhurban, so 1.5-2°C cooler at all times. Current Ayubia weather (for Pipeline Track planning): Google 'ayubia weather' — the Ayubia and Nathia Gali temperatures are nearly identical given the proximity.",
-    },
-
-    {
-      type: "section",
-      heading: "Nathia Gali Weather — Live Reference and Bhurban Planning Guide",
-      paragraphs: [
-        "Nathia Gali weather draws over 11,000 monthly searches across its cluster — the combined 'nathia gali weather today' (8,100/mo), '15 days' (1,300/mo), 'forecast' (880/mo), and 'ayubia weather today' (1,000/mo). These reflect visitors planning day trips to the Galyat, checking Pipeline Track hiking conditions, or considering Nathia Gali as an overnight destination.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Nathia Gali Weather Guide",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "Nathia Gali vs Bhurban Weather — The Altitude Difference",
-      items: [
-        {
-          label: "January",
-          value: "Nathia Gali: -5 to 6°C | Bhurban: -2 to 8°C | Difference: NG ~2°C cooler | Notes: Snowfall comes earlier and heavier in NG",
-        },
-        {
-          label: "April",
-          value: "Nathia Gali: 8 to 18°C | Bhurban: 10 to 20°C | Difference: NG ~2°C cooler | Notes: Rhododendron bloom starts lower, then NG",
-        },
-        {
-          label: "July",
-          value: "Nathia Gali: 15 to 24°C | Bhurban: 18 to 26°C | Difference: NG ~2°C cooler | Notes: Both are the escape from Islamabad 40°C",
-        },
-        {
-          label: "October",
-          value: "Nathia Gali: 6 to 17°C | Bhurban: 8 to 19°C | Difference: NG ~2°C cooler | Notes: Autumn colour peaks NG ~1 week later",
-        },
-        {
-          label: "December",
-          value: "Nathia Gali: -2 to 8°C | Bhurban: 0 to 10°C | Difference: NG ~2°C cooler | Notes: NG gets first snow of season before Bhurban",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "Where to Check Nathia Gali Weather Live",
-      paragraphs: [
-        "Google: 'nathia gali weather today' — instant temperature card with 7-day forecast",
-        "AccuWeather 'Nathia Gali Pakistan': hourly forecast most useful for Pipeline Track day planning",
-        "PMD (pmd.gov.pk): official Pakistan weather authority — Murree/Galyat regional forecast covers Nathia Gali",
-        "Twitter/X 'nathia gali weather': real-time visitor reports — useful for road condition updates in snowfall",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Where to Check Nathia Gali Weather Live",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Ayubia Weather — For Pipeline Track Planning",
-      paragraphs: [
-        "Ayubia weather (1,000 monthly searches for 'ayubia weather today') is the specific planning query from hikers intending to walk the Ayubia-to-Nathia-Gali Pipeline Track. Ayubia and Nathia Gali are 8km apart on the same ridge — their weather is essentially identical.",
-        "Optimal Pipeline Track weather: clear morning, temperature 10-20°C. Avoid: heavy rain forecast (the trail is significantly more challenging wet), active snowfall (January-February), or thunderstorm forecast (September afternoon). The October window consistently offers the finest combination of trail conditions and visual reward.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Ayubia Weather",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Nathia Gali Weather and the Bhurban Base Strategy",
-      paragraphs: [
-        "For visitors using Himalaya Villas in Bhurban as their base for Nathia Gali and Ayubia day trips: the Pipeline Track weather check is the key morning planning decision. The 30km drive from Bhurban to Ayubia is 40 minutes — meaning the departure decision can be made at 7am based on the morning conditions visible from the estate terrace.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Bhurban Base Strategy",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "FAQs About Nathia Gali Weather",
-      items: [
-        {
-          q: "Is Nathia Gali colder than Murree?",
-          a: "Yes — Nathia Gali at 8,000 feet is consistently 2-3°C cooler than Murree town (7,500 feet) and 3-4°C cooler than Bhurban (6,800 feet). This makes Nathia Gali the coolest permanently inhabited point in the Galyat chain — better for summer escapes seeking the most extreme temperature differential, but also snowier and more challenging in winter.",
-        },
-        {
-          q: "What is the best time for the Ayubia Pipeline Track based on weather?",
-          a: "October week 3 is the definitive best time for the Pipeline Track. The amber deciduous canopy at peak colour, 10-17°C temperature perfect for sustained forest walking, post-monsoon atmospheric clarity. The April rhododendron bloom (weeks 2-4) is the second best. Avoid July-August monsoon afternoons (rain) and January-February snowfall (trail difficult).",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book Bhurban as Your Nathia Gali Day-Trip Base",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/murree-weather", label: "Full Murree weather guide" },
-        { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 552 - Murree Snowfall Guide — When It Snows, How to Plan, Bhurban in the Snow
@@ -52878,8 +48656,6 @@ export const article552: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-weather", label: "Snowfall weather guide" },
-        { href: "/murree-temperature-guide", label: "Temperature guide" },
         { href: "/murree-in-january", label: "January deep-dive" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -52999,7 +48775,6 @@ export const article553: Article = {
       items: [
         { href: "/bhurban-murree-all-distances", label: "All city distances" },
         { href: "/murree-bhurban-trip-cost", label: "Full trip cost from Lahore" },
-        { href: "/bhurban-for-lahore-families", label: "Lahore family guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -53116,7 +48891,6 @@ export const article554: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/nathia-gali-weather-guide", label: "Nathia Gali weather" },
         { href: "/bhurban-hiking-trails", label: "All hiking options" },
         { href: "/murree-tourist-places-guide", label: "Full tourist guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -53263,7 +49037,6 @@ export const article556: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-snowfall-guide", label: "Full snowfall guide" },
-        { href: "/murree-temperature-guide", label: "Temperature guide" },
         { href: "/best-time-to-visit-murree", label: "All seasons compared" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -53395,7 +49168,6 @@ export const article557: Article = {
       items: [
         { href: "/best-time-to-visit-murree", label: "All seasons guide" },
         { href: "/bhurban-hiking-trails", label: "October hiking" },
-        { href: "/murree-temperature-guide", label: "October temperatures" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -53491,7 +49263,6 @@ export const article558: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-temperature-guide", label: "Temperature comparison" },
         { href: "/best-time-to-visit-murree", label: "All seasons guide" },
         { href: "/murree-day-trip-islamabad", label: "Day trip vs overnight" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -53578,7 +49349,6 @@ export const article559: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/best-time-to-visit-murree", label: "All seasons guide" },
-        { href: "/murree-temperature-guide", label: "Spring temperatures" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -54640,188 +50410,6 @@ export const article576: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 577 - Hotels in Nathia Gali — 2026 Accommodation Guide and Bhurban Premium Alternative
-// ============================================
-export const article577: Article = {
-  slug: "hotels-in-nathia-gali-guide",
-  title: "Hotels in Nathia Gali — 2026 Accommodation Guide and Bhurban Premium Alternative",
-  metaDescription:
-    "hotel in nathiagali, hotel in nathia gali pakistan, hotels nathia gali, nathia gali hotel booking",
-  keywords:
-    "hotel in nathiagali, hotel in nathia gali pakistan, hotels nathia gali, nathia gali hotel booking",
-  eyebrow: "Commercial Hub | Cluster 1+8 | Template A — Commercial Hub",
-  h1: "Hotels in Nathia Gali — The 2026 Complete Accommodation Guide",
-  heroTagline:
-    "Nathia Gali hotels: Elites (12,100/mo), Alpine (6,600/mo), Doubletree by Hilton (2,400/mo). Bhurban private villa alternative 30km away.",
-  heroImage: article577Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What hotels are in Nathia Gali?",
-      answer:
-        "Nathia Gali's accommodation market 2026: Elites Hotel Nathiagali (12,100/mo searches — the most-searched single hotel in Nathia Gali), Alpine Hotel Nathiagali (6,600/mo), Doubletree by Hilton Nathia Gali (2,400/mo), Fogland Hotel (1,600/mo), Qubed Nathiagali (1,300/mo), Richmond Boutique Hotel (1,000/mo), and numerous smaller named guesthouses and lodges. For the premium private villa estate 30km from Nathia Gali: Himalaya Villas and Resort in Bhurban (PKR 60,000-99,000/villa/night, WhatsApp +92 304 567 9000).",
-    },
-    {
-      type: "section",
-      heading: "The Nathia Gali Hotel Search Intent",
-      paragraphs: [
-        "'Hotel in Nathiagali' draws 14,800 monthly searches — the hotel accommodation research query for one of Pakistan's most-searched hill station destinations. This guide covers every named hotel in Nathia Gali, the honest state of the accommodation market, and the case for using Bhurban's premium villa estate as the base for Nathia Gali day trips.",
-      ],
-      image: {
-        src: article577Villa,
-        alt: "Hotels in Nathia Gali",
-      },
-    },
-    {
-      type: "comparison",
-      heading: "Named Hotels in Nathia Gali — The Complete List",
-      columns: ["Hotel", "Monthly Searches", "Tier", "Book Via", "Notes"],
-      rows: [
-        {
-          feature: "Elites Hotel Nathiagali",
-          a: "12,100/mo",
-          b: "Mid-premium",
-          c: "Booking.com / direct",
-          d: "Most-searched single hotel in Nathia Gali",
-        },
-        {
-          feature: "Alpine Hotel Nathiagali",
-          a: "6,600/mo",
-          b: "Established mid-scale",
-          c: "Booking.com / direct",
-          d: "Long-established Nathia Gali name",
-        },
-        {
-          feature: "Doubletree by Hilton Nathia Gali",
-          a: "2,400/mo",
-          b: "International brand (Hilton)",
-          c: "hilton.com / Booking.com",
-          d: "The only international chain name in Nathia Gali",
-        },
-        {
-          feature: "Fogland Hotel Nathia Gali",
-          a: "1,600/mo",
-          b: "Local hotel",
-          c: "Booking.com",
-          d: "Named local property",
-        },
-        {
-          feature: "Qubed Nathiagali",
-          a: "1,300/mo",
-          b: "Boutique/design",
-          c: "Booking.com",
-          d: "Contemporary design-oriented property",
-        },
-        {
-          feature: "Richmond Boutique Hotel Nathia Gali",
-          a: "1,000/mo",
-          b: "Boutique",
-          c: "Booking.com / direct",
-          d: "Boutique positioning, mid-premium",
-        },
-        {
-          feature: "Green Retreat Hotel Nathiagali",
-          a: "320/mo",
-          b: "Local hotel",
-          c: "Booking.com",
-          d: "Named local property",
-        },
-        {
-          feature: "Lemon Lodges Nathia Gali",
-          a: "590/mo",
-          b: "Mid-market lodges",
-          c: "Booking.com",
-          d: "Lodge-style accommodation",
-        },
-        {
-          feature: "Roomy Nathiagali",
-          a: "720/mo",
-          b: "Booking platform partner",
-          c: "roomy.pk",
-          d: "Aggregator listing",
-        },
-        {
-          feature: "Summer Retreat Nathiagali",
-          a: "320/mo",
-          b: "Local hotel",
-          c: "Booking.com",
-          d: "Named local property",
-        },
-      ],
-    },
-    {
-      type: "section",
-      heading: "The Nathia Gali Accommodation Landscape — Honest Assessment",
-      paragraphs: [
-        "Nathia Gali's accommodation market is structurally different from Bhurban's: no private villa estate with exclusive outdoor space, and no accommodation with the estate experience that Himalaya Villas provides. The Doubletree by Hilton Nathia Gali is the only internationally branded property in the Galyat chain — a Hilton-managed hotel with the associated brand standards.",
-        "The rest of the Nathia Gali accommodation market consists of local and domestic-brand hotels and guesthouses. The Elites Hotel is the most-searched local property — its 12,100 monthly searches reflect strong domestic brand recognition in the Nathia Gali market. The Alpine Hotel's 6,600 monthly searches reflect a long-established property with loyal repeat visitors.",
-      ],
-      image: {
-        src: article577View,
-        alt: "Nathia Gali Accommodation Landscape",
-      },
-    },
-    {
-      type: "section",
-      heading: "Doubletree by Hilton Nathia Gali — The International Option",
-      paragraphs: [
-        "The Doubletree by Hilton Nathia Gali is the highest-tier accommodation in the Nathia Gali area — the only Hilton-brand property in the Galyat chain. Hilton Honors members can earn and redeem points. Current rates and availability: hilton.com search 'Doubletree Nathia Gali'. The Doubletree in Nathia Gali competes with PC Hotel Bhurban in the 'international chain in the Murree hills' positioning — different locations on the Galyat ridge, 40km apart.",
-      ],
-      image: {
-        src: article577Villa,
-        alt: "Doubletree by Hilton Nathia Gali",
-      },
-    },
-    {
-      type: "section",
-      heading: "Bhurban as the Premium Base for Nathia Gali",
-      paragraphs: [
-        "For visitors specifically seeking premium private accommodation as the Nathia Gali day-trip base: Himalaya Villas in Bhurban (30km from Nathia Gali, 45 min drive) delivers:",
-        "Private cedar villa estate accommodation — the exclusive-use private outdoor space that no Nathia Gali hotel provides",
-        "Lower per-person rate than the Doubletree for families of 6+",
-        "Better accessibility from Islamabad (47km vs 75km)",
-        "The Chairlift (3km) and Murree Mall Road (11km) as additional day-trip options alongside Nathia Gali",
-      ],
-      image: {
-        src: article577View,
-        alt: "Bhurban as Premium Base",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is Doubletree by Hilton Nathia Gali good?",
-          a: "For current reviews of the Doubletree by Hilton Nathia Gali: check hilton.com, Booking.com, and TripAdvisor for the most recent guest reviews — these are updated continuously and reflect current quality.",
-        },
-        {
-          q: "What is the best hotel in Nathia Gali?",
-          a: "The 'best' Nathia Gali hotel depends on your priorities: Doubletree by Hilton for international brand standards, Elites Hotel for domestic recognition, Alpine Hotel for long-established character. For the premium private estate experience near Nathia Gali: Himalaya Villas in Bhurban (30km, 45 min) is the alternative.",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "Book the Premium Bhurban Alternative",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Book your private villa stay at Himalaya Villas and Resort.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
-        { href: "/galyat-ayubia-guide", label: "Galyat and Pipeline Track" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 578 - Elites Hotel Nathiagali — Guide and the Bhurban Private Estate Alternative
@@ -54936,7 +50524,6 @@ export const article578: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/hotels-in-nathia-gali-guide", label: "All Nathia Gali hotels" },
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
         { href: "/galyat-ayubia-guide", label: "Day trip guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -55058,7 +50645,6 @@ export const article579: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/hotels-in-nathia-gali-guide", label: "All Nathia Gali hotels" },
         { href: "/elites-hotel-nathiagali-guide", label: "Elites Hotel guide" },
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -55181,7 +50767,6 @@ export const article580: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/hotels-in-nathia-gali-guide", label: "All Nathia Gali hotels" },
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "vs PC Hotel" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -55327,7 +50912,6 @@ export const article581: Article = {
       items: [
         { href: "/murree-snowfall-guide", label: "Full snowfall guide" },
         { href: "/murree-bhurban-in-january", label: "January guide" },
-        { href: "/murree-weather", label: "Weather guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -55519,7 +51103,6 @@ export const article583: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/hotels-in-nathia-gali-guide", label: "All Nathia Gali hotels" },
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali guide" },
         { href: "/nathia-gali-things-to-do", label: "Activity guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -55757,9 +51340,7 @@ export const article585: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/hotels-in-nathia-gali-guide", label: "All Nathia Gali accommodation" },
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
-        { href: "/bhurban-apartments-guide", label: "Self-catering at Bhurban" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -55770,158 +51351,6 @@ export const article585: Article = {
 // ARTICLE 587 - Nathia Gali Weather Today — Live Check and Planning Guide
 // ============================================
 
-export const article587: Article = {
-  slug: "nathia-gali-weather-today",
-  title: "Nathia Gali Weather Today — Live Check and Planning Guide",
-  metaDescription:
-    "nathia gali weather today, today nathia gali weather, nathia gali weather 15 days, nathia gali weather tomorrow, nathia gali weather forecast",
-  keywords:
-    "nathia gali weather today, today nathia gali weather, nathia gali weather 15 days, nathia gali weather tomorrow, nathia gali weather forecast",
-  eyebrow: "Guest Post | Weather Authority | Cluster 7: Seasonal | ~900w",
-  h1: "Nathia Gali Weather Today — Live Check and Planning Guide",
-  heroTagline:
-    "Live Nathia Gali weather today: Google 'nathia gali weather today' — the weather card appears instantly with current temperature, conditions, and 7-day forecast. AccuWeather search 'Nathia Gali Pakistan' for the specific location hourly forecast. Nathia Gali at 8,000 feet is consistently 1.5–2°C cooler than Bhurban (6,800 feet) and 3–4°C cooler than Murree town (7,500 feet). PMD (pmd.gov.pk) for official Murree/Galyat regional forecast including snowfall advisories.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is Nathia Gali weather today?",
-      answer:
-        "Live Nathia Gali weather today: Google 'nathia gali weather today' — the weather card appears instantly with current temperature, conditions, and 7-day forecast. AccuWeather search 'Nathia Gali Pakistan' for the specific location hourly forecast. Nathia Gali at 8,000 feet is consistently 1.5–2°C cooler than Bhurban (6,800 feet) and 3–4°C cooler than Murree town (7,500 feet). PMD (pmd.gov.pk) for official Murree/Galyat regional forecast including snowfall advisories.",
-    },
-
-    {
-      type: "section",
-      heading: "Nathia Gali Weather Today — Live Check and Planning Guide",
-      paragraphs: [
-        "'Nathia Gali weather today' draws 8,100 monthly searches — making it the seventh-largest weather query in the Murree hills ecosystem. The searches come from three sources: Nathia Gali day-trip planners from Islamabad, Pipeline Track hikers checking trail conditions, and Bhurban-based visitors planning the Nathia Gali excursion for the next morning.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Nathia Gali Weather Guide",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "Where to Check Nathia Gali Weather Today",
-      items: [
-        {
-          label: "Google 'nathia gali weather today'",
-          value: "Live temperature, feels-like, 7-day forecast | Best For: Instant check — fastest option",
-        },
-        {
-          label: "AccuWeather 'Nathia Gali Pakistan'",
-          value: "Hourly forecast, wind speed, realfeel | Best For: Pipeline Track timing — hourly detail",
-        },
-        {
-          label: "PMD (pmd.gov.pk)",
-          value: "Official Galyat regional forecast + snowfall advisory | Best For: Snowfall season check — authoritative",
-        },
-        {
-          label: "Twitter/X 'nathia gali weather'",
-          value: "Real-time visitor reports with photos | Best For: Active snowfall or rain — ground truth",
-        },
-        {
-          label: "NHMP (@NHMPakistan)",
-          value: "N-75 Expressway + Galyat road conditions | Best For: Before driving in snowfall",
-        },
-      ],
-    },
-
-    {
-      type: "facts",
-      heading: "Nathia Gali Temperature Today — What to Expect by Month",
-      items: [
-        {
-          label: "January",
-          value: "Likely Range: -6 to 5°C | Bhurban Comparison: +2°C warmer at Bhurban | Pipeline Track Suitability: Difficult in heavy snow. Possible in clear conditions.",
-        },
-        {
-          label: "April",
-          value: "Likely Range: 8–18°C | Bhurban Comparison: +2°C warmer at Bhurban | Pipeline Track Suitability: Excellent — rhododendron bloom weeks 2–4",
-        },
-        {
-          label: "July",
-          value: "Likely Range: 15–24°C | Bhurban Comparison: +2°C warmer at Bhurban | Pipeline Track Suitability: Good morning. Avoid trail in monsoon rain (2–5pm).",
-        },
-        {
-          label: "October",
-          value: "Likely Range: 6–17°C | Bhurban Comparison: +2°C warmer at Bhurban | Pipeline Track Suitability: BEST — amber canopy, crystal clear, all-day ideal",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "The 15-Day Nathia Gali Weather Forecast",
-      paragraphs: [
-        "'Nathia Gali weather 15 days' draws 1,300 monthly searches — trip planners checking the extended outlook for a forthcoming visit. Best sources for the 15-day forecast:",
-        "AccuWeather extended forecast: search 'Nathia Gali Pakistan' on AccuWeather.com — the extended forecast section shows up to 15 days with daily high/low and precipitation probability.",
-        "The Weather Channel: search 'Nathia Gali, Pakistan' for the 15-day extended forecast with daily detail.",
-        "Note: beyond 7 days, specific daily forecasts are less reliable. Use the 15-day forecast for seasonal trend direction ('will the monsoon be active' or 'is there snowfall risk') rather than specific day-by-day precision.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "15-Day Forecast",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Nathia Gali Weather vs Bhurban — Planning the Day Trip",
-      paragraphs: [
-        "For Himalaya Villas guests planning the Nathia Gali day trip: the Pipeline Track is a 6-hour outdoor commitment (drive + walk). The morning weather check is the key decision point. The Pipeline Track day decision:",
-        "Clear, 10–20°C: ideal — all-day outdoor activity, go",
-        "Partly cloudy, morning clear: go — morning window on the trail before cloud builds",
-        "Rain forecast from midday: go early — depart 7am, complete trail by 11am before rain",
-        "All-day rain forecast: postpone or use the day for estate activities and Murree Mall Road instead",
-        "Snowfall: trail may be icy — only experienced mountain walkers with appropriate footwear should attempt in active snow",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Day Trip Planning",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "FAQs About Nathia Gali Weather",
-      items: [
-        {
-          q: "Is Nathia Gali colder than Murree?",
-          a: "Yes. Nathia Gali at 8,000 feet is consistently 1.5–2°C cooler than Murree town (7,500 feet) and 3–4°C cooler than Bhurban (6,800 feet). In July when Bhurban is 22°C, Nathia Gali is typically 19–20°C.",
-        },
-        {
-          q: "What is the current temperature in Nathia Gali?",
-          a: "Google 'nathia gali weather today' for the live temperature — it appears instantly as a weather card. AccuWeather 'Nathia Gali Pakistan' gives the realfeel temperature accounting for wind.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book the Bhurban Base for Nathia Gali Day Trips",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/murree-weather", label: "Full Murree hills weather guide" },
-        { href: "/galyat-ayubia-guide", label: "Galyat guide" },
-        { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 588 - Murree Hill Station Heritage — The 170-Year Story from 1851 to Today
@@ -56067,146 +51496,6 @@ export const article588: Article = {
 // ARTICLE 589 - Bhurban for Lahore Families — The Complete 2026 Travel Guide
 // ============================================
 
-export const article589: Article = {
-  slug: "bhurban-for-lahore-families",
-  title: "Bhurban for Lahore Families — The Complete Travel and Planning Guide",
-  metaDescription:
-    "bhurban from lahore, lahore to bhurban murree, bhurban murree lahore families, lahore bhurban weekend",
-  keywords:
-    "bhurban from lahore, lahore to bhurban murree, bhurban murree lahore families, lahore bhurban weekend",
-  eyebrow: "Guest Post | Audience Geo | Cluster 10: Audience Geo | ~900w",
-  h1: "Bhurban for Lahore Families — The Complete Travel and Planning Guide",
-  heroTagline:
-    "From Lahore: Bhurban is 330km via the M-2 Motorway — about 4 hours 5 minutes. For a Lahore family, Bhurban at about 4 hours competes with Murree (same distance from Lahore's direction via Islamabad) as the mountain destination of choice. A minimum 3-night stay makes the Lahore-to-Bhurban journey worthwhile. The specific Bhurban value proposition for Lahore families: the private cedar villa estate at 6,800 feet (temperature 20°C cooler than Lahore in July), the exclusive private garden, in-villa dining, and the cedar forest — none of which are accessible from Lahore in any other 3.5-hour drive.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Is Bhurban worth visiting from Lahore?",
-      answer:
-        "From Lahore: Bhurban is 330km via the M-2 Motorway — about 4 hours 5 minutes. For a Lahore family, Bhurban at about 4 hours competes with Murree (same distance from Lahore's direction via Islamabad) as the mountain destination of choice. A minimum 3-night stay makes the Lahore-to-Bhurban journey worthwhile. The specific Bhurban value proposition for Lahore families: the private cedar villa estate at 6,800 feet (temperature 20°C cooler than Lahore in July), the exclusive private garden, in-villa dining, and the cedar forest — none of which are accessible from Lahore in any other 3.5-hour drive.",
-    },
-
-    {
-      type: "section",
-      heading: "Bhurban for Lahore Families — The Complete Travel and Planning Guide",
-      paragraphs: [
-        "Lahore is Pakistan's second city and one of the two primary feeder markets for Bhurban after Islamabad-Rawalpindi. The journey is longer — about 4 hours vs about 1 hour 20 minutes from Islamabad — but the value proposition for Lahore's HNW families is equally compelling: a private cedar mountain estate accessible in a single morning drive.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Lahore Families Guide",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "The Lahore Temperature Comparison — The Escape Maths",
-      items: [
-        {
-          label: "Lahore",
-          value: "July Afternoon Temp: 42–46°C | Bhurban July: 19–24°C | Escape Margin: ~22°C cooler",
-        },
-        {
-          label: "Islamabad",
-          value: "July Afternoon Temp: 40–44°C | Bhurban July: 19–24°C | Escape Margin: ~20°C cooler",
-        },
-        {
-          label: "Karachi",
-          value: "July Afternoon Temp: 32–36°C | Bhurban July: 19–24°C | Escape Margin: ~13°C cooler",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "The Lahore to Bhurban Route",
-      paragraphs: [
-        "Depart Lahore on M-2 Motorway. Take the Lahore Toll Plaza in the direction of Islamabad.",
-        "M-2 Motorway to Islamabad Interchange: 275km, approximately 2h 45min. Fuel stop: Pindi Bhattian or Kallar Kahar service areas.",
-        "Islamabad Interchange to N-75 Murree Expressway junction: follow signs for Murree/Bhurban.",
-        "N-75 Expressway to Bhurban Junction: 37km, 40 minutes. Petrol station at Bhurban junction.",
-        "Bhurban approach road (7km, 12 min): single mountain road to Himalaya Villas gate.",
-        "Total: approximately 4h 5min (traffic-dependent). GPS: 'Himalaya Villas Mohra Iswal Bhurban'.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Route from Lahore",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "Recommended Lahore Departure Times",
-      items: [
-        {
-          label: "Thursday 8pm",
-          value: "Arrival Bhurban: Approx 11:30pm | Return Sunday: Depart 12pm — miss peak ISB weekend traffic",
-        },
-        {
-          label: "Friday 5am",
-          value: "Arrival Bhurban: Approx 8:30am | Return Sunday: Depart 4pm — clear of peak return",
-        },
-        {
-          label: "Friday 9am",
-          value: "Arrival Bhurban: Approx 12:30pm | Return Sunday: Depart 2pm — some traffic but manageable",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "The Minimum Stay Recommendation for Lahore Visitors",
-      paragraphs: [
-        "For the 3.5-hour journey to be worth it: 3 nights minimum. The optimal Lahore configuration is Thursday evening arrival through Sunday morning departure — 3 full days at the estate. The first full day (Friday) establishes the estate rhythm; the second day (Saturday) extends it; the third day (Sunday) is the unhurried morning before the drive home.",
-        "3-night configuration: Thursday evening arrival → Friday (Chairlift + Ayubia day) → Saturday (Mall Road day) → Sunday morning departure",
-        "4-night configuration: the extra day adds Nathia Gali (30km from Bhurban) as the third activity day",
-        "5+ nights: the configuration for families who want to fully inhabit the estate experience — the rhythm of the cedar morning walk and the fire pit evening repeated across 5 consecutive days",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Minimum Stay Recommendation",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "FAQs About Lahore to Bhurban",
-      items: [
-        {
-          q: "Is Bhurban worth the drive from Lahore?",
-          a: "For a 3-night stay: unambiguously yes. The per-night cost of Himalaya Villas divided across 3 nights is comparable to a single night at a premium Lahore hotel — but delivers the private cedar mountain estate that no Lahore property can replicate. The 3.5-hour drive is the only investment.",
-        },
-        {
-          q: "What is the best route from Lahore to Bhurban?",
-          a: "The M-2 Motorway is the only recommended route — faster, safer, and better-maintained than any alternative. Avoid the GT Road from Lahore; the M-2 saves 1–2 hours on the Lahore-to-Islamabad section.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book from Lahore",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/lahore-to-murree-bhurban-guide", label: "Full route guide" },
-        { href: "/murree-bhurban-trip-cost", label: "Cost breakdown" },
-        { href: "/bhurban-murree-all-distances", label: "Distance guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 591 - Bhurban Murree for Pakistani Diaspora — The Returning Home Guide
@@ -56328,8 +51617,6 @@ export const article591: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/bhurban-from-karachi", label: "Karachi visitors guide" },
-        { href: "/bhurban-for-lahore-families", label: "Lahore guide" },
         { href: "/bhurban-murree-all-distances", label: "Distance guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -56592,143 +51879,6 @@ export const article593: Article = {
 // ARTICLE 595 - Bhurban Villa vs Apartment — Which Should You Book?
 // ============================================
 
-export const article595: Article = {
-  slug: "bhurban-villa-vs-apartment",
-  title: "Bhurban Villa vs Apartment — Which Should You Book?",
-  metaDescription:
-    "bhurban villa or apartment, bhurban private villa vs apartment, bhurban murree villa booking, villa bhurban murree",
-  keywords:
-    "bhurban villa or apartment, bhurban private villa vs apartment, bhurban murree villa booking, villa bhurban murree",
-  eyebrow: "Guest Post | Commercial Decision | Clusters 1 & 6 | ~800w",
-  h1: "Bhurban Villa vs Apartment — Which Should You Book?",
-  heroTagline:
-    "The villa vs apartment decision for Bhurban: apartments (Bhurban Hill Apartments, self-catering on Airbnb) give you a kitchen and a lower nightly rate. Private villas at Himalaya Villas (PKR 60,000–99,000/villa/night) give you a private outdoor space (terrace/garden), in-villa dining pre-arranged, the estate, and the fire pit. For families of 6+ who don't need to self-cater: the villa per-person rate is frequently comparable to the apartment rate once multiple apartments are factored in.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Should I book a private villa or an apartment in Bhurban?",
-      answer:
-        "The villa vs apartment decision for Bhurban: apartments (Bhurban Hill Apartments, self-catering on Airbnb) give you a kitchen and a lower nightly rate. Private villas at Himalaya Villas (PKR 60,000–99,000/villa/night) give you a private outdoor space (terrace/garden), in-villa dining pre-arranged, the estate, and the fire pit. For families of 6+ who don't need to self-cater: the villa per-person rate is frequently comparable to the apartment rate once multiple apartments are factored in.",
-    },
-
-    {
-      type: "section",
-      heading: "Bhurban Villa vs Apartment — Which Should You Book?",
-      paragraphs: [
-        "The villa vs apartment question in Bhurban has a clear answer for most groups — but it depends on group size, budget, and what the outdoor space means to the trip.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Villa vs Apartment",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "The Honest Comparison",
-      items: [
-        {
-          label: "Rate",
-          value: "Apartment: varies by listing — check Airbnb/Booking.com | Himalaya Villas: PKR 60,000 (Himalaya Apartment) to PKR 99,000 (Himalaya Luxury Villa) per night",
-        },
-        {
-          label: "Kitchen",
-          value: "Apartment: Yes — self-catering | Villa: No — in-villa dining pre-arranged instead",
-        },
-        {
-          label: "Private outdoor space",
-          value: "Apartment: Apartment balcony (shared block) | Villa: Exclusive private terrace or enclosed garden",
-        },
-        {
-          label: "Cedar forest access",
-          value: "Apartment: Depends on apartment location | Villa: From estate gate — maintained paths",
-        },
-        {
-          label: "Fire pit",
-          value: "Apartment: None | Villa: Cedar garden fire pit — included",
-        },
-        {
-          label: "In-villa dining",
-          value: "Apartment: Self-catering (you cook) | Villa: Pre-arranged — served at your timing",
-        },
-        {
-          label: "For family of 4 (nightly)",
-          value: "Apartment: 1 apartment (check current listings) | Himalaya Villas: PKR 60,000 (Himalaya Apartment, 2 bedrooms)",
-        },
-        {
-          label: "For family of 8 (nightly)",
-          value: "Apartment: 2 apartments (check current listings) | Himalaya Villas: PKR 70,000 (Rakaposhi Villa, 5 executive rooms)",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "When the Apartment Wins",
-      paragraphs: [
-        "Budget: if a self-catering apartment rate is the budget reality rather than PKR 60,000/night for the Himalaya Apartment, the apartment is the answer",
-        "Self-catering: if cooking your own food is important (budget savings, dietary control, young children's meal flexibility), the apartment with a kitchen is the functional advantage",
-        "Longer stays (5+ nights): the kitchen advantage compounds over a longer stay — 5 nights of cooking your own meals adds up to a real saving on food",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "When Apartment Wins",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "When the Villa Wins",
-      paragraphs: [
-        "Private outdoor space: the private gardens of the Himalaya Luxury Villa or the exclusive terrace are the structural advantages the apartment cannot replicate",
-        "Families of 6+: the per-person calculation shifts as group size increases. 8 persons in the Rakaposhi Villa at PKR 70,000 works out to PKR 8,750 per person per night — for the whole villa, fire pit, and estate",
-        "The fire pit: if the cedar garden fire is the experience you're coming for, only the Himalaya Villas villa delivers it",
-        "In-villa dining: if cooking on holiday is not what you want — the villa's pre-arranged dining frees the stay from kitchen logistics",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "When Villa Wins",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "FAQs About Villas vs Apartments",
-      items: [
-        {
-          q: "Can I cook my own food at Himalaya Villas?",
-          a: "Himalaya Villas operates in-villa dining rather than self-catering kitchens. Guests who want to cook their own meals should book a Bhurban self-catering apartment from Airbnb or Booking.com.",
-        },
-        {
-          q: "Are Bhurban apartments as good as villas?",
-          a: "They serve different needs. Bhurban apartments are good for: budget-conscious stays, self-catering, longer stays where kitchen saving is significant. Himalaya Villas villas are better for: private outdoor space, in-villa dining, the fire pit, and families of 6+ where the per-person cost approaches the apartment rate anyway.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book the Private Villa Estate",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/bhurban-apartments-guide", label: "Apartment guide" },
-        { href: "/bhurban-villa-pricing-guide", label: "Villa pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 
 // ============================================
@@ -57539,7 +52689,6 @@ export const article606: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/hotels-in-bhurban", label: "Bhurban complete guide" },
         { href: "/patriata-chairlift-bhurban", label: "Other Bhurban activities" },
         { href: "/bhurban-villa-pricing-guide", label: "Villa pricing" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -57552,123 +52701,6 @@ export const article606: Article = {
 // ARTICLE 608 - Hotel One Bhurban Murree — Guide and Himalaya Villas and Resort as the Alternative
 // ============================================
 
-export const article608: Article = {
-  slug: "hotel-one-bhurban-guide",
-  title: "Hotel One Bhurban Murree — Guide and Himalaya Villas and Resort as the Alternative",
-  metaDescription:
-    "hotel one bhurban, hotel one bhurban murree, hotel one bhurban rates, hotel one murree bhurban",
-  keywords:
-    "hotel one bhurban, hotel one bhurban murree, hotel one bhurban rates, hotel one murree bhurban",
-  eyebrow: "Guest Post | Competitor Intercept | Cluster 1: Hotels | ~700w",
-  h1: "Hotel One Bhurban Murree — Guide and Himalaya Villas and Resort as the Alternative",
-  heroTagline:
-    "Hotel One Bhurban Murree is the Bhurban property of the Hotel One chain — a mid-scale hotel brand operated by Hashoo Group (the same group that operates PC Hotel). Drawing 2,900 monthly searches. Hotel One is Hashoo Group's mid-scale brand (below PC Hotel in tier), positioning Bhurban as a more accessible hotel option than PC Hotel Bhurban. Current rates: confirm at hotelsone.com.pk or Booking.com. For the private cedar villa estate 0.5–1km from Hotel One: Himalaya Villas and Resort.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is Hotel One Bhurban and how does it compare to Himalaya Villas?",
-      answer:
-        "Hotel One Bhurban Murree is the Bhurban property of the Hotel One chain — a mid-scale hotel brand operated by Hashoo Group (the same group that operates PC Hotel). Drawing 2,900 monthly searches. Hotel One is Hashoo Group's mid-scale brand (below PC Hotel in tier), positioning Bhurban as a more accessible hotel option than PC Hotel Bhurban. Current rates: confirm at hotelsone.com.pk or Booking.com. For the private cedar villa estate 0.5–1km from Hotel One: Himalaya Villas and Resort.",
-    },
-
-    {
-      type: "section",
-      heading: "Hotel One Bhurban Murree — What to Know and the Private Estate Alternative",
-      paragraphs: [
-        "Hotel One Bhurban's 2,900 monthly searches reflect strong domestic brand recognition — the Hashoo Group name carrying trust in the Pakistani domestic hotel market. The Hotel One brand targets the mid-scale traveller who wants chain reliability at a lower price point than PC Hotel.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Hotel One Bhurban",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "Hotel One Bhurban vs Himalaya Villas — The Comparison",
-      items: [
-        {
-          label: "Brand",
-          value: "Hotel One: Hashoo Group — Hotel One (mid-scale) | Himalaya Villas: Independent private villa estate",
-        },
-        {
-          label: "Type",
-          value: "Hotel One: Hotel rooms — shared building | Himalaya Villas: Exclusive-use private villas",
-        },
-        {
-          label: "Rate",
-          value: "Hotel One: Confirm at hotelsone.com.pk | Himalaya Villas: PKR 60,000–99,000/villa/night",
-        },
-        {
-          label: "Private outdoor space",
-          value: "Hotel One: Shared hotel grounds | Himalaya Villas: Exclusive private terrace/garden per villa",
-        },
-        {
-          label: "Cedar forest access",
-          value: "Hotel One: Hotel setting in Bhurban | Himalaya Villas: From estate gate — mature cedar paths",
-        },
-        {
-          label: "Fire pit",
-          value: "Hotel One: None | Himalaya Villas: Cedar garden fire pit — included",
-        },
-        {
-          label: "In-villa dining",
-          value: "Hotel One: Hotel restaurant | Himalaya Villas: Pre-arranged in-villa at guest's timing",
-        },
-        {
-          label: "Family of 6",
-          value: "Hotel One: Multiple rooms required | Himalaya Villas: One villa — Rakaposhi Villa PKR 70,000/night",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "Hotel One Bhurban and Himalaya Villas serve different segments of the Bhurban market: Hotel One serves the brand-conscious mid-scale traveller who wants chain reliability at a competitive room rate. Himalaya Villas serves the family or group who wants the exclusive outdoor space, the estate experience, and the in-villa dining that a hotel room cannot structurally provide. For a family of 6, Himalaya Villas is frequently the better per-person value.",
-      image: {
-        src: dummyImageTemp,
-        alt: "Different Segments",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "FAQs About Hotel One Bhurban",
-      items: [
-        {
-          q: "What is Hotel One Bhurban's rate per night?",
-          a: "Confirm current Hotel One Bhurban room rates at hotelsone.com.pk or Booking.com — rates vary significantly by season and room type.",
-        },
-        {
-          q: "Is Hotel One Bhurban better than PC Hotel Bhurban?",
-          a: "Hotel One and PC Hotel serve different price points within the Hashoo Group portfolio. PC Hotel Bhurban (Pearl Continental) is the 5-star flagship; Hotel One is the mid-scale alternative. They share the Bhurban location but differ significantly in facilities and rate.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book Himalaya Villas and Resort Private Alternative",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/bhurban-private-estate-vs-pc-hotel", label: "vs PC Hotel" },
-        { href: "/bhurban-villa-pricing-guide", label: "Villa pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 610 - Things to Do Near Islamabad — Himalaya Villas and Resort and the Mountain Escapes
@@ -58729,102 +53761,6 @@ export const article623: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 624 - Bhurban Murree from Rawalpindi — The Complete Day Trip and Stay Guide
-// ============================================
-export const article624: Article = {
-  slug: "bhurban-from-rawalpindi",
-  title: "Bhurban Murree from Rawalpindi — The Complete Day Trip and Stay Guide",
-  metaDescription:
-    "bhurban from rawalpindi, rawalpindi to bhurban, bhurban murree rawalpindi, rawalpindi bhurban drive",
-  keywords:
-    "bhurban from rawalpindi, rawalpindi to bhurban, bhurban murree rawalpindi, rawalpindi bhurban drive",
-  eyebrow: "Audience Geo | Cluster 10 | Template C — Audience Geo",
-  h1: "Bhurban Murree from Rawalpindi — The Complete Guide",
-  heroTagline:
-    "Rawalpindi to Bhurban: 52km, 50 minutes. The closest private cedar mountain estate to Rawalpindi.",
-  heroImage: article624Hero,
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "How far is Bhurban from Rawalpindi and what is the best route?",
-      answer:
-        "Rawalpindi to Bhurban: 52km — approximately 50 minutes on the N-75 Murree Expressway. The route: Rawalpindi → N-75 Expressway junction (from Rawalpindi Ring Road or Islamabad Expressway) → Rawat Toll Plaza → Expressway 37km → Bhurban Junction → 7km approach road → Himalaya Villas gate. WhatsApp +92 304 567 9000.",
-    },
-    {
-      type: "section",
-      heading: "Rawalpindi — Bhurban's Closest Major Feeder City",
-      paragraphs: [
-        "Rawalpindi is Bhurban's closest major feeder city — 52km and 50 minutes makes it even slightly closer than Islamabad's 47km (though the approach from Rawalpindi adds 5km to the route). For Rawalpindi families, Bhurban is the most accessible private cedar mountain estate in Pakistan.",
-      ],
-      image: {
-        src: article624Villa,
-        alt: "Rawalpindi to Bhurban",
-      },
-    },
-    {
-      type: "section",
-      heading: "Rawalpindi to Bhurban — Route",
-      paragraphs: [
-        "Rawalpindi starting point: use the Islamabad Expressway or Ring Road to connect to the N-75 junction. GPS: 'N-75 Murree Expressway' for navigation.",
-        "Rawat Toll Plaza (junction of Rawalpindi access and N-75): pay the toll. N-75 Murree Expressway begins.",
-        "Expressway to Bhurban Junction (37km, 40 min): dual-carriageway, NHMP-patrolled, well-signposted.",
-        "Bhurban Junction to Himalaya Villas gate (7km, 12 min): mountain approach road. GPS: 'Himalaya Villas Mohra Iswal Bhurban'.",
-        "Total: 52km, approximately 50 minutes in normal conditions.",
-      ],
-      image: {
-        src: article624View,
-        alt: "Route Details",
-      },
-    },
-    {
-      type: "section",
-      heading: "Bhurban as a Rawalpindi Day Trip",
-      paragraphs: [
-        "Bhurban's 50-minute proximity to Rawalpindi makes it technically feasible as a day trip — but the estate dawn walk, the fire pit evening, and the cedar forest at night are exclusively available to overnight guests. A day trip visits the Patriata Chairlift and Mall Road; a 2-night stay inhabits the estate. The two experiences are not comparable.",
-        "Day trip (each way including Chairlift stop): Rawalpindi 8am → Patriata Chairlift 9am → Mall Road 11am → Return to Rawalpindi by 2pm. Good for a first visit.",
-        "2-night stay: Rawalpindi Thursday 6pm → Bhurban 6:50pm → 2 full days at the estate → Sunday 11am departure → Rawalpindi by 12pm. The estate experience.",
-      ],
-      image: {
-        src: article624Villa,
-        alt: "Day Trip vs Overnight",
-      },
-    },
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Can I drive from Rawalpindi to Bhurban on the same day?",
-          a: "Yes — 52km, 50 minutes. A day trip is feasible. An overnight stay unlocks the cedar dawn walk, the fire pit evening, and the cedar forest experience that makes Bhurban what it is.",
-        },
-        {
-          q: "Is Rawalpindi to Bhurban safe at night?",
-          a: "The N-75 Murree Expressway is NHMP-patrolled and safe for night driving under normal conditions. The Bhurban approach road (7km) is a standard mountain road — drive carefully at night, particularly in snowfall conditions (chains required November–February).",
-        },
-      ],
-    },
-    {
-      type: "cta",
-      eyebrow: "Book from Rawalpindi",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Book your private villa stay at Himalaya Villas and Resort.",
-      buttonLabel: "Book Your Stay",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive the best available rate.",
-    },
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/islamabad-to-bhurban-guide", label: "Route from Islamabad" },
-        { href: "/bhurban-murree-all-distances", label: "All city distances" },
-        { href: "/bhurban-villa-pricing-guide", label: "Villa pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 625 - Galiyat Hotels — Complete Accommodation Guide for the Galyat Chain
@@ -59003,7 +53939,6 @@ export const article625: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/hotels-in-nathia-gali-guide", label: "Nathia Gali hotels" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -59015,115 +53950,6 @@ export const article625: Article = {
 // ARTICLE 626 - Murree Restaurants — The Complete 2026 Dining Guide
 // ============================================
 
-export const article626: Article = {
-  slug: "murree-restaurants-guide",
-  title: "Murree Restaurants — The Complete 2026 Dining Guide",
-  metaDescription:
-    "murree restaurants, mall road murree restaurants, murree restaurants menu, murree bhurban food",
-  keywords:
-    "murree restaurants, mall road murree restaurants, murree restaurants menu, murree bhurban food",
-  eyebrow: "Guest Post | Dining Guide | Cluster 8: Location Guides | ~900w",
-  h1: "Murree Restaurants — The Complete 2026 Dining Guide",
-  heroTagline:
-    "Best dining in Murree and Bhurban 2026: (1) PC Hotel Bhurban restaurants — multiple dining options including the main dining room and specialty restaurants (pkhotels.com for current menus); (2) Mall Road restaurant row — local Pakistani dhabas, kashmiri chai vendors, and tourist restaurants along the main bazaar strip; (3) In-villa dining at Himalaya Villas (WhatsApp +92 304 567 9000) — the alternative for guests who want pre-arranged meals in the private cedar garden; (4) Monal Murree — the view restaurant on the Murree ridge; (5) Mall Road kashmiri chai stalls — the authentic food experience that no restaurant replicates.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What are the best restaurants in Murree?",
-      answer:
-        "Best dining in Murree and Bhurban 2026: (1) PC Hotel Bhurban restaurants — multiple dining options including the main dining room and specialty restaurants (pkhotels.com for current menus); (2) Mall Road restaurant row — local Pakistani dhabas, kashmiri chai vendors, and tourist restaurants along the main bazaar strip; (3) In-villa dining at Himalaya Villas (WhatsApp +92 304 567 9000) — the alternative for guests who want pre-arranged meals in the private cedar garden; (4) Monal Murree — the view restaurant on the Murree ridge; (5) Mall Road kashmiri chai stalls — the authentic food experience that no restaurant replicates.",
-    },
-
-    {
-      type: "section",
-      heading: "Murree Restaurants — The Complete 2026 Dining Guide",
-      paragraphs: [
-        "Murree's restaurant scene is not its strongest selling point — the hill station's food culture is built around informal street vendors, hotel restaurants, and tourist-oriented dhaba chains rather than destination dining. The exceptions are the hotel restaurants (PC Hotel Bhurban's dining rooms and the Monal Murree view restaurant) and the specific Mall Road experiences (kashmiri chai, corn, dried fruit) that are part of the hill station culture.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Murree Restaurants Guide",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "Dining by Zone",
-      paragraphs: [
-        "Zone 1: PC Hotel Bhurban Restaurants",
-        "PC Hotel Bhurban (Pearl Continental) has the highest-quality formal dining in the Bhurban area — multiple restaurant options including the main dining room with buffet service and specialty menus. The hotel's breakfast buffet is the most-reviewed specific dining experience in Bhurban. Confirm current restaurant menu, hours, and non-resident access at pchotels.com. Non-resident dining at PC Hotel is possible at many meals — confirm current policy.",
-        "",
-        "Zone 2: Monal Murree",
-        "The Monal is a Pakistani chain restaurant with a Murree hilltop location — the view restaurant concept where the elevated position provides a valley panorama to accompany the meal. Popular for families wanting a sit-down lunch with the Murree hills view. The Monal Murree is located outside the Mall Road centre — confirm current location and hours on Google Maps. Reservation recommended on peak weekends.",
-        "",
-        "Zone 3: Mall Road Restaurants",
-        "The Murree Mall Road has dozens of restaurants ranging from hotel dining rooms (Cecil, Lockwood) to tourist-oriented sit-down restaurants and fast food. The character is informal-to-mid-scale. Most Mall Road restaurants serve standard Pakistani menu items (biryani, karahi, daal, naan) alongside tourist adaptations. Quality is variable — use Google Maps ratings (filter for 4.0+ and check recent reviews) for the best current options.",
-        "",
-        "Zone 4: Mall Road Street Vendors — The Authentic Experience",
-        "The specific Murree food experiences that visitors consistently name in retrospect are the informal street vendor moments rather than the sit-down restaurants:",
-        "Kashmiri chai: the pink salty tea served at street stalls on the Mall Road — the authentic version from a cart vendor (not a tourist café) with the condensed milk finish is the specific Murree chai experience",
-        "Bhutta (roasted corn): the charcoal-roasted corn on the cob on Mall Road — lemon and chilli rubbed, the specific Mall Road smell that triggers the hill station memory",
-        "Dried fruit and walnuts: not a restaurant experience, but the Mall Road dried fruit vendors are a food/shopping hybrid — the local walnuts are a genuine quality product",
-        "Pakora and samosa: the fried snack stalls at the mall road entry points — the arrive-in-Murree first food stop for many visitors",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Dining by Zone",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "In-Villa Dining at Himalaya Villas — The Alternative",
-      paragraphs: [
-        "For guests staying at Himalaya Villas: in-villa dining replaces the restaurant experience entirely. All meals are pre-arranged via WhatsApp at the booking stage — breakfast on the cedar terrace, lunch in the villa, and the cedar garden fire dinner. The food is prepared and served at the guest's timing in the private space, eliminating the restaurant logistics entirely.",
-        "The cedar garden dinner at Himalaya Villas is the dining experience that guests name most consistently in reviews — not because the food itself is dramatically different from a good Pakistani restaurant menu, but because the setting (cedar garden, fire pit, 6,800 feet, no restaurant crowd) is fundamentally different from any restaurant environment.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "In-Villa Dining",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "FAQs About Murree Restaurants",
-      items: [
-        {
-          q: "What is the best food to eat in Murree?",
-          a: "The authentic Murree food experience is three things: kashmiri chai from a Mall Road cart, bhutta (charcoal corn) from a Mall Road vendor, and dried walnuts from the bazaar stalls. For a sit-down meal: PC Hotel Bhurban's dining room or Monal Murree for the view. For the private cedar garden dinner: Himalaya Villas in-villa dining.",
-        },
-        {
-          q: "Is the food at PC Hotel Bhurban good?",
-          a: "PC Hotel Bhurban maintains hotel restaurant quality standards appropriate for a Marriott property — the breakfast buffet and main dining room receive consistently positive reviews. For current menu specifics and pricing: confirm at pchotels.com.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book the Cedar Garden Dinner",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/in-villa-dining-bhurban", label: "Himalaya Villas dining guide" },
-        { href: "/murree-mall-road-guide", label: "Mall Road experience" },
-        { href: "/murree-tourist-places-guide", label: "Murree complete guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 627 - Things to Do in Murree Pakistan — The Complete Activity Guide
@@ -59428,9 +54254,7 @@ export const article628: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-weather", label: "Full weather authority guide" },
         { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
-        { href: "/murree-temperature-guide", label: "Temperature by month" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -60687,7 +55511,6 @@ export const article637: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-cedar-estate-guide", label: "Himalaya Villas pillar page" },
-        { href: "/in-villa-dining-bhurban", label: "Cedar garden dining" },
         { href: "/himalaya-villas-unique-experiences", label: "Six unique experiences" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -61273,7 +56096,6 @@ export const article642: Article = {
       items: [
         { href: "/murree-bhurban-in-october", label: "October deep dive" },
         { href: "/best-time-to-visit-murree", label: "All seasons" },
-        { href: "/murree-weather", label: "Weather guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -61455,7 +56277,6 @@ export const article644: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/bhurban-from-karachi", label: "Karachi travel guide" },
         { href: "/bhurban-cedar-estate-guide", label: "Himalaya Villas guide" },
         { href: "/best-time-to-visit-murree", label: "Best season" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -61796,118 +56617,6 @@ export const article647: Article = {
 // ARTICLE 648 - Bhurban Villas Murree — The Complete Alternative Guide
 // ============================================
 
-export const article648: Article = {
-  slug: "bhurban-villas-murree-alternative",
-  title: "Bhurban Villas Murree — The Complete Alternative Guide",
-  metaDescription:
-    "bhurban villas murree, bhurban villa murree, villas in bhurban murree pakistan",
-  keywords:
-    "bhurban villas murree, bhurban villa murree, villas in bhurban murree pakistan",
-  eyebrow: "Guest Post | Competitor Intercept | Cluster 1: Hotels | ~700w",
-  h1: "Bhurban Villas Murree — The Complete Alternative Guide",
-  heroTagline:
-    "Bhurban Murree villa options 2026: (1) Himalaya Villas and Resort (himalayavillas.com) — a full private cedar villa estate in Bhurban, 22 rooms across 3 villas, 3 apartments and a separate apartment, PKR 60,000-99,000/villa/night; (2) Swiss Cottages Bhurban (swisscottagesbhurban.com) — chalet-style cottages; (3) Bhurban Villas (bhurbanvillasmurree.com) — villa accommodation; (4) Various self-catering apartments and cottages on Airbnb ('Bhurban Pakistan' search); (5) Cliffside Villas Bhurban — villa property (confirm current status on Booking.com). For the premium estate: Himalaya Villas WhatsApp +92 304 567 9000.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What are the best villas in Bhurban Murree?",
-      answer:
-        "Bhurban Murree villa options 2026: (1) Himalaya Villas and Resort (himalayavillas.com) — a full private cedar villa estate in Bhurban, 22 rooms across 3 villas, 3 apartments and a separate apartment, PKR 60,000-99,000/villa/night; (2) Swiss Cottages Bhurban (swisscottagesbhurban.com) — chalet-style cottages; (3) Bhurban Villas (bhurbanvillasmurree.com) — villa accommodation; (4) Various self-catering apartments and cottages on Airbnb ('Bhurban Pakistan' search); (5) Cliffside Villas Bhurban — villa property (confirm current status on Booking.com). For the premium estate: Himalaya Villas WhatsApp +92 304 567 9000.",
-    },
-
-    {
-      type: "section",
-      heading: "Bhurban Villas Murree — All Options and the Himalaya Villas and Resort Comparison",
-      paragraphs: [
-        "The 'Bhurban villas Murree' search cluster draws visitors in the research stage comparing the full range of villa accommodation in Bhurban. This page maps all current options and the specific distinctions between them — the defining factor being the estate quality and the exclusive-use private outdoor space that Himalaya Villas provides at the premium end.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Bhurban Villas",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "The Bhurban Villa Market — All Options",
-      items: [
-        {
-          label: "Himalaya Villas and Resort",
-          value: "Type: Private estate (22 rooms across 3 villas, 3 apartments and a separate apartment) | Rate: rooms PKR 27,000, whole villas PKR 70,000-99,000 | Key Character: Himalaya Villas, fire pit, in-villa dining | Booking: WhatsApp +92 304 567 9000",
-        },
-        {
-          label: "Swiss Cottages Bhurban",
-          value: "Type: Chalet-style cottages | Rate: Confirm at property | Key Character: European chalet aesthetic | Booking: swisscottagesbhurban.com",
-        },
-        {
-          label: "Bhurban Villas",
-          value: "Type: Villa accommodation | Rate: Confirm at property | Key Character: Confirm current character on Google Maps | Booking: bhurbanvillasmurree.com",
-        },
-        {
-          label: "Cliffside Villas Bhurban",
-          value: "Type: Villa property | Rate: Confirm Booking.com | Key Character: Mountain cliff-edge positioning | Booking: Booking.com",
-        },
-        {
-          label: "Bhurban Hill Apartments",
-          value: "Type: Self-catering apartments | Rate: varies by listing | Key Character: Self-catering, kitchen facilities | Booking: Airbnb / Booking.com",
-        },
-        {
-          label: "Various Airbnb listings",
-          value: "Type: Self-catering homes | Rate: Variable | Key Character: Check recent reviews carefully | Booking: Airbnb 'Bhurban Pakistan'",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "What Makes Himalaya Villas Different from Other Bhurban Villas",
-      paragraphs: [
-        "The key distinction between Himalaya Villas and other Bhurban villa properties:",
-        "The estate scale: 22 rooms across 3 villas, 3 apartments and a separate apartment within a single managed estate — the cedar garden, the fire pit, and the estate paths are maintained at a level that individual cottage properties do not match",
-        "The cedar forest age: the 100-200 year deodar cedar trees on the Himalaya Villas estate are the specific natural heritage of Bhurban — not a garden planted around a property, but an estate built within the pre-existing mature forest",
-        "The in-villa dining service: pre-arranged meals in the private villa or cedar garden at the guest's timing — not self-catering and not a shared restaurant",
-        "The concierge coordination: all pre-arrival requirements (flowers, occasion setup, fire timing, dining menu) coordinated via WhatsApp — a personal service level that self-catering apartments and standalone cottages cannot replicate",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "What Makes Himalaya Villas Different",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "FAQs About Bhurban Villas",
-      items: [
-        {
-          q: "Is Himalaya Villas the best villa in Bhurban?",
-          a: "Himalaya Villas is the premium private cedar villa estate in Bhurban — the only property combining a mature cedar forest estate, exclusive-use private outdoor spaces, in-villa dining, and the cedar garden fire pit. It is the upper tier of the Bhurban villa market.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book Himalaya Villas and Resort",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/bhurban-cedar-estate-guide", label: "Himalaya Villas pillar" },
-        { href: "/bhurban-villa-pricing-guide", label: "Pricing" },
-        { href: "/villas", label: "Browse all villas and rooms" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 649 - Murree Weather Live — The Best Sources and What They Tell You
@@ -62039,7 +56748,6 @@ export const article649: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-weather", label: "Full Murree weather guide" },
         { href: "/murree-snowfall-guide", label: "Snowfall planning" },
         { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -63302,111 +58010,6 @@ export const article659: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 660 - Himalaya Villas is Not a Hotel
-// ============================================
-export const article660: Article = {
-  slug: "himalaya-villas-not-a-hotel",
-  title: "Himalaya Villas is Not a Hotel — Why This Matters",
-  metaDescription:
-    "himalaya villas not a hotel bhurban, private estate not hotel bhurban, bhurban private villa estate not hotel",
-  keywords:
-    "himalaya villas not a hotel bhurban, private estate not hotel bhurban, bhurban private villa estate not hotel",
-  eyebrow: "Template C — Brand | Cluster 6: Villas",
-  h1: "Himalaya Villas is Not a Hotel — Why This Matters",
-  heroTagline:
-    "Himalaya Villas and Resort is not a hotel. It is a private villa estate — 22 rooms across 3 villas, 3 apartments and a separate apartment in the Bhurban forest, each a private building for the booked group. The distinction is structural, not cosmetic. A hotel is a shared building with shared facilities. Himalaya Villas is a collection of private buildings with private outdoor spaces, served by in-villa dining at the guest's timing. The experience is fundamentally different from any hotel stay, regardless of the hotel's star rating.",
-  heroImage: article660Hero,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "Is Himalaya Villas a hotel?",
-      answer:
-        "Himalaya Villas and Resort is not a hotel. It is a private villa estate — 22 rooms across 3 villas, 3 apartments and a separate apartment in the Bhurban forest, each a private building for the booked group. The distinction is structural, not cosmetic. A hotel is a shared building with shared facilities. Himalaya Villas is a collection of private buildings with private outdoor spaces, served by in-villa dining at the guest's timing. The experience is fundamentally different from any hotel stay, regardless of the hotel's star rating.",
-    },
-
-    {
-      type: "section",
-      heading: "'Not a hotel' is not a marketing claim — it is a structural description of what Himalaya Villas is. The implications of this structural difference flow through every dimension of the stay, and understanding them before booking ensures that guests arrive with the right expectation.",
-      image: {
-        src: article660Villa,
-        alt: "Not a Hotel",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "What 'Not a Hotel' Means in Practice",
-      paragraphs: [
-        "There is no lobby",
-        "There is no hotel lobby. No check-in desk with a queue. No porter with a trolley. Villa check-in at Himalaya Villas: the team meets the arriving family at the estate gate, the villa is ready, the cedar garden fire is lit at the pre-agreed timing. The arrival experience is domestic rather than institutional.",
-        "",
-        "There is no shared restaurant",
-        "There is no hotel restaurant. No breakfast buffet with strangers. No dinner menu posted at 6pm. Meals at Himalaya Villas are served in the private villa or cedar garden at the guest's pre-agreed timing. The breakfast at 7:30am arrives on the private terrace. The cedar garden dinner at 8pm is served at the outdoor table with the fire beside it.",
-        "",
-        "There is no room service in the hotel sense",
-        "Hotel room service is on-demand from a hotel kitchen — call the number, food arrives. In-villa dining at Himalaya Villas is pre-arranged: the meal timing and menu are confirmed via WhatsApp at the booking stage. This requires planning ahead rather than spontaneity — a different model that rewards the guest who engages with it at the booking stage.",
-      ],
-      image: {
-        src: article660View,
-        alt: "What Not a Hotel Means",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "What there is instead",
-      paragraphs: [
-        "• A private cedar garden with a fire pit — yours, not shared",
-        "• A private terrace or balcony per villa — yours, at your timing",
-        "• In-villa dining at your chosen time in your private space",
-        "• Himalaya Villas paths from the villa gate — the forest immediately accessible",
-        "• Pre-arrival personalisation via WhatsApp — flowers, fire timing, dining, occasion setup",
-        "• Silence: a private estate is genuinely quiet in a way no hotel corridor can be",
-      ],
-      image: {
-        src: article660Villa,
-        alt: "What There Is Instead",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Does Himalaya Villas have star ratings?",
-          a: "Himalaya Villas does not operate within the hotel star rating system — it is a private villa estate, not a hotel. The experience delivered is at a premium level comparable to 5-star accommodation in terms of quality and service standard, but the model is private villa rather than hotel.",
-        },
-        {
-          q: "Who manages Himalaya Villas?",
-          a: "Himalaya Villas and Resort is an independently owned and operated private cedar villa estate. There is no chain affiliation or Marriott/Hilton/Wyndham brand. Direct booking via WhatsApp +92 304 567 9000 connects with the property team directly.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book Himalaya Villas and Resort",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/about-himalaya-villas-bhurban", label: "About the estate" },
-        { href: "/bhurban-cedar-estate-guide", label: "Himalaya Villas guide" },
-        { href: "/villas", label: "Browse all villas and rooms" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 661 - The Himalaya Luxury Villa at Himalaya Villas Bhurban
@@ -63972,187 +58575,6 @@ export const article664: Article = {
   ],
 };
 
-// ============================================
-// ARTICLE 665 - Bhurban Murree Villas — The Direct Booking Guide
-// ============================================
-export const article665: Article = {
-  slug: "bhurban-murree-villas-book-direct",
-  title: "Bhurban Murree Villas — The Direct Booking Guide and WhatsApp Contact",
-  metaDescription:
-    "bhurban murree villas book direct, himalaya villas contact bhurban, bhurban murree villas whatsapp booking",
-  keywords:
-    "bhurban murree villas book direct, himalaya villas contact bhurban, bhurban murree villas whatsapp booking",
-  eyebrow: "Template C — Conversion Close | All Clusters",
-  h1: "Bhurban Murree Villas — The Direct Booking Guide and WhatsApp Contact",
-  heroTagline:
-    "Book Himalaya Villas directly: WhatsApp +92 304 567 9000 (wa.me/923045679000). Send your preferred dates, group size, and villa preference (or ask for a recommendation). The team responds with confirmation, pricing, and begins the pre-arrival coordination. Email: reservations [at] himalayavillas.com. Website: himalayavillas.com. Address: Mohra Iswal, Bhurban, Murree Hills 47190, Pakistan. GPS: 'Himalaya Villas Mohra Iswal Bhurban'. Direct booking gives the best available rate — no OTA markup.",
-  heroImage: article665Hero,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "How do I book Himalaya Villas Bhurban directly?",
-      answer:
-        "Book Himalaya Villas directly: WhatsApp +92 304 567 9000 (wa.me/923045679000). Send your preferred dates, group size, and villa preference (or ask for a recommendation). The team responds with confirmation, pricing, and begins the pre-arrival coordination. Email: reservations [at] himalayavillas.com. Website: himalayavillas.com. Address: Mohra Iswal, Bhurban, Murree Hills 47190, Pakistan. GPS: 'Himalaya Villas Mohra Iswal Bhurban'. Direct booking gives the best available rate — no OTA markup.",
-    },
-
-    {
-      type: "section",
-      heading: "This is the direct booking page for Himalaya Villas and Resort, Bhurban. Every piece of information needed to make your estate booking.",
-      image: {
-        src: article665Villa,
-        alt: "Direct Booking Guide",
-      },
-    },
-
- {
-  type: "comparison",
-  heading: "Complete Contact Information",
-  columns: ["Channel", "Details"],
-  rows: [
-    {
-      feature: "WhatsApp (primary)",
-      a: "wa.me/923045679000 (+92 304 567 9000)",
-    },
-    {
-      feature: "Email",
-      a: "reservations [at] himalayavillas.com",
-    },
-    {
-      feature: "Website",
-      a: "himalayavillas.com",
-    },
-    {
-      feature: "Address",
-      a: "Mohra Iswal, Bhurban, Murree Hills 47190, Punjab, Pakistan",
-    },
-    {
-      feature: "GPS",
-      a: "Search 'Himalaya Villas Mohra Iswal Bhurban' on Google Maps.",
-    },
-    {
-      feature: "Distance from Islamabad",
-      a: "47 km — approximately 1 hour 20 minutes via the N-75 Murree Expressway.",
-    },
-    {
-      feature: "Booking hours",
-      a: "WhatsApp enquiries are available daily from 9:00 am to 11:00 pm.",
-    },
-  ],
-},
-
-    {
-      type: "section",
-      heading: "What to Include in Your Booking Message",
-      paragraphs: [
-        "• Your preferred arrival and departure dates",
-        "• Number of adults and children (with ages if under 10)",
-        "• The occasion: family stay, honeymoon, anniversary, corporate retreat, Eid, wedding event",
-        "• Villa preference (or ask for a recommendation based on your group)",
-        "• Any specific requirements: flowers, fire timing, dining preferences, dietary needs",
-      ],
-      image: {
-        src: article665View,
-        alt: "Booking Message Tips",
-      },
-    },
-
-  {
-  type: "comparison",
-  heading: "Villas, Apartments and Rooms — Quick Reference",
-  columns: [
-    "Unit",
-    "Rate",
-    "Capacity",
-    "Key Feature",
-  ],
-  rows: [
-    {
-      feature: "Luxury room",
-      a: "PKR 27,000",
-      b: "Up to 3",
-      c: "Breakfast for two included",
-    },
-    {
-      feature: "Himalaya Apartment",
-      a: "PKR 60,000",
-      b: "2 bedrooms",
-      c: "Whole apartment",
-    },
-    {
-      feature: "Rakaposhi Villa",
-      a: "PKR 70,000",
-      b: "5 executive rooms",
-      c: "Whole villa",
-    },
-    {
-      feature: "Himalaya Luxury Villa",
-      a: "PKR 99,000",
-      b: "4 bedrooms",
-      c: "Private gardens",
-    },
-    {
-      feature: "Full estate",
-      a: "PKR 229,000",
-      b: "60–70 guests",
-      c: "All 22 rooms to your group",
-    },
-  ],
-},
-
-    {
-      type: "section",
-      heading: "Why Book Directly",
-      paragraphs: [
-        "• Best available rate — no OTA markup (Booking.com, Airbnb add 10-20%)",
-        "• Pre-arrival personalisation — flowers, fire timing, dining, occasion setup, all in the booking conversation",
-        "• Villa advice — the team recommends the optimal villa for your specific group",
-        "• Modification flexibility — direct bookings are more flexible than OTA bookings",
-        "• Group pricing — 3+ villas may qualify for group rate",
-      ],
-      image: {
-        src: article665Villa,
-        alt: "Why Book Directly",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "Frequently Asked Questions",
-      items: [
-        {
-          q: "Is Himalaya Villas on Airbnb?",
-          a: "The Himalaya Villas property may appear on Airbnb and Booking.com, but direct WhatsApp booking is the best channel — the best rate and full pre-arrival coordination are only available through the direct booking.",
-        },
-        {
-          q: "What is the check-in and check-out time at Himalaya Villas?",
-          a: "Standard check-in: 3pm. Check-out: 11am. Early check-in and late check-out may be available depending on villa availability — request via WhatsApp at the booking stage.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book Now",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/about-himalaya-villas-bhurban", label: "About the estate" },
-        { href: "/bhurban-villa-pricing-guide", label: "Full pricing" },
-        { href: "/murree-bhurban-faq", label: "FAQ" },
-        { href: "/villas", label: "Browse all villas and rooms" },
-      ],
-    },
-  ],
-};
 
 
 
@@ -64183,145 +58605,6 @@ export const article665: Article = {
 // ARTICLE 666 - Hotel One Murree — Guide and Himalaya Villas and Resort as the Alternative
 // ============================================
 
-export const article666: Article = {
-  slug: "hotel-one-murree-guide",
-  title: "Hotel One Murree — Guide and Himalaya Villas and Resort as the Alternative",
-  metaDescription:
-    "hotel one murree, hotel one mall road murree, hotel one murree rates, hotel one murree contact number",
-  keywords:
-    "hotel one murree, hotel one mall road murree, hotel one murree rates, hotel one murree contact number",
-  eyebrow: "Guest Post | Competitor Intercept | Cluster 1: Hotels | ~800w",
-  h1: "Hotel One Murree — Guide and Himalaya Villas and Resort as the Alternative",
-  heroTagline:
-    "Hotel One Murree (including Hotel One Mall Road Murree) draws 5,300 combined monthly searches. A Hashoo Group mid-scale hotel brand with two Murree hills properties: Hotel One Mall Road Murree (on the Murree Mall Road) and Hotel One Bhurban (in Bhurban). Both are Hashoo Group's mid-scale brand — below PC Hotel (Pearl Continental) in tier. Current rates: confirm at hotelsone.com.pk or Booking.com. The private cedar villa estate alternative 11-20km from Hotel One Murree: Himalaya Villas and Resort, Bhurban.",
-  heroImage: dummyImageTemp,
-
-  blocks: [
-    {
-      type: "callout-qa",
-      question: "What is Hotel One Murree and how does it compare to Himalaya Villas?",
-      answer:
-        "Hotel One Murree (including Hotel One Mall Road Murree) draws 5,300 combined monthly searches. A Hashoo Group mid-scale hotel brand with two Murree hills properties: Hotel One Mall Road Murree (on the Murree Mall Road) and Hotel One Bhurban (in Bhurban). Both are Hashoo Group's mid-scale brand — below PC Hotel (Pearl Continental) in tier. Current rates: confirm at hotelsone.com.pk or Booking.com. The private cedar villa estate alternative 11-20km from Hotel One Murree: Himalaya Villas and Resort, Bhurban.",
-    },
-
-    {
-      type: "section",
-      heading: "Hotel One Murree — Complete Guide and Himalaya Villas and Resort as the Alternative",
-      paragraphs: [
-        "Hotel One Murree draws 5,300+ combined monthly searches across its variants — the Hashoo Group mid-scale brand recognition in the Murree hills market. The two Murree hills Hotel One properties serve different micro-locations: Hotel One Mall Road Murree targets the Mall Road bazaar segment; Hotel One Bhurban targets the Bhurban ridge segment adjacent to PC Hotel.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Hotel One Murree",
-      },
-    },
-
-    {
-      type: "section",
-      heading: "The Two Hotel One Properties in Murree Hills",
-      paragraphs: [
-        "Hotel One Mall Road Murree",
-        "Hotel One Mall Road Murree is on the Murree Mall Road — the mid-scale option for guests who want the Mall Road location at a lower rate than the premium chain hotels. Current rates and availability: hotelsone.com.pk or Booking.com search 'Hotel One Mall Road Murree'. The Mall Road location provides walking access to Kashmir Point, the Pindi Point Chairlift, and the Mall Road bazaar.",
-        "",
-        "Hotel One Bhurban",
-        "Hotel One Bhurban (drawing 2,900/mo separately) is on the Bhurban ridge — adjacent to PC Hotel Bhurban. The Bhurban Hotel One provides the Bhurban location at the mid-scale rate tier. Current rates at hotelsone.com.pk.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Hotel One Properties",
-      },
-    },
-
-    {
-      type: "facts",
-      heading: "Hotel One Murree vs Himalaya Villas — The Comparison",
-      items: [
-        {
-          label: "Brand",
-          value: "Hotel One Murree: Hashoo Group (mid-scale) | Hotel One Bhurban: Hashoo Group (mid-scale) | Himalaya Villas: Independent private estate",
-        },
-        {
-          label: "Location",
-          value: "Hotel One Murree: Murree Mall Road | Hotel One Bhurban: Bhurban ridge | Himalaya Villas: Bhurban cedar forest",
-        },
-        {
-          label: "Type",
-          value: "Hotel One Murree: Hotel rooms — shared | Hotel One Bhurban: Hotel rooms — shared | Himalaya Villas: Private exclusive-use villas",
-        },
-        {
-          label: "Rate",
-          value: "Hotel One Murree: Confirm hotelsone.com.pk | Hotel One Bhurban: Confirm hotelsone.com.pk | Himalaya Villas: PKR 60,000-99,000/villa",
-        },
-        {
-          label: "Private outdoor space",
-          value: "Hotel One Murree: Shared hotel grounds | Hotel One Bhurban: Shared hotel grounds | Himalaya Villas: Exclusive private terrace/garden",
-        },
-        {
-          label: "Cedar forest",
-          value: "Hotel One Murree: 11km from the estate | Hotel One Bhurban: 0.5km from the estate | Himalaya Villas: From estate gate — immediate",
-        },
-        {
-          label: "Fire pit",
-          value: "Hotel One Murree: None | Hotel One Bhurban: None | Himalaya Villas: Cedar garden fire — included",
-        },
-        {
-          label: "Family of 6",
-          value: "Hotel One Murree: Multiple rooms required | Hotel One Bhurban: Multiple rooms required | Himalaya Villas: One villa — Rakaposhi Villa at PKR 70,000",
-        },
-      ],
-    },
-
-    {
-      type: "section",
-      heading: "The Bhurban Location Advantage",
-      paragraphs: [
-        "Hotel One Bhurban and Himalaya Villas share the Bhurban ridge location — 0.5km between them. The critical distinction for a family of 6: three Hotel One Bhurban rooms at typical mid-scale rates vs one Himalaya Villas Rakaposhi Villa (5 executive rooms) at PKR 70,000. The Himalaya Villas villa adds whole-villa privacy, breakfast and the fire pit while frequently being comparable or less expensive than three mid-scale hotel rooms.",
-      ],
-      image: {
-        src: dummyImageTemp,
-        alt: "Bhurban Location Advantage",
-      },
-    },
-
-    {
-      type: "faqs",
-      heading: "FAQs About Hotel One Murree",
-      items: [
-        {
-          q: "What is Hotel One Murree rate per night?",
-          a: "Confirm current Hotel One Murree (Mall Road) and Hotel One Bhurban rates at hotelsone.com.pk or Booking.com. Rates vary significantly by season, room type, and advance booking.",
-        },
-        {
-          q: "Is Hotel One Murree good?",
-          a: "For current Hotel One Murree reviews: check Booking.com and TripAdvisor, filtering by the most recent 6 months. Hotel One is a consistent mid-scale chain — quality is predictable if modest relative to premium properties.",
-        },
-        {
-          q: "How far is Hotel One Mall Road Murree from Bhurban?",
-          a: "Hotel One Mall Road Murree is on the Murree Mall Road — approximately 11km from Himalaya Villas in Bhurban (20 minutes drive). Hotel One Bhurban is approximately 0.5km from Himalaya Villas on the same Bhurban ridge.",
-        },
-      ],
-    },
-
-    {
-      type: "cta",
-      eyebrow: "Book Himalaya Villas and Resort",
-      heading: "WhatsApp +92 304 567 9000",
-      text: "Direct bookings receive the best available rate.",
-      buttonLabel: "WhatsApp: +92 304 567 9000",
-      buttonHref: "https://wa.me/923045679000",
-      footnote: "Direct bookings receive priority response and best available rate.",
-    },
-
-    {
-      type: "related",
-      heading: "📎 Explore More",
-      items: [
-        { href: "/hotel-one-bhurban-guide", label: "Hotel One Bhurban detail" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
-      ],
-    },
-  ],
-};
 
 // ============================================
 // ARTICLE 667 - Monal Murree — Menu, Location and the Cedar Garden Dining Alternative
@@ -64448,8 +58731,6 @@ export const article667: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-restaurants-guide", label: "Full Murree dining guide" },
-        { href: "/in-villa-dining-bhurban", label: "Cedar garden dining guide" },
         { href: "/murree-mall-road-guide", label: "Mall Road food guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -66064,7 +60345,6 @@ export const article679: Article = {
       items: [
         { href: "/islamabad-to-bhurban-guide", label: "Full N-75 route guide" },
         { href: "/islamabad-murree-expressway-guide", label: "Expressway complete guide" },
-        { href: "/murree-restaurants-guide", label: "Murree dining" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
     },
@@ -67039,7 +61319,6 @@ export const article689: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/bhurban-from-karachi", label: "From Karachi" },
         { href: "/bhurban-murree-all-distances", label: "All distances" },
         { href: "/best-time-to-visit-murree", label: "Best season" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -67449,7 +61728,6 @@ export const article692: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/best-time-to-visit-murree", label: "All seasons ranked" },
-        { href: "/murree-weather", label: "Weather guide" },
         { href: "/bhurban-hiking-trails", label: "Hiking in October" },
         { href: "/villas", label: "Browse Himalaya Villas" },
       ],
@@ -68485,7 +62763,6 @@ export const article707: Article = {
       items: [
         { href: "/events/milestone-birthdays", label: "Milestone birthday venue in Bhurban" },
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon near Islamabad" },
-        { href: "/in-villa-dining-bhurban", label: "Full dining guide" },
         { href: "/cedar-estate-dawn-walk-himalaya-villas", label: "Morning context" },
         { href: "/himalaya-villas-booking-tips", label: "Booking guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
@@ -69797,7 +64074,6 @@ export const articlesBatch1 = [
     article01,
     article02,
     article03,
-    article05,
     article06,
     article07,
     article09,
@@ -69806,15 +64082,12 @@ export const articlesBatch1 = [
     article13,
     article14,
     article15,
-    article16,
-    article17,
     article18,
     article19,
     article21,
     article22,
     article23,
     article24,
-    article25,
     article30,
     article31,
     article32,
@@ -69828,19 +64101,16 @@ export const articlesBatch1 = [
     article44,
     article46,
     article53,
-    article54,
     article57,
     article58,
     article66,
     article67,
-    article68,
     article70,
     article87,
     article90,
     article91,
     article92,
     article93,
-    article94,
     article95,
     article97,
     article99,
@@ -69855,12 +64125,10 @@ export const articlesBatch1 = [
     article109,
     article110,
     article111,
-    article112,
     article113,
     article114,
     article116,
     article117,
-    article118,
     article119,
     article120,
     article121,
@@ -69872,7 +64140,6 @@ export const articlesBatch1 = [
     article139,
     article140,
     article141,
-    article142,
     article144,
     article145,
     article157,
@@ -69880,11 +64147,9 @@ export const articlesBatch1 = [
     article160,
     article161,
     article163,
-    article164,
     article165,
     article166,
     article177,
-    article179,
     article180,
     article181,
     article182,
@@ -69921,18 +64186,15 @@ export const articlesBatch1 = [
     article263,
     article264,
     article265,
-    article277,
     article278,
     article279,
     article280,
     article283,
     article284,
     article285,
-    article296,
     article297,
     article298,
     article299,
-    article301,
     article302,
     article303,
     article304,
@@ -69957,25 +64219,19 @@ export const articlesBatch1 = [
     article380,
     article381,
     article384,
-    article396,
     article397,
     article398,
     article399,
-    article400,
-    article401,
     article402,
     article403,
     article404,
     article416,
     article417,
     article419,
-    article422,
     article423,
-    article441,
     article445,
     article464,
     article476,
-    article477,
     article478,
     article479,
     article480,
@@ -69985,15 +64241,12 @@ export const articlesBatch1 = [
     article502,
     article503,
     article504,
-    article505,
     article506,
     article507,
     article508,
     article509,
-    article510,
     article513,
     article514,
-    article515,
     article516,
     article517,
     article518,
@@ -70002,16 +64255,13 @@ export const articlesBatch1 = [
     article524,
     article525,
     article526,
-    article527,
     article528,
     article530,
-    article532,
     article533,
     article534,
     article543,
     article547,
     article548,
-    article551,
     article553,
     article554,
     article556,
@@ -70025,7 +64275,6 @@ export const articlesBatch1 = [
     article572,
     article574,
     article576,
-    article577,
     article578,
     article579,
     article580,
@@ -70034,17 +64283,14 @@ export const articlesBatch1 = [
     article583,
     article584,
     article585,
-    article587,
     article588,
     article591,
     article592,
     article593,
-    article595,
     article596,
     article597,
     article601,
     article606,
-    article608,
     article610,
     article615,
     article616,
@@ -70052,9 +64298,7 @@ export const articlesBatch1 = [
     article618,
     article619,
     article623,
-    article624,
     article625,
-    article626,
     article627,
     article628,
     article630,
@@ -70075,7 +64319,6 @@ export const articlesBatch1 = [
     article645,
     article646,
     article647,
-    article648,
     article649,
     article650,
     article651,
@@ -70086,13 +64329,10 @@ export const articlesBatch1 = [
     article657,
     article658,
     article659,
-    article660,
     article661,
     article662,
     article663,
     article664,
-    article665,
-    article666,
     article667,
     article668,
     article669,
@@ -70138,7 +64378,6 @@ export const articlesBySlugBatch1 = {
   "pc-hotel-bhurban-alternative": article01,
   "best-hotels-in-murree-pakistan": article02,
   "things-to-do-in-murree": article03,
-  "luxury-villa-bhurban-murree": article05,
   "wedding-venues-bhurban-murree": article06,
   "corporate-retreat-near-islamabad": article07,
   "how-far-is-bhurban-from-islamabad": article09,
@@ -70147,15 +64386,12 @@ export const articlesBySlugBatch1 = {
   "murree-in-summer": article13,
   "nathia-gali-day-trip-from-bhurban": article14,
   "best-time-to-visit-murree": article15,
-  "family-villa-bhurban-murree": article16,
-  "in-villa-dining-bhurban": article17,
   "murree-snowfall-season": article18,
   "murree-mall-road-guide": article19,
   "movenpick-murree-alternative": article21,
   "marco-polo-resort-murree-alternative": article22,
   "kashmir-point-murree-guide": article23,
   "ayubia-national-park-from-bhurban": article24,
-  "bhurban-vs-murree": article25,
   "murree-in-autumn": article30,
   "patriata-chairlift-murree-guide": article31,
   "pindi-point-murree-guide": article32,
@@ -70169,12 +64405,10 @@ export const articlesBySlugBatch1 = {
   "hiking-near-murree": article44,
   "2-day-murree-itinerary": article46,
   "villa-with-mountain-view-bhurban": article53,
-  "hotels-near-pindi-point-murree": article54,
   "bhurban-to-naran-route": article57,
   "murree-bhurban-diaspora-guide": article58,
   "himalaya-villas-reviews-guide": article66,
   "private-chef-bhurban-murree": article67,
-  "murree-wedding-cost-guide": article68,
   "last-minute-murree-booking": article70,
   "luxury-travel-pakistan-murree-hills": article71,
  "islamabad-weekend-escapes-murree-hills": article72,
@@ -70200,7 +64434,6 @@ export const articlesBySlugBatch1 = {
   "bhurban-altitude-climate-guide": article91,
   "walima-venue-bhurban": article92,
   "nikkah-venue-bhurban": article93,
-  "best-mountain-view-hotel-near-islamabad": article94,
   "murree-solo-traveller-guide": article95,
   "new-year-bhurban-murree": article97,
   "rawalpindi-to-murree-bhurban": article99,
@@ -70215,12 +64448,10 @@ export const articlesBySlugBatch1 = {
   "birthday-party-venue-near-islamabad-mountains": article109,
   "bhurban-photography-guide": article110,
   "murree-vs-swat-valley": article111,
-  "bhurban-local-market-guide": article112,
   "bhurban-canadian-pakistani-guide": article113,
   "long-stay-villa-bhurban": article114,
   "stargazing-bhurban-murree": article116,
   "murree-in-august": article117,
-  "affordable-villa-bhurban": article118,
   "bhurban-vs-naran": article119,
   "corporate-wellness-retreat-bhurban": article120,
   "bhurban-pine-forest-guide": article121,
@@ -70245,7 +64476,6 @@ export const articlesBySlugBatch1 = {
   "government-official-retreat-bhurban": article139,
   "karachi-summer-escape-mountains": article140,
   "best-sunrise-view-near-islamabad": article141,
-  "murree-resort-private-garden": article142,
   "bhurban-for-couples-maldives-alternative": article144,
   "murree-bhurban-faq-2": article145,
 
@@ -70272,7 +64502,6 @@ export const articlesBySlugBatch1 = {
   "bhurban-vs-nathia-gali-families": article160,
   "murree-eid-holiday-guide": article161,
   "murree-october-half-term": article163,
-  "bhurban-villa-grandparents-room": article164,
   "murree-bhurban-trip-cost": article165,
   "murree-bhurban-local-tips": article166,
 
@@ -70288,7 +64517,6 @@ export const articlesBySlugBatch1 = {
   "islamabad-best-kept-secret-bhurban": article176,
 
   "murree-in-may": article177,
-  "bhurban-for-lahore-families": article179,
   "murree-in-september": article180,
   "honeymoon-bhurban-budget": article181,
   "teacher-retreat-near-islamabad": article182,
@@ -70391,7 +64619,6 @@ export const articlesBySlugBatch1 = {
 "pakistan-tourism-industry-mistakes": article273,
 "pakistan-mountain-future-bhurban": article274,
 "private-mountain-travel-matters": article275,
-  "nathia-gali-resort-vs-bhurban": article277,
   "pc-bhurban-charges-per-night": article278,
   "murree-apartment-vs-private-villa": article279,
   "bhurban-october-weekend": article280,
@@ -70412,11 +64639,9 @@ export const articlesBySlugBatch1 = {
 "letter-to-cedar-forest-bhurban": article295,
 
 
-  "hotel-one-bhurban-murree": article296,
   "chinar-bhurban-guide": article297,
   "hotels-in-bhurban-murree": article298,
   "murree-best-hotel-guide": article299,
-  "opulent-hotel-bhurban": article301,
   "pc-bhurban-rates-comparison": article302,
   "bhurban-heights-murree": article303,
   "murree-bhurban-hotel-booking": article304,
@@ -70428,7 +64653,6 @@ export const articlesBySlugBatch1 = {
 "pakistan-pharmaceutical-sector-retreat": article309,
 "pakistan-most-accessible-mountain-stay": article310,
 "mountain-dining-bhurban-in-villa": article311,
-"bhurban-real-estate-private-estate-model": article312,
 "pakistan-women-entrepreneurs-mastermind": article313,
 "pakistan-architecture-mountain-estate": article314,
 
@@ -70503,12 +64727,9 @@ export const articlesBySlugBatch1 = {
 "pakistan-mountain-at-its-best-bhurban": article395,
 
 
-  "murree-temperature-guide": article396,
   "murree-snowfall-guide": article397,
   "hotels-in-murree-pakistan": article398,
   "cecil-hotel-murree-alternative": article399,
-  "grand-taj-hotel-murree-alternative": article400,
-  "nathia-gali-resort-guide": article401,
   "metropole-hotel-murree-alternative": article402,
   "tdcp-murree-guide": article403,
   "5-star-hotels-murree-pakistan": article404,
@@ -70527,7 +64748,6 @@ export const articlesBySlugBatch1 = {
   "murree-in-january": article416,
   "murree-in-october": article417,
   "murree-in-july": article419,
-  "bhurban-for-rawalpindi-families": article422,
   "murree-bhurban-itinerary": article423,
 
 "pakistan-fashion-industry-mountain-retreat": article426,
@@ -70540,7 +64760,6 @@ export const articlesBySlugBatch1 = {
 "pakistan-chinese-business-mountain-dinner": article433,
 "pakistan-musicians-performing-artists-mountain-retreat": article434,
 "pakistan-international-visitors-bhurban-itinerary": article435,
-  "bhurban-for-faisalabad-families": article441,
   "bhurban-instagram-photography-spots": article445,
 
 "pakistan-fintech-mountain-sprint": article446,
@@ -70565,7 +64784,6 @@ export const articlesBySlugBatch1 = {
 "pakistan-mountain-running-community-galyat-base": article475,
 
   "himalaya-villas-vs-nathia-gali": article476,
-  "bhurban-from-multan": article477,
   "murree-resort-guide": article478,
   "bhurban-qawwali-evening": article479,
   "bhurban-campfire-bonfire-guide": article480,
@@ -70588,7 +64806,6 @@ export const articlesBySlugBatch1 = {
   "marco-polo-murree-alternative": article502,
   "best-hotels-murree-pakistan-2026": article503,
   "murree-hill-station-guide": article504,
-  "murree-temperature-today": article505,
 
 
 
@@ -70596,10 +64813,8 @@ export const articlesBySlugBatch1 = {
   "chinar-bhurban-huts-lodges": article507,
   "holiday-grand-resort-bhurban-guide": article508,
   "pc-bhurban-hi-tea-guide": article509,
-  "bhurban-apartments-guide": article510,
   "murree-day-trip-islamabad": article513,
   "murree-tour-packages-guide": article514,
-  "bhurban-golf-club-guide": article515,
   "murree-weather-guide": article516,
   "murree-weather-today": article517,
   "murree-weather-forecast": article518,
@@ -70608,16 +64823,13 @@ export const articlesBySlugBatch1 = {
   "places-to-visit-near-islamabad": article524,
   "murree-pakistan-tourism-guide": article525,
   "murree-weather-tomorrow": article526,
-  "murree-mall-road-hotels-guide": article527,
   "current-murree-weather": article528,
   "murree-vs-naran-kaghan": article530,
-  "bhurban-from-karachi": article532,
   "patriata-chairlift-bhurban-guide": article533,
   "bhurban-cedar-pine-forest-guide": article534,
   "luxury-villas-near-islamabad": article543,
   "movenpick-murree-guide": article547,
   "lockwood-hotel-murree-guide": article548,
-  "nathia-gali-weather-guide": article551,
   "lahore-to-murree-bhurban-guide": article553,
   "galyat-ayubia-guide": article554,
   "murree-bhurban-in-january": article556,
@@ -70631,7 +64843,6 @@ export const articlesBySlugBatch1 = {
   "bhurban-murree-for-families": article572,
   "destination-wedding-bhurban-murree": article574,
   "nathia-gali-pakistan-guide": article576,
-  "hotels-in-nathia-gali-guide": article577,
   "elites-hotel-nathiagali-guide": article578,
   "alpine-hotel-nathiagali-guide": article579,
   "doubletree-nathia-gali-guide": article580,
@@ -70640,17 +64851,14 @@ export const articlesBySlugBatch1 = {
   "qubed-richmond-nathiagali-guide": article583,
   "mushkpuri-top-nathia-gali-guide": article584,
   "nathia-gali-cottages-villas": article585,
-  "nathia-gali-weather-today": article587,
   "murree-hill-station-heritage": article588,
   "bhurban-for-pakistani-diaspora": article591,
   "bhurban-for-couples": article592,
   "murree-bhurban-in-december": article593,
-  "bhurban-villa-vs-apartment": article595,
   "mushkpuri-top-weather": article596,
   "bhurban-murree-pakistan-guide": article597,
   "ayubia-chairlift-pipeline-track": article601,
   "chinar-golf-club-bhurban-guide": article606,
-  "hotel-one-bhurban-guide": article608,
   "things-to-do-near-islamabad": article610,
   "bhurban-vs-nathia-gali": article615,
   "pc-bhurban-pearl-continental-guide": article616,
@@ -70658,9 +64866,7 @@ export const articlesBySlugBatch1 = {
   "pc-bhurban-amphitheatre-guide": article618,
   "pearl-continental-bhurban-booking": article619,
   "about-himalaya-villas-bhurban": article623,
-  "bhurban-from-rawalpindi": article624,
   "galiyat-hotels-guide": article625,
-  "murree-restaurants-guide": article626,
   "things-to-do-murree-pakistan": article627,
   "bhurban-weather-today": article628,
   "bhurban-cedar-estate-guide": article630,
@@ -70681,7 +64887,6 @@ export const articlesBySlugBatch1 = {
   "himalaya-villas-guest-reviews": article645,
   "viva-pines-murree-guide": article646,
   "swiss-cottages-bhurban-guide": article647,
-  "bhurban-villas-murree-alternative": article648,
   "murree-weather-live-sources": article649,
   "murree-bhurban-tour-package": article650,
   "mountain-lodges-near-islamabad": article651,
@@ -70692,13 +64897,10 @@ export const articlesBySlugBatch1 = {
   "himalaya-villas-booking-tips": article657,
   "bhurban-murree-resource-guide": article658,
   "bhurban-murree-4-5-day-itinerary": article659,
-  "himalaya-villas-not-a-hotel": article660,
   "presidential-suite-himalaya-villas-bhurban": article661,
   "bhurban-murree-sunrise-sunset": article662,
   "private-events-bhurban-cedar-estate": article663,
   "bhurban-cedar-estate-with-children": article664,
-  "bhurban-murree-villas-book-direct": article665,
-  "hotel-one-murree-guide": article666,
   "monal-murree-guide": article667,
   "bhurban-murree-wildlife-nature-guide": article668,
   "anniversary-birthday-bhurban-cedar-estate": article669,

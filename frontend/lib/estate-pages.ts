@@ -69,13 +69,10 @@ export const ESTATE_PAGE_GROUPS: { title: string; links: { href: string; label: 
   {
     title: "Stays and rates",
     links: [
-      { href: "/hotel-rooms-in-murree", label: "Hotel rooms in Murree" },
       { href: "/guest-house-murree", label: "Guest houses in Murree" },
       { href: "/holiday-homes-murree", label: "Holiday homes in Murree" },
-      { href: "/bhurban-resorts", label: "Resorts in Bhurban" },
       { href: "/himalaya-villas-bhurban-murree-rest-house", label: "Bhurban rest house" },
       { href: "/murree-hotel-packages", label: "Murree hotel packages" },
-      { href: "/book-murree-hotel", label: "Book a Murree hotel" },
       { href: "/snowfall-in-murree", label: "Snowfall in Murree" },
       { href: "/snowfall-in-murree/winter-villas", label: "Winter villas" },
       { href: "/luxury-travel-pakistan-murree-hills", label: "Luxury travel in the Murree Hills" },

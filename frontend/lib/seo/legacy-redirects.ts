@@ -12,7 +12,7 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
   { source: "/journal", destination: "/blogs", permanent: true },
   { source: "/about", destination: "/about-himalaya-villas-bhurban", permanent: true },
   { source: "/services", destination: "/", permanent: true },
-  { source: "/gallery", destination: "/", permanent: true },
+  { source: "/gallery", destination: "/our-gallery", permanent: true },
   // One hop from every old form of this post to its final lowercase URL.
   { source: "/Why-Villas-are-the-ultimate-luxury-stays-in-Bhurban", destination: WHY_VILLAS_POST, permanent: true },
   { source: "/why-villas-are-the-ultimate-luxury-stays-in-bhurban", destination: WHY_VILLAS_POST, permanent: true },

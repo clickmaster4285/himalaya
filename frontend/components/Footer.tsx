@@ -28,7 +28,7 @@ const FOOTER_COLUMNS = [
     title: "Explore",
     links: [
       { label: "Virtual Tour", href: "/virtual-tour" },
-      { label: "Gallery", href: "/#gallery" },
+      { label: "Gallery", href: "/our-gallery" },
       { label: "Blog", href: "/blogs" },
       { label: "Guest Reviews", href: "/#testimonials" },
     ],

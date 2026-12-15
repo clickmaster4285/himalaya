@@ -1,0 +1,91 @@
+/**
+ * Pages taken off the site on purpose. proxy.ts answers each with a 404 (never a
+ * redirect), even when the ERP CMS still holds a page at the same path, and the
+ * sitemaps leave them out. Exact paths only: /book/stay stays live.
+ */
+// Imported by proxy.ts: keep this file free of "@/" imports.
+
+export const REMOVED_PAGE_PATHS: ReadonlySet<string> = new Set([
+  "/book/wedding",
+  "/book/activities",
+  "/book/event",
+  "/book/meetings",
+  "/book/dining",
+  "/book",
+  "/murree-bhurban-in-september",
+  "/pakistan-legal-community-bar-retreat",
+  "/long-stay-villa-bhurban",
+  "/pakistani-canadian-diaspora-bhurban",
+  "/pakistan-mountain-tourism-entrepreneurs-opportunity",
+  "/family-celebrations/warm-memorable-farewell-celebrations",
+  "/bhurban-cedar-estate-in-winter",
+  "/ten-reasons-bhurban-pakistan-itinerary",
+  "/family-hotels-murree",
+  "/bhurban-cedar-estate-guide",
+  "/himalaya-villas-bhurban-story",
+  "/pakistan-hospitality-private-estate-model",
+  "/murree-resort-guide",
+  "/corporate/an-evening-of-elegance-excellence",
+  "/murree-weather-snowfall",
+  "/pakistan-finance-investment-deal-retreat",
+  "/pakistan-content-creators-bhurban-retreat",
+  "/family-celebrations/celebrate-eid-with-your-whole-family",
+  "/corporate-retreat-bhurban-planning-guide",
+  "/family-celebrations/celebrate-your-big-achievement",
+  "/murree-wedding-venue-faq",
+  "/murree-in-april",
+  "/pakistan-urban-planning-mountain-retreat",
+  "/murree-bhurban-in-december-new-year",
+  "/corporate/connect-showcase-at-our-expo-venue",
+  "/villa-with-jacuzzi-bhurban",
+  "/family-celebrations/welcome-your-little-miracle",
+  "/murree-tour-packages-guide",
+  "/garden-villa-retreat-bhurban",
+  "/murree-hotel-booking-guide",
+  "/murree-weather-guide",
+  "/family-celebrations/dignified-events-honoring-professional-journeys",
+  "/corporate/make-a-statement-with-your-launch",
+  "/bhurban-murree-complete-guide",
+  "/blogs/family-tour-murree-himalaya-villas",
+  "/pakistan-civil-society-advocacy-retreat",
+  "/48-hour-mountain-rule-bhurban",
+  "/murree-weather-forecast",
+  "/friends-trip-bhurban-murree",
+  "/pakistan-edtech-mountain-build-sprint",
+  "/live-music-venue-murree",
+  "/murree-weather-tomorrow",
+  "/places-to-visit-in-murree",
+  "/bhurban-murree-cedar-estate-faq-2",
+  "/things-to-do-near-islamabad",
+  "/music/reserve-our-literary-venue",
+  "/pakistan-youth-leadership-mountain-retreat",
+  "/bhurban-cedar-estate-pakistani-diaspora",
+  "/things-to-do-murree-pakistan",
+  "/bhurban-altitude-climate-guide",
+  "/private-mountain-estate-experience",
+  "/pakistan-legal-profession-mountain-break",
+  "/bhurban-murree-4-5-day-itinerary",
+  "/places-to-visit-near-islamabad",
+  "/bhurban-insider-guide-2026",
+  "/bhurban-october-weekend",
+  "/hotels-in-murree-pakistan",
+  "/murree-in-january",
+  "/bhurban-distance-from-lahore",
+  "/snowfall-in-murree/winter-villas",
+  "/pc-bhurban-pearl-continental-guide",
+  "/guest-house-murree",
+  "/murree-in-spring",
+  "/rawalpindi-to-murree-bhurban",
+  "/pakistan-tv-film-production-bhurban",
+  "/pakistan-womens-leadership-mountain-convening",
+  "/destination-wedding-bhurban-murree",
+  "/corporate-retreat-bhurban",
+]);
+
+/** Internal route proxy.ts rewrites removed paths to; it only renders the 404 page. */
+export const REMOVED_PAGE_REWRITE = "/removed-page";
+
+export function isRemovedPage(path: string): boolean {
+  const p = path.startsWith("/") ? path : `/${path}`;
+  return REMOVED_PAGE_PATHS.has(p.length > 1 ? p.replace(/\/+$/, "").toLowerCase() : p);
+}

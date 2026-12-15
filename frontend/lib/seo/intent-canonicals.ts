@@ -18,7 +18,7 @@ export type IntentFamily = {
 export const INTENT_FAMILIES: IntentFamily[] = [
   {
     id: "hotels-resorts",
-    canonical: "/hotels-in-murree-pakistan",
+    canonical: "/accommodations",
     sources: [
       "/best-hotels-murree-pakistan",
       "/best-hotels-in-murree-pakistan",
@@ -30,7 +30,6 @@ export const INTENT_FAMILIES: IntentFamily[] = [
       "/luxury-hotels-in-muree",
       "/blogs/best-hotels-in-murree-pakistan-2026-guide",
       "/blogs/luxury-hotels-and-villas-in-murree-2026-guide",
-      "/murree-resort-guide",
       "/murree-best-hotel-guide",
     ],
   },
@@ -39,11 +38,7 @@ export const INTENT_FAMILIES: IntentFamily[] = [
     canonical: "/best-time-to-visit-murree",
     sources: [
       "/murree-weather-july",
-      "/murree-weather-guide",
       "/murree-weather-today",
-      "/murree-weather-forecast",
-      "/murree-weather-snowfall",
-      "/murree-weather-tomorrow",
       "/current-murree-weather",
       "/murree-weather-live-sources",
       "/bhurban-weather-today",
@@ -57,8 +52,6 @@ export const INTENT_FAMILIES: IntentFamily[] = [
     canonical: "/things-to-do-in-murree",
     sources: [
       "/things-to-do-bhurban",
-      "/things-to-do-murree-pakistan",
-      "/places-to-visit-in-murree",
       "/blogs/best-places-to-visit-in-murree",
       "/blogs/thing-to-do-bhurban-murree",
       "/thing-to-do-bhurban-murree",
@@ -72,7 +65,6 @@ export const INTENT_FAMILIES: IntentFamily[] = [
     sources: [
       "/3-day-murree-itinerary-bhurban",
       "/2-day-murree-itinerary",
-      "/bhurban-murree-4-5-day-itinerary",
     ],
   },
   {
@@ -80,7 +72,6 @@ export const INTENT_FAMILIES: IntentFamily[] = [
     canonical: "/bhurban-murree-all-distances",
     sources: [
       "/how-far-is-bhurban-from-islamabad",
-      "/bhurban-distance-from-lahore",
       "/bhurban-distance-from-major-cities",
       "/islamabad-to-murree-guide",
       "/lahore-to-murree-guide",
@@ -88,13 +79,12 @@ export const INTENT_FAMILIES: IntentFamily[] = [
   },
   {
     id: "audience-family",
-    canonical: "/family-hotels-murree",
+    canonical: "/accommodations",
     sources: [
       "/blogs/best-hotel-in-murree-for-family-vacations",
       "/blogs/where-to-stay-in-murree-with-family",
       "/blogs/what-makes-a-resort-family-friendly-in-murree",
       "/family-tour-murree-himalaya-villas",
-      "/blogs/family-tour-murree-himalaya-villas",
     ],
   },
   {
@@ -108,8 +98,8 @@ export const INTENT_FAMILIES: IntentFamily[] = [
   },
   {
     id: "bhurban-reference",
-    canonical: "/hotels-in-murree-pakistan",
-    sources: ["/bhurban-murree-reference-2026", "/bhurban-insider-guide-2026"],
+    canonical: "/accommodations",
+    sources: ["/bhurban-murree-reference-2026"],
   },
   {
     id: "pc-bhurban-rates",

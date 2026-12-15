@@ -22,7 +22,6 @@ import {
   TreePine,
   Mountain,
   Camera,
-  Home,
   Flame,
   Check,
   ArrowRight,
@@ -338,12 +337,6 @@ export default function SnowfallInMurreePage() {
                 <Phone className="h-4 w-4" /> Book Winter Snow Stay
                 <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
               </a>
-              <Link
-                href="/snowfall-in-murree/winter-villas"
-                className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur transition hover:border-white/50 hover:bg-white/10"
-              >
-                <Home className="h-4 w-4" /> View Winter Villas
-              </Link>
             </div>
           </div>
         </div>

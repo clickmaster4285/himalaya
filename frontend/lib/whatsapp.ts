@@ -11,7 +11,7 @@ export function buildWhatsAppTextUrl(message: string): string {
 }
 
 const EVENT_PATH =
-  /^\/(events|weddings|wedding-venue-near-islamabad|corporate|corporate-retreats|music|family-celebrations|live-music-venue-murree)(\/|$)/;
+  /^\/(events|weddings|wedding-venue-near-islamabad|corporate|corporate-retreats|music|family-celebrations)(\/|$)/;
 
 /**
  * Header WhatsApp pre-filled message and tap-to-call visibility by page type.

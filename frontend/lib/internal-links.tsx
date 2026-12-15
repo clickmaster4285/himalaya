@@ -34,7 +34,6 @@ export const INTERNAL_LINKS: InternalLink[] = [
   { text: "snowfall", href: "https://himalayavillas.com/murree-snowfall-season" },
   { text: "experience", href: "https://himalayavillas.com/experience" },
   { text: "Amenities", href: "https://himalayavillas.com/blogs/amenities-that-matter" },
-  { text: "booking", href: "https://himalayavillas.com/murree-hotel-booking-guide" },
   { text: "villas", href: "https://himalayavillas.com/villas" },
   { text: "Explore Villas & Check Latest Prices at Himalaya Villas and Resort", href: "https://himalayavillas.com/villas" },
    { text: "explore the villas at Himalaya Villas and Resort", href: "https://himalayavillas.com/villas" },
@@ -93,16 +92,8 @@ export const INTERNAL_LINKS: InternalLink[] = [
   href: "https://himalayavillas.com/contact",
 },
 {
-  text: "booking in advance",
-  href: "https://himalayavillas.com/book",
-},
-{
   text: "official contact details",
   href: "https://himalayavillas.com/contact",
-},
-{
-  text: "booking channel",
-  href: "https://himalayavillas.com/book",
 },
 {
   text: "explore the villa listings",

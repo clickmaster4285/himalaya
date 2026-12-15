@@ -41,7 +41,7 @@ export default async function ExperiencePage() {
     name: "Things to do in Bhurban Murree",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Nature walks and trails", url: absoluteUrl("/experience") },
-      { "@type": "ListItem", position: 2, name: "Villa dining and relaxation", url: absoluteUrl("/book/dining") },
+      { "@type": "ListItem", position: 2, name: "Villa dining and relaxation", url: absoluteUrl("/dining") },
       { "@type": "ListItem", position: 3, name: "Scenic viewpoints and local tours", url: absoluteUrl("/blogs") },
     ],
   };
@@ -199,7 +199,7 @@ export default async function ExperiencePage() {
         title="Begin Your Journey"
         subtitle="Today"
         buttonText="Book Now via WhatsApp"
-        buttonLink="/book"
+        buttonLink="/villas"
       />
 
 

@@ -524,13 +524,7 @@ export default function HolidayHomesMurreeClient() {
                 {TERMINOLOGY_ROWS.map((row) => (
                   <tr key={row.type}>
                     <td className="font-medium">
-                      {row.type === "Guest house" ? (
-                        <Link href="/guest-house-murree" className="hh-link">
-                          Guest house
-                        </Link>
-                      ) : (
-                        row.type
-                      )}
+                      {row.type}
                     </td>
                     <td>{row.what}</td>
                     <td>{row.size}</td>

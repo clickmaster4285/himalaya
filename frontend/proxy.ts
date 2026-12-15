@@ -6,6 +6,7 @@ import { NextResponse } from "next/server";
 import { ERP_PREVIEW_PATH, erpPreviewFrameAncestors } from "./lib/erp-preview";
 import { deletedPageResponse, getDeletedPaths, shouldCheckDeletedPath } from "./lib/erp-deleted-pages";
 import { normalizeEditPath } from "./lib/erp-edits-shared";
+import { isRemovedPage, REMOVED_PAGE_REWRITE } from "./lib/seo/removed-pages";
 
 const REMOVED_BOOK_STAY_PARAMS = ["villa", "adults", "children", "rooms"];
 
@@ -36,6 +37,13 @@ export async function proxy(request: NextRequest) {
     url.pathname = lower;
     url.search = search;
     return NextResponse.redirect(url, { status: 301 });
+  }
+
+  // Pages taken off the site: a real 404 (not-found UI), never a redirect,
+  // even if the ERP CMS still has a page at the path. Rewriting to the
+  // dedicated route keeps the [slug] catch-all from rendering a CMS page.
+  if (isRemovedPage(pathname)) {
+    return NextResponse.rewrite(new URL(REMOVED_PAGE_REWRITE, request.url), { status: 404 });
   }
 
   // The old /book/stay?villa=…&adults=…&children=…&rooms=… URLs were removed

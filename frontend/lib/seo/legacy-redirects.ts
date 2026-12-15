@@ -8,7 +8,7 @@ export const WHY_VILLAS_POST = "/blogs/why-villas-are-the-ultimate-luxury-stays-
 
 export const legacyRedirects: { source: string; destination: string; permanent: true }[] = [
   { source: "/villas-in-bhurban-murree", destination: WHY_VILLAS_POST, permanent: true },
-  { source: "/book-now", destination: "/book", permanent: true },
+  { source: "/book-now", destination: "/accommodations", permanent: true },
   { source: "/journal", destination: "/blogs", permanent: true },
   { source: "/about", destination: "/about-himalaya-villas-bhurban", permanent: true },
   { source: "/services", destination: "/", permanent: true },
@@ -45,7 +45,7 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
 
 /** 301 (not 308) for these two hub duplicates, as the register asked. */
 export const legacyRedirects301: { source: string; destination: string; statusCode: 301 }[] = [
-  { source: "/booking", destination: "/book", statusCode: 301 },
+  { source: "/booking", destination: "/accommodations", statusCode: 301 },
   { source: "/experiences", destination: "/experience", statusCode: 301 },
   // Section 9.2: old pages merged into the main event pages.
   { source: "/weddings/nikkah-and-wedding-celebrations-in-the-hills", destination: "/events/nikah-wedding-reception", statusCode: 301 },
@@ -53,7 +53,6 @@ export const legacyRedirects301: { source: string; destination: string; statusCo
   { source: "/family-celebrations/celebrate-your-milestone-moment", destination: "/events/milestone-birthdays", statusCode: 301 },
   { source: "/eid-holiday-package-bhurban-murree", destination: "/events/eid-gatherings-family-reunions", statusCode: 301 },
   { source: "/eid-ul-adha-bhurban", destination: "/events/eid-gatherings-family-reunions", statusCode: 301 },
-  { source: "/family-celebrations/celebrate-eid-with-your-whole-family", destination: "/events/eid-gatherings-family-reunions", statusCode: 301 },
   // Section 9.1: school and group trips are no longer offered on the site.
   { source: "/school-trips", destination: "/events", statusCode: 301 },
   { source: "/murree-school-group-bhurban", destination: "/events", statusCode: 301 },
@@ -61,7 +60,6 @@ export const legacyRedirects301: { source: string; destination: string; statusCo
   { source: "/pakistan-school-leadership-retreat", destination: "/events", statusCode: 301 },
   { source: "/pakistan-private-schools-mountain-retreat", destination: "/events", statusCode: 301 },
   { source: "/environmental-education-bhurban-field-trip", destination: "/events", statusCode: 301 },
-  { source: "/friends-trip-bhurban-murree", destination: "/accommodations", statusCode: 301 },
 ];
 
 const REDIRECT_SOURCES = new Set(

@@ -90,21 +90,17 @@ export type SitemapRouteDef = {
   lastModified?: Date;
 };
 
-const BOOK_CHILD = ["/stay", "/wedding", "/dining", "/event", "/activities", "/meetings"] as const;
+const BOOK_CHILD = ["/stay"] as const;
 
 function staticMarketingRoutes(includeBookRoutes = true): SitemapRouteDef[] {
   const core: SitemapRouteDef[] = [
     { path: "/", changeFrequency: "weekly", priority: 1 },
     { path: "/contact", changeFrequency: "monthly", priority: 0.75 },
-    { path: "/book", changeFrequency: "weekly", priority: 0.95 },
     { path: "/villas", changeFrequency: "weekly", priority: 0.95 },
     { path: "/blogs", changeFrequency: "weekly", priority: 0.85 },
     { path: "/experience", changeFrequency: "monthly", priority: 0.85 },
     { path: "/thing-to-do-bhurban-murree2", changeFrequency: "monthly", priority: 0.65 },
     { path: "/holiday-homes-murree", changeFrequency: "monthly", priority: 0.85 },
-    { path: "/guest-house-murree", changeFrequency: "monthly", priority: 0.85 },
-    { path: "/hotels-in-murree-pakistan", changeFrequency: "monthly", priority: 0.85 },
-    { path: "/best-hotels-murree-pakistan", changeFrequency: "monthly", priority: 0.85 },
   ];
 
   if (includeBookRoutes) {

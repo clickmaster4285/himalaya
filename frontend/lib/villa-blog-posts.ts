@@ -26,25 +26,7 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
   readMinutes: 6,
   coverImage: "/assets/best-murree-places.png",
   },
-{
-  slug: "best-hotels-in-murree-pakistan",
-  title: "Best Hotels in Murree, Pakistan - Himalaya Villas and Resort",
-  excerpt:
-    "Looking for the best hotels in Murree? Explore Himalaya Villas and Resort' luxury private villas, rates & amenities. Book your dream mountain stay today!",
-  date: "2025-12-20",
-  readMinutes: 6,
-  coverImage: "/assets/murree-hotels.jpeg",
-},
 
-  {
-    slug: "luxury-hotels-and-villas-in-murree-2026-guide",
-    title: "Luxury Hotels & Villas in Murree: The Definitive Guide for 2026",
-    excerpt:
-      "Discover the finest luxury hotels and villas in Murree — from private mountain villas in Bhurban to premium resorts. Rates, amenities, and booking guide inside.",
-    date: "2026-04-21",
-    readMinutes: 12,
-    coverImage: "/assets/why-villa-private.jpg",
-  },
   {
     slug: "hotels-in-bhurban-murree-why-bhurban-is-best",
     title: "Hotels in Bhurban Murree | Why Bhurban Is Best to Stay",
@@ -54,15 +36,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
     date: "2026-04-21",
     readMinutes: 12,
     coverImage: "/assets/gallery-reflection.jpg",
-  },
-  {
-    slug: "best-hotels-in-murree-pakistan-2026-guide",
-    title: "Best Hotels in Murree, Pakistan: The Complete 2026 Guide",
-    excerpt:
-      "Discover the best hotels in Murree, Pakistan — from 5-star luxury villas in Bhurban to family-friendly options near Mall Road. Rates, tips & booking guide inside.",
-    date: "2026-04-21",
-    readMinutes: 12,
-    coverImage: "/assets/blog-bhurban-sunset-mountains.png",
   },
   {
     slug: "thing-to-do-bhurban-murree",
@@ -185,17 +158,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
   },
 
 {
-  slug: "what-makes-a-resort-family-friendly-in-murree",
-  title: "What Makes a Resort Family-Friendly in Murree ",
-  headline: "Best Family-Friendly Resort in Murree for a Comfortable and Memorable Stay",
-  excerpt:
-    "Discover what makes a resort family-friendly in Murree, from spacious rooms and child safety to fun activities, mountain views, dining, and family comfort.",
-  date: "2026-09-11",
-  
-  readMinutes: 10,
-  coverImage: "/images/blogs/family-1.webp",
-},
-{
   slug: "how-to-book-villa-large-family-murree",
   title: "How to Book a Large Family Villa in Murree | Himalaya Villas and Resort",
   headline: "How to Book a Large Family Villa in Murree",
@@ -275,16 +237,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
   coverImage: "/assets/wedding-reception-murree.png",
 },
 {
-  slug: "where-to-stay-in-murree-with-family",
-  title: "Where to Stay in Murree With Family: Best Areas & Accommodation Guide",
-  headline: "Stay in Murree With Family: Compare Areas, Stays & Villas",
-  excerpt:
-    "Not sure where to stay in Murree with family? See which area suits your kids, parents and budget, and pick the right villa, resort or hotel with confidence.",
-  date: "2026-04-24",
-  readMinutes: 11,
-  coverImage: "/images/blogs/murree-family-stay.jpg",
-},
-{
   slug: "himalaya-villas-function-hall-bhurban-murree",
   title: "Himalaya Villas and Resort Function Hall in Bhurban Murree",
   excerpt:
@@ -340,16 +292,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
   coverImage: "/images/blogs/villa-cost-in-murree-1.webp",
 },
 
-  {
-  slug: "best-hotel-in-murree-for-family-vacations",
-  title: "Best Hotel in Murree for Family Vacations | Himalaya Villas and Resort",
-  headline: "Where to Stay in Murree With Family: A Complete Vacation Guide",
-  excerpt:
-    "Planning a family vacation in Murree? Discover how to choose a comfortable stay, compare room needs, and plan your visit with Himalaya Villas and Resort.",
-  date: "2026-10-30",
-  readMinutes: 14,
-  coverImage: "/images/blogs/best-hotels-family-vacation-1.webp",
-},
 {
   slug: "best-hotel-in-nathiagali-booking-guide",
   title: "Best Hotel in Nathiagali - Himalaya Villas Booking Guide | Himalaya Villas and Resort",

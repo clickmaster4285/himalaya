@@ -306,7 +306,7 @@ const packages = [
     title: "Nikah & Wedding Events",
     text: "Traditional and modern wedding ceremonies with full-stage decor and hospitality.",
     image: "/assets/event-hero-3.png",
-    href: "/weddings/nikkah-and-wedding-celebrations-in-the-hills",
+    href: "/events/nikah-wedding-reception",
   },
   {
     title: "Corporate Retreats",

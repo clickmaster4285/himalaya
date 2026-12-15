@@ -8,11 +8,13 @@ import { motion, useInView, useReducedMotion } from "framer-motion";
 import type { Villa } from "@/lib/villa-types";
 import { VILLA_BLOG_POSTS as ALL_VILLA_BLOG_POSTS, type VillaBlogPost } from "@/lib/villa-blog-posts";
 import { isRedirectedDuplicate } from "@/lib/seo/intent-canonicals";
+import { isLegacyRedirectSource } from "@/lib/seo/legacy-redirects";
 
-/** Posts merged into an intent survivor redirect away, so the listing leaves them out. */
-const VILLA_BLOG_POSTS = ALL_VILLA_BLOG_POSTS.filter(
-  (post) => !isRedirectedDuplicate(`/blogs/${post.slug.toLowerCase()}`),
-);
+/** Posts that redirect elsewhere (intent merges, legacy redirects) are left out of the listing. */
+const VILLA_BLOG_POSTS = ALL_VILLA_BLOG_POSTS.filter((post) => {
+  const path = `/blogs/${post.slug.toLowerCase()}`;
+  return !isRedirectedDuplicate(path) && !isLegacyRedirectSource(path);
+});
 import { buildWhatsAppBookingUrl } from "@/lib/whatsapp";
 import { trackAndOpen } from "@/lib/trackedClick";
 

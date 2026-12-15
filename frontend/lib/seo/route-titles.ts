@@ -11,26 +11,6 @@ const PAGE_SEO: Record<string, { title: string; description: string; noindex?: b
     title: "Book a Villa Stay in Bhurban | Himalaya Villas",
     description: "Choose dates and a villa at Himalaya Villas, Bhurban. The quote confirms the rate.",
   },
-  "/book/dining": {
-    title: "Book Private Dining in Bhurban | Himalaya Villas",
-    description: "Arrange in-villa dining at Himalaya Villas, Bhurban.",
-  },
-  "/book/wedding": {
-    title: "Book a Wedding in Bhurban | Himalaya Villas",
-    description: "Enquire about a wedding on the Himalaya Villas estate in Bhurban.",
-  },
-  "/book/meetings": {
-    title: "Book a Meeting in Bhurban | Himalaya Villas",
-    description: "Enquire about a meeting or offsite at Himalaya Villas, Bhurban.",
-  },
-  "/book/event": {
-    title: "Book an Event in Bhurban | Himalaya Villas",
-    description: "Enquire about a private event at Himalaya Villas, Bhurban.",
-  },
-  "/book/activities": {
-    title: "Book Activities in Bhurban | Himalaya Villas",
-    description: "Enquire about activities for a stay at Himalaya Villas, Bhurban.",
-  },
   "/login": {
     title: "Sign In | Himalaya Villas",
     description: "Sign in to a Himalaya Villas account.",

@@ -67,7 +67,7 @@ const photos: Photo[] = [
     sizes: "(max-width: 768px) 50vw, 25vw",
   },
   {
-    src: "/images/winter-villas/winter-lodge-path.jpeg",
+    src: "/images/winter-villas/winter-lodge-view.jpeg",
     alt: "Snowy pathway through the lodge grounds",
     label: "The Path",
     subtitle: "A quiet walk through the grounds",

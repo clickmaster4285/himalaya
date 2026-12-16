@@ -18,6 +18,7 @@ import { isLegacyRedirectSource } from "@/lib/seo/legacy-redirects";
 import { RESORT_REF } from "@/lib/seo/resort-schema";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 import CmsRoute, { cmsRouteMetadata } from "@/components/cms/CmsRoute";
+import { Rich, richTextToString, type RichText } from "@/components/events/RichText";
 
 // Event data mapping
 const eventDetails: Record<string, {
@@ -29,10 +30,18 @@ const eventDetails: Record<string, {
   category: string;
   galleryImages?: string[];
     metaTitle?: string;
+  /**
+   * Exact <title>, emitted as written (formatTitle would rewrite a trailing
+   * "| Himalaya Villas" to the long brand suffix). Used by the Google Ads
+   * landing pages, whose titles are set to a fixed length.
+   */
+  titleTag?: string;
   metaDescription?: string;
   capacity?: string;
   /** Overrides for stay-style pages built on the event template (e.g. honeymoon). */
   capacityHeading?: string;
+  /** Extra block inside the capacity box, under the capacity text. */
+  capacityExtra?: { heading: string; paragraphs?: string[]; bullets?: string[] };
   facilities?: string;
   seasonalLimits?: string[];
   enquire?: { text: string; whatsappText?: string };
@@ -52,10 +61,10 @@ const eventDetails: Record<string, {
   h1?: string;
   sections?: {
     heading: string;
-    paragraphs?: string[];
+    paragraphs?: RichText[];
     /** Paragraphs rendered AFTER the bullet list. */
-    paragraphsAfter?: string[];
-    bullets?: string[];
+    paragraphsAfter?: RichText[];
+    bullets?: RichText[];
     table?: { headers: string[]; rows: string[][] };
   }[];
   intro?: string[];
@@ -64,7 +73,7 @@ const eventDetails: Record<string, {
   whyChoose?: { title: string; text: string }[];
   venues?: { name: string; description: string }[];
   /** Long-form setting/location copy rendered on the Nikkah page. */
-  venueGuide?: { heading: string; paragraphs: string[] }[];
+  venueGuide?: { heading: string; paragraphs: RichText[] }[];
   timeline?: { phase: string; items: string[] }[];
   /** Heading for the gallery block (defaults to "Gallery"). */
   galleryHeading?: string;
@@ -78,7 +87,8 @@ const eventDetails: Record<string, {
     kicker: string;
     /** First paragraph under the H1 (search / AI answer), shown before heroText. */
     openingAnswer?: string;
-    heroText: string;
+    /** Second hero paragraph; leave out when openingAnswer is the only one. */
+    heroText?: string;
     heroPoints: string[];
     /** Inquiry `source` + GA4 `form` param prefix, e.g. "valima" → event-hero-valima / event-section-valima. */
     formKey: string;
@@ -88,9 +98,11 @@ const eventDetails: Record<string, {
     guestLabel?: string;
     guestOptions?: string[];
     facts: { value: string; label: string }[];
+    /** Table shown between the fact strip and the highlight cards. */
+    optionsTable?: { headers: string[]; rows: string[][] };
     highlightsKicker: string;
     highlightsHeading: string;
-    highlights: { title: string; text: string }[];
+    highlights: { title: string; text: RichText }[];
   };
   faqs: Array<{
     question: string;
@@ -100,8 +112,9 @@ const eventDetails: Record<string, {
   "nikah-wedding-reception": {
     title: "Nikah & Wedding Reception Venue - Himalaya Villas and Resort",
     metaTitle: "Nikah & Nikkah Venue in Murree, Bhurban | Himalaya Villas",
+    titleTag: "Nikah & Nikkah Venue in Murree, Bhurban | Himalaya Villas",
     metaDescription:
-      "Nikah, Walima and wedding receptions in Bhurban, Murree, 1 hr 20 min from Islamabad. Hall or lawn, halal catering and 22 rooms on site.",
+      "Nikah and wedding reception venue in Bhurban, Murree, 1 hr 20 min from Islamabad. Hall, lawn or Private Hall, halal catering and 22 rooms on site.",
     description: "Sacred Nikah ceremonies and elegant wedding receptions in Bhurban, Murree.",
     /** Same text as the opening paragraph in NikahWeddingPage (used for the Service schema). */
     openingAnswer:
@@ -119,10 +132,7 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/nikah-hero-night.png",
     category: "Weddings & Ceremonies",
-    intro: [
-      "A Nikah (or Nikkah) marks the start of a new life together — a moment of faith, family, and celebration. At Himalaya Villas and Resort, we've hosted Nikah ceremonies and wedding receptions for couples who wanted their day to feel warm and personal, not just well-organized.",
-      "Whether you're planning a small Nikah with close family or a large wedding reception with hundreds of guests, our team is with you every step of the way — from your first enquiry to the last goodbye.",
-    ],
+    // No `intro`: the "Your Nikah, Your Way" section was removed in ERP Page Editing (merged here).
     whyChoose: [
       {
         title: "A venue built for both intimacy and scale",
@@ -173,8 +183,8 @@ const eventDetails: Record<string, {
       {
         heading: "A Wedding Venue in Murree Shaped Around Your Family",
         paragraphs: [
-          "Rather than a conventional shadi hall in Murree, Himalaya Villas and Resort is a hillside estate in Bhurban where your guests can celebrate and stay on the same property. Families notice the setting first: pine forest, mountain views, and 22 rooms a short walk from the hall. For complete privacy, the full estate can be booked for your dates.",
-          "You get the intimacy of a private villa wedding with the service standards of a five-star property — a luxury wedding experience without the stiffness of a ballroom. Compared with most luxury wedding venues, guests here also have somewhere to stay: our luxury wedding villas sit steps from the lawn and hall, so elders and out-of-town relatives never have to travel between functions.",
+          "Rather than a conventional shadi hall in Murree, Himalaya Villas and Resort is a hillside estate in Bhurban where your guests can celebrate and stay on the same property. Families notice the setting first: pine forest, mountain views, and 22 rooms a short walk from the hall. Families who want every room for their own guests can book the full estate, all 22 rooms, for their dates.",
+          "You get a hillside villa setting and an in-house team for catering, décor and guest coordination, without the stiffness of a city ballroom. Compared with most luxury wedding venues, guests here also have somewhere to stay: our luxury wedding villas sit steps from the lawn and hall, so elders and out-of-town relatives never have to travel between functions.",
         ],
       },
       {
@@ -203,6 +213,11 @@ const eventDetails: Record<string, {
         paragraphs: [
           "A Pakistani wedding rarely fits into a single evening, and our spaces are planned with that in mind. Compared with most Pakistani wedding venues, the estate lets you keep the Nikah, the Mehndi, and the reception in one place, with guest rooms on site. It has become a Nikah venue Murree families recommend to one another, and a natural choice for a valima venue Murree guests can reach easily from Islamabad and Rawalpindi.",
           "Increasingly, we are the venue Nikah couples from the twin cities choose when they want the ceremony and the celebration to feel unhurried, personal, and free of the rush of a city banquet hall.",
+          [
+            "Couples planning a ring ceremony before the wedding can also explore our ",
+            { link: "engagement ceremony venue in Bhurban", href: "/events/engagement-ceremonies" },
+            " for an elegant family celebration with indoor and outdoor event options.",
+          ],
         ],
       },
       {
@@ -267,6 +282,11 @@ const eventDetails: Record<string, {
         question: "How much does a Nikah at Himalaya Villas cost?",
         answer:
           "Each event is quoted on date, guest count, menu and décor. Send your details on WhatsApp to +92 304 567 9000 for a written quote.",
+      },
+      {
+        question: "Can we hold the Nikah and the Walima here on the same day?",
+        answer:
+          "Yes. Many families hold the Nikah and the Walima here on the same day or on consecutive days, with guests staying in the rooms in between. Tell us the order of events when you enquire and we will plan the timings around it.",
       },
     ],
   },
@@ -371,16 +391,23 @@ const eventDetails: Record<string, {
   },
 "valima-wedding-dinner": {
   title: "Walima (Valima) Wedding in Murree",
-  h1: "Walima (Valima) Wedding Venue in Murree",
+  h1: "Walima (Valima) Venue in Bhurban, Murree",
   description:
-    "Walima wedding in Murree with a view: private mountain venue, indoor & outdoor setups, villa accommodation and custom packages. Check dates & get a quote.",
-  metaTitle:  "Walima Wedding in Murree | Mountain Venue & Packages | Himalaya Villas",
+    "Walima wedding in Murree with a view: mountain venue, indoor & outdoor setups, villa accommodation and custom packages. Check dates & get a quote.",
+  metaTitle: "Walima (Valima) Venue in Murree, Bhurban | Himalaya Villas",
+  titleTag: "Walima (Valima) Venue in Murree, Bhurban | Himalaya Villas",
   metaDescription:
-    "Walima wedding in Murree with a view: private mountain venue, indoor & outdoor setups, villa accommodation and custom packages. Check dates & get a quote.",
+    "Walima (Valima) venue in Bhurban, Murree, 1 hr 20 min from Islamabad. Indoor hall or lawn, Pakistani wedding dinner and 22 rooms for family to stay.",
   longDescription:
-    "A Walima is the wedding reception hosted by the groom's family. It is a time to thank relatives and friends and to celebrate the marriage over a shared meal. Most families in Pakistan hold it at a banquet hall in the city. A growing number now choose the mountains instead, for the cool air, the pine forest and photographs no hall can match. At Himalaya Villas and Resort, we host Walima and Valima weddings in the Murree Hills as a private, full-stay event. Your family, your guests and your celebration come together on one property, with villa rooms for the families, and the full estate can be booked for complete privacy.",
+    "A Walima is the wedding reception hosted by the groom's family. It is a time to thank relatives and friends and to celebrate the marriage over a shared meal. Most families in Pakistan hold it at a banquet hall in the city. A growing number now choose the mountains instead, for the cool air, the pine forest and photographs no hall can match. At Himalaya Villas and Resort, we host Walima and Valima weddings in the Murree Hills as a full-stay event. Your family, your guests and your celebration come together on one property, with villa rooms for the families, and families who want every room for their own guests can book the full estate, all 22 rooms.",
+  // Rendered under "About This Experience" (longDescription is the fallback when there is no intro).
+  intro: [
+    "A Walima is the wedding reception hosted by the groom's family. It is a time to thank relatives and friends and to celebrate the marriage over a shared meal. Most families in Pakistan hold it at a banquet hall in the city. A growing number now choose the mountains instead, for the cool air, the pine forest and photographs no hall can match. At Himalaya Villas and Resort, we host Walima and Valima weddings in the Murree Hills as a full-stay event. Your family, your guests and your celebration come together on one property, with villa rooms for the families, and families who want every room for their own guests can book the full estate, all 22 rooms.",
+    "Couples planning their pre-wedding celebrations can also explore our engagement ceremony venue in Bhurban for ring ceremonies, family gatherings and elegant indoor or outdoor setups.",
+  ],
+  introLinks: [{ paragraph: 1, text: "engagement ceremony venue in Bhurban", href: "/events/engagement-ceremonies" }],
   features: [
-    "Full estate available for complete privacy",
+    "The full estate, all 22 rooms, can be booked for PKR 229,000 a night",
     "Indoor hall and mountain-view lawn, with an indoor backup for outdoor plans",
     "Pakistani wedding dinner (karahi, biryani, BBQ, desserts) set in your quote",
     "Stage, seating and basic décor, with upgrades or your own approved decorator",
@@ -393,10 +420,10 @@ const eventDetails: Record<string, {
   landing: {
     eventLabel: "Walima / Valima reception",
     kicker: "Walima Venue · Bhurban, Murree",
-    heroText:
-      "Host your Walima on a hillside estate in the pine forest, with mountain views for the photographs, a Pakistani wedding dinner and villa rooms for the family. About 1 hour 20 minutes from Islamabad.",
+    openingAnswer:
+      "Himalaya Villas and Resort hosts Walima (Valima) dinners in Bhurban, Murree, about 1 hour 20 minutes from Islamabad. Families use the indoor hall or the mountain-view lawn, with a Pakistani wedding dinner from the halal in-house kitchen, and 22 rooms on the property let relatives stay the night. Each Walima is quoted on date, guest count and menu.",
     heroPoints: [
-      "Book the full estate for complete privacy",
+      "Full estate bookable: all 22 rooms, PKR 229,000 a night",
       "Indoor hall and mountain-view lawn",
       "Pakistani wedding menu, quoted for your guests",
       "Villas on site, so no late drive down the hill"
@@ -413,7 +440,7 @@ const eventDetails: Record<string, {
     highlightsKicker: "Why families choose us",
     highlightsHeading: "A Walima that feels like a family occasion, not a hall booking",
     highlights: [
-      { title: "The full estate, if you want it", text: "Multiple groups and families can stay at the same time. For complete privacy, the full estate can be booked for your guests, your stage and your dinner." },
+      { title: "The full estate, if you want it", text: "Multiple groups and families can stay at the same time. If you want every room for your own guests, the full estate (all 22 rooms) can be booked for PKR 229,000 a night." },
       { title: "The mountains do the decorating", text: "Pine forest and open sky give you a backdrop no banquet hall can match, so the stage needs less styling to look beautiful on camera." },
       { title: "A proper Pakistani wedding dinner", text: "Karahi, biryani, BBQ and desserts, set for your guest count in the quote, with live stations and heated service for cool mountain evenings." },
       { title: "Family stays on the property", text: "Villa rooms mean the families can get ready on site, elderly relatives can rest before the reception, and nobody drives the hill road at night." },
@@ -442,7 +469,7 @@ const eventDetails: Record<string, {
         "Himalaya Villas is a villa estate at Mohra Iswal near Kashmiri Bazar, Bhurban, about 60 km from Islamabad."
       ],
       bullets: [
-        "A private wedding space surrounded by pine forest and mountain views",
+        "A wedding setting surrounded by pine forest and mountain views",
         "Villa accommodation for the families and close guests",
         "Indoor and outdoor arrangements for a Walima",
         "In-house support for catering, décor and guest coordination"
@@ -561,14 +588,9 @@ const eventDetails: Record<string, {
   },
   faqs: [
     {
-      question: "What is the difference between Walima and Valima?",
+      question: "What makes a Walima at Himalaya Villas different from a city banquet hall?",
       answer:
-        "They are two spellings of the same word for the wedding reception hosted by the groom's family. Walima is closer to the Arabic pronunciation, while Valima is common in Pakistan and India."
-    },
-    {
-      question: "What makes a Valima at Himalaya Villas different from a city banquet hall?",
-      answer:
-        "Multiple groups and families can stay at the same time, and for complete privacy, families can book the full estate. You get a mountain and pine-forest backdrop, indoor and lawn options, and villa rooms so the families can stay on the property instead of driving back at night."
+        "Rooms are booked individually, so other guests may be staying at the same time; families who want every room can book the full estate, all 22 rooms. You get a mountain and pine-forest backdrop, indoor and lawn options, and villa rooms so the families can stay on the property instead of driving back at night."
     },
     {
       question: "Can we hold the Nikah and the Walima at the same venue?",
@@ -586,7 +608,7 @@ const eventDetails: Record<string, {
         "Yes, in suitable weather. We recommend always having an indoor or covered backup, since mountain weather can change within hours."
     },
     {
-      question: "What food is served at a Valima?",
+      question: "What food is served at a Walima?",
       answer:
         "The menu is set in your quote once the guest count is known, usually a Pakistani wedding dinner such as karahi, biryani, BBQ and desserts. Live BBQ stations work well in the mountains, and buffet service is planned with heating so food stays warm in the evening air. Tell us about any dietary needs when you enquire."
     },
@@ -601,9 +623,9 @@ const eventDetails: Record<string, {
         "Yes. The estate has 22 rooms across 3 villas and 4 apartments, for about 60 to 70 overnight guests. How many guests can stay depends on which rooms and villas are booked with the event."
     },
     {
-      question: "Is Murree suitable for a winter Walima?",
+      question: "How far is Himalaya Villas and Resort from Islamabad?",
       answer:
-        "Yes, with planning. Use the indoor arrangement, arrange heating, and ask guests to travel earlier in the day because of possible snow or road delays."
+        "Himalaya Villas and Resort is in Bhurban, Murree, about 1 hour 20 minutes by road from Islamabad. In winter, ask guests to travel earlier in the day, because snow can slow the road."
     },
     {
       question: "How far in advance should we book?",
@@ -1000,11 +1022,27 @@ const eventDetails: Record<string, {
   },
   "corporate-retreat-packages": {
     title: "Corporate Retreat Packages",
-    h1: "Luxury Corporate Retreat in Bhurban, Murree",
+    h1: "Corporate Retreat Venue in Bhurban, Murree",
     metaTitle: "Corporate Retreat Venue in Bhurban, Murree | Himalaya Villas",
+    titleTag: "Corporate Retreat Venue in Bhurban, Murree | Himalaya Villas",
     metaDescription:
-      "Corporate retreats in Bhurban, Murree, 1 hr 20 min from Islamabad. Conference hall PKR 30,000 a day, 22 rooms, meals and team activities.",
-    capacity: "Overnight retreats take up to 60 to 70 guests across 22 rooms. This is a villa estate, not a convention hall.",
+      "Plan corporate retreats in Bhurban, Murree with a conference hall, 22 rooms, catering and team activities. 1 hr 20 min from Islamabad.",
+    capacityHeading: "Corporate Retreat Capacity",
+    capacity:
+      "Himalaya Villas and Resort has 22 rooms across villas and apartments, with overnight accommodation for approximately 60–70 guests. Conference hall capacity varies by seating layout and event setup, so the final meeting capacity is confirmed according to your programme requirements.",
+    capacityExtra: {
+      heading: "Corporate Retreat Formats",
+      paragraphs: [
+        "Himalaya Villas and Resort can support different corporate retreat formats depending on your team’s objectives and length of stay.",
+      ],
+      bullets: [
+        "Leadership and executive offsites",
+        "Strategic planning retreats",
+        "Team-building and company offsites",
+        "Multi-day corporate retreats with accommodation",
+        "Meeting-focused retreats with meals and outdoor activities",
+      ],
+    },
     description: "Team offsites with private villas, meeting space, and guided activities in the hills.",
     longDescription: "Private corporate retreats in Bhurban, Murree: villas, a meeting room, all meals and team activities, about 1 hour 20 minutes from Islamabad. Multiple groups and families can stay at the same time. Get a quote.",
     features: [
@@ -1027,9 +1065,9 @@ const eventDetails: Record<string, {
       heroText:
         "Take your team out of the office to a hillside estate in the Bhurban pine forest. Rooms, a conference hall, meals and team activities in one booking, about 1 hour 20 minutes from Islamabad.",
       heroPoints: [
-        "22 rooms and a conference hall on one property",
-        "Villas, meeting room and meals in one quote",
-        "Trails, bonfires and lawn team challenges",
+        "Conference hall, rooms and meals in one proposal",
+        "22 rooms across villas and apartments",
+        "Outdoor spaces for team activities and bonfires",
         "About 1 hr 20 min by road from Islamabad",
       ],
       formKey: "corporate-retreat",
@@ -1039,15 +1077,30 @@ const eventDetails: Record<string, {
       guestLabel: "Team size",
       guestOptions: ["Up to 15", "15 – 30", "30 – 50", "50 – 80", "80+", "Not sure yet"],
       facts: [
-        { value: "60–70", label: "overnight guests" },
-        { value: "10 – 50", label: "people, a typical team" },
-        { value: "22 rooms", label: "for overnight stays" },
-        { value: "1 hr 20 min", label: "by road from Islamabad" },
+        { value: "PKR 30,000/Day", label: "conference hall rate" },
+        { value: "60–70 Guests", label: "overnight accommodation capacity" },
+        { value: "22 Rooms", label: "across villas and apartments" },
+        { value: "1 Hr 20 Min", label: "from Islamabad" },
       ],
+      optionsTable: {
+        headers: ["Corporate Retreat Option", "Suitable For", "Includes"],
+        rows: [
+          ["Day Corporate Offsite", "Meetings, training, workshops", "Conference hall, tea/lunch options, team activities"],
+          ["One-Night Retreat", "Team offsites", "Hall, accommodation, meals, bonfire"],
+          ["Two-Night Retreat", "Leadership retreats, multi-day training", "Accommodation, meals, meetings and activities"],
+        ],
+      },
       highlightsKicker: "Why Himalaya Villas",
       highlightsHeading: "Why teams come to the hills, and come back",
       highlights: [
-        { title: "Everything on one property", text: "Your sessions run in the conference hall, with meals, trails and evening bonfires on the same property, so the team stays together from start to finish." },
+        {
+          title: "Meeting Space and Accommodation in One Location",
+          text: [
+            "For teams that need a more formal meeting setup, explore our ",
+            { link: "conference venue in Murree", href: "/events/conferences-seminars" },
+            " for seminars, training sessions and residential programmes.",
+          ],
+        },
         { title: "Work and downtime in one place", text: "Move from a morning workshop to a forest walk without getting back in the car. The meeting room and villas are on the same property." },
         { title: "Meals handled in-house", text: "Breakfast, working lunches, tea breaks and a team dinner by the bonfire, planned around your agenda and your team's dietary needs." },
         { title: "Rooms for the whole team", text: "Villa accommodation keeps everyone together overnight, which is where much of the real team bonding happens." },
@@ -1056,36 +1109,36 @@ const eventDetails: Record<string, {
       ],
     },
     cta: {
-      heading: "Plan Your Team's Retreat in the Hills",
-      body: "Tell us your dates, team size and what you want the retreat to achieve. Our coordinator will put together a schedule and a single proposal covering villas, meeting space, meals and activities.",
+      heading: "Plan Your Corporate Retreat in Bhurban, Murree",
+      body: "Share your preferred dates, team size and retreat requirements. Our coordinator will prepare a tailored proposal covering meeting space, accommodation, meals and activities.",
       whatsapp: "+92 304 567 9000",
     },
     intro: [
-      "Himalaya Villas and Resort gives your team a hillside estate in Bhurban for a corporate retreat that balances focused work with real time away from the office. Set among pine forest about 1 hour 20 minutes from Islamabad, it lets your team meet, eat and stay on one property. Teams that want the whole property to themselves can book the full estate.",
+      "Himalaya Villas and Resort provides a corporate retreat setting in Bhurban for teams combining meetings, accommodation, meals and outdoor activities. Located around 1 hour 20 minutes from Islamabad, the property offers a conference hall, 22 rooms across villas and apartments, in-house catering and outdoor spaces for company offsites and multi-day retreats.",
       "Whether you are planning a two-day company offsite for a leadership group or a longer corporate offsite with the whole department, our team handles accommodation, meeting setup, catering, and activities under a single booking. For organisations comparing the best corporate retreat locations in the north, the combination of privacy, mountain air, and easy access is what sets Bhurban apart.",
     ],
     sections: [
       {
-        heading: "Why the Hills Work for Your Team",
+        heading: "Why Choose Bhurban for a Corporate Retreat?",
         paragraphs: [
-          "A corporate retreat Murree hosts feels different from a hotel conference: your team stays in private villas, away from city noise between sessions, and for complete privacy, teams can book the full estate. Among corporate retreat venues in the region, the estate stands out for pairing a working meeting space with private villas, so your team can move from a morning workshop to a forest walk without getting back in the car.",
+          "Bhurban gives teams a quieter setting away from everyday office routines while remaining accessible from Islamabad. At Himalaya Villas and Resort, meeting facilities, accommodation, meals and outdoor spaces are available in one location, making it practical for day offsites, leadership meetings and multi-day company retreats.",
           "For HR and admin teams shortlisting corporate retreat locations, Bhurban offers cool summers, quiet surroundings, and a setting that encourages people to switch off their screens. It is equally suited to staff retreats that reward a whole department and to executive retreats where a smaller leadership group needs room to think.",
         ],
       },
       {
-        heading: "Team Building Activities and Programmes",
+        heading: "Team Activities for Corporate Retreats in Bhurban",
         paragraphs: [
-          "Our corporate team building programmes are designed around your goals rather than a fixed script. Popular corporate team building activities include:",
+          "Activities can be planned around the objectives and duration of your retreat. Options may include forest walks, lawn-based group challenges, bonfire discussions, cooking sessions and structured meeting or workshop time.",
         ],
         bullets: [
           "Guided forest trails and problem-solving challenges",
-          "Bonfire evenings with facilitated team discussions",
+          "Bonfire evenings with team discussions",
           "Outdoor games and group challenges on the lawn",
           "Cooking sessions with our in-house chefs",
           "Workshop and strategy blocks in the meeting room",
         ],
         paragraphsAfter: [
-          "Every plan blends company team building activities with free time, because the best team building activities for work retreat schedules leave room for informal conversation as well as structured sessions. Many of our corporate retreat activities run outdoors, which is why companies looking for the kind of team building activities Pakistan offers in a natural setting often choose Bhurban.",
+          "The final programme is confirmed according to availability, weather conditions and your team's requirements.",
         ],
       },
       {
@@ -1103,41 +1156,63 @@ const eventDetails: Record<string, {
         paragraphs: [
           "We offer corporate event packages that combine accommodation, meeting space, meals, and activities into a single quote, so your finance team receives one clear proposal. Our all inclusive corporate retreats cover everything from arrival tea to the final group dinner, while more flexible bookings let you choose only the elements you need.",
           "Beyond retreats, the estate is one of the more distinctive corporate event venues near the capital, hosting luxury corporate events such as leadership dinners and award evenings, as well as outdoor corporate events on the lawn when the weather allows.",
+          [
+            "Teams planning a formal celebration after their retreat can also explore our ",
+            { link: "gala dinner venue in Murree", href: "/events/award-dinners-gala-nights" },
+            " for award nights, annual dinners and corporate evenings in Bhurban.",
+          ],
           "The conference hall is PKR 30,000 per day, rooms start from PKR 16,000 per night with breakfast for two, and group rates are available for corporate bookings.",
         ],
       },
       {
-        heading: "Getting Here from Islamabad and Beyond",
+        heading: "How Far Is the Corporate Retreat Venue From Islamabad?",
         paragraphs: [
-          "For teams based in the capital, this is a practical company retreat Islamabad offices can reach by road in about 1 hour 20 minutes, with no flights or long transfers. Groups from Lahore and Karachi usually fly into Islamabad and continue by road, which makes Bhurban a convenient base for a nationwide corporate retreat Pakistan teams can attend together.",
+          "Himalaya Villas and Resort is around 1 hour 20 minutes from Islamabad by road, making Bhurban practical for day-return corporate offsites as well as overnight retreats. Teams travelling from Lahore or Karachi can arrive via Islamabad and continue to Bhurban by road.",
           "Whether you call it a corporate trip Murree weekend or a formal team retreat Bhurban programme, our coordinator will build the schedule around your objectives, headcount, and budget.",
+        ],
+      },
+      {
+        heading: "How We Plan Your Corporate Retreat",
+        paragraphs: [
+          "Every corporate retreat is planned around your team size, objectives, accommodation needs and meeting requirements. Whether you are organising a leadership offsite, strategy session or team-building retreat, the programme can be structured around your schedule.",
+        ],
+        bullets: [
+          [{ strong: "Consultation:" }, " Share your preferred dates, team size and retreat objectives."],
+          [{ strong: "Custom Planning:" }, " Accommodation, meeting space, meals and activities are combined according to your requirements."],
+          [{ strong: "Retreat Setup:" }, " The final meeting arrangement and programme are confirmed before arrival."],
+        ],
+        paragraphsAfter: [
+          [
+            { strong: "Stay & Activities:" },
+            " Your team can combine structured sessions with meals, outdoor time and overnight accommodation in Bhurban.",
+          ],
         ],
       },
     ],
     faqs: [
       {
-        question: "Where can we hold a corporate retreat near Islamabad?",
-        answer: "Himalaya Villas and Resort in Bhurban, Murree is about 1 hour 20 minutes by road from Islamabad, with a conference hall, 22 rooms and meals on one property.",
+        question: "How many people can a corporate retreat at Himalaya Villas host?",
+        answer: "Himalaya Villas and Resort offers 22 rooms across villas and apartments, with overnight accommodation for approximately 60–70 guests. Conference hall capacity depends on the seating layout and event setup, so the final delegate capacity is confirmed according to your meeting format and programme requirements.",
       },
       {
-        question: "How much does the conference hall cost?",
-        answer: "PKR 30,000 per day. Rooms start from PKR 16,000 per night with breakfast for two.",
+        question: "What does a two-day corporate retreat in Bhurban cost?",
+        answer: "Corporate retreat pricing depends on team size, accommodation, meals, meeting requirements and activities. The conference hall rate starts from PKR 30,000 per day. Accommodation, catering and activities can be combined into one tailored proposal, with corporate group discounts applied where eligible.",
       },
       {
-        question: "How many people can stay overnight?",
-        answer: "Up to 60 to 70 guests across 22 rooms. Most retreat groups are between 10 and 50 people.",
+        question: "Is there a conference hall with projector, sound and Wi-Fi?",
+        answer: "Yes, Himalaya Villas and Resort offers a conference hall for corporate meetings, training sessions and workshops. Projector, sound and Wi-Fi requirements should be confirmed when requesting your quote so the team can prepare the meeting setup according to your programme and delegate requirements.",
       },
       {
-        question: "What team activities are available?",
-        answer: "Trails, evening bonfires and team challenges on the lawn, planned around your programme.",
+        question: "How far is Bhurban from Islamabad for a corporate offsite?",
+        answer: "Himalaya Villas and Resort is around 1 hour 20 minutes from Islamabad by road, making it suitable for day-return corporate offsites as well as overnight retreats. Teams travelling from Lahore or Karachi can arrive via Islamabad and continue to Bhurban by road.",
       },
       {
-        question: "Do you offer corporate rates?",
-        answer: "Yes. Group rates are available for corporate bookings. Send your dates and team size for a proposal.",
+        question: "Can a company book the whole estate for a retreat?",
+        answer: "Whole-estate booking is available for corporate groups, subject to availability. The full-estate rate is PKR 229,000 per night and includes 22 rooms across the property. Meeting space, meals and activities can be added separately according to the retreat plan and group requirements.",
       },
       {
-        question: "How do teams from Lahore and Karachi get there?",
-        answer: "Most fly into Islamabad and continue by road, about 1 hour 20 minutes.",
+        question: "Which team activities are available during a corporate retreat?",
+        answer: "Activities can include guided forest walks, lawn-based group challenges, bonfire discussions, cooking sessions and structured workshop time. The final activity programme depends on weather, availability and the objectives of your retreat, so the confirmed options should be included in the final proposal.",
       },
     ],
   },
@@ -2078,14 +2153,15 @@ async function baseMetadata({ params }: { params: Promise<{ slug: string }> }): 
     });
   }
 
-  return createPageMetadata({
-    title: event.metaTitle ?? event.title,
+  const metadata = createPageMetadata({
+    title: event.titleTag ?? event.metaTitle ?? event.title,
     description: event.metaDescription ?? event.longDescription,
     path: `/events/${slug}`,
     keywords: [event.title, event.category, "Himalaya Villas", "Bhurban", "Murree", "Nikkah venue"],
     ogImage: event.image,
     appendSiteBrand: false,
   });
+  return event.titleTag ? { ...metadata, title: event.titleTag } : metadata;
 }
 
 /** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
@@ -2098,6 +2174,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
 /** Event pages whose FAQ is also published as FAQPage structured data. */
 const FAQ_SCHEMA_SLUGS = new Set([
   "corporate-retreat-packages",
+  "valima-wedding-dinner",
   "luxury-honeymoon-packages",
   "milestone-birthdays",
   "eid-gatherings-family-reunions",
@@ -2286,7 +2363,9 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                 {landing.openingAnswer && (
                   <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">{landing.openingAnswer}</p>
                 )}
-                <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">{landing.heroText}</p>
+                {landing.heroText && (
+                  <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 md:text-lg">{landing.heroText}</p>
+                )}
                 <ul className="mt-7 grid max-w-xl gap-3 sm:grid-cols-2">
                   {landing.heroPoints.map((point) => (
                     <li key={point} className="flex items-start gap-2.5 text-sm text-white/95">
@@ -2332,6 +2411,47 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
             </div>
           </section>
 
+          {landing.optionsTable && (
+            <section className="bg-white py-12 md:py-16">
+              <div className="mx-auto max-w-5xl px-6">
+                <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
+                  <table className="w-full border-collapse text-left text-sm md:text-base">
+                    <thead>
+                      <tr className="bg-[#faf7f1]">
+                        {landing.optionsTable.headers.map((header) => (
+                          <th
+                            key={header}
+                            scope="col"
+                            className="border-b border-gray-200 px-4 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#8b6914]"
+                          >
+                            {header}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {landing.optionsTable.rows.map((row) => (
+                        <tr key={row[0]} className="border-b border-gray-100 last:border-b-0">
+                          {row.map((cell, cellIndex) =>
+                            cellIndex === 0 ? (
+                              <th key={cellIndex} scope="row" className="px-4 py-3 align-top font-semibold text-neutral-900">
+                                {cell}
+                              </th>
+                            ) : (
+                              <td key={cellIndex} className="px-4 py-3 align-top leading-relaxed text-gray-600">
+                                {cell}
+                              </td>
+                            ),
+                          )}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </section>
+          )}
+
           {/* Highlight cards */}
           <section className="bg-[#faf7f1] py-16 md:py-24">
             <div className="mx-auto max-w-7xl px-6">
@@ -2354,7 +2474,9 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                         <Icon className="h-5 w-5" />
                       </div>
                       <h3 className="relative text-lg font-semibold text-neutral-900 md:text-xl">{item.title}</h3>
-                      <p className="relative mt-3 text-sm leading-relaxed text-neutral-600 md:text-base">{item.text}</p>
+                      <p className="relative mt-3 text-sm leading-relaxed text-neutral-600 md:text-base">
+                        <Rich text={item.text} />
+                      </p>
                     </div>
                   );
                 })}
@@ -2476,6 +2598,21 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                   <div>
                     <h3 className="font-display text-2xl text-neutral-900 mb-3">{event.capacityHeading ?? "Capacity"}</h3>
                     <p className="text-gray-600 leading-relaxed">{capacity}</p>
+                    {event.capacityExtra && (
+                      <div className="mt-6">
+                        <h4 className="font-display text-xl text-neutral-900 mb-3">{event.capacityExtra.heading}</h4>
+                        {event.capacityExtra.paragraphs?.map((paragraph) => (
+                          <p key={paragraph} className="text-gray-600 leading-relaxed mb-3">{paragraph}</p>
+                        ))}
+                        {event.capacityExtra.bullets && (
+                          <ul className="list-disc space-y-1 pl-5 text-gray-600 leading-relaxed">
+                            {event.capacityExtra.bullets.map((item) => (
+                              <li key={item}>{item}</li>
+                            ))}
+                          </ul>
+                        )}
+                      </div>
+                    )}
                   </div>
                   <div>
                     <h3 className="font-display text-2xl text-neutral-900 mb-3">Facilities</h3>
@@ -2555,24 +2692,24 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
                       </div>
                     )}
                     {section.paragraphs?.map((paragraph, pindex) => (
-                      <p key={pindex} className="text-gray-600 leading-relaxed mb-4">{paragraph}</p>
+                      <p key={pindex} className="text-gray-600 leading-relaxed mb-4"><Rich text={paragraph} /></p>
                     ))}
                     {section.bullets && (
                       <ul className="space-y-2 mb-4">
                         {section.bullets.map((item) => (
-                          <li key={item} className="flex items-start gap-3 text-gray-700">
+                          <li key={richTextToString(item)} className="flex items-start gap-3 text-gray-700">
                             <div className="w-6 h-6 rounded-full bg-[#c9a55b] flex items-center justify-center shrink-0 mt-0.5">
                               <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
                                 <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                               </svg>
                             </div>
-                            <span>{item}</span>
+                            <span><Rich text={item} /></span>
                           </li>
                         ))}
                       </ul>
                     )}
                     {section.paragraphsAfter?.map((paragraph, pindex) => (
-                      <p key={`after-${pindex}`} className="text-gray-600 leading-relaxed mb-4">{paragraph}</p>
+                      <p key={`after-${pindex}`} className="text-gray-600 leading-relaxed mb-4"><Rich text={paragraph} /></p>
                     ))}
                   </div>
                 ))}

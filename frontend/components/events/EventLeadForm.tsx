@@ -15,7 +15,7 @@ import { SITE_CONTACT, telHref } from "@/lib/site-contact";
 const ATTRIBUTION_KEY = "hv_ad_attribution";
 const ATTRIBUTION_PARAMS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "gbraid", "wbraid", "fbclid"];
 
-const DEFAULT_GUEST_OPTIONS = ["Up to 30", "30 – 60", "60 – 100", "100 – 120", "Not sure yet"];
+const DEFAULT_GUEST_OPTIONS = ["Up to 30", "30 – 60", "60 – 100", "100 – 120", "More than 120", "Not sure yet"];
 
 /** Keep the ad click attribution for the session, so it survives in-site navigation before the submit. */
 function readAttribution(): Record<string, string> {

@@ -117,6 +117,22 @@ export const ANTI_FLICKER_STYLE_ID = 'erp-anti-flicker';
 export const BOOT_EDITS_KEY = '__erpEditsPromise';
 
 /**
+ * Paths whose published ERP edits have been written into the page source.
+ * The site ignores ERP edits for these paths: they are left out of the edited
+ * paths list, so the anti-flicker script never hides the page, /api/erp-edits
+ * returns no edits, and the ERP's SEO fields no longer override the route's
+ * own metadata. Change these pages in the code, not in ERP Page Editing, and
+ * delete their edits in the ERP too. Normalized form (normalizeEditPath).
+ */
+export const MERGED_EDIT_PATHS: ReadonlySet<string> = new Set([
+  '/events/nikah-wedding-reception',
+  '/events/valima-wedding-dinner',
+  '/events/corporate-retreat-packages',
+]);
+
+export const isMergedEditPath = (path: string): boolean => MERGED_EDIT_PATHS.has(normalizeEditPath(path));
+
+/**
  * Same path key on server and client: decoded, lowercase, no trailing slash, home is "/".
  * Mirrored by the inline head script in components/cms/ErpAntiFlicker.tsx; keep both in sync.
  */

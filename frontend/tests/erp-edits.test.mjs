@@ -10,7 +10,21 @@ import { test } from 'node:test';
 import { chromium } from 'playwright';
 
 const shared = await import('../lib/erp-edits-shared.ts');
-const { isSafeCustomCss, parsePageEdits, isSafeThemeStyle } = shared;
+const { isSafeCustomCss, parsePageEdits, isSafeThemeStyle, isMergedEditPath } = shared;
+
+test('merged paths: matched in any URL form, other paths untouched', () => {
+  for (const path of [
+    '/events/nikah-wedding-reception',
+    '/Events/Nikah-Wedding-Reception/',
+    '/events/valima-wedding-dinner?gclid=abc',
+    '/events/corporate-retreat-packages#quote',
+  ]) {
+    assert.equal(isMergedEditPath(path), true, path);
+  }
+  for (const path of ['/', '/events/mehndi', '/events/nikah-wedding-reception/extra', '/events']) {
+    assert.equal(isMergedEditPath(path), false, path);
+  }
+});
 
 test('custom CSS: accepts normal nested CSS', () => {
   for (const css of [

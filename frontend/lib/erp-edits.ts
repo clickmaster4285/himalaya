@@ -9,7 +9,7 @@ import type { Metadata } from "next";
 import { unstable_cache } from "next/cache";
 import { CMS_API_URL, CMS_SITE_DOMAIN, cmsBaseUrl } from "@/lib/cms";
 import { absoluteUrl, getSiteOrigin } from "@/lib/seo/site-config";
-import { normalizeEditPath, parsePageEdits, type ErpEdit } from "@/lib/erp-edits-shared";
+import { isMergedEditPath, normalizeEditPath, parsePageEdits, type ErpEdit } from "@/lib/erp-edits-shared";
 
 export const EDITS_CACHE_TAG = "erp-edited-pages";
 // Safety net only: publishes expire the cache immediately via /api/erp-revalidate.
@@ -104,11 +104,16 @@ let lastFailureAt = 0;
 // stay static; /api/erp-revalidate clears it on publish.
 type FetchOptions = { fresh?: boolean };
 
-/** Normalized paths ("/a/b", home "/") that have published edits. Empty on any error. */
+/**
+ * Normalized paths ("/a/b", home "/") that have published edits. Empty on any error.
+ * Paths merged into the page source (MERGED_EDIT_PATHS) are left out, so their
+ * ERP edits are never applied (filtered after the cache, so it applies at once).
+ */
 export async function getEditedPaths({ fresh = false }: FetchOptions = {}): Promise<string[]> {
   if (!CMS_API_URL || Date.now() - lastFailureAt < FAILURE_BACKOFF_MS) return [];
   try {
-    return await (fresh ? fetchEditedPaths() : fetchEditedPathsCached());
+    const paths = await (fresh ? fetchEditedPaths() : fetchEditedPathsCached());
+    return paths.filter((path) => !isMergedEditPath(path));
   } catch (error) {
     lastFailureAt = Date.now();
     if (isDev) console.warn("[erp-edits] failed to fetch edited pages list:", error);

@@ -19,6 +19,7 @@ import Footer from "@/components/Footer";
 import EventFAQs from "@/components/EventFAQs";
 import EventLeadForm from "@/components/events/EventLeadForm";
 import EventMobileCtaBar from "@/components/events/EventMobileCtaBar";
+import { Rich, richTextToString, type RichText } from "@/components/events/RichText";
 
 export type NikahEventData = {
   title: string;
@@ -27,7 +28,7 @@ export type NikahEventData = {
   intro?: string[];
   whyChoose?: { title: string; text: string }[];
   venues?: { name: string; description: string }[];
-  venueGuide?: { heading: string; paragraphs: string[] }[];
+  venueGuide?: { heading: string; paragraphs: RichText[] }[];
   timeline?: { phase: string; items: string[] }[];
   features: string[];
   category: string;
@@ -173,14 +174,6 @@ export default function NikahWeddingPage({
                 </li>
               ))}
             </ul>
-            <div className="mt-8 hidden flex-wrap gap-3 lg:flex">
-              <a
-                href="#gallery"
-                className="rounded-md border border-white/70 px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-white transition hover:bg-white hover:text-neutral-900"
-              >
-                View Gallery
-              </a>
-            </div>
           </div>
 
           <EventLeadForm
@@ -232,7 +225,7 @@ export default function NikahWeddingPage({
             <div className="mb-12 max-w-3xl">
               <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Why Choose Us</p>
               <h2 className="font-display mt-3 text-3xl text-neutral-900 md:text-5xl">
-                Why Couples Choose Himalaya Villas and Resort for their Nikah Ceremony
+                Why Choose Himalaya Villas and Resort for Your Nikah
               </h2>
             </div>
             <div className="grid gap-6 md:grid-cols-2 lg:gap-8">
@@ -320,8 +313,11 @@ export default function NikahWeddingPage({
                   <h3 className="font-display text-2xl text-neutral-900 md:text-3xl">{block.heading}</h3>
                   <div className="mt-4 space-y-4">
                     {block.paragraphs.map((paragraph) => (
-                      <p key={paragraph.slice(0, 40)} className="text-base leading-relaxed text-neutral-600 md:text-lg">
-                        {paragraph}
+                      <p
+                        key={richTextToString(paragraph).slice(0, 40)}
+                        className="text-base leading-relaxed text-neutral-600 md:text-lg"
+                      >
+                        <Rich text={paragraph} />
                       </p>
                     ))}
                   </div>
@@ -467,12 +463,6 @@ export default function NikahWeddingPage({
             Contact our events team today to check availability, arrange a venue tour, or request a customized
             quotation for your Nikah or wedding reception.
           </p>
-          <a
-            href="#quote"
-            className="mt-8 inline-block rounded-md bg-[#c9a55b] px-8 py-3.5 text-xs font-bold uppercase tracking-[0.16em] text-[#1b1407] transition hover:bg-[#b8934a]"
-          >
-            Check My Date
-          </a>
         </div>
       </section>
 

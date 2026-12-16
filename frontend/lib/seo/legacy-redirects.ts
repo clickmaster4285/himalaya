@@ -19,6 +19,8 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
   // Old internal links that returned 404.
   { source: "/blogs/hotels-in-bhurban-murree", destination: "/hotels-in-bhurban-murree", permanent: true },
   { source: "/murree-bhurban-ramadan", destination: "/bhurban-cedar-estate-eid-weekend-planning", permanent: true },
+  // The ERP page /blogs/hotel-vs-resort links here three times; the post lives under /blogs.
+  { source: "/what-is-a-resort", destination: "/blogs/what-is-a-resort", permanent: true },
   // Event types merged into the offering they belong to (HIM-CONTENT-0004).
   { source: "/events/live-band-performances", destination: "/events/private-musical-concerts", permanent: true },
   { source: "/events/team-building-retreats", destination: "/events/corporate-retreat-packages", permanent: true },

@@ -483,7 +483,7 @@ export default function GalleryClient() {
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
-              href="/book/stay"
+              href="/book-your-stay"
               className="inline-flex w-full items-center justify-center px-7 py-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#1C1C1A] transition-opacity hover:opacity-90 sm:w-auto"
               style={{ background: GOLD }}
             >

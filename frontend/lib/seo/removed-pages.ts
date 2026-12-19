@@ -1,7 +1,7 @@
 /**
  * Pages taken off the site on purpose. proxy.ts answers each with a 404 (never a
  * redirect), even when the ERP CMS still holds a page at the same path, and the
- * sitemaps leave them out. Exact paths only: /book/stay stays live.
+ * sitemaps leave them out. Exact paths only: /book-your-stay stays live.
  */
 // Imported by proxy.ts: keep this file free of "@/" imports.
 

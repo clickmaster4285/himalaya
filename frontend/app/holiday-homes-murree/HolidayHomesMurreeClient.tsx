@@ -903,7 +903,7 @@ export default function HolidayHomesMurreeClient() {
                   Enquiries go to WhatsApp on {SITE_CONTACT.phoneDisplay}, and the
                   fastest way to get a straight answer is to send group size, dates, and
                   the number of households travelling. For rates and{" "}
-                  <Link href="/book/stay" className="text-amber-200 underline underline-offset-4">
+                  <Link href="/book-your-stay" className="text-amber-200 underline underline-offset-4">
                     checking availability
                   </Link>
                   , message directly — if the dates are taken, you will be told so.

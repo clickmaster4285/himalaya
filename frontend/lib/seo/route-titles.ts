@@ -7,7 +7,7 @@ const PAGE_SEO: Record<string, { title: string; description: string; noindex?: b
     title: "Contact Himalaya Villas in Bhurban",
     description: "Phone, WhatsApp, email and the Mohra Iswal address for Himalaya Villas in Bhurban.",
   },
-  "/book/stay": {
+  "/book-your-stay": {
     title: "Book a Villa Stay in Bhurban | Himalaya Villas",
     description: "Choose dates and a villa at Himalaya Villas, Bhurban. The quote confirms the rate.",
   },

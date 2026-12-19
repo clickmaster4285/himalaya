@@ -90,8 +90,6 @@ export type SitemapRouteDef = {
   lastModified?: Date;
 };
 
-const BOOK_CHILD = ["/stay"] as const;
-
 function staticMarketingRoutes(includeBookRoutes = true): SitemapRouteDef[] {
   const core: SitemapRouteDef[] = [
     { path: "/", changeFrequency: "weekly", priority: 1 },
@@ -104,13 +102,7 @@ function staticMarketingRoutes(includeBookRoutes = true): SitemapRouteDef[] {
   ];
 
   if (includeBookRoutes) {
-    for (const child of BOOK_CHILD) {
-      core.push({
-        path: `/book${child}`,
-        changeFrequency: "monthly",
-        priority: 0.8,
-      });
-    }
+    core.push({ path: "/book-your-stay", changeFrequency: "monthly", priority: 0.8 });
   }
 
   return core.filter((r) => !LEGACY_HREFS.has(r.path) && !isExcludedFromSitemap(r.path));

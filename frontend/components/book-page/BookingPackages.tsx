@@ -39,7 +39,7 @@ export default function BookingPackages() {
         "Larger family? Himalaya Luxury Villa (4 bedrooms, private gardens) PKR 99,000"
       ],
       ctaText: "CHECK AVAILABILITY",
-      ctaLink: "/book/stay",
+      ctaLink: "/book-your-stay",
       ctaStyle: "solid"
     },
     {

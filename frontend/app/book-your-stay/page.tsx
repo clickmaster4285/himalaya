@@ -7,7 +7,7 @@ import { roomsBySlug } from "@/content/villas/villa-content";
 import { ArrowRight } from "lucide-react";
 import { notFound } from "next/navigation";
 
-/** The old /book/stay?villa=…&adults=…&children=…&rooms=… URLs no longer exist; stays live at /villas/<slug>. */
+/** The old /book/stay?villa=…&adults=…&children=…&rooms=… URLs no longer exist; stays live at /villas/<slug>. /book/stay itself 301s here. */
 const REMOVED_PARAMS = ["villa", "adults", "children", "rooms"] as const;
 
 export default async function BookStayPage({
@@ -28,7 +28,7 @@ export default async function BookStayPage({
                 Himalaya Villas <span className="mx-1 text-[#c9a55b]">/</span> Bhurban
               </p>
               <h1 className="mt-2 font-display text-4xl font-medium leading-tight text-[#211f1a] sm:text-5xl">
-                Choose your stay
+                Book your stay
               </h1>
               <p className="mt-3 max-w-2xl text-[15px] leading-7 text-neutral-600">
                 Explore our rooms, apartments, suites, and villas. Select a stay to view its photos and details, then choose your dates and guests.

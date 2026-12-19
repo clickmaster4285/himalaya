@@ -47,10 +47,14 @@ export async function proxy(request: NextRequest) {
   }
 
   // The old /book/stay?villa=…&adults=…&children=…&rooms=… URLs were removed
-  // (stays live at /villas/<slug>). The page renders the not-found UI; this
-  // sets a real 404 status, which the page's loading.tsx streaming can't.
-  if (pathname === "/book/stay" && REMOVED_BOOK_STAY_PARAMS.some((key) => request.nextUrl.searchParams.has(key))) {
-    return NextResponse.rewrite(request.nextUrl, { status: 404 });
+  // (stays live at /villas/<slug>); next.config.ts does not redirect them to
+  // /book-your-stay. A real 404 for both paths: the page's loading.tsx
+  // streaming can't set the status itself.
+  if (
+    (pathname === "/book/stay" || pathname === "/book-your-stay") &&
+    REMOVED_BOOK_STAY_PARAMS.some((key) => request.nextUrl.searchParams.has(key))
+  ) {
+    return NextResponse.rewrite(new URL(REMOVED_PAGE_REWRITE, request.url), { status: 404 });
   }
 
   if (pathname === ERP_PREVIEW_PATH) {

@@ -226,7 +226,7 @@ const jsonLd = {
 /*  Page                                                               */
 /* ------------------------------------------------------------------ */
 
-const BOOK_HREF = "/book/stay";
+const BOOK_HREF = "/book-your-stay";
 
 export default function VillasPage() {
   return (

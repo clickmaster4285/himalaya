@@ -154,7 +154,7 @@ export default async function ExperiencePage() {
               our villa collection
             </Link>
             , then lock in dates via{" "}
-            <Link href="/book/stay" className="font-medium text-[#8b6914] underline underline-offset-4 hover:text-[#6d5210] transition-colors">
+            <Link href="/book-your-stay" className="font-medium text-[#8b6914] underline underline-offset-4 hover:text-[#6d5210] transition-colors">
               Book Your Stay
             </Link>
             . For deeper destination planning and insider recommendations, explore our latest{" "}

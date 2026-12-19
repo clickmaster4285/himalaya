@@ -146,7 +146,7 @@ export default function CmsArticle({ page }: { page: CmsPage }) {
   const buttons = actions.length
     ? actions
     : [
-        { text: "Book a stay", link: "/book/stay" },
+        { text: "Book a stay", link: "/book-your-stay" },
         { text: "View villas", link: "/villas" },
       ];
 

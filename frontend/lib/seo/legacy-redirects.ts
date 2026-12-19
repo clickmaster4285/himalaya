@@ -46,7 +46,19 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
 ];
 
 /** 301 (not 308) for these two hub duplicates, as the register asked. */
-export const legacyRedirects301: { source: string; destination: string; statusCode: 301 }[] = [
+export const legacyRedirects301: {
+  source: string;
+  destination: string;
+  statusCode: 301;
+  missing?: { type: "query"; key: string }[];
+}[] = [
+  // The booking page moved. The old ?villa=/adults=/children=/rooms= URLs stay 404 (proxy.ts).
+  {
+    source: "/book/stay",
+    destination: "/book-your-stay",
+    statusCode: 301,
+    missing: ["villa", "adults", "children", "rooms"].map((key) => ({ type: "query" as const, key })),
+  },
   { source: "/booking", destination: "/accommodations", statusCode: 301 },
   { source: "/experiences", destination: "/experience", statusCode: 301 },
   // Section 9.2: old pages merged into the main event pages.

@@ -2114,7 +2114,7 @@ const eventDetails: Record<string, {
       text: "Send your dates on WhatsApp, or book your room online.",
       whatsappText: "Hi, we'd like to book a honeymoon stay at Himalaya Villas. Dates:",
     },
-    bookStayHref: "/book/stay",
+    bookStayHref: "/book-your-stay",
     guideLinks: [
       { href: "/villas", title: "Our villas" },
       { href: "/accommodations/rooms", title: "Rooms and rates" },
@@ -2135,7 +2135,7 @@ const eventDetails: Record<string, {
       },
       {
         question: "How do we book?",
-        answer: "Message us on WhatsApp at +92 304 567 9000 with your dates, or book online at himalayavillas.com/book/stay.",
+        answer: "Message us on WhatsApp at +92 304 567 9000 with your dates, or book online at himalayavillas.com/book-your-stay.",
       },
     ],
   }

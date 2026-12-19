@@ -385,7 +385,7 @@ const Navbar = ({ theme = "dark", solid = false }: NavbarProps) => {
           </div>
 
      <a
-  href="/book/stay"
+  href="/book-your-stay"
   className="inline-flex items-center justify-center px-2.5 sm:px-3 md:px-4 lg:px-5 py-1.5 sm:py-2 text-[8px] sm:text-[9px] md:text-[10px] lg:text-xs font-medium tracking-wider uppercase bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 whitespace-nowrap rounded-sm"
 >
   <span className="hidden xs:inline">Request Private Tour</span>

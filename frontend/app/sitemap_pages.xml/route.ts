@@ -14,6 +14,7 @@ export const revalidate = 300;
 const EXCLUDED_PATHS = new Set([
   "/villas",
   "/book",
+  "/book-your-stay", // listed in sitemap_book.xml
   "/blogs",
   "/events",
   "/api",

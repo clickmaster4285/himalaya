@@ -123,7 +123,7 @@ Welcome to Himalaya Villas and Resort, surrounded by the scenic hills of Bhurban
 </a> */}
 
              <a
- href="/book/stay"
+ href="/book-your-stay"
   
   className="inline-flex items-center justify-center rounded-md border-2 border-white/85 bg-white/5 px-5 sm:px-6 md:px-7 py-3 sm:py-3.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] sm:tracking-[0.2em] text-white shadow-md backdrop-blur-sm transition hover:bg-white/15 w-full sm:w-auto"
 >

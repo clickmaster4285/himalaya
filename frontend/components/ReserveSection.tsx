@@ -56,7 +56,7 @@ const ReserveSection = () => {
         >
          <a
   id="contact_us"
- href="/book/stay"
+ href="/book-your-stay"
   className="inline-flex items-center justify-center rounded-sm border border-border bg-foreground px-6 py-3 text-sm font-medium tracking-wide text-background transition-colors duration-300 hover:bg-foreground/90 w-full sm:w-auto"
 >
   Check Availability Now

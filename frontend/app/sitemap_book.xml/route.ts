@@ -8,7 +8,7 @@ export const revalidate = 300;
 
 // All static book routes from your folder structure
 const bookRoutes = [
-  { path: "/book/stay", priority: 0.95, changeFrequency: "weekly" as const },
+  { path: "/book-your-stay", priority: 0.95, changeFrequency: "weekly" as const },
 ];
 
 export async function GET() {

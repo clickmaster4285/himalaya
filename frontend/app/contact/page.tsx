@@ -359,7 +359,7 @@ export default function ContactPage() {
               available villas
             </Link>{" "}
             and proceed to{" "}
-            <Link href="/book/stay" className="font-medium text-[#8b6914] underline underline-offset-4">
+            <Link href="/book-your-stay" className="font-medium text-[#8b6914] underline underline-offset-4">
               secure stay booking
             </Link>{" "}
             once dates are finalized.

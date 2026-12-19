@@ -1792,7 +1792,7 @@ export const article01: Article = {
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Bhurban" },
         { href: "/villas", label: "Browse individual villa options at Himalaya Villas" },
         { href: "/hotels-in-bhurban-murree", label: "Complete guide to all hotels in Bhurban" },
-        { href: "/book/stay", label: "Check availability and book your villa" },
+        { href: "/book-your-stay", label: "Check availability and book your villa" },
         { href: "/events", label: "Weddings and corporate events at Himalaya Villas" },
       ],
     },
@@ -35518,7 +35518,7 @@ export const article393: Article = {
         {
           label: "Mission staff retreat",
           value: "The country office of an international organisation — 10-15 staff, 2 nights at Himalaya Villas, the year-end team gathering in the estate",
-        },
+        },
       ],
     },
 
@@ -43067,7 +43067,7 @@ export const article543: Article = {
         { href: "/events/milestone-birthdays", label: "Birthday party venue near Islamabad" },
         { href: "/islamabad-to-bhurban-guide", label: "Islamabad to Bhurban transport guide" },
         { href: "/villas", label: "Browse Himalaya Villas" },
-        { href: "/book/stay", label: "Book a stay" },
+        { href: "/book-your-stay", label: "Book a stay" },
       ],
     },
   ],

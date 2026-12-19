@@ -19,7 +19,7 @@ export default function BookingCTA() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
-            href="/book/stay"
+            href="/book-your-stay"
             className="w-full sm:w-auto px-10 py-4 bg-[#c9a55b] text-[#1b261b] text-[10px] font-bold uppercase tracking-widest hover:bg-[#ebd59f] transition-colors"
           >
             CHECK AVAILABILITY NOW

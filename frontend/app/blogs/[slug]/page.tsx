@@ -228,7 +228,7 @@ export default async function BlogArticlePage({ params }: Props) {
 
             <div className="mt-14 flex flex-wrap gap-4 border-t border-[#eadfce] pt-10">
               <Link
-                href="/book/stay"
+                href="/book-your-stay"
                 className="inline-flex items-center justify-center bg-neutral-900 px-8 py-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-white hover:bg-neutral-800"
               >
                 Book a stay

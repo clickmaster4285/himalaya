@@ -8,6 +8,7 @@ import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { getVillaBookingHref } from "@/lib/villa-booking";
+import { villaPath } from "@/lib/villa-paths";
 import {
   BedDouble,
   Users,
@@ -209,27 +210,27 @@ const jsonLd = {
         {
           "@type": "ListItem",
           position: 1,
-          item: { "@id": `${SITE}/villas/luxury-suite#suite` },
+          item: { "@id": `${SITE}${villaPath("luxury-suite")}#suite` },
         },
         {
           "@type": "ListItem",
           position: 2,
-          item: { "@id": `${SITE}/villas/rakaposhi-executive-suite#suite` },
+          item: { "@id": `${SITE}${villaPath("rakaposhi-executive-suite")}#suite` },
         },
       ],
     },
     {
       "@type": "Suite",
-      "@id": `${SITE}/villas/luxury-suite#suite`,
+      "@id": `${SITE}${villaPath("luxury-suite")}#suite`,
       name: "Luxury Suite",
-      url: `${SITE}/villas/luxury-suite`,
+      url: `${SITE}${villaPath("luxury-suite")}`,
       containedInPlace: { "@id": `${SITE}/#resort` },
     },
     {
       "@type": "Suite",
-      "@id": `${SITE}/villas/rakaposhi-executive-suite#suite`,
+      "@id": `${SITE}${villaPath("rakaposhi-executive-suite")}#suite`,
       name: "Rakaposhi Executive Suite",
-      url: `${SITE}/villas/rakaposhi-executive-suite`,
+      url: `${SITE}${villaPath("rakaposhi-executive-suite")}`,
       containedInPlace: { "@id": `${SITE}/#resort` },
     },
     {

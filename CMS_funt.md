@@ -529,3 +529,9 @@ Finish with a summary covering:
 - where the framing headers were changed;
 - env vars to set in production (and that `ERP_REVALIDATE_SECRET` must also be set in the ERP backend);
 - anything that couldn't be done (client-rendered routes, CSP limits, script/prompt mismatches).
+
+
+
+
+
+Set up WhatsApp tracking in Tag Manager (fix 1). This still blocks the ads.

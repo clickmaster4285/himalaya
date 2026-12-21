@@ -4,9 +4,10 @@ import { absoluteUrl } from "@/lib/seo/site-config";
 import type { JsonLdScript } from "@/lib/seo/himalaya-schema";
 import { RESORT_REF } from "@/lib/seo/resort-schema";
 import { getValidImageSrc } from "@/lib/image-utils";
+import { villaPath } from "@/lib/villa-paths";
 
 export function buildVillaVacationRentalJsonLd(villa: Villa): JsonLdScript {
-  const path = `/villas/${encodeURIComponent(villa.slug)}`;
+  const path = villaPath(villa.slug);
   const url = absoluteUrl(path);
   const images = [villa.image, ...(villa.gallery ?? [])].map((src) => absoluteUrl(getValidImageSrc(src)));
 
@@ -44,7 +45,7 @@ export function buildVillaVacationRentalJsonLd(villa: Villa): JsonLdScript {
         "@type": "Offer",
         priceCurrency: "PKR",
         description: villa.price,
-        url: absoluteUrl(`/villas/${encodeURIComponent(villa.slug)}`),
+        url,
         availability: "https://schema.org/LimitedAvailability",
       },
     },

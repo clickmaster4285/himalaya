@@ -8,6 +8,7 @@ import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { getVillaBookingHref } from "@/lib/villa-booking";
+import { villaPath } from "@/lib/villa-paths";
 import {
   BedDouble,
   Users,
@@ -192,7 +193,7 @@ const jsonLd = {
       itemListElement: villas.map((villa, i) => ({
         "@type": "ListItem",
         position: i + 1,
-        url: `${SITE}/villas/${villa.slug}`,
+        url: `${SITE}${villaPath(villa.slug)}`,
         name: villa.name,
       })),
     },

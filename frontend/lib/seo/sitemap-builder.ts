@@ -3,6 +3,7 @@ import { getSiteOrigin } from "@/lib/seo/site-config";
 import { getAllVillaSlugsForSitemap } from "@/lib/seo/fetch-villa-slugs";
 import { getAllArticleSitemapRouteDefs, getBlogSitemapRouteDefs, getStaticSitemapRouteDefs } from "@/lib/seo/sitemap-routes";
 import { isExcludedFromSitemap } from "@/lib/seo/sitemap-filter";
+import { villaPath } from "@/lib/villa-paths";
 
 const DEFAULT_LASTMOD = new Date("2026-12-09");
 
@@ -34,7 +35,7 @@ export async function buildSitemapEntries(): Promise<MetadataRoute.Sitemap> {
 
   for (const slug of villaSlugs) {
     out.push({
-      url: toAbsolute(`/villas/${encodeURIComponent(slug)}`),
+      url: toAbsolute(villaPath(slug)),
       lastModified: DEFAULT_LASTMOD,
       changeFrequency: "weekly",
       priority: 0.85,

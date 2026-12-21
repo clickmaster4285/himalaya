@@ -3,6 +3,7 @@
  * sitemaps leave them out, so no sitemap lists a URL that redirects (HIM-TECH-0006 T2).
  */
 // Imported by next.config.ts: keep this file free of "@/" imports.
+import { VILLA_PATH_OVERRIDES } from "../villa-paths";
 
 export const WHY_VILLAS_POST = "/blogs/why-villas-are-the-ultimate-luxury-stays-in-bhurban";
 
@@ -59,6 +60,14 @@ export const legacyRedirects301: {
     statusCode: 301,
     missing: ["villa", "adults", "children", "rooms"].map((key) => ({ type: "query" as const, key })),
   },
+  // Suite pages moved under /accommodations/suites (lib/villa-paths.ts):
+  // /villas/luxury-suite → /accommodations/suites/1-bedroom-luxury-suite,
+  // /villas/rakaposhi-executive-suite → /accommodations/suites/2-bedroom-executive-suite.
+  ...Object.entries(VILLA_PATH_OVERRIDES).map(([slug, destination]) => ({
+    source: `/villas/${slug}`,
+    destination,
+    statusCode: 301 as const,
+  })),
   { source: "/booking", destination: "/accommodations", statusCode: 301 },
   { source: "/experiences", destination: "/experience", statusCode: 301 },
   // Section 9.2: old pages merged into the main event pages.

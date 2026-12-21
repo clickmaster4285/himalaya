@@ -3,6 +3,7 @@ import { getCmsSitemapEntries } from "@/lib/seo/cms-sitemap";
 import { withoutDeletedPaths } from "@/lib/erp-deleted-pages-server";
 import { getArticleSitemapRouteDefs } from "@/lib/seo/sitemap-routes";
 import { getAllVillaSlugsForSitemap } from "@/lib/seo/fetch-villa-slugs";
+import { villaPath } from "@/lib/villa-paths";
 
 const DEFAULT_LASTMOD = "2026-12-09";
 
@@ -11,18 +12,20 @@ export const revalidate = 300;
 export async function GET() {
   const origin = getSiteOrigin();
   // ERP Page Delete Requests: deleted paths leave the sitemap.
-  const villaSlugs = await withoutDeletedPaths(await getAllVillaSlugsForSitemap(), (slug) => `/villas/${slug}`);
+  const villaSlugs = await withoutDeletedPaths(await getAllVillaSlugsForSitemap(), (slug) => villaPath(slug));
   const articleDefs = await withoutDeletedPaths(getArticleSitemapRouteDefs("villas"), (def) => def.path);
 
-  // Villa pages created in the ERP (/villas/… or pageType "villa").
+  // Villa pages created in the ERP (/villas/… or pageType "villa"). Moved stays' old
+  // /villas/<slug> URLs stay listed here so an ERP page there is not added: they 301.
   const cmsEntries = await getCmsSitemapEntries("villas", [
     ...villaSlugs.map((slug) => `/villas/${slug.toLowerCase()}`),
+    ...villaSlugs.map((slug) => villaPath(slug)),
     ...articleDefs.map((def) => def.path),
   ]);
 
   const entries = [
     ...villaSlugs.map((slug) => `  <url>
-    <loc>${origin}/villas/${encodeURIComponent(slug)}</loc>
+    <loc>${origin}${villaPath(slug)}</loc>
     <lastmod>${DEFAULT_LASTMOD}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>

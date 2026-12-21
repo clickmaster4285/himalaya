@@ -8,6 +8,7 @@ import { motion, useInView } from "framer-motion";
 import type { Villa } from "@/lib/villa-types";
 import { villaCardDescriptionOverride } from "@/lib/villa-hero-copy";
 import { buildWhatsAppBookingUrl } from "@/lib/whatsapp";
+import { villaPath } from "@/lib/villa-paths";
 
 const categories = ["All", "Presidential", "Family", "Suite", "Suite 1", "Suite 2", "Complete Villa"] as const;
 
@@ -19,7 +20,7 @@ const VillaCard = ({ villa, index, isInView }: { villa: Villa; index: number; is
       transition={{ duration: 0.6, delay: 0.1 + index * 0.1 }}
       className="group overflow-hidden rounded-xl border border-border bg-white shadow-sm"
     >
-      <Link href={`/villas/${villa.slug}`} className="block">
+      <Link href={villaPath(villa.slug)} className="block">
         <div className="relative h-64 overflow-hidden md:h-72">
           <Image
             src={getValidImageSrc(villa.image)}

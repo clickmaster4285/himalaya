@@ -1,4 +1,5 @@
 import { SITE_CONTACT } from "@/lib/site-contact";
+import { villaPath } from "@/lib/villa-paths";
 import { format } from "date-fns";
 
 export function buildWhatsAppBookingUrl(villaName?: string): string {
@@ -91,7 +92,7 @@ export function buildWhatsAppVillaBookingUrl(villa: {
   price: string;
   href: string;
 }) {
-  const villaUrl = `https://himalayavillas.com/villas/${villa.href}`;
+  const villaUrl = `https://himalayavillas.com${villaPath(villa.href)}`;
 
   const message = `
 Hello,
@@ -127,7 +128,7 @@ export function buildWhatsAppVillaEnquiryUrl(villa: {
 }) {
   const path = villa.slug || villa.href || "";
 
-  const villaUrl = `https://himalayavillas.com/villas/${path}`;
+  const villaUrl = `https://himalayavillas.com${villaPath(path)}`;
 
   const message = `
 Hello,

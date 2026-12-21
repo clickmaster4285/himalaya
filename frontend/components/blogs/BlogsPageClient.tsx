@@ -17,6 +17,7 @@ const VILLA_BLOG_POSTS = ALL_VILLA_BLOG_POSTS.filter((post) => {
 });
 import { buildWhatsAppBookingUrl } from "@/lib/whatsapp";
 import { trackAndOpen } from "@/lib/trackedClick";
+import { villaPath } from "@/lib/villa-paths";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -297,7 +298,7 @@ export default function BlogsPageClient({
                         transition={{ delay: reduceMotion ? 0 : 0.04 * i, duration: 0.4 }}
                       >
                         <Link
-                          href={`/villas/${v.slug}`}
+                          href={villaPath(v.slug)}
                           className="group flex gap-3 rounded-xl p-2 transition-colors hover:bg-white/90"
                         >
                           <div className="relative h-16 w-20 shrink-0 overflow-hidden rounded-lg border border-[#eadfce] shadow-sm">

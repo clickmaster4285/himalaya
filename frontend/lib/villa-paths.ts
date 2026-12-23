@@ -13,9 +13,17 @@ export const SUITE_PAGE_ROOM_SLUGS: Record<string, string> = {
   "2-bedroom-executive-suite": "rakaposhi-executive-suite",
 };
 
-export const VILLA_PATH_OVERRIDES: Record<string, string> = Object.fromEntries(
-  Object.entries(SUITE_PAGE_ROOM_SLUGS).map(([segment, slug]) => [slug, `${SUITE_PAGES_BASE}/${segment}`]),
-);
+export const APARTMENT_PAGES_BASE = "/accommodations/apartments";
+
+/** Apartment URL segment → room slug, for app/accommodations/apartments/[apartment]. */
+export const APARTMENT_PAGE_ROOM_SLUGS: Record<string, string> = {
+  "2-bedroom-luxury-apartment": "apartment-complete",
+};
+
+export const VILLA_PATH_OVERRIDES: Record<string, string> = Object.fromEntries([
+  ...Object.entries(SUITE_PAGE_ROOM_SLUGS).map(([segment, slug]) => [slug, `${SUITE_PAGES_BASE}/${segment}`]),
+  ...Object.entries(APARTMENT_PAGE_ROOM_SLUGS).map(([segment, slug]) => [slug, `${APARTMENT_PAGES_BASE}/${segment}`]),
+]);
 
 /** Site-relative URL of a stay page, e.g. "/villas/luxury-single-room". */
 export function villaPath(slug: string): string {

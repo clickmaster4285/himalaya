@@ -1,4 +1,4 @@
-// Stay detail page, shared by app/villas/[slug] and app/accommodations/suites/[suite].
+// Stay detail page, shared by app/villas/[slug] and app/accommodations/{rooms,suites,apartments}.
 import type { Metadata } from "next";
 import { amenityImages, roomsBySlug } from "@/content/villas/villa-content";
 import Navbar from "@/components/Navbar";

@@ -60,7 +60,9 @@ export const legacyRedirects301: {
     statusCode: 301,
     missing: ["villa", "adults", "children", "rooms"].map((key) => ({ type: "query" as const, key })),
   },
-  // Suite and apartment pages moved under /accommodations (lib/villa-paths.ts):
+  // Room, suite and apartment pages moved under /accommodations (lib/villa-paths.ts):
+  // /villas/rakaposhi-single-executive → /accommodations/rooms/executive-room,
+  // /villas/luxury-single → /accommodations/rooms/luxury-room,
   // /villas/luxury-suite → /accommodations/suites/1-bedroom-luxury-suite,
   // /villas/rakaposhi-executive-suite → /accommodations/suites/2-bedroom-executive-suite,
   // /villas/apartment-complete → /accommodations/apartments/2-bedroom-luxury-apartment.

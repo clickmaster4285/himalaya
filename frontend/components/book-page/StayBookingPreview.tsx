@@ -14,6 +14,7 @@ import type { Room } from "@/content/villas/villa-content";
 import { BookingTermsCompact } from "@/components/BookingTerms";
 import ReservationCheckoutPreview from "@/components/book-page/ReservationCheckoutPreview";
 import { readStayBookingDraft, saveStayBookingDraft } from "@/lib/stay-booking-draft";
+import { ROOM_PAGES_BASE, villaPath } from "@/lib/villa-paths";
 import { buildWhatsAppVillaEnquiryUrl } from "@/lib/whatsapp";
 
 interface StayBookingPreviewProps {
@@ -61,6 +62,10 @@ export default function StayBookingPreview({
   initialRooms = "1",
   extraContent,
 }: StayBookingPreviewProps) {
+  // Stays under /accommodations/rooms link back to Rooms; the rest keep "All villas".
+  const breadcrumbParent = villaPath(room.slug).startsWith(`${ROOM_PAGES_BASE}/`)
+    ? { href: ROOM_PAGES_BASE, label: "Rooms" }
+    : { href: "/villas", label: "All villas" };
   const images = room.images.length ? room.images : ["/assets/villas/placeholder.jpg"];
   const [activeImageIndex, setActiveImageIndex] = useState(0);
   const [minimumDate] = useState(getLocalDateInputValue);
@@ -211,7 +216,7 @@ export default function StayBookingPreview({
     <main className="min-h-[70vh] bg-white">
       <div className="mx-auto max-w-7xl px-4 pb-10 pt-24 sm:px-6 lg:px-8 lg:pb-14 lg:pt-28">
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-sm text-neutral-500">
-          <Link href="/villas" className="transition hover:text-[#8b6914]">All villas</Link>
+          <Link href={breadcrumbParent.href} className="transition hover:text-[#8b6914]">{breadcrumbParent.label}</Link>
           <span aria-hidden="true">/</span>
           <span className="truncate text-neutral-800">{room.name}</span>
         </nav>

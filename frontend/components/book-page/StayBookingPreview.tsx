@@ -64,8 +64,8 @@ export default function StayBookingPreview({
   initialRooms = "1",
   extraContent,
 }: StayBookingPreviewProps) {
-  // Suites and the Luxury Attic Room show their full trail; other stays under
-  // /accommodations/rooms link back to Rooms; the rest keep "All villas".
+  // Suites and rooms labelled in lib/suite-breadcrumbs.ts show their full trail; other stays
+  // under /accommodations/rooms link back to Rooms; the rest keep "All villas".
   const stayPath = villaPath(room.slug);
   const stayCrumbs = stayDetailBreadcrumbs(stayPath);
   const breadcrumbParent = stayPath.startsWith(`${ROOM_PAGES_BASE}/`)

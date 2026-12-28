@@ -26,6 +26,7 @@ export const ROOM_PAGES_BASE = "/accommodations/rooms";
 export const ROOM_PAGE_ROOM_SLUGS: Record<string, string> = {
   "executive-room": "rakaposhi-single-executive",
   "luxury-room": "luxury-single",
+  "luxury-attic-room": "luxury-attic",
 };
 
 export const VILLA_PATH_OVERRIDES: Record<string, string> = Object.fromEntries([

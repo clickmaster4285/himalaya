@@ -63,6 +63,7 @@ export const legacyRedirects301: {
   // Room, suite and apartment pages moved under /accommodations (lib/villa-paths.ts):
   // /villas/rakaposhi-single-executive → /accommodations/rooms/executive-room,
   // /villas/luxury-single → /accommodations/rooms/luxury-room,
+  // /villas/luxury-attic → /accommodations/rooms/luxury-attic-room,
   // /villas/luxury-suite → /accommodations/suites/1-bedroom-luxury-suite,
   // /villas/rakaposhi-executive-suite → /accommodations/suites/2-bedroom-executive-suite,
   // /villas/apartment-complete → /accommodations/apartments/2-bedroom-luxury-apartment.

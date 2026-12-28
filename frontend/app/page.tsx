@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import Script from "next/script";
 import faqSchema from '@/public/himalayavillas-faq-schema.json';
+import { JsonLd } from "@/components/seo/JsonLd";
 import { buildHomepageJsonLd } from "@/lib/seo/homepage-schema";
 import HeroSection from "@/components/HeroSection";
 import PhilosophySection from "@/components/PhilosophySection";
@@ -55,13 +56,7 @@ const Index = async () => {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       {/* Homepage-only graph: Resort, WebSite, WebPage. */}
-      <Script
-        id={homepageSchema.id}
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(homepageSchema.data),
-        }}
-      />
+      <JsonLd items={[homepageSchema]} />
 
       <HeroSection />
       <PhilosophySection />

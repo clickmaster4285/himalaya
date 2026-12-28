@@ -1,0 +1,54 @@
+import { ROOM_PAGES_BASE, SUITE_PAGES_BASE } from "@/lib/villa-paths";
+
+export type Breadcrumb = { label: string; href: string };
+
+/** Breadcrumb label of each suite page, by URL segment (see SUITE_PAGE_ROOM_SLUGS). */
+const SUITE_LABELS: Record<string, string> = {
+  "1-bedroom-luxury-suite": "1-Bedroom Luxury Suite",
+  "2-bedroom-executive-suite": "2-Bedroom Executive Suite",
+};
+
+/** Trail of the Suites category page. */
+export const SUITES_BREADCRUMBS: Breadcrumb[] = [
+  { label: "Home", href: "/" },
+  { label: "Accommodations", href: "/accommodations" },
+  { label: "Suites", href: SUITE_PAGES_BASE },
+];
+
+/** Breadcrumb label of each room page with a full trail, by URL segment (see ROOM_PAGE_ROOM_SLUGS). */
+const ROOM_LABELS: Record<string, string> = {
+  "luxury-attic-room": "Luxury Attic Room",
+};
+
+const ROOMS_BREADCRUMBS: Breadcrumb[] = [
+  { label: "Home", href: "/" },
+  { label: "Accommodations", href: "/accommodations" },
+  { label: "Rooms", href: ROOM_PAGES_BASE },
+];
+
+/**
+ * Full trail of a suite or room detail page, or null for any path without one. Used for both
+ * the visible breadcrumb and the BreadcrumbList schema, so the two always match.
+ */
+export function stayDetailBreadcrumbs(pathname: string): Breadcrumb[] | null {
+  const path = pathname.replace(/\/$/, "");
+  const segment = path.slice(path.lastIndexOf("/") + 1);
+  const parent = path.slice(0, path.lastIndexOf("/"));
+  if (parent === SUITE_PAGES_BASE && SUITE_LABELS[segment]) {
+    return [...SUITES_BREADCRUMBS, { label: SUITE_LABELS[segment], href: path }];
+  }
+  if (parent === ROOM_PAGES_BASE && ROOM_LABELS[segment]) {
+    return [...ROOMS_BREADCRUMBS, { label: ROOM_LABELS[segment], href: path }];
+  }
+  return null;
+}
+
+/** schema.org ListItems for a trail. */
+export function breadcrumbListItems(crumbs: Breadcrumb[], origin: string) {
+  return crumbs.map(({ label, href }, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: label,
+    item: `${origin}${href}`,
+  }));
+}

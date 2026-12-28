@@ -2,12 +2,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import BreadcrumbTrail from "@/components/BreadcrumbTrail";
 import CallOrWhatsApp from "@/components/CallOrWhatsApp";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { getVillaBookingHref } from "@/lib/villa-booking";
+import { breadcrumbListItems, SUITES_BREADCRUMBS } from "@/lib/suite-breadcrumbs";
 import { villaPath } from "@/lib/villa-paths";
 import {
   BedDouble,
@@ -236,16 +238,7 @@ const jsonLd = {
     {
       "@type": "BreadcrumbList",
       "@id": `${PAGE_URL}/#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Accommodations",
-          item: `${SITE}/accommodations`,
-        },
-        { "@type": "ListItem", position: 3, name: "Suites", item: `${PAGE_URL}/` },
-      ],
+      itemListElement: breadcrumbListItems(SUITES_BREADCRUMBS, SITE),
     },
     {
       "@type": "FAQPage",
@@ -290,6 +283,13 @@ export default function SuitesPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 md:py-24 min-h-[60vh] md:min-h-[68vh] lg:min-h-[72vh] flex items-center justify-start">
           <div className="text-left text-white max-w-4xl mr-auto w-full">
+            <BreadcrumbTrail
+              crumbs={SUITES_BREADCRUMBS}
+              className="mb-6 text-white/75 animate-[fadeUp_0.7s_ease-out_both]"
+              linkClassName="hover:text-[#c9a55b]"
+              currentClassName="text-white"
+            />
+
             {/* Eyebrow */}
             <div className="flex items-center justify-start gap-3 text-[#c9a55b] text-[10px] md:text-[11px] font-bold uppercase tracking-[0.2em] mb-6 animate-[fadeUp_0.7s_ease-out_both]">
               <span className="h-px w-8 bg-[#c9a55b]" />

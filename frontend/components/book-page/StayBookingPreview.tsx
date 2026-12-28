@@ -12,8 +12,10 @@ import {
 } from "lucide-react";
 import type { Room } from "@/content/villas/villa-content";
 import { BookingTermsCompact } from "@/components/BookingTerms";
+import BreadcrumbTrail from "@/components/BreadcrumbTrail";
 import ReservationCheckoutPreview from "@/components/book-page/ReservationCheckoutPreview";
 import { readStayBookingDraft, saveStayBookingDraft } from "@/lib/stay-booking-draft";
+import { suiteDetailBreadcrumbs } from "@/lib/suite-breadcrumbs";
 import { ROOM_PAGES_BASE, villaPath } from "@/lib/villa-paths";
 import { buildWhatsAppVillaEnquiryUrl } from "@/lib/whatsapp";
 
@@ -62,8 +64,11 @@ export default function StayBookingPreview({
   initialRooms = "1",
   extraContent,
 }: StayBookingPreviewProps) {
-  // Stays under /accommodations/rooms link back to Rooms; the rest keep "All villas".
-  const breadcrumbParent = villaPath(room.slug).startsWith(`${ROOM_PAGES_BASE}/`)
+  // Suites show their full trail; stays under /accommodations/rooms link back to Rooms;
+  // the rest keep "All villas".
+  const stayPath = villaPath(room.slug);
+  const suiteCrumbs = suiteDetailBreadcrumbs(stayPath);
+  const breadcrumbParent = stayPath.startsWith(`${ROOM_PAGES_BASE}/`)
     ? { href: ROOM_PAGES_BASE, label: "Rooms" }
     : { href: "/villas", label: "All villas" };
   const images = room.images.length ? room.images : ["/assets/villas/placeholder.jpg"];
@@ -215,11 +220,20 @@ export default function StayBookingPreview({
     <>
     <main className="min-h-[70vh] bg-white">
       <div className="mx-auto max-w-7xl px-4 pb-10 pt-24 sm:px-6 lg:px-8 lg:pb-14 lg:pt-28">
-        <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-sm text-neutral-500">
-          <Link href={breadcrumbParent.href} className="transition hover:text-[#8b6914]">{breadcrumbParent.label}</Link>
-          <span aria-hidden="true">/</span>
-          <span className="truncate text-neutral-800">{room.name}</span>
-        </nav>
+        {suiteCrumbs ? (
+          <BreadcrumbTrail
+            crumbs={suiteCrumbs}
+            className="mb-6 text-neutral-500"
+            linkClassName="hover:text-[#8b6914]"
+            currentClassName="text-neutral-800"
+          />
+        ) : (
+          <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-sm text-neutral-500">
+            <Link href={breadcrumbParent.href} className="transition hover:text-[#8b6914]">{breadcrumbParent.label}</Link>
+            <span aria-hidden="true">/</span>
+            <span className="truncate text-neutral-800">{room.name}</span>
+          </nav>
+        )}
 
         <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(330px,0.9fr)] lg:gap-8">
           <section className="min-w-0 overflow-hidden rounded-2xl border border-[#e9e1d4] bg-white shadow-[0_10px_35px_rgba(37,31,20,0.06)]">

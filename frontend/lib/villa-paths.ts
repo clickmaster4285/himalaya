@@ -25,7 +25,8 @@ export const ROOM_PAGES_BASE = "/accommodations/rooms";
 /** Room URL segment → room slug, for app/accommodations/rooms/[room]. */
 export const ROOM_PAGE_ROOM_SLUGS: Record<string, string> = {
   "executive-room": "rakaposhi-single-executive",
-  "luxury-room": "luxury-single",
+  "luxury-panoramic-view-room": "luxury-single",
+  "luxury-pine-view-room": "apartment-single-luxury",
   "luxury-attic-room": "luxury-attic",
 };
 

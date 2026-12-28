@@ -17,6 +17,8 @@ export const SUITES_BREADCRUMBS: Breadcrumb[] = [
 
 /** Breadcrumb label of each room page with a full trail, by URL segment (see ROOM_PAGE_ROOM_SLUGS). */
 const ROOM_LABELS: Record<string, string> = {
+  "luxury-panoramic-view-room": "Luxury Panoramic View Room",
+  "luxury-pine-view-room": "Luxury Pine View Room",
   "luxury-attic-room": "Luxury Attic Room",
 };
 

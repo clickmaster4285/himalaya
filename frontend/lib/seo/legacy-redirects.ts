@@ -62,7 +62,8 @@ export const legacyRedirects301: {
   },
   // Room, suite and apartment pages moved under /accommodations (lib/villa-paths.ts):
   // /villas/rakaposhi-single-executive → /accommodations/rooms/executive-room,
-  // /villas/luxury-single → /accommodations/rooms/luxury-room,
+  // /villas/luxury-single → /accommodations/rooms/luxury-panoramic-view-room,
+  // /villas/apartment-single-luxury → /accommodations/rooms/luxury-pine-view-room,
   // /villas/luxury-attic → /accommodations/rooms/luxury-attic-room,
   // /villas/luxury-suite → /accommodations/suites/1-bedroom-luxury-suite,
   // /villas/rakaposhi-executive-suite → /accommodations/suites/2-bedroom-executive-suite,
@@ -72,6 +73,8 @@ export const legacyRedirects301: {
     destination,
     statusCode: 301 as const,
   })),
+  // The Luxury Panoramic View Room's previous URL under /accommodations/rooms.
+  { source: "/accommodations/rooms/luxury-room", destination: "/accommodations/rooms/luxury-panoramic-view-room", statusCode: 301 },
   { source: "/booking", destination: "/accommodations", statusCode: 301 },
   { source: "/experiences", destination: "/experience", statusCode: 301 },
   // Section 9.2: old pages merged into the main event pages.

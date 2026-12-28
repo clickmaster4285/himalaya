@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { getSiteOrigin } from "@/lib/seo/site-config";
-import { breadcrumbListItems, suiteDetailBreadcrumbs } from "@/lib/suite-breadcrumbs";
+import { breadcrumbListItems, stayDetailBreadcrumbs } from "@/lib/suite-breadcrumbs";
 import { SUITE_PAGES_BASE } from "@/lib/villa-paths";
 
 function titleFromSegment(segment: string): string {
@@ -21,8 +21,8 @@ export function BreadcrumbJsonLd() {
   // The Suites category page ships its own BreadcrumbList; a second one would duplicate it.
   if (`/${segments.join("/")}` === SUITE_PAGES_BASE) return null;
 
-  const suiteCrumbs = suiteDetailBreadcrumbs(cleanPath);
-  const itemListElement = suiteCrumbs ? breadcrumbListItems(suiteCrumbs, origin) : [
+  const stayCrumbs = stayDetailBreadcrumbs(cleanPath);
+  const itemListElement = stayCrumbs ? breadcrumbListItems(stayCrumbs, origin) : [
     {
       "@type": "ListItem",
       position: 1,

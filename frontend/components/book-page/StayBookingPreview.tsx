@@ -15,7 +15,7 @@ import { BookingTermsCompact } from "@/components/BookingTerms";
 import BreadcrumbTrail from "@/components/BreadcrumbTrail";
 import ReservationCheckoutPreview from "@/components/book-page/ReservationCheckoutPreview";
 import { readStayBookingDraft, saveStayBookingDraft } from "@/lib/stay-booking-draft";
-import { suiteDetailBreadcrumbs } from "@/lib/suite-breadcrumbs";
+import { stayDetailBreadcrumbs } from "@/lib/suite-breadcrumbs";
 import { ROOM_PAGES_BASE, villaPath } from "@/lib/villa-paths";
 import { buildWhatsAppVillaEnquiryUrl } from "@/lib/whatsapp";
 
@@ -64,10 +64,10 @@ export default function StayBookingPreview({
   initialRooms = "1",
   extraContent,
 }: StayBookingPreviewProps) {
-  // Suites show their full trail; stays under /accommodations/rooms link back to Rooms;
-  // the rest keep "All villas".
+  // Suites and the Luxury Attic Room show their full trail; other stays under
+  // /accommodations/rooms link back to Rooms; the rest keep "All villas".
   const stayPath = villaPath(room.slug);
-  const suiteCrumbs = suiteDetailBreadcrumbs(stayPath);
+  const stayCrumbs = stayDetailBreadcrumbs(stayPath);
   const breadcrumbParent = stayPath.startsWith(`${ROOM_PAGES_BASE}/`)
     ? { href: ROOM_PAGES_BASE, label: "Rooms" }
     : { href: "/villas", label: "All villas" };
@@ -220,9 +220,9 @@ export default function StayBookingPreview({
     <>
     <main className="min-h-[70vh] bg-white">
       <div className="mx-auto max-w-7xl px-4 pb-10 pt-24 sm:px-6 lg:px-8 lg:pb-14 lg:pt-28">
-        {suiteCrumbs ? (
+        {stayCrumbs ? (
           <BreadcrumbTrail
-            crumbs={suiteCrumbs}
+            crumbs={stayCrumbs}
             className="mb-6 text-neutral-500"
             linkClassName="hover:text-[#8b6914]"
             currentClassName="text-neutral-800"

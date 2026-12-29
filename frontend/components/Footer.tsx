@@ -9,7 +9,7 @@ const FOOTER_COLUMNS = [
     links: [
       { label: "View All Accommodation", href: "/accommodations" },
       { label: "Apartments", href: "/accommodations/apartments" },
-      { label: "Villas", href: "/villas" },
+      { label: "Villas", href: "/accommodations/villas" },
       { label: "Rooms", href: "/accommodations/rooms" },
       { label: "Suites", href: "/accommodations/suites" },
     ],

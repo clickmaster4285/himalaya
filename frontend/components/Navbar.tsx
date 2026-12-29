@@ -36,7 +36,7 @@ const navItems: NavItem[] = [
       },
       {
         label: "Villas",
-        href: "/villas",
+        href: "/accommodations/villas",
         description: "Private luxury retreats",
       },
       {

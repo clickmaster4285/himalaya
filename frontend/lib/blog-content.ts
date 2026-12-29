@@ -315,7 +315,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         ],
         image: "/assets/villa-terrace.jpg",
         links: [
-          { paragraph: 0, text: "Himalaya Villas and Resort", href: "/villas" }
+          { paragraph: 0, text: "Himalaya Villas and Resort", href: "/accommodations/villas" }
         ]
       },
     ],
@@ -422,7 +422,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
         ],
         image: "/assets/villa-exterior.jpg",
         links: [
-          { paragraph: 0, text: "Accommodation in Bhurban", href: "/villas" }
+          { paragraph: 0, text: "Accommodation in Bhurban", href: "/accommodations/villas" }
         ]
       },
       {
@@ -808,7 +808,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       ],
       image: "/assets/villa-exterior.jpg",
       links: [
-        { paragraph: 0, text: "Himalaya Villas and Resort", href: "/villas" }
+        { paragraph: 0, text: "Himalaya Villas and Resort", href: "/accommodations/villas" }
       ]
     },
     {
@@ -2264,7 +2264,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
       "If you're searching for Murree resorts for rent, you're probably trying to answer a few practical questions: Where should I stay? What will it cost? What should I check before booking? This guide walks through all of that, using real details from Himalaya Villas and Resort — widely considered among the best villas in Murree — a private luxury estate in Bhurban, just outside Murree.",
     ],
     introLinks: [
-      { paragraph: 0, text: "best villas in Murree", href: "/villas" },
+      { paragraph: 0, text: "best villas in Murree", href: "/accommodations/villas" },
     ],
     sections: [
       {
@@ -2415,7 +2415,7 @@ const CONTENT_BY_SLUG: Record<string, BlogContent> = {
   //     "This is precisely why it helps to understand what separates the best villas in Murree from the rest, and why Himalaya Villas and Resort in Bhurban has steadily become one of the best places to stay in Murree for families, couples, and corporate teams alike — all of whom, for their own reasons, are simply looking for genuine privacy.",
   //   ],
   //   introLinks: [
-  //     { paragraph: 0, text: "villas in Murree", href: "/villas" },
+  //     { paragraph: 0, text: "villas in Murree", href: "/accommodations/villas" },
   //     { paragraph: 1, text: "Himalaya Villas and Resort", href: "/" },
   //   ],
   //   sections: [

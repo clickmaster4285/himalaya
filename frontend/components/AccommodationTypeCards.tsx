@@ -58,7 +58,7 @@ export const accommodationTypes: AccommodationType[] = [
       "Check each villa for its layout, guest capacity, features, photos, current rates and availability.",
     ],
     cta: "View Villas",
-    href: "/villas",
+    href: "/accommodations/villas",
     image: "/images/villas/rak-complete-villa.jpg",
     alt: "Complete villa at Himalaya Villas and Resort, Murree",
   },

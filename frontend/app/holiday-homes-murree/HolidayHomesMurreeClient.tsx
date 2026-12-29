@@ -871,7 +871,7 @@ export default function HolidayHomesMurreeClient() {
                 <p>
                   Himalaya Villas, in Mohra Iswal near Kashmiri Bazar in Bhurban, is
                   built around that specific problem. The estate comprises{" "}
-                  <Link href="/villas" className="text-amber-200 underline underline-offset-4 hover:text-amber-100">
+                  <Link href="/accommodations/villas" className="text-amber-200 underline underline-offset-4 hover:text-amber-100">
                     three private cedar villas
                   </Link>{" "}
                   plus three apartments and a separate apartment — 22 rooms — on one hillside. Multiple groups and
@@ -920,7 +920,7 @@ export default function HolidayHomesMurreeClient() {
                     WhatsApp Enquiry
                   </a>
                   <Link
-                    href="/villas"
+                    href="/accommodations/villas"
                     className="inline-flex items-center gap-2 rounded-full border-2 border-white/30 bg-white/10 px-8 py-3.5 font-semibold text-white backdrop-blur-sm transition hover:bg-white/20"
                   >
                     <Home className="h-5 w-5" />

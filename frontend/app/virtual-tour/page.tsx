@@ -150,7 +150,7 @@ export default async function ExperiencePage() {
           
           <p className="mt-5 sm:mt-6 text-sm sm:text-[15px] leading-7 sm:leading-8 text-neutral-700">
             If you are planning your stay around activities first, compare available residences in{" "}
-            <Link href="/villas" className="font-medium text-[#8b6914] underline underline-offset-4 hover:text-[#6d5210] transition-colors">
+            <Link href="/accommodations/villas" className="font-medium text-[#8b6914] underline underline-offset-4 hover:text-[#6d5210] transition-colors">
               our villa collection
             </Link>
             , then lock in dates via{" "}
@@ -199,7 +199,7 @@ export default async function ExperiencePage() {
         title="Begin Your Journey"
         subtitle="Today"
         buttonText="Book Now via WhatsApp"
-        buttonLink="/villas"
+        buttonLink="/accommodations/villas"
       />
 
 

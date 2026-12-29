@@ -1790,7 +1790,7 @@ export const article01: Article = {
       items: [
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon stay in Bhurban" },
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Bhurban" },
-        { href: "/villas", label: "Browse individual villa options at Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse individual villa options at Himalaya Villas" },
         { href: "/hotels-in-bhurban-murree", label: "Complete guide to all hotels in Bhurban" },
         { href: "/book-your-stay", label: "Check availability and book your villa" },
         { href: "/events", label: "Weddings and corporate events at Himalaya Villas" },
@@ -1951,7 +1951,7 @@ export const article03: Article = {
         { href: "/pc-hotel-bhurban-alternative", label: "Accommodation comparison guide for Bhurban" },
         { href: "/hotels-in-bhurban-murree", label: "Full Bhurban hotel and villa guide" },
         { href: "/blogs/seasons-in-the-hills", label: "When to book for each season" },
-        { href: "/villas", label: "Browse private villas at Himalaya Villas and Resort" },
+        { href: "/accommodations/villas", label: "Browse private villas at Himalaya Villas and Resort" },
       ],
     },
   ],
@@ -2055,7 +2055,7 @@ export const article06: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon in Murree" },
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Murree" },
         { href: "/events", label: "Full events overview including corporate and private celebrations" },
-        { href: "/villas", label: "Guest accommodation options for the wedding party" },
+        { href: "/accommodations/villas", label: "Guest accommodation options for the wedding party" },
         { href: "/things-to-do-in-murree", label: "Activities for wedding weekend guests" },
       ],
     },
@@ -2179,7 +2179,7 @@ export const article07: Article = {
       heading: "📎 Related Pages — Explore More",
       items: [
         { href: "/events", label: "Full events and corporate offerings" },
-        { href: "/villas", label: "Accommodation for team members" },
+        { href: "/accommodations/villas", label: "Accommodation for team members" },
         { href: "/things-to-do-in-murree", label: "Team activities in Bhurban and Murree" },
       ],
     },
@@ -2352,7 +2352,7 @@ export const article09: Article = {
         label: "Activities within reach of Bhurban",
       },
       {
-        href: "/villas",
+        href: "/accommodations/villas",
         label: "Browse Himalaya Villas and Resort",
       },
     ],
@@ -2522,7 +2522,7 @@ export const article10: Article = {
     heading: "📎 Related Pages — Explore More",
     items: [
       {
-        href: "/villas",
+        href: "/accommodations/villas",
         label: "Complete villa portfolio",
       },
       {
@@ -2763,7 +2763,7 @@ export const article11: Article = {
         label: "Complete Bhurban hotel guide",
       },
       {
-        href: "/villas",
+        href: "/accommodations/villas",
         label: "Browse all villas",
       },
       {
@@ -2980,7 +2980,7 @@ export const article13: Article = {
           label: "Summer activities in detail",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse summer-ready villa options",
         },
       ],
@@ -3192,7 +3192,7 @@ export const article14: Article = {
           label: "Summer travel guide for Bhurban",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Stay at Himalaya Villas — the best base for Galyat day trips",
         },
         {
@@ -3397,7 +3397,7 @@ export const article18: Article = {
           label: "Full seasonal guide by month",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse winter-equipped villa options",
         },
         {
@@ -3608,7 +3608,7 @@ export const article19: Article = {
           label: "Distance and route guide",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Book your Bhurban base at Himalaya Villas",
         },
       ],
@@ -3814,7 +3814,7 @@ export const article21: Article = {
           label: "Lockwood vs Himalaya Villas",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse all villa types",
         },
       ],
@@ -3986,7 +3986,7 @@ export const article22: Article = {
           label: "PC Hotel vs Himalaya Villas",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse all villa types",
         },
       ],
@@ -4185,7 +4185,7 @@ export const article23: Article = {
           label: "Pindi Point visitor guide",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Book your Bhurban base at Himalaya Villas",
         },
       ],
@@ -4424,7 +4424,7 @@ export const article24: Article = {
           label: "Seasonal guide for Ayubia and Bhurban",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Book your Bhurban base",
         },
       ],
@@ -4598,7 +4598,7 @@ export const article28: Article = {
           label: "Summer Eid weather guide",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse all villa options",
         },
         {
@@ -5081,7 +5081,7 @@ export const article31: Article = {
           label: "Summer activity planning",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Book your Bhurban base at Himalaya Villas",
         },
       ],
@@ -5275,7 +5275,7 @@ export const article32: Article = {
           label: "Mall Road guide for Bhurban guests",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Book your base at Himalaya Villas",
         },
       ],
@@ -5522,7 +5522,7 @@ export const article33: Article = {
           label: "Summer traffic guide for the Murree Expressway",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse villa options at Himalaya Villas",
         },
       ],
@@ -5736,7 +5736,7 @@ export const article34: Article = {
           label: "Accommodation guide",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse villa options at Himalaya Villas",
         },
         {
@@ -5926,7 +5926,7 @@ export const article37: Article = {
           label: "All events including corporate and private celebrations",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Guest accommodation for the wedding party",
         },
         {
@@ -6135,7 +6135,7 @@ export const article39: Article = {
           label: "Kashmir Point visitor guide",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Book your Bhurban base",
         },
       ],
@@ -6348,7 +6348,7 @@ export const article43: Article = {
       heading: "📎 Explore More",
       items: [
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse rooms and villas",
         },
         {
@@ -6606,7 +6606,7 @@ export const article44: Article = {
           label: "Full activity guide",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Book your hiking base in Bhurban",
         },
       ],
@@ -6790,7 +6790,7 @@ export const article46: Article = {
           label: "Kashmir Point guide",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse villa options",
         },
       ],
@@ -6944,7 +6944,7 @@ export const article53: Article = {
       heading: "📎 Explore More",
       items: [
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Full villa portfolio",
         },
         {
@@ -7109,7 +7109,7 @@ export const article57: Article = {
           label: "Summer travel guide",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Book your Bhurban first night",
         },
       ],
@@ -7279,7 +7279,7 @@ export const article58: Article = {
           label: "Airport to Bhurban route guide",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse villa options",
         },
       ],
@@ -7436,7 +7436,7 @@ export const article64: Article = {
           label: "Full seasonal comparison",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse October availability",
         },
       ],
@@ -7578,7 +7578,7 @@ export const article65: Article = {
           label: "Complete seasonal guide",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse March availability",
         },
       ],
@@ -7720,7 +7720,7 @@ export const article66: Article = {
       heading: "📎 Explore More",
       items: [
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Browse villa options",
         },
         {
@@ -8050,7 +8050,7 @@ export const article70: Article = {
           label: "PC Hotel Bhurban comparison",
         },
         {
-          href: "/villas",
+          href: "/accommodations/villas",
           label: "Full villa portfolio",
         },
       ],
@@ -8161,7 +8161,7 @@ export const article71: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Private estate vs hotel comparison" },
       ],
     },
@@ -8297,7 +8297,7 @@ export const article72: Article = {
       items: [
         { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
         { href: "/rawalpindi-bhurban-mountain-guide", label: "Rawalpindi to Bhurban guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -8552,7 +8552,7 @@ export const article74: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-for-couples-maldives-alternative", label: "Maldives alternative comparison" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -8941,7 +8941,7 @@ export const article77: Article = {
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Eid gathering venue in Bhurban" },
         { href: "/bhurban-for-elderly-guests", label: "Accessibility guide" },
-        { href: "/villas", label: "Browse family villa options" },
+        { href: "/accommodations/villas", label: "Browse family villa options" },
       ],
     },
   ],
@@ -9648,7 +9648,7 @@ export const article83: Article = {
       items: [
         { href: "/bhurban-pine-forest-guide", label: "Forest ecology guide" },
         { href: "/best-time-to-visit-murree", label: "Off-peak seasonal guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -9761,7 +9761,7 @@ export const article84: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/independent-travel-pakistan-bhurban", label: "Independent travel guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -9871,7 +9871,7 @@ export const article85: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Private estate vs hotel comparison" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -10048,7 +10048,7 @@ export const article86: Article = {
       items: [
         { href: "/murree-vs-nathia-gali", label: "Murree vs Nathia Gali comparison" },
         { href: "/things-to-do-in-murree", label: "Activity guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -10214,7 +10214,7 @@ export const article87: Article = {
         { href: "/murree-in-november", label: "November guide for comparison" },
         { href: "/murree-snowfall-season", label: "Full winter snowfall guide" },
         { href: "/best-time-to-visit-murree", label: "Complete seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -10355,7 +10355,7 @@ export const article90: Article = {
         { href: "/nathia-gali-day-trip-from-bhurban", label: "Nathia Gali day trip guide" },
         { href: "/ayubia-national-park-from-bhurban", label: "Pipeline Track connecting both destinations" },
         { href: "/things-to-do-in-murree", label: "Full activity guide" },
-        { href: "/villas", label: "Book your Bhurban base" },
+        { href: "/accommodations/villas", label: "Book your Bhurban base" },
       ],
     },
   ],
@@ -10752,7 +10752,7 @@ export const article95: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse solo-friendly villa options" },
+        { href: "/accommodations/villas", label: "Browse solo-friendly villa options" },
         { href: "/murree-in-october", label: "Best season for solo travel" },
         { href: "/hiking-near-murree", label: "Solo hiking guide" },
         { href: "/things-to-do-in-murree", label: "Activity guide" },
@@ -10875,7 +10875,7 @@ export const article97: Article = {
       items: [
         { href: "/events/milestone-birthdays", label: "Birthday venue in Murree" },
         { href: "/murree-in-december", label: "December winter guide" },
-        { href: "/villas", label: "Browse winter villa options" },
+        { href: "/accommodations/villas", label: "Browse winter villa options" },
       ],
     },
   ],
@@ -11030,7 +11030,7 @@ export const article100: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Full villa portfolio" },
+        { href: "/accommodations/villas", label: "Full villa portfolio" },
       ],
     },
   ],
@@ -11324,7 +11324,7 @@ export const article104: Article = {
         { href: "/things-to-do-in-murree", label: "Full Murree region activity guide" },
         { href: "/patriata-chairlift-murree-guide", label: "Chairlift guide" },
         { href: "/ayubia-national-park-from-bhurban", label: "Pipeline Track guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -11607,7 +11607,7 @@ export const article106: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/pc-hotel-bhurban-alternative", label: "PC Hotel detailed comparison" },
-        { href: "/villas", label: "Browse all villa types" },
+        { href: "/accommodations/villas", label: "Browse all villa types" },
       ],
     },
   ],
@@ -11746,7 +11746,7 @@ export const article107: Article = {
       items: [
         { href: "/bhurban-murree-all-distances", label: "Islamabad transport guide" },
         { href: "/murree-bhurban-diaspora-guide", label: "Guide for Pakistani guests from outside Islamabad" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -11864,7 +11864,7 @@ export const article108: Article = {
       items: [
         { href: "/murree-in-summer", label: "Full summer guide" },
         { href: "/best-time-to-visit-murree", label: "Seasonal comparison" },
-        { href: "/villas", label: "Browse July availability" },
+        { href: "/accommodations/villas", label: "Browse July availability" },
       ],
     },
   ],
@@ -12242,7 +12242,7 @@ export const article111: Article = {
       items: [
         { href: "/bhurban-to-naran-route", label: "Extended northern Pakistan trip guide" },
         { href: "/murree-vs-nathia-gali", label: "Compare with Nathia Gali" },
-        { href: "/villas", label: "Book your Bhurban base" },
+        { href: "/accommodations/villas", label: "Book your Bhurban base" },
       ],
     },
   ],
@@ -12369,7 +12369,7 @@ export const article113: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-diaspora-guide", label: "Full diaspora visitor guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -12633,7 +12633,7 @@ export const article117: Article = {
       items: [
         { href: "/murree-in-summer", label: "Full summer guide (June-August)" },
         { href: "/best-time-to-visit-murree", label: "Full seasonal guide" },
-        { href: "/villas", label: "Browse August availability" },
+        { href: "/accommodations/villas", label: "Browse August availability" },
       ],
     },
   ],
@@ -12771,7 +12771,7 @@ export const article119: Article = {
       items: [
         { href: "/bhurban-to-naran-route", label: "Bhurban to Naran route guide" },
         { href: "/murree-vs-swat-valley", label: "Murree vs Swat comparison" },
-        { href: "/villas", label: "Book your Bhurban base" },
+        { href: "/accommodations/villas", label: "Book your Bhurban base" },
       ],
     },
   ],
@@ -12900,7 +12900,7 @@ export const article120: Article = {
         { href: "/corporate-retreat-near-islamabad", label: "Full corporate retreat guide" },
         { href: "/corporate-team-building-bhurban", label: "Team building guide" },
         { href: "/hiking-near-murree", label: "Forest walk activity guide" },
-        { href: "/villas", label: "Browse multi-villa configurations" },
+        { href: "/accommodations/villas", label: "Browse multi-villa configurations" },
       ],
     },
   ],
@@ -13476,7 +13476,7 @@ export const article124: Article = {
         { href: "/events/corporate-retreat-packages", label: "Team offsite venue in Murree" },
         { href: "/corporate-retreat-near-islamabad", label: "Full corporate retreat guide" },
         { href: "/corporate-wellness-retreat-bhurban", label: "Wellness retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -13607,7 +13607,7 @@ export const article127: Article = {
         { href: "/events/corporate-retreat-packages", label: "Corporate retreat venue in Bhurban" },
         { href: "/corporate-retreat-near-islamabad", label: "Full corporate retreat guide" },
         { href: "/corporate-team-building-bhurban", label: "Team building guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -13716,7 +13716,7 @@ export const article129: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -13808,7 +13808,7 @@ export const article130: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
         { href: "/corporate-retreat-near-islamabad", label: "Retreat guide" },
       ],
     },
@@ -14031,7 +14031,7 @@ export const article133: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/rawalpindi-bhurban-mountain-guide", label: "Rawalpindi to Bhurban guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
         { href: "/things-to-do-in-murree", label: "Activity guide" },
       ],
     },
@@ -14339,7 +14339,7 @@ export const article136: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
         { href: "/murree-bhurban-trip-cost", label: "Pricing and value guide" },
       ],
     },
@@ -14805,7 +14805,7 @@ export const article140: Article = {
       items: [
         { href: "/karachi-to-murree-guide", label: "Full Karachi route guide" },
         { href: "/murree-in-summer", label: "Summer temperature guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -14947,7 +14947,7 @@ export const article141: Article = {
         { href: "/villa-with-mountain-view-bhurban", label: "Mountain view villa guide" },
         { href: "/bhurban-photography-guide", label: "Photography guide" },
         { href: "/murree-in-october", label: "Best sunrise month" },
-        { href: "/villas", label: "Browse rooms and villas" },
+        { href: "/accommodations/villas", label: "Browse rooms and villas" },
       ],
     },
   ],
@@ -15553,7 +15553,7 @@ export const article149: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse all villas" },
+        { href: "/accommodations/villas", label: "Browse all villas" },
         { href: "/villa-with-mountain-view-bhurban", label: "Mountain view villa guide" },
       ],
     },
@@ -15663,7 +15663,7 @@ export const article151: Article = {
       items: [
         { href: "/corporate-wellness-retreat-bhurban", label: "Wellness retreat guide" },
         { href: "/bhurban-pine-forest-guide", label: "Forest ecology guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -15971,7 +15971,7 @@ export const article154: Article = {
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Full corporate retreat guide" },
         { href: "/corporate-wellness-retreat-bhurban", label: "Wellness retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -16094,7 +16094,7 @@ export const article155: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -16193,7 +16193,7 @@ export const article156: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -16349,7 +16349,7 @@ export const article157: Article = {
       items: [
         { href: "/murree-in-summer", label: "Full summer guide" },
         { href: "/best-time-to-visit-murree", label: "Seasonal comparison" },
-        { href: "/villas", label: "Browse June availability" },
+        { href: "/accommodations/villas", label: "Browse June availability" },
       ],
     },
   ],
@@ -16600,7 +16600,7 @@ export const article160: Article = {
         { href: "/events/eid-gatherings-family-reunions", label: "Eid gathering venue in Bhurban" },
         { href: "/nathia-gali-day-trip-from-bhurban", label: "Nathia Gali day trip" },
         { href: "/murree-vs-nathia-gali", label: "Full Murree vs Nathia Gali comparison" },
-        { href: "/villas", label: "Browse family villa options" },
+        { href: "/accommodations/villas", label: "Browse family villa options" },
       ],
     },
   ],
@@ -16886,7 +16886,7 @@ export const article163: Article = {
       items: [
         { href: "/murree-in-october", label: "Full October guide" },
         { href: "/things-to-do-in-murree", label: "Activity guide for all ages" },
-        { href: "/villas", label: "Browse autumn availability" },
+        { href: "/accommodations/villas", label: "Browse autumn availability" },
       ],
     },
   ],
@@ -17047,7 +17047,7 @@ export const article165: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/booking-villa-bhurban-faq", label: "Booking FAQ" },
-        { href: "/villas", label: "Browse all villa rates" },
+        { href: "/accommodations/villas", label: "Browse all villa rates" },
       ],
     },
   ],
@@ -17398,7 +17398,7 @@ export const article168: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/things-to-do-in-murree", label: "Weekend activity guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -17515,7 +17515,7 @@ export const article169: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
         { href: "/events/eid-gatherings-family-reunions", label: "Eid package guide" },
       ],
     },
@@ -17839,7 +17839,7 @@ export const article172: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/things-to-do-in-murree", label: "Activity guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -17953,7 +17953,7 @@ export const article173: Article = {
       items: [
         { href: "/bhurban-to-naran-route", label: "Bhurban to Naran route guide" },
         { href: "/bhurban-murree-all-distances", label: "Islamabad transport guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -18150,7 +18150,7 @@ export const article176: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
         { href: "/murree-in-summer", label: "Summer escape guide" },
         { href: "/murree-in-october", label: "October autumn guide" },
       ],
@@ -18435,7 +18435,7 @@ export const article180: Article = {
         { href: "/murree-in-october", label: "October guide for comparison" },
         { href: "/murree-in-august", label: "August comparison" },
         { href: "/best-time-to-visit-murree", label: "Full seasonal guide" },
-        { href: "/villas", label: "Browse September availability" },
+        { href: "/accommodations/villas", label: "Browse September availability" },
       ],
     },
   ],
@@ -18668,7 +18668,7 @@ export const article182: Article = {
         { href: "/events/corporate-retreat-packages", label: "Corporate retreat near Islamabad" },
         { href: "/corporate-wellness-retreat-bhurban", label: "Wellness retreat guide" },
         { href: "/corporate-team-building-bhurban", label: "Team building guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -18817,7 +18817,7 @@ export const article183: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon stay in Bhurban" },
         { href: "/bhurban-photography-guide", label: "Full photography guide" },
         { href: "/murree-in-october", label: "Best content season" },
-        { href: "/villas", label: "Browse location villas" },
+        { href: "/accommodations/villas", label: "Browse location villas" },
       ],
     },
   ],
@@ -18947,7 +18947,7 @@ export const article184: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -19073,7 +19073,7 @@ export const article185: Article = {
       items: [
         { href: "/events/milestone-birthdays", label: "Birthday party venue near Islamabad" },
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon stay in Bhurban" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -19285,7 +19285,7 @@ export const article188: Article = {
       items: [
         { href: "/bhurban-content-creator-location", label: "Content creator location guide" },
         { href: "/bhurban-photography-guide", label: "Photography guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -19380,7 +19380,7 @@ export const article189: Article = {
       items: [
         { href: "/events/corporate-retreat-packages", label: "Team offsite venue in Murree" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -19488,7 +19488,7 @@ export const article190: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/independent-travel-pakistan-bhurban", label: "Independent travel guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -19806,7 +19806,7 @@ export const article193: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -19997,7 +19997,7 @@ export const article195: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -20103,7 +20103,7 @@ export const article196: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -20244,7 +20244,7 @@ export const article197: Article = {
       items: [
         { href: "/bhurban-murree-all-distances", label: "Islamabad distance guide" },
         { href: "/last-minute-murree-booking", label: "Same-day booking guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -20374,7 +20374,7 @@ export const article198: Article = {
         { href: "/events/milestone-birthdays", label: "Milestone birthday venue in Bhurban" },
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon near Islamabad" },
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Bhurban" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -20512,7 +20512,7 @@ export const article199: Article = {
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "PC Hotel vs Himalaya Villas" },
         { href: "/things-to-do-in-murree", label: "First-timer activities" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -20779,7 +20779,7 @@ export const article201: Article = {
         { href: "/events", label: "All events at Himalaya Villas" },
         { href: "/events/milestone-birthdays", label: "Birthday events" },
         { href: "/wedding-venues-bhurban-murree", label: "Full events guide" },
-        { href: "/villas", label: "Browse estate options" },
+        { href: "/accommodations/villas", label: "Browse estate options" },
       ],
     },
   ],
@@ -20892,7 +20892,7 @@ export const article202: Article = {
       items: [
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon near Islamabad" },
         { href: "/bhurban-for-elderly-guests", label: "Accessibility guide" },
-        { href: "/villas", label: "Browse accessible villa options" },
+        { href: "/accommodations/villas", label: "Browse accessible villa options" },
       ],
     },
   ],
@@ -20998,7 +20998,7 @@ export const article203: Article = {
         { href: "/events/nikah-wedding-reception", label: "Wedding reception venue near Islamabad" },
         { href: "/events/milestone-birthdays", label: "Birthday party guide" },
         { href: "/events", label: "All events at Himalaya Villas" },
-        { href: "/villas", label: "Browse estate options" },
+        { href: "/accommodations/villas", label: "Browse estate options" },
       ],
     },
   ],
@@ -21800,7 +21800,7 @@ export const article211: Article = {
       items: [
         { href: "/events/corporate-retreat-packages", label: "Corporate retreat near Islamabad" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -21988,7 +21988,7 @@ export const article214: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -22254,7 +22254,7 @@ export const article217: Article = {
       items: [
         { href: "/bhurban-snowfall-booking-guide", label: "Snowfall booking strategy" },
         { href: "/murree-snowfall-season", label: "Full winter guide" },
-        { href: "/villas", label: "Browse February availability" },
+        { href: "/accommodations/villas", label: "Browse February availability" },
       ],
     },
   ],
@@ -22386,7 +22386,7 @@ export const article219: Article = {
       items: [
         { href: "/murree-vs-swat-valley", label: "Murree vs Swat comparison" },
         { href: "/bhurban-vs-naran", label: "Bhurban vs Naran comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -22522,7 +22522,7 @@ export const article220: Article = {
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Family reunion venue near Islamabad" },
         { href: "/bhurban-for-elderly-guests", label: "Accessibility for grandparents" },
-        { href: "/villas", label: "Browse family villa options" },
+        { href: "/accommodations/villas", label: "Browse family villa options" },
       ],
     },
   ],
@@ -22848,7 +22848,7 @@ export const article224: Article = {
       items: [
         { href: "/best-time-to-visit-murree", label: "Full seasonal guide" },
         { href: "/murree-bhurban-trip-cost", label: "Budget planning guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -23088,7 +23088,7 @@ export const article227: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -23199,7 +23199,7 @@ export const article228: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/independent-travel-pakistan-bhurban", label: "Independent travel guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -23381,7 +23381,7 @@ export const article230: Article = {
       items: [
         { href: "/bhurban-pine-forest-guide", label: "Forest ecology guide" },
         { href: "/ayubia-national-park-from-bhurban", label: "Ayubia National Park guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -23477,7 +23477,7 @@ export const article231: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Private estate vs hotel comparison" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -23562,7 +23562,7 @@ export const article232: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -23663,7 +23663,7 @@ export const article233: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -23831,7 +23831,7 @@ export const article235: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-pine-forest-guide", label: "Forest ecology guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -23964,7 +23964,7 @@ export const article236: Article = {
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "PC Hotel vs Himalaya Villas" },
         { href: "/hotels-in-bhurban-murree", label: "Bhurban hotels overview" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -24086,7 +24086,7 @@ export const article237: Article = {
         { href: "/events/nikah-wedding-reception", label: "Wedding reception venue near Islamabad" },
         { href: "/wedding-venues-bhurban-murree", label: "Full wedding guide" },
         { href: "/walima-venue-bhurban", label: "Walima venue guide" },
-        { href: "/villas", label: "Browse estate options" },
+        { href: "/accommodations/villas", label: "Browse estate options" },
       ],
     },
   ],
@@ -24344,7 +24344,7 @@ export const article239: Article = {
         { href: "/murree-in-october", label: "October comparison" },
         { href: "/murree-in-december", label: "December guide" },
         { href: "/murree-snowfall-season", label: "Winter snowfall guide" },
-        { href: "/villas", label: "Browse November availability" },
+        { href: "/accommodations/villas", label: "Browse November availability" },
       ],
     },
   ],
@@ -24473,7 +24473,7 @@ export const article240: Article = {
       items: [
         { href: "/bhurban-vs-shangrila-murree", label: "Shangrila comparison" },
         { href: "/hotels-in-bhurban-murree", label: "Hotels overview" },
-        { href: "/villas", label: "Browse Himalaya Villas options" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas options" },
       ],
     },
   ],
@@ -24603,7 +24603,7 @@ export const article241: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Eid gathering venue in Bhurban" },
-        { href: "/villas", label: "Browse full estate" },
+        { href: "/accommodations/villas", label: "Browse full estate" },
       ],
     },
   ],
@@ -24732,7 +24732,7 @@ export const article242: Article = {
       items: [
         { href: "/murree-in-february", label: "February winter guide" },
         { href: "/murree-spring-wildflowers", label: "Spring wildflower guide" },
-        { href: "/villas", label: "Browse March availability" },
+        { href: "/accommodations/villas", label: "Browse March availability" },
       ],
     },
   ],
@@ -25097,7 +25097,7 @@ export const article247: Article = {
       items: [
         { href: "/corporate-wellness-retreat-bhurban", label: "Wellness retreat guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -25183,7 +25183,7 @@ export const article248: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/things-to-do-in-murree", label: "Activity guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -25273,7 +25273,7 @@ export const article249: Article = {
       items: [
         { href: "/sustainable-tourism-pakistan-hill-stations", label: "Sustainable tourism guide" },
         { href: "/bhurban-pine-forest-guide", label: "Forest ecology guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -25373,7 +25373,7 @@ export const article250: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-trip-cost", label: "Budget planning guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -25548,7 +25548,7 @@ export const article252: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-wellness-retreat-bhurban", label: "Wellness retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -25638,7 +25638,7 @@ export const article253: Article = {
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Eid gathering venue in Bhurban" },
         { href: "/extended-family-reunion-bhurban", label: "Extended family reunion guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -25723,7 +25723,7 @@ export const article254: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -25822,7 +25822,7 @@ export const article255: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-pine-forest-guide", label: "Forest ecology guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -26336,7 +26336,7 @@ export const article262: Article = {
       items: [
         { href: "/murree-trip-planning-guide", label: "Full trip planning guide" },
         { href: "/murree-bhurban-trip-cost", label: "Cost breakdown" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
         { href: "/murree-bhurban-faq", label: "General FAQ" },
       ],
     },
@@ -26448,7 +26448,7 @@ export const article263: Article = {
         { href: "/events/corporate-retreat-packages", label: "Corporate retreat venue in Bhurban" },
         { href: "/corporate-wellness-retreat-bhurban", label: "Wellness retreat guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -26699,7 +26699,7 @@ export const article266: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/islamabad-weekend-escapes-murree-hills", label: "Islamabad weekend escapes" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -26809,7 +26809,7 @@ export const article267: Article = {
         { href: "/events/eid-gatherings-family-reunions", label: "Eid stay in Murree" },
         { href: "/murree-bhurban-diaspora-guide", label: "Full diaspora visitor guide" },
         { href: "/gcc-pakistanis-bhurban-mountain-guide", label: "GCC diaspora guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -26894,7 +26894,7 @@ export const article269: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/pakistan-tourism-overnight-economy", label: "Tourism economy guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -27071,7 +27071,7 @@ export const article271: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -27156,7 +27156,7 @@ export const article272: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/things-to-do-in-murree", label: "Activity guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -27258,7 +27258,7 @@ export const article273: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/pakistan-tourism-overnight-economy", label: "Tourism economy analysis" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -27354,7 +27354,7 @@ export const article274: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/pakistan-mountain-tourism-bhurban-case", label: "Mountain tourism case study" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -27455,7 +27455,7 @@ export const article275: Article = {
       items: [
         { href: "/mountain-and-city-pakistan-identity", label: "Mountain and city essay" },
         { href: "/mountain-and-time-philosophical-essay", label: "Mountain and time essay" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -27599,7 +27599,7 @@ export const article278: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Full comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas villas" },
         { href: "/murree-bhurban-trip-cost", label: "Cost breakdown" },
       ],
     },
@@ -27734,7 +27734,7 @@ export const article279: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/booking-villa-bhurban-faq", label: "Booking process FAQ" },
-        { href: "/villas", label: "Browse villas" },
+        { href: "/accommodations/villas", label: "Browse villas" },
       ],
     },
   ],
@@ -27876,7 +27876,7 @@ export const article283: Article = {
         { href: "/best-time-to-visit-murree", label: "Full seasonal comparison" },
         { href: "/bhurban-snowfall-booking-guide", label: "Snowfall booking strategy" },
         { href: "/murree-in-october", label: "October guide" },
-        { href: "/villas", label: "Browse availability" },
+        { href: "/accommodations/villas", label: "Browse availability" },
       ],
     },
   ],
@@ -28008,7 +28008,7 @@ export const article284: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/booking-villa-bhurban-faq", label: "Booking FAQ" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -28119,7 +28119,7 @@ export const article286: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -28215,7 +28215,7 @@ export const article287: Article = {
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
         { href: "/pakistan-fintech-leadership-retreat", label: "Fintech leadership retreat" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -28316,7 +28316,7 @@ export const article289: Article = {
         { href: "/events/eid-gatherings-family-reunions", label: "Family reunion venue near Islamabad" },
         { href: "/murree-bhurban-diaspora-guide", label: "Full diaspora visitor guide" },
         { href: "/gcc-pakistanis-bhurban-mountain-guide", label: "GCC diaspora guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -28422,7 +28422,7 @@ export const article291: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -28519,7 +28519,7 @@ export const article292: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -28615,7 +28615,7 @@ export const article293: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-wellness-retreat-bhurban", label: "Wellness retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -28722,7 +28722,7 @@ export const article294: Article = {
         { href: "/events/corporate-retreat-packages", label: "Corporate retreat near Islamabad" },
         { href: "/pakistan-tech-startups-offsite-bhurban", label: "Tech startup offsite guide" },
         { href: "/corporate-team-building-bhurban", label: "Team building guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -28841,7 +28841,7 @@ export const article295: Article = {
       items: [
         { href: "/private-mountain-travel-matters", label: "Why private mountain travel matters" },
         { href: "/mountain-and-time-philosophical-essay", label: "Mountain and time essay" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -28984,7 +28984,7 @@ export const article297: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -29164,7 +29164,7 @@ export const article298: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "PC Hotel vs Himalaya Villas deep dive" },
-        { href: "/villas", label: "Browse all villas" },
+        { href: "/accommodations/villas", label: "Browse all villas" },
       ],
     },
   ],
@@ -29372,7 +29372,7 @@ export const article302: Article = {
       items: [
         { href: "/hotels-in-bhurban-murree", label: "Full accommodation comparison" },
         { href: "/pc-bhurban-charges-per-night", label: "Per night charges guide" },
-        { href: "/villas", label: "Browse villa rates" },
+        { href: "/accommodations/villas", label: "Browse villa rates" },
         { href: "/booking-villa-bhurban-faq", label: "Booking FAQ" },
       ],
     },
@@ -29497,7 +29497,7 @@ export const article303: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/hotels-in-bhurban-murree", label: "Full accommodation comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "PC Hotel vs Himalaya Villas" },
       ],
     },
@@ -29675,7 +29675,7 @@ export const article304: Article = {
       items: [
         { href: "/booking-villa-bhurban-faq", label: "Full booking FAQ" },
         { href: "/hotels-in-bhurban-murree", label: "Accommodation comparison" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
         { href: "/murree-bhurban-trip-cost", label: "Cost breakdown guide" },
       ],
     },
@@ -29804,7 +29804,7 @@ export const article305: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-peak-season-vs-off-season", label: "Full seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
         { href: "/bhurban-snowfall-booking-guide", label: "Snowfall booking guide" },
       ],
     },
@@ -29897,7 +29897,7 @@ export const article306: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -29988,7 +29988,7 @@ export const article307: Article = {
       items: [
         { href: "/pakistan-media-editorial-retreat", label: "Media editorial retreat guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -30082,7 +30082,7 @@ export const article308: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-diaspora-guide", label: "Full diaspora visitor guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -30172,7 +30172,7 @@ export const article309: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -30275,7 +30275,7 @@ export const article310: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -30366,7 +30366,7 @@ export const article311: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/galyat-produce-murree-hills", label: "Local produce guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -30477,7 +30477,7 @@ export const article313: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/pakistan-women-entrepreneurs-retreat", label: "Women entrepreneurs retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -30555,7 +30555,7 @@ export const article314: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/mountain-architecture-pakistan-private-estate", label: "Mountain architecture guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -30652,7 +30652,7 @@ export const article319: Article = {
       items: [
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon near Islamabad" },
         { href: "/karachi-summer-escape-mountains", label: "Karachi summer guide" },
-        { href: "/villas", label: "Browse honeymoon villas" },
+        { href: "/accommodations/villas", label: "Browse honeymoon villas" },
       ],
     },
   ],
@@ -30767,7 +30767,7 @@ export const article320: Article = {
         { href: "/serene-valley-cabin-bhurban", label: "Rooms and rates guide" },
         { href: "/bhurban-photography-guide", label: "Solo photography guide" },
         { href: "/murree-bhurban-faq", label: "General FAQ" },
-        { href: "/villas", label: "Browse single villa options" },
+        { href: "/accommodations/villas", label: "Browse single villa options" },
       ],
     },
   ],
@@ -30905,7 +30905,7 @@ export const article321: Article = {
         { href: "/bhurban-pine-forest-guide", label: "Forest ecology guide" },
         { href: "/ayubia-national-park-from-bhurban", label: "Pipeline Track" },
         { href: "/bhurban-photography-guide", label: "Photography guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -31041,7 +31041,7 @@ export const article325: Article = {
         { href: "/murree-in-july", label: "July guide" },
         { href: "/murree-in-august", label: "August guide" },
         { href: "/bhurban-summer-activities", label: "Summer activities hub" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -31120,7 +31120,7 @@ export const article326: Article = {
       items: [
         { href: "/events/corporate-retreat-packages", label: "Corporate retreat venue in Bhurban" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -31205,7 +31205,7 @@ export const article327: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -31297,7 +31297,7 @@ export const article328: Article = {
       items: [
         { href: "/qawwali-evening-bhurban", label: "Qawwali evening guide" },
         { href: "/events", label: "Events at Himalaya Villas" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -31369,7 +31369,7 @@ export const article329: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-diaspora-guide", label: "Diaspora visitor guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -31472,7 +31472,7 @@ export const article330: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -31557,7 +31557,7 @@ export const article332: Article = {
         { href: "/events/corporate-retreat-packages", label: "Team offsite venue in Murree" },
         { href: "/pakistan-healthcare-workers-retreat", label: "Healthcare workers retreat" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -31682,7 +31682,7 @@ export const article334: Article = {
         { href: "/bhurban-stargazing-night-sky", label: "Stargazing guide" },
         { href: "/murree-in-october", label: "October stargazing season" },
         { href: "/villa-with-mountain-view-bhurban", label: "Best view villas" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -31779,7 +31779,7 @@ export const article335: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/galyat-produce-murree-hills", label: "Local produce guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -31915,7 +31915,7 @@ export const article338: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Eid gathering venue in Bhurban" },
-        { href: "/villas", label: "Browse family villas" },
+        { href: "/accommodations/villas", label: "Browse family villas" },
       ],
     },
   ],
@@ -32075,7 +32075,7 @@ export const article340: Article = {
       items: [
         { href: "/murree-bhurban-complete-guide", label: "Full Bhurban guide" },
         { href: "/bhurban-murree-kids-guide", label: "Kids guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -32191,7 +32191,7 @@ export const article341: Article = {
         { href: "/karachi-honeymoon-bhurban", label: "Karachi honeymoon guide" },
         { href: "/karachi-summer-escape-mountains", label: "Summer escape from Karachi" },
         { href: "/bhurban-murree-all-distances", label: "Distance guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -32280,7 +32280,7 @@ export const article346: Article = {
       items: [
         { href: "/pakistan-ngo-sector-burnout-retreat", label: "NGO sector retreat guide" },
         { href: "/corporate-wellness-retreat-bhurban", label: "Wellness retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -32353,7 +32353,7 @@ export const article347: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/pakistan-it-sector-mountain-retreat", label: "IT sector retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -32421,7 +32421,7 @@ export const article348: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -32500,7 +32500,7 @@ export const article349: Article = {
       items: [
         { href: "/pakistan-healthcare-workers-retreat", label: "Healthcare workers retreat" },
         { href: "/mountain-wellness-chronic-stress-bhurban", label: "Mountain wellness guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -32574,7 +32574,7 @@ export const article350: Article = {
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
         { href: "/government-official-retreat-bhurban", label: "Government officials guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -32643,7 +32643,7 @@ export const article351: Article = {
       items: [
         { href: "/pakistan-defence-community-bhurban", label: "Defence community guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -32720,7 +32720,7 @@ export const article352: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -32795,7 +32795,7 @@ export const article353: Article = {
       items: [
         { href: "/creative-writing-retreat-bhurban", label: "Creative writing retreat" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -32867,7 +32867,7 @@ export const article354: Article = {
       items: [
         { href: "/events/eid-gatherings-family-reunions", label: "Eid stay in Murree" },
         { href: "/pakistani-australian-diaspora-bhurban", label: "Pakistani-Australian guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -32949,7 +32949,7 @@ export const article355: Article = {
       items: [
         { href: "/bhurban-photography-guide", label: "Bhurban photography guide" },
         { href: "/bhurban-content-creator-location", label: "Content creator location" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -33091,7 +33091,7 @@ export const article356: Article = {
         { href: "/bhurban-october-activities", label: "Best Chairlift month" },
         { href: "/bhurban-photography-guide", label: "Photography spots" },
         { href: "/murree-bhurban-complete-guide", label: "Full destination guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -33212,7 +33212,7 @@ export const article358: Article = {
       items: [
         { href: "/murree-bhurban-complete-guide", label: "Full destination guide" },
         { href: "/hotels-in-bhurban-murree", label: "Bhurban hotel comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -33341,7 +33341,7 @@ export const article359: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-snowfall-booking-guide", label: "Full snowfall booking strategy" },
-        { href: "/villas", label: "Browse winter villas" },
+        { href: "/accommodations/villas", label: "Browse winter villas" },
       ],
     },
   ],
@@ -33465,7 +33465,7 @@ export const article360: Article = {
       items: [
         { href: "/bhurban-vs-naran-comparison", label: "Naran comparison" },
         { href: "/murree-bhurban-complete-guide", label: "Full Bhurban guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -33553,7 +33553,7 @@ export const article361: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/booking-villa-bhurban-faq", label: "Booking FAQ" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -33667,7 +33667,7 @@ export const article363: Article = {
       items: [
         { href: "/murree-bhurban-complete-guide", label: "Full destination guide" },
         { href: "/bhurban-photography-guide", label: "Photography timing guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -33860,7 +33860,7 @@ export const article364: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-complete-guide", label: "Complete guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -33947,7 +33947,7 @@ export const article367: Article = {
       items: [
         { href: "/pakistan-telecom-industry-retreat", label: "Telecom industry retreat guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -34026,7 +34026,7 @@ export const article370: Article = {
       items: [
         { href: "/pakistan-academic-research-retreat", label: "Academic retreat guide" },
         { href: "/creative-writing-retreat-bhurban", label: "Writing retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -34103,7 +34103,7 @@ export const article371: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -34172,7 +34172,7 @@ export const article372: Article = {
       items: [
         { href: "/pakistan-cricket-bhurban-retreat", label: "Cricket retreat guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -34249,7 +34249,7 @@ export const article373: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -34321,7 +34321,7 @@ export const article374: Article = {
       items: [
         { href: "/pakistan-climate-journalism-bhurban", label: "Climate journalism guide" },
         { href: "/bhurban-pine-forest-guide", label: "Forest ecology guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -34416,7 +34416,7 @@ export const article375: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/halal-travel-pakistan-mountain-estates", label: "Halal travel guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -34538,7 +34538,7 @@ export const article376: Article = {
       items: [
         { href: "/bhurban-murree-all-distances", label: "Distances from all cities" },
         { href: "/murree-bhurban-trip-cost", label: "Full trip cost" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -34701,7 +34701,7 @@ export const article377: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-faq", label: "Full FAQ" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -34799,7 +34799,7 @@ export const article379: Article = {
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Bhurban" },
         { href: "/wedding-venues-bhurban-murree", label: "Full wedding guide" },
         { href: "/bhurban-mehndi-walima-guide", label: "Mehndi and Walima" },
-        { href: "/villas", label: "Browse estate villas" },
+        { href: "/accommodations/villas", label: "Browse estate villas" },
       ],
     },
   ],
@@ -34883,7 +34883,7 @@ export const article380: Article = {
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Murree" },
         { href: "/bhurban-nikah-package", label: "Nikah ceremony guide" },
         { href: "/wedding-venues-bhurban-murree", label: "Full wedding venue guide" },
-        { href: "/villas", label: "Browse estate villas" },
+        { href: "/accommodations/villas", label: "Browse estate villas" },
       ],
     },
   ],
@@ -35008,7 +35008,7 @@ export const article381: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-birdwatching-guide", label: "Trail birdwatching" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -35118,7 +35118,7 @@ export const article384: Article = {
       items: [
         { href: "/murree-in-october", label: "Full October guide" },
         { href: "/murree-spring-wildflowers", label: "April comparison" },
-        { href: "/villas", label: "Browse October availability" },
+        { href: "/accommodations/villas", label: "Browse October availability" },
       ],
     },
   ],
@@ -35198,7 +35198,7 @@ export const article386: Article = {
       items: [
         { href: "/events/milestone-birthdays", label: "Birthday venue in Murree" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -35276,7 +35276,7 @@ export const article387: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/pakistan-media-editorial-retreat-bhurban", label: "Media editorial retreat" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -35364,7 +35364,7 @@ export const article391: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-diaspora-guide", label: "Full diaspora visitor guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -35454,7 +35454,7 @@ export const article392: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -35537,7 +35537,7 @@ export const article393: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/islamabad-expat-community-bhurban", label: "Expat community guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -35634,7 +35634,7 @@ export const article394: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon stay in Bhurban" },
         { href: "/bhurban-for-elderly-guests", label: "Accessibility guide" },
         { href: "/murree-bhurban-couples-over-50", label: "Couples over 50 guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -35724,7 +35724,7 @@ export const article395: Article = {
         { href: "/private-mountain-travel-matters", label: "Why private mountain travel matters" },
         { href: "/mountain-and-time-philosophical-essay", label: "Mountain and time essay" },
         { href: "/letter-to-cedar-forest-bhurban", label: "Letter to the cedar forest" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -35882,7 +35882,7 @@ export const article397: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-snowfall-booking-guide", label: "Snowfall booking strategy" },
-        { href: "/villas", label: "Browse winter villas" },
+        { href: "/accommodations/villas", label: "Browse winter villas" },
       ],
     },
   ],
@@ -36006,7 +36006,7 @@ export const article399: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -36105,7 +36105,7 @@ export const article402: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -36210,7 +36210,7 @@ export const article403: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/hotels-in-bhurban-murree", label: "Full Bhurban accommodation guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -36304,7 +36304,7 @@ export const article406: Article = {
         { href: "/events/nikah-wedding-reception", label: "Wedding reception venue near Islamabad" },
         { href: "/weddings", label: "Complete wedding venue guide" },
         { href: "/events", label: "Event venue overview" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -36387,7 +36387,7 @@ export const article407: Article = {
       items: [
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon stay in Bhurban" },
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Murree" },
-        { href: "/villas", label: "Luxury Suite details" },
+        { href: "/accommodations/villas", label: "Luxury Suite details" },
       ],
     },
   ],
@@ -36475,7 +36475,7 @@ export const article408: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Founder retreat guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -36554,7 +36554,7 @@ export const article409: Article = {
       items: [
         { href: "/guides/weather-and-seasons", label: "Altitude training guide" },
         { href: "/guides/plan-your-trip", label: "Sports recovery guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -36639,7 +36639,7 @@ export const article410: Article = {
         { href: "/events/corporate-retreat-packages", label: "Corporate retreat venue in Bhurban" },
         { href: "/guides/events-and-celebrations", label: "Therapist retreat guide" },
         { href: "/events/yoga-meditation-retreats", label: "Wellness retreat overview" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -36723,7 +36723,7 @@ export const article411: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Social enterprise retreat guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -36806,7 +36806,7 @@ export const article412: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/plan-your-trip", label: "Recovery stay guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -36889,7 +36889,7 @@ export const article413: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/events-and-celebrations", label: "Journalist retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -36968,7 +36968,7 @@ export const article414: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Islamic retreat guide" },
         { href: "/guides/plan-your-trip", label: "Khalwa guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -37115,7 +37115,7 @@ export const article417: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-october-activities", label: "October activity guide" },
-        { href: "/villas", label: "Browse October availability" },
+        { href: "/accommodations/villas", label: "Browse October availability" },
       ],
     },
   ],
@@ -37231,7 +37231,7 @@ export const article419: Article = {
       items: [
         { href: "/bhurban-summer-activities", label: "Summer activity guide" },
         { href: "/bhurban-monsoon-guide", label: "Monsoon guide" },
-        { href: "/villas", label: "Browse July availability" },
+        { href: "/accommodations/villas", label: "Browse July availability" },
       ],
     },
   ],
@@ -37355,7 +37355,7 @@ export const article423: Article = {
         { href: "/murree-bhurban-complete-guide", label: "Full destination guide" },
         { href: "/bhurban-murree-local-tips", label: "Insider tips" },
         { href: "/murree-bhurban-faq", label: "General FAQ" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -37449,7 +37449,7 @@ export const article426: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/events-and-celebrations", label: "Designer retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -37532,7 +37532,7 @@ export const article428: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/weather-and-seasons", label: "Summer return guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -37612,7 +37612,7 @@ export const article430: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Agri-business retreat guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -37688,7 +37688,7 @@ export const article431: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Logistics leadership retreat guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -37776,7 +37776,7 @@ export const article432: Article = {
       items: [
         { href: "/creative-writing-retreat-bhurban", label: "Writing retreat guide" },
         { href: "/guides/plan-your-trip", label: "Solo travel guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -37845,7 +37845,7 @@ export const article433: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Pakistan-China business guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -37919,7 +37919,7 @@ export const article434: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/events-and-celebrations", label: "Music composition retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -37988,7 +37988,7 @@ export const article435: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/plan-your-trip", label: "International visitor guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -38079,7 +38079,7 @@ export const article445: Article = {
       items: [
         { href: "/bhurban-photography-guide", label: "Full photography guide" },
         { href: "/bhurban-october-activities", label: "October conditions" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -38160,7 +38160,7 @@ export const article446: Article = {
       items: [
         { href: "/pakistan-fintech-leadership-retreat", label: "Fintech leadership retreat" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -38240,7 +38240,7 @@ export const article447: Article = {
         { href: "/events/corporate-retreat-packages", label: "Corporate retreat venue in Bhurban" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
         { href: "/guides/events-and-celebrations", label: "Healthcare leadership guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -38319,7 +38319,7 @@ export const article448: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Women in tech guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -38389,7 +38389,7 @@ export const article449: Article = {
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
         { href: "/guides/events-and-celebrations", label: "Engineering team guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -38465,7 +38465,7 @@ export const article450: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Real estate leadership guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -38540,7 +38540,7 @@ export const article451: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Consumer internet guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -38600,7 +38600,7 @@ heroTagline:
       items: [
         { href: "/guides/events-and-celebrations", label: "Development community guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -38662,7 +38662,7 @@ export const article454: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Defence community guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -38737,7 +38737,7 @@ export const article455: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/events-and-celebrations", label: "Research scientist guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -38892,7 +38892,7 @@ export const article464: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/booking-villa-bhurban-faq", label: "Full booking guide" },
-        { href: "/villas", label: "Browse all villas" },
+        { href: "/accommodations/villas", label: "Browse all villas" },
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Value comparison" },
       ],
     },
@@ -38978,7 +38978,7 @@ export const article466: Article = {
       items: [
         { href: "/guides/plan-your-trip", label: "Architecture and design guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -39053,7 +39053,7 @@ export const article467: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Founder retreat guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -39121,7 +39121,7 @@ export const article468: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/plan-your-trip", label: "Millennial travel guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -39195,7 +39195,7 @@ export const article469: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/plan-your-trip", label: "Young professionals guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -39270,7 +39270,7 @@ export const article470: Article = {
       items: [
         { href: "/bhurban-hiking-trails", label: "Full hiking guide" },
         { href: "/guides/plan-your-trip", label: "Galyat trail running guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -39339,7 +39339,7 @@ export const article471: Article = {
       items: [
         { href: "/guides/plan-your-trip", label: "Artist residency guide" },
         { href: "/guides/events-and-celebrations", label: "Creative retreat overview" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -39408,7 +39408,7 @@ export const article472: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "NGO leadership guide" },
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -39476,7 +39476,7 @@ export const article473: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/events-and-celebrations", label: "Policy research guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -39545,7 +39545,7 @@ export const article474: Article = {
       items: [
         { href: "/corporate-retreat-near-islamabad", label: "Corporate retreat guide" },
         { href: "/guides/events-and-celebrations", label: "Finance sector guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -39629,7 +39629,7 @@ export const article475: Article = {
       items: [
         { href: "/guides/plan-your-trip", label: "Galyat trail running guide" },
         { href: "/bhurban-hiking-trails", label: "Full hiking guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -39760,7 +39760,7 @@ export const article476: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-galyat-comparison", label: "Full Galyat comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -39865,7 +39865,7 @@ export const article479: Article = {
         { href: "/extended-family-reunion-bhurban", label: "Large gatherings" },
         { href: "/bhurban-nikah-package", label: "Nikah celebration" },
         { href: "/bhurban-photography-guide", label: "Evening photography" },
-        { href: "/villas", label: "Browse estate villas" },
+        { href: "/accommodations/villas", label: "Browse estate villas" },
       ],
     },
   ],
@@ -39971,7 +39971,7 @@ export const article480: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-murree-local-tips", label: "Insider tips" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -40052,7 +40052,7 @@ export const article486: Article = {
       items: [
         { href: "/events/corporate-retreat-packages", label: "Team offsite venue in Murree" },
         { href: "/guides/events-and-celebrations", label: "Corporate governance guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -40128,7 +40128,7 @@ export const article487: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Tech infrastructure guide" },
         { href: "/guides/plan-your-trip", label: "Post-incident recovery" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -40196,7 +40196,7 @@ export const article488: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Full estate buyout guide" },
+        { href: "/accommodations/villas", label: "Full estate buyout guide" },
       ],
     },
   ],
@@ -40266,7 +40266,7 @@ export const article489: Article = {
       items: [
         { href: "/guides/events-and-celebrations", label: "Knowledge worker guide" },
         { href: "/guides/plan-your-trip", label: "Cognitive restoration" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -40355,7 +40355,7 @@ export const article490: Article = {
       items: [
         { href: "/galyat-tourism-pakistan-guide", label: "Galyat tourism guide" },
         { href: "/guides/plan-your-trip", label: "Mountain economy essay" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -40431,7 +40431,7 @@ export const article491: Article = {
       items: [
         { href: "/guides/plan-your-trip", label: "Digital nomad guide" },
         { href: "/guides/getting-here", label: "Remote work guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -40500,7 +40500,7 @@ export const article492: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/guides/events-and-celebrations", label: "Alumni reunion guide" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -40569,7 +40569,7 @@ export const article493: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/extended-family-reunion-bhurban", label: "Extended family reunion" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -40638,7 +40638,7 @@ export const article494: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/things-to-do-in-murree", label: "Children's activities" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -40723,7 +40723,7 @@ export const article495: Article = {
         { href: "/pakistan-mountain-at-its-best-bhurban", label: "Volume 1 capstone" },
         { href: "/letter-to-cedar-forest-bhurban", label: "Letter to the cedar forest" },
         { href: "/mountain-and-time-philosophical-essay", label: "Mountain and time essay" },
-        { href: "/villas", label: "Browse villa options" },
+        { href: "/accommodations/villas", label: "Browse villa options" },
       ],
     },
   ],
@@ -40852,7 +40852,7 @@ export const article497: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/movenpick-murree-alternative", label: "Mövenpick comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -40993,7 +40993,7 @@ export const article499: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Full PC Hotel vs HV comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -41085,7 +41085,7 @@ export const article502: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/movenpick-murree-alternative", label: "Mövenpick comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -41220,7 +41220,7 @@ export const article504: Article = {
       items: [
         { href: "/murree-bhurban-complete-guide", label: "Complete destination guide" },
         { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -41376,7 +41376,7 @@ export const article506: Article = {
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "PC Hotel full comparison" },
         { href: "/hotels-in-bhurban-murree", label: "Full Bhurban hotel guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -41491,7 +41491,7 @@ export const article507: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/chinar-club-bhurban-guide", label: "Full Chinar Club guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -41639,7 +41639,7 @@ export const article508: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/hotels-in-bhurban-murree", label: "All Bhurban hotels" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -41753,7 +41753,7 @@ export const article509: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Full PC Hotel vs HV comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -41882,7 +41882,7 @@ export const article513: Article = {
         { href: "/islamabad-to-bhurban-guide", label: "Getting there" },
         { href: "/murree-bhurban-itinerary", label: "2/3 day itinerary" },
         { href: "/murree-bhurban-complete-guide", label: "Full destination guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -42006,7 +42006,7 @@ export const article517: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-snowfall-guide", label: "Snowfall guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -42337,7 +42337,7 @@ export const article525: Article = {
         { href: "/murree-hill-station-guide", label: "Hill station history and geography" },
         { href: "/murree-tourist-places-guide", label: "All tourist attractions" },
         { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -42447,7 +42447,7 @@ export const article528: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -42595,7 +42595,7 @@ export const article530: Article = {
       items: [
         { href: "/murree-bhurban-complete-guide", label: "Full destination guide" },
         { href: "/murree-bhurban-trip-cost", label: "Cost comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -42742,7 +42742,7 @@ export const article533: Article = {
         { href: "/things-to-do-in-murree", label: "Full activity guide" },
         { href: "/murree-tourist-places-guide", label: "All Murree attractions" },
         { href: "/bhurban-october-activities", label: "October chairlift timing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -42852,7 +42852,7 @@ export const article534: Article = {
         { href: "/bhurban-birdwatching-guide", label: "Forest wildlife guide" },
         { href: "/bhurban-photography-guide", label: "Forest photography guide" },
         { href: "/murree-spring-wildflowers", label: "Forest floor wildflowers" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -43066,7 +43066,7 @@ export const article543: Article = {
       items: [
         { href: "/events/milestone-birthdays", label: "Birthday party venue near Islamabad" },
         { href: "/islamabad-to-bhurban-guide", label: "Islamabad to Bhurban transport guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
         { href: "/book-your-stay", label: "Book a stay" },
       ],
     },
@@ -43192,7 +43192,7 @@ export const article547: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "vs PC Hotel" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -43305,7 +43305,7 @@ export const article548: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-vs-murree-mall-road", label: "Location comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -43458,7 +43458,7 @@ export const article552: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -43576,7 +43576,7 @@ export const article553: Article = {
       items: [
         { href: "/bhurban-murree-all-distances", label: "All city distances" },
         { href: "/murree-bhurban-trip-cost", label: "Full trip cost from Lahore" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -43694,7 +43694,7 @@ export const article554: Article = {
       items: [
         { href: "/bhurban-hiking-trails", label: "All hiking options" },
         { href: "/murree-tourist-places-guide", label: "Full tourist guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -43839,7 +43839,7 @@ export const article556: Article = {
       items: [
         { href: "/murree-snowfall-guide", label: "Full snowfall guide" },
         { href: "/best-time-to-visit-murree", label: "All seasons compared" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -43969,7 +43969,7 @@ export const article557: Article = {
       items: [
         { href: "/best-time-to-visit-murree", label: "All seasons guide" },
         { href: "/bhurban-hiking-trails", label: "October hiking" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -44066,7 +44066,7 @@ export const article558: Article = {
       items: [
         { href: "/best-time-to-visit-murree", label: "All seasons guide" },
         { href: "/murree-day-trip-islamabad", label: "Day trip vs overnight" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -44150,7 +44150,7 @@ export const article559: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/best-time-to-visit-murree", label: "All seasons guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -44313,7 +44313,7 @@ export const article560: Article = {
       items: [
         { href: "/bhurban-cedar-pine-forest-guide", label: "Forest ecology guide" },
         { href: "/bhurban-hiking-trails", label: "Wildlife trail guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -44423,7 +44423,7 @@ export const article562: Article = {
         { href: "/murree-pakistan-tourism-guide", label: "Full Murree guide" },
         { href: "/bhurban-cedar-pine-forest-guide", label: "Cedar forest ecology" },
         { href: "/murree-tourist-places-guide", label: "Heritage attractions" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -44605,7 +44605,7 @@ export const article566: Article = {
         { href: "/islamabad-to-bhurban-guide", label: "Full Islamabad to Bhurban guide" },
         { href: "/murree-snowfall-guide", label: "Snowfall road conditions" },
         { href: "/bhurban-murree-all-distances", label: "Distance from all cities" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -44743,7 +44743,7 @@ export const article572: Article = {
         { href: "/bhurban-villa-pricing-guide", label: "Villa pricing for families" },
         { href: "/murree-bhurban-itinerary", label: "Family itinerary" },
         { href: "/extended-family-reunion-bhurban", label: "Extended family gatherings" },
-        { href: "/villas", label: "Browse family villas" },
+        { href: "/accommodations/villas", label: "Browse family villas" },
       ],
     },
   ],
@@ -44913,7 +44913,7 @@ export const article576: Article = {
         { href: "/galyat-ayubia-guide", label: "Galyat complete guide" },
         { href: "/murree-pakistan-tourism-guide", label: "Murree complete guide" },
         { href: "/bhurban-murree-all-distances", label: "Distance guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -45035,7 +45035,7 @@ export const article578: Article = {
       items: [
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
         { href: "/galyat-ayubia-guide", label: "Day trip guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -45156,7 +45156,7 @@ export const article579: Article = {
       items: [
         { href: "/elites-hotel-nathiagali-guide", label: "Elites Hotel guide" },
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -45278,7 +45278,7 @@ export const article580: Article = {
       items: [
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "vs PC Hotel" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -45421,7 +45421,7 @@ export const article581: Article = {
       items: [
         { href: "/murree-snowfall-guide", label: "Full snowfall guide" },
         { href: "/murree-bhurban-in-january", label: "January guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -45521,7 +45521,7 @@ export const article582: Article = {
         { href: "/galyat-ayubia-guide", label: "Galyat complete guide" },
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali authority guide" },
         { href: "/bhurban-hiking-trails", label: "All trails near Bhurban" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -45614,7 +45614,7 @@ export const article583: Article = {
       items: [
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali guide" },
         { href: "/nathia-gali-things-to-do", label: "Activity guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -45711,7 +45711,7 @@ export const article584: Article = {
         { href: "/nathia-gali-things-to-do", label: "Nathia Gali activity guide" },
         { href: "/galyat-ayubia-guide", label: "Galyat guide" },
         { href: "/bhurban-hiking-trails", label: "All trails near Bhurban" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -45850,7 +45850,7 @@ export const article585: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -45995,7 +45995,7 @@ export const article588: Article = {
         { href: "/murree-pakistan-tourism-guide", label: "Murree complete guide" },
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali heritage" },
         { href: "/murree-hill-station-guide", label: "Hill station guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -46127,7 +46127,7 @@ export const article591: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-murree-all-distances", label: "Distance guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -46256,7 +46256,7 @@ export const article592: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon near Islamabad" },
         { href: "/bhurban-villa-pricing-guide", label: "Villa pricing" },
         { href: "/best-time-to-visit-murree", label: "Best season for couples" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -46378,7 +46378,7 @@ export const article593: Article = {
         { href: "/murree-snowfall-guide", label: "Snowfall guide" },
         { href: "/murree-bhurban-in-january", label: "January guide" },
         { href: "/best-time-to-visit-murree", label: "All seasons" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -46719,7 +46719,7 @@ export const article596: Article = {
       items: [
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
         { href: "/mushkpuri-top-nathia-gali-guide", label: "Mushkpuri hiking guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -46902,7 +46902,7 @@ export const article597: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-bhurban-itinerary", label: "Itinerary guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -47042,7 +47042,7 @@ export const article601: Article = {
       items: [
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali guide" },
         { href: "/patriata-chairlift-bhurban", label: "Patriata Chairlift comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -47200,7 +47200,7 @@ export const article606: Article = {
       items: [
         { href: "/patriata-chairlift-bhurban", label: "Other Bhurban activities" },
         { href: "/bhurban-villa-pricing-guide", label: "Villa pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -47364,7 +47364,7 @@ export const article615: Article = {
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali complete guide" },
         { href: "/bhurban-murree-pakistan-guide", label: "Bhurban complete guide" },
         { href: "/murree-bhurban-itinerary", label: "Itinerary combining both" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -47522,7 +47522,7 @@ export const article617: Article = {
       items: [
         { href: "/bhurban-private-estate-vs-pc-hotel", label: "Full comparison" },
         { href: "/bhurban-villa-pricing-guide", label: "Himalaya Villas pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -47631,7 +47631,7 @@ export const article618: Article = {
       items: [
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Bhurban" },
         { href: "/chinar-golf-club-bhurban-guide", label: "Chinar Golf Club" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -47731,7 +47731,7 @@ export const article619: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/pc-hotel-bhurban-alternative", label: "PC Bhurban rates" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -47895,7 +47895,7 @@ export const article623: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-villa-pricing-guide", label: "Villa pricing" },
-        { href: "/villas", label: "Browse all villas and rooms" },
+        { href: "/accommodations/villas", label: "Browse all villas and rooms" },
         { href: "/murree-bhurban-itinerary", label: "Planning guide" },
       ],
     },
@@ -48080,7 +48080,7 @@ export const article625: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -48245,7 +48245,7 @@ export const article628: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -48446,7 +48446,7 @@ export const article629: Article = {
         { href: "/about-himalaya-villas-bhurban", label: "About the estate" },
         { href: "/bhurban-villa-pricing-guide", label: "Pricing guide" },
         { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -48580,7 +48580,7 @@ export const article631: Article = {
       items: [
         { href: "/islamabad-to-bhurban-guide", label: "Route guide" },
         { href: "/bhurban-villa-pricing-guide", label: "Pricing comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -48648,7 +48648,7 @@ export const article632: Article = {
       items: [
         { href: "/about-himalaya-villas-bhurban", label: "About the estate" },
         { href: "/bhurban-villa-pricing-guide", label: "Pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -48797,7 +48797,7 @@ export const article633: Article = {
         { href: "/bhurban-murree-pakistan-guide", label: "Bhurban complete guide" },
         { href: "/murree-bhurban-itinerary", label: "Weekend plan" },
         { href: "/bhurban-murree-all-distances", label: "Distance guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -48913,7 +48913,7 @@ export const article634: Article = {
         { href: "/events/nikah-wedding-reception", label: "Wedding reception venue near Islamabad" },
         { href: "/events/eid-gatherings-family-reunions", label: "Eid at the estate" },
         { href: "/extended-family-reunion-bhurban", label: "Group events" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -49057,7 +49057,7 @@ export const article635: Article = {
         { href: "/bhurban-murree-pakistan-guide", label: "Bhurban complete guide" },
         { href: "/bhurban-vs-naran-kaghan", label: "vs Naran Kaghan" },
         { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -49203,7 +49203,7 @@ export const article636: Article = {
       items: [
         { href: "/murree-bhurban-in-spring", label: "Spring guide overview" },
         { href: "/best-time-to-visit-murree", label: "Season comparison" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -49335,7 +49335,7 @@ export const article637: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/himalaya-villas-unique-experiences", label: "Six unique experiences" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -49465,7 +49465,7 @@ export const article638: Article = {
         { href: "/events/nikah-wedding-reception", label: "Wedding reception venue near Islamabad" },
         { href: "/events/eid-gatherings-family-reunions", label: "Occasion packages" },
         { href: "/extended-family-reunion-bhurban", label: "Group events" },
-        { href: "/villas", label: "Browse estate configurations" },
+        { href: "/accommodations/villas", label: "Browse estate configurations" },
       ],
     },
   ],
@@ -49584,7 +49584,7 @@ export const article640: Article = {
         { href: "/islamabad-to-bhurban-guide", label: "Route guide" },
         { href: "/murree-bhurban-itinerary", label: "Full 3-night plan" },
         { href: "/bhurban-villa-pricing-guide", label: "Pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -49682,7 +49682,7 @@ export const article641: Article = {
         { href: "/best-time-to-visit-murree", label: "All seasons ranked" },
         { href: "/murree-bhurban-in-spring", label: "Spring guide" },
         { href: "/murree-bhurban-in-summer", label: "Summer guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -49778,7 +49778,7 @@ export const article643: Article = {
         { href: "/murree-bhurban-in-october", label: "October guide" },
         { href: "/murree-bhurban-in-december", label: "December guide" },
         { href: "/best-time-to-visit-murree", label: "All seasons" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -49868,7 +49868,7 @@ export const article644: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/best-time-to-visit-murree", label: "Best season" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -49959,7 +49959,7 @@ export const article645: Article = {
       items: [
         { href: "/about-himalaya-villas-bhurban", label: "About the estate" },
         { href: "/himalaya-villas-unique-experiences", label: "Unique experiences" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -50077,7 +50077,7 @@ export const article646: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-villa-pricing-guide", label: "Himalaya Villas pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -50194,7 +50194,7 @@ export const article647: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-villa-pricing-guide", label: "Pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -50337,7 +50337,7 @@ export const article649: Article = {
       items: [
         { href: "/murree-snowfall-guide", label: "Snowfall planning" },
         { href: "/best-time-to-visit-murree", label: "Seasonal guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -50480,7 +50480,7 @@ export const article650: Article = {
         { href: "/murree-bhurban-trip-cost", label: "Full trip cost guide" },
         { href: "/murree-bhurban-itinerary", label: "Itinerary planning" },
         { href: "/islamabad-to-bhurban-guide", label: "Getting there" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -50601,7 +50601,7 @@ export const article651: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/islamabad-to-bhurban-guide", label: "Route guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -50734,7 +50734,7 @@ export const article652: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon stay in Bhurban" },
         { href: "/bhurban-villa-pricing-guide", label: "Room and villa pricing" },
         { href: "/best-time-to-visit-murree", label: "Seasonal guide for honeymoon" },
-        { href: "/villas", label: "Browse the villas" },
+        { href: "/accommodations/villas", label: "Browse the villas" },
       ],
     },
   ],
@@ -50834,7 +50834,7 @@ export const article653: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon in Murree" },
         { href: "/bhurban-for-pakistani-diaspora", label: "Diaspora guide" },
         { href: "/extended-family-reunion-bhurban", label: "Family reunions" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -50967,7 +50967,7 @@ export const article654: Article = {
         { href: "/murree-bhurban-itinerary", label: "Itinerary combining both" },
         { href: "/murree-mall-road-guide", label: "Mall Road guide" },
         { href: "/bhurban-murree-pakistan-guide", label: "Bhurban guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -51138,7 +51138,7 @@ export const article657: Article = {
         { href: "/about-himalaya-villas-bhurban", label: "About the estate" },
         { href: "/bhurban-villa-pricing-guide", label: "Pricing guide" },
         { href: "/murree-bhurban-faq", label: "FAQ" },
-        { href: "/villas", label: "Browse all villas and rooms" },
+        { href: "/accommodations/villas", label: "Browse all villas and rooms" },
       ],
     },
   ],
@@ -51345,7 +51345,7 @@ export const article658: Article = {
       items: [
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon near Islamabad" },
         { href: "/about-himalaya-villas-bhurban", label: "About the estate" },
-        { href: "/villas", label: "Browse all villas" },
+        { href: "/accommodations/villas", label: "Browse all villas" },
         { href: "/murree-bhurban-faq", label: "50 Questions Answered" },
         { href: "/murree-pakistan-tourism-guide", label: "Murree tourism hub" },
       ],
@@ -51514,7 +51514,7 @@ export const article661: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon near Islamabad" },
         { href: "/bhurban-villa-pricing-guide", label: "Full pricing" },
         { href: "/murree-bhurban-in-january", label: "January snowfall guide" },
-        { href: "/villas", label: "Browse all villas" },
+        { href: "/accommodations/villas", label: "Browse all villas" },
       ],
     },
   ],
@@ -51619,7 +51619,7 @@ export const article662: Article = {
       items: [
         { href: "/bhurban-photography-guide", label: "Photography guide" },
         { href: "/himalayan-penthouse-bhurban", label: "Himalaya Luxury Villa" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -51913,7 +51913,7 @@ export const article664: Article = {
         { href: "/events/eid-gatherings-family-reunions", label: "Family reunion venue near Islamabad" },
         { href: "/bhurban-murree-for-families", label: "Full families guide" },
         { href: "/murree-bhurban-itinerary", label: "Family itinerary" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -52076,7 +52076,7 @@ export const article667: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/murree-mall-road-guide", label: "Mall Road food guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -52241,7 +52241,7 @@ export const article668: Article = {
         { href: "/bhurban-birdwatching-wildlife", label: "Full birdwatching guide" },
         { href: "/bhurban-cedar-pine-forest-guide", label: "Forest ecology guide" },
         { href: "/bhurban-photography-guide", label: "Wildlife photography" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -52375,7 +52375,7 @@ export const article669: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon in Murree" },
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Murree" },
         { href: "/private-events-bhurban-cedar-estate", label: "Full events guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -52502,7 +52502,7 @@ export const article670: Article = {
         { href: "/bhurban-cedar-pine-forest-guide", label: "Cedar forest ecology" },
         { href: "/bhurban-birdwatching-wildlife", label: "Wildlife guide" },
         { href: "/bhurban-photography-guide", label: "Photography at dawn" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -52641,7 +52641,7 @@ export const article671: Article = {
       items: [
         { href: "/galyat-ayubia-guide", label: "Galyat complete guide" },
         { href: "/nathia-gali-pakistan-guide", label: "Nathia Gali guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -52758,7 +52758,7 @@ export const article672: Article = {
         { href: "/bhurban-murree-pakistan-guide", label: "Bhurban guide" },
         { href: "/murree-pakistan-tourism-guide", label: "Murree tourism" },
         { href: "/galyat-ayubia-guide", label: "Galiyat guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -52900,7 +52900,7 @@ export const article673: Article = {
         { href: "/islamabad-to-bhurban-guide", label: "Route guide" },
         { href: "/murree-bhurban-faq", label: "Full FAQ" },
         { href: "/murree-bhurban-trip-cost", label: "Cost guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -53085,7 +53085,7 @@ export const article674: Article = {
         { href: "/islamabad-to-bhurban-guide", label: "Full route guide" },
         { href: "/bhurban-murree-all-distances", label: "Major city distances" },
         { href: "/murree-expressway-guide", label: "Expressway guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -53310,7 +53310,7 @@ export const article676: Article = {
         { href: "/islamabad-to-bhurban-guide", label: "Full route guide" },
         { href: "/bhurban-murree-all-distances", label: "All distances" },
         { href: "/murree-snowfall-guide", label: "Snowfall and road closures" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -53451,7 +53451,7 @@ export const article678: Article = {
         { href: "/bhurban-murree-all-distances", label: "All city distances" },
         { href: "/murree-bhurban-itinerary", label: "Extended itinerary" },
         { href: "/bhurban-villa-pricing-guide", label: "Pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -53555,7 +53555,7 @@ export const article679: Article = {
       items: [
         { href: "/islamabad-to-bhurban-guide", label: "Full N-75 route guide" },
         { href: "/islamabad-murree-expressway-guide", label: "Expressway complete guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -53660,7 +53660,7 @@ export const article681: Article = {
         { href: "/bhurban-murree-pakistan-guide", label: "Bhurban complete guide" },
         { href: "/murree-hills-pakistan-geography", label: "Geographic guide" },
         { href: "/bhurban-cedar-pine-forest-guide", label: "Cedar forest ecology" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -53782,7 +53782,7 @@ export const article682: Article = {
       items: [
         { href: "/events/nikah-wedding-reception", label: "Nikah venue in Bhurban" },
         { href: "/extended-family-reunion-bhurban", label: "Family reunion guide" },
-        { href: "/villas", label: "Browse all villas and rooms" },
+        { href: "/accommodations/villas", label: "Browse all villas and rooms" },
       ],
     },
   ],
@@ -53895,7 +53895,7 @@ export const article684: Article = {
         { href: "/bhurban-birdwatching-wildlife", label: "Wildlife photography" },
         { href: "/murree-bhurban-in-october", label: "October photography peak" },
         { href: "/himalaya-villas-unique-experiences", label: "Unique experiences" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -54035,7 +54035,7 @@ export const article685: Article = {
         { href: "/extended-family-reunion-bhurban", label: "Family reunion guide" },
         { href: "/private-events-bhurban-cedar-estate", label: "Events guide" },
         { href: "/bhurban-villa-pricing-guide", label: "Pricing" },
-        { href: "/villas", label: "Browse all villas and rooms" },
+        { href: "/accommodations/villas", label: "Browse all villas and rooms" },
       ],
     },
   ],
@@ -54154,7 +54154,7 @@ export const article686: Article = {
         { href: "/presidential-suite-himalaya-villas-bhurban", label: "Himalaya Luxury Villa guide" },
         { href: "/bhurban-villa-pricing-guide", label: "Full pricing" },
         { href: "/bhurban-murree-photography-guide", label: "Photography guide" },
-        { href: "/villas", label: "Browse all villas and rooms" },
+        { href: "/accommodations/villas", label: "Browse all villas and rooms" },
       ],
     },
   ],
@@ -54271,7 +54271,7 @@ export const article687: Article = {
         { href: "/bhurban-cedar-estate-with-children", label: "Children guide" },
         { href: "/bhurban-villa-pricing-guide", label: "Full pricing" },
         { href: "/bhurban-murree-for-families", label: "Families guide" },
-        { href: "/villas", label: "Browse all villas and rooms" },
+        { href: "/accommodations/villas", label: "Browse all villas and rooms" },
       ],
     },
   ],
@@ -54391,7 +54391,7 @@ export const article690: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon stay in Bhurban" },
         { href: "/presidential-suite-himalaya-villas-bhurban", label: "Himalaya Luxury Villa" },
         { href: "/anniversary-birthday-bhurban-cedar-estate", label: "Anniversary guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -54537,7 +54537,7 @@ export const article691: Article = {
         { href: "/himalaya-villas-booking-tips", label: "Booking tips" },
         { href: "/bhurban-villa-pricing-guide", label: "Pricing" },
         { href: "/murree-bhurban-faq", label: "FAQ" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -54684,7 +54684,7 @@ export const article692: Article = {
       items: [
         { href: "/best-time-to-visit-murree", label: "All seasons ranked" },
         { href: "/bhurban-hiking-trails", label: "Hiking in October" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -54823,7 +54823,7 @@ export const article693: Article = {
         { href: "/murree-bhurban-in-january", label: "January guide" },
         { href: "/presidential-suite-himalaya-villas-bhurban", label: "Luxury Villa in snow" },
         { href: "/islamabad-to-bhurban-guide", label: "Winter driving" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -54943,7 +54943,7 @@ export const article694: Article = {
       heading: "📎 Explore More",
       items: [
         { href: "/bhurban-villa-pricing-guide", label: "Villa pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -55061,7 +55061,7 @@ export const article699: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon stay in Bhurban" },
         { href: "/bhurban-villa-pricing-guide", label: "Full pricing comparison" },
         { href: "/himalayan-penthouse-bhurban", label: "Himalaya Luxury Villa option" },
-        { href: "/villas", label: "Browse all villas and rooms" },
+        { href: "/accommodations/villas", label: "Browse all villas and rooms" },
       ],
     },
   ],
@@ -55187,7 +55187,7 @@ export const article702: Article = {
       items: [
         { href: "/murree-bhurban-in-october", label: "October definitive guide" },
         { href: "/best-time-to-visit-murree", label: "All seasons" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -55318,7 +55318,7 @@ export const article705: Article = {
       items: [
         { href: "/bhurban-cedar-estate-from-uk-london", label: "From the UK" },
         { href: "/best-time-to-visit-murree", label: "Best season" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -55456,7 +55456,7 @@ export const article706: Article = {
       items: [
         { href: "/bhurban-cedar-estate-from-dubai-uae", label: "From Dubai" },
         { href: "/best-time-to-visit-murree", label: "Best season for UK visit" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -55590,7 +55590,7 @@ export const article707: Article = {
         { href: "/events/luxury-honeymoon-packages", label: "Honeymoon near Islamabad" },
         { href: "/cedar-estate-dawn-walk-himalaya-villas", label: "Morning context" },
         { href: "/himalaya-villas-booking-tips", label: "Booking guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -55810,7 +55810,7 @@ export const article708: Article = {
         { href: "/murree-bhurban-in-january", label: "January snowfall guide" },
         { href: "/murree-bhurban-in-april", label: "April rhododendron guide" },
         { href: "/best-time-to-visit-murree", label: "All seasons ranked" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -55950,7 +55950,7 @@ export const article712: Article = {
       items: [
         { href: "/bhurban-murree-trip-planning-timeline", label: "Booking timeline" },
         { href: "/private-events-bhurban-cedar-estate", label: "Events guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -56102,7 +56102,7 @@ export const article713: Article = {
       items: [
         { href: "/bhurban-vs-islamabad-hotel-weekend", label: "Original comparison" },
         { href: "/islamabad-to-bhurban-guide", label: "Route guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -56282,7 +56282,7 @@ export const article719: Article = {
         { href: "/events/corporate-retreat-packages", label: "Team offsite venue in Murree" },
         { href: "/himalaya-villas-full-estate-buyout", label: "Full estate for large retreats" },
         { href: "/bhurban-villa-pricing-guide", label: "Pricing" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -56441,7 +56441,7 @@ export const article720: Article = {
         { href: "/bhurban-vs-nathia-gali", label: "vs Nathia Gali" },
         { href: "/bhurban-vs-naran-kaghan", label: "vs Naran Kaghan" },
         { href: "/bhurban-vs-swat-valley", label: "vs Swat" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -56614,7 +56614,7 @@ export const article722: Article = {
       items: [
         { href: "/bhurban-hiking-trails", label: "Hiking guide" },
         { href: "/patriata-chairlift-bhurban", label: "Chairlift guide" },
-        { href: "/villas", label: "Browse Himalaya Villas" },
+        { href: "/accommodations/villas", label: "Browse Himalaya Villas" },
       ],
     },
   ],
@@ -56769,7 +56769,7 @@ export const article723: Article = {
       items: [
         { href: "/presidential-suite-himalaya-villas-bhurban", label: "Himalaya Luxury Villa" },
         { href: "/bhurban-villa-pricing-guide", label: "All villa pricing" },
-        { href: "/villas", label: "Browse all villas and rooms" },
+        { href: "/accommodations/villas", label: "Browse all villas and rooms" },
       ],
     },
   ],

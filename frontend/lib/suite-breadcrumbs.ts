@@ -1,4 +1,4 @@
-import { ROOM_PAGES_BASE, SUITE_PAGES_BASE } from "@/lib/villa-paths";
+import { ROOM_PAGES_BASE, SUITE_PAGES_BASE, VILLA_PAGES_BASE } from "@/lib/villa-paths";
 
 export type Breadcrumb = { label: string; href: string };
 
@@ -28,8 +28,20 @@ const ROOMS_BREADCRUMBS: Breadcrumb[] = [
   { label: "Rooms", href: ROOM_PAGES_BASE },
 ];
 
+/** Breadcrumb label of each villa page, by URL segment (see VILLA_PAGE_ROOM_SLUGS). */
+const VILLA_LABELS: Record<string, string> = {
+  "4-bedroom-luxury-villa": "4-Bedroom Luxury Villa",
+  "5-bedroom-executive-villa": "5-Bedroom Executive Villa",
+};
+
+const VILLAS_BREADCRUMBS: Breadcrumb[] = [
+  { label: "Home", href: "/" },
+  { label: "Accommodations", href: "/accommodations" },
+  { label: "Villas", href: VILLA_PAGES_BASE },
+];
+
 /**
- * Full trail of a suite or room detail page, or null for any path without one. Used for both
+ * Full trail of a suite, room or villa detail page, or null for any path without one. Used for both
  * the visible breadcrumb and the BreadcrumbList schema, so the two always match.
  */
 export function stayDetailBreadcrumbs(pathname: string): Breadcrumb[] | null {
@@ -41,6 +53,9 @@ export function stayDetailBreadcrumbs(pathname: string): Breadcrumb[] | null {
   }
   if (parent === ROOM_PAGES_BASE && ROOM_LABELS[segment]) {
     return [...ROOMS_BREADCRUMBS, { label: ROOM_LABELS[segment], href: path }];
+  }
+  if (parent === VILLA_PAGES_BASE && VILLA_LABELS[segment]) {
+    return [...VILLAS_BREADCRUMBS, { label: VILLA_LABELS[segment], href: path }];
   }
   return null;
 }

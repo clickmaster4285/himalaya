@@ -1,4 +1,5 @@
-// app/villas/page.tsx
+// app/villas/page.tsx — Villas category page, served at /accommodations/villas
+// (app/accommodations/villas/page.tsx re-exports it). /villas itself 301s there in next.config.ts.
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -8,7 +9,7 @@ import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { getVillaBookingHref } from "@/lib/villa-booking";
-import { villaPath } from "@/lib/villa-paths";
+import { VILLA_PAGES_BASE, villaPath } from "@/lib/villa-paths";
 import {
   BedDouble,
   Users,
@@ -22,7 +23,7 @@ import {
 } from "lucide-react";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
-const PAGE_PATH = "/villas";
+const PAGE_PATH = VILLA_PAGES_BASE;
 const META_TITLE = "Book Villas in Murree | Himalaya Villas and Resort";
 const META_DESCRIPTION =
   "Book villas in Murree at Himalaya Villas and Resort, Bhurban. Explore available villas, check nightly rates and availability, then reserve your stay.";
@@ -560,5 +561,5 @@ export default function VillasPage() {
 
 /** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
 export async function generateMetadata(): Promise<Metadata> {
-  return withEditedPageSeo("/villas", routeMetadata);
+  return withEditedPageSeo(PAGE_PATH, routeMetadata);
 }

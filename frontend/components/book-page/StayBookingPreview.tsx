@@ -16,7 +16,7 @@ import BreadcrumbTrail from "@/components/BreadcrumbTrail";
 import ReservationCheckoutPreview from "@/components/book-page/ReservationCheckoutPreview";
 import { readStayBookingDraft, saveStayBookingDraft } from "@/lib/stay-booking-draft";
 import { stayDetailBreadcrumbs } from "@/lib/suite-breadcrumbs";
-import { ROOM_PAGES_BASE, villaPath } from "@/lib/villa-paths";
+import { ROOM_PAGES_BASE, VILLA_PAGES_BASE, villaPath } from "@/lib/villa-paths";
 import { buildWhatsAppVillaEnquiryUrl } from "@/lib/whatsapp";
 
 interface StayBookingPreviewProps {
@@ -64,13 +64,13 @@ export default function StayBookingPreview({
   initialRooms = "1",
   extraContent,
 }: StayBookingPreviewProps) {
-  // Suites and rooms labelled in lib/suite-breadcrumbs.ts show their full trail; other stays
+  // Suites, villas and rooms labelled in lib/suite-breadcrumbs.ts show their full trail; other stays
   // under /accommodations/rooms link back to Rooms; the rest keep "All villas".
   const stayPath = villaPath(room.slug);
   const stayCrumbs = stayDetailBreadcrumbs(stayPath);
   const breadcrumbParent = stayPath.startsWith(`${ROOM_PAGES_BASE}/`)
     ? { href: ROOM_PAGES_BASE, label: "Rooms" }
-    : { href: "/villas", label: "All villas" };
+    : { href: VILLA_PAGES_BASE, label: "All villas" };
   const images = room.images.length ? room.images : ["/assets/villas/placeholder.jpg"];
   const [activeImageIndex, setActiveImageIndex] = useState(0);
   const [minimumDate] = useState(getLocalDateInputValue);

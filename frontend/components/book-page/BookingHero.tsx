@@ -50,7 +50,7 @@ export default function BookingHero() {
           {/* Action Buttons */}
           <div className="mt-12 flex flex-wrap gap-4">
             <Link
-              href="/villas"
+              href="/accommodations/villas"
               className="bg-[#c9a55b] text-[#1b261b] px-8 py-3.5 text-[11px] font-bold uppercase tracking-widest hover:bg-[#ebd59f] transition-colors inline-flex items-center gap-2"
             >
               <span>▶</span> BOOK YOUR VILLA

@@ -327,7 +327,7 @@ export default function BlogsPageClient({
 
                 <motion.div whileHover={reduceMotion ? {} : { scale: 1.02 }} whileTap={reduceMotion ? {} : { scale: 0.98 }}>
                   <Link
-                    href="/villas"
+                    href="/accommodations/villas"
                     className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-neutral-900 py-3.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-white shadow-lg transition hover:bg-neutral-800"
                   >
                     All villas
@@ -355,7 +355,7 @@ export default function BlogsPageClient({
           </div>
           <div className="flex shrink-0 flex-wrap justify-center gap-3">
             <Link
-              href="/villas"
+              href="/accommodations/villas"
               className="rounded-xl bg-neutral-900 px-8 py-3.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-white transition hover:bg-neutral-800"
             >
               View villas

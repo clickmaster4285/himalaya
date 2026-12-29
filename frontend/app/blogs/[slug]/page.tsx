@@ -234,7 +234,7 @@ export default async function BlogArticlePage({ params }: Props) {
                 Book a stay
               </Link>
               <Link
-                href="/villas"
+                href="/accommodations/villas"
                 className="inline-flex items-center justify-center border border-neutral-300 px-8 py-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-neutral-900 hover:bg-white"
               >
                 View villas

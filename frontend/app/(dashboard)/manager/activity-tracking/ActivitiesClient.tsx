@@ -71,10 +71,11 @@ function formatEventType(eventType: string): string {
    if (page === '/blogs') return 'Blog Page';
     if (page === '/contact') return 'Contact Page';
     if (page === '/virtual-tour') return 'Virtual Tour Page';
-   if (page === '/villas') return 'Villa Page';
+   // Activity logged before the move still has the old /villas URLs.
+   if (page === '/villas' || page === '/accommodations/villas') return 'Villa Page';
 
 
-   if (page.startsWith("/villas/")) return "Villa Detail Page";
+   if (page.startsWith("/villas/") || page.startsWith("/accommodations/villas/")) return "Villa Detail Page";
 
    return page.split('/').filter(Boolean).join(' / ') || page;
  }

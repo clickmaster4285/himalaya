@@ -2116,7 +2116,7 @@ const eventDetails: Record<string, {
     },
     bookStayHref: "/book-your-stay",
     guideLinks: [
-      { href: "/villas", title: "Our villas" },
+      { href: "/accommodations/villas", title: "Our villas" },
       { href: "/accommodations/rooms", title: "Rooms and rates" },
       { href: "/guides/getting-here", title: "Getting here" },
     ],
@@ -2192,7 +2192,7 @@ const MAIN_EVENT_LINKS = [
 const STAY_LINKS = [
   { href: "/accommodations/rooms", title: "Rooms from PKR 16,000 a night, breakfast for two included" },
   { href: "/accommodations/suites", title: "Suites at Himalaya Villas and Resort" },
-  { href: "/villas", title: "Whole villas and apartments for families and groups" },
+  { href: "/accommodations/villas", title: "Whole villas and apartments for families and groups" },
 ];
 
 /** Related event pages (the main event pages first, then the same category) plus accommodation pages. */

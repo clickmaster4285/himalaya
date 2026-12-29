@@ -39,7 +39,7 @@ export default function SuperadminVillasPage() {
           <p className="font-sans text-[11px] font-bold uppercase tracking-[0.22em] text-[#9a7b3a]">Catalog</p>
           <h1 className="font-display text-3xl font-semibold tracking-tight text-[#1a1816] md:text-[2rem]">Villas</h1>
           <p className="mt-2 max-w-xl font-sans text-[15px] text-[#5c564c]">
-            Create and edit residences. Published villas appear on <strong className="font-semibold text-[#3d3830]">/villas</strong>,{" "}
+            Create and edit residences. Published villas appear on <strong className="font-semibold text-[#3d3830]">/accommodations/villas</strong>,{" "}
             experience pages, and guest booking picks.
           </p>
         </div>

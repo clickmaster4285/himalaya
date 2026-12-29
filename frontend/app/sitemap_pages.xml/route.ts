@@ -28,7 +28,8 @@ const EXCLUDED_PATHS = new Set([
 ]);
 
 // Homepage and section hub pages. Their child pages stay in their own sitemaps.
-const HUB_PAGES = ["/", "/villas", "/blogs", "/events"];
+// The villas hub (/accommodations/villas) is found by getAllPages.
+const HUB_PAGES = ["/", "/blogs", "/events"];
 
 // File patterns to ignore
 const IGNORED_FILES = new Set([
@@ -174,7 +175,7 @@ export async function GET() {
   // Generate priority and changefreq based on path
   const getPriority = (path: string): number => {
     if (path === "/") return 1.0;
-    if (path === "/villas" || path === "/events") return 0.95;
+    if (path === "/accommodations/villas" || path === "/events") return 0.95;
     if (path === "/blogs") return 0.85;
     if (path === "/experience") return 0.9;
     if (path === "/contact") return 0.85;
@@ -191,7 +192,7 @@ export async function GET() {
 
   const getChangeFrequency = (path: string): string => {
     if (path === "/") return "daily";
-    if (["/villas", "/blogs", "/events"].includes(path)) return "weekly";
+    if (["/accommodations/villas", "/blogs", "/events"].includes(path)) return "weekly";
     if (path === "/experience") return "weekly";
     if (path.startsWith("/weddings")) return "weekly";
     if (path.startsWith("/corporate")) return "monthly";

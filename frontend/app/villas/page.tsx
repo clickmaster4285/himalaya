@@ -1,14 +1,17 @@
-// app/villas/page.tsx
+// app/villas/page.tsx — Villas category page, served at /accommodations/villas
+// (app/accommodations/villas/page.tsx re-exports it). /villas itself 301s there in next.config.ts.
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import BreadcrumbTrail from "@/components/BreadcrumbTrail";
 import CallOrWhatsApp from "@/components/CallOrWhatsApp";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
 import { getVillaBookingHref } from "@/lib/villa-booking";
-import { villaPath } from "@/lib/villa-paths";
+import { breadcrumbListItems, VILLAS_BREADCRUMBS } from "@/lib/suite-breadcrumbs";
+import { VILLA_PAGES_BASE, villaPath } from "@/lib/villa-paths";
 import {
   BedDouble,
   Users,
@@ -22,7 +25,7 @@ import {
 } from "lucide-react";
 import { withEditedPageSeo } from "@/lib/erp-edits";
 
-const PAGE_PATH = "/villas";
+const PAGE_PATH = VILLA_PAGES_BASE;
 const META_TITLE = "Book Villas in Murree | Himalaya Villas and Resort";
 const META_DESCRIPTION =
   "Book villas in Murree at Himalaya Villas and Resort, Bhurban. Explore available villas, check nightly rates and availability, then reserve your stay.";
@@ -200,16 +203,7 @@ const jsonLd = {
     {
       "@type": "BreadcrumbList",
       "@id": `${PAGE_URL}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Accommodations",
-          item: `${SITE}/accommodations`,
-        },
-        { "@type": "ListItem", position: 3, name: "Villas", item: PAGE_URL },
-      ],
+      itemListElement: breadcrumbListItems(VILLAS_BREADCRUMBS, SITE),
     },
     {
       "@type": "FAQPage",
@@ -251,6 +245,13 @@ export default function VillasPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 py-20 md:py-24 min-h-[60vh] md:min-h-[68vh] lg:min-h-[72vh] flex items-center justify-start">
           <div className="text-left text-white max-w-4xl mr-auto w-full">
+            <BreadcrumbTrail
+              crumbs={VILLAS_BREADCRUMBS}
+              className="mb-6 text-white/75 animate-[fadeUp_0.7s_ease-out_both]"
+              linkClassName="hover:text-[#c9a55b]"
+              currentClassName="text-white"
+            />
+
             <div className="flex items-center justify-start gap-3 text-[#c9a55b] text-[10px] md:text-[11px] font-bold uppercase tracking-[0.2em] mb-6 animate-[fadeUp_0.7s_ease-out_both]">
               <span className="h-px w-8 bg-[#c9a55b]" />
               <span>Himalaya Villas</span>
@@ -560,5 +561,5 @@ export default function VillasPage() {
 
 /** Route metadata with any SEO fields published from ERP Page Editing overlaid. */
 export async function generateMetadata(): Promise<Metadata> {
-  return withEditedPageSeo("/villas", routeMetadata);
+  return withEditedPageSeo(PAGE_PATH, routeMetadata);
 }

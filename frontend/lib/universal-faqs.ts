@@ -1,4 +1,4 @@
-import { isVillaDetailPath } from "@/lib/villa-paths";
+import { isVillaDetailPath, VILLA_PAGES_BASE } from "@/lib/villa-paths";
 
 export type UniversalFaq = {
   q: string;
@@ -250,7 +250,7 @@ function detectFaqGroup(pathname: string): keyof typeof FAQ_SET_BY_PATH {
   if (pathname === "/") return "home";
   if (pathname.startsWith("/blog") || pathname.startsWith("/blogs")) return "blog";
   if (isVillaDetailPath(pathname)) return "villaDetail";
-  if (pathname.startsWith("/villas")) return "villas";
+  if (pathname.startsWith(VILLA_PAGES_BASE)) return "villas";
   if (pathname.startsWith("/book")) return "booking";
   if (pathname.startsWith("/contact")) return "contact";
   if (pathname.startsWith("/dining")) return "dining";

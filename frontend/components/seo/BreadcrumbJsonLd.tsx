@@ -3,7 +3,20 @@
 import { usePathname } from "next/navigation";
 import { getSiteOrigin } from "@/lib/seo/site-config";
 import { breadcrumbListItems, stayDetailBreadcrumbs } from "@/lib/suite-breadcrumbs";
-import { SUITE_PAGES_BASE } from "@/lib/villa-paths";
+import {
+  APARTMENT_PAGES_BASE,
+  ROOM_PAGES_BASE,
+  SUITE_PAGES_BASE,
+  VILLA_PAGES_BASE,
+} from "@/lib/villa-paths";
+
+/** Category pages that ship their own BreadcrumbList; a second one would duplicate it. */
+const PAGES_WITH_OWN_BREADCRUMB = [
+  ROOM_PAGES_BASE,
+  SUITE_PAGES_BASE,
+  APARTMENT_PAGES_BASE,
+  VILLA_PAGES_BASE,
+];
 
 function titleFromSegment(segment: string): string {
   return decodeURIComponent(segment)
@@ -18,8 +31,7 @@ export function BreadcrumbJsonLd() {
   const cleanPath = pathname.split("?")[0] || "/";
   const segments = cleanPath.split("/").filter(Boolean);
 
-  // The Suites category page ships its own BreadcrumbList; a second one would duplicate it.
-  if (`/${segments.join("/")}` === SUITE_PAGES_BASE) return null;
+  if (PAGES_WITH_OWN_BREADCRUMB.includes(`/${segments.join("/")}`)) return null;
 
   const stayCrumbs = stayDetailBreadcrumbs(cleanPath);
   const itemListElement = stayCrumbs ? breadcrumbListItems(stayCrumbs, origin) : [

@@ -1687,7 +1687,7 @@ const eventDetails: Record<string, {
   },
   "retirement-celebrations": {
     title: "Retirement Celebrations",
-    description: "Dignified events for honoring long professional journeys.",
+    description: "Retirement dinners, speeches and tribute ceremonies for families and organisations in Bhurban, Murree.",
     longDescription: "Honor distinguished careers with our dignified retirement celebrations. We create respectful events that celebrate long professional journeys and achievements.",
     features: [
       "Professional decor themes",
@@ -1699,6 +1699,42 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/himalaya-villas-function-hall.png",
     category: "Family & Social Celebrations",
+    intro: [
+      "Himalaya Villas and Resort hosts retirement celebrations in Bhurban, Murree, for families marking a parent's last day at work and for organisations thanking a long-serving colleague. The hall or lawn, dinner from our in-house kitchen and rooms for the night are all on one estate, about 1 hour 20 minutes by road from Islamabad. We plan the room, the menu and the running order around both the formal tribute and the relaxed meal that follows.",
+    ],
+    capacity:
+      "The guest limit depends on how you want the evening to run. A seated dinner with a stage, a podium and a display of career photographs needs more floor space than a family lunch, so send us your guest list and format and we will confirm the right space in your quote. If former colleagues are travelling from other cities, the estate sleeps 60 to 70 guests across 22 rooms.",
+    facilities:
+      "A retirement dinner is usually set in the indoor hall, with a speech and presentation area facing the tables. The Private Hall suits a smaller family meal, and the lawn works for a daytime reception. Tell us in advance if you need a microphone, a screen for a career video or a table for shields and gifts, so that each item is written into your quote.",
+    seasonalLimits: [
+      "March and April: afternoons can be pleasant on the lawn, but showers arrive quickly. Keep the speeches and presentation indoors.",
+      "May to September: a comfortable time for older guests escaping the heat of the plains. In July and August, plan the ceremony in the hall because of the monsoon rain.",
+      "October and November: good for a lawn lunch in the sun, with dinner moved inside once the temperature drops.",
+      "December to February: choose an indoor lunch over a late dinner, so guests who are not staying can drive back in daylight. Snow can delay the road.",
+    ],
+    enquire: {
+      text: "Tell us the preferred date, the number of guests, whether the family or an organisation is hosting, and any tribute you have in mind. We will reply with availability and a quote for your event.",
+      whatsappText: "Retirement celebration enquiry. Date, guest count, family or company event, and tribute or presentation plans:",
+    },
+    sections: [
+      {
+        heading: "Planning the Tribute Ceremony",
+        paragraphs: [
+          "A tribute works best when it is short and personal. Many hosts choose two or three speakers, a career video or photo display, and one presentation before dinner is served. Share your running order with our coordinator, and the seating, sound and meal service can be timed around it.",
+        ],
+        bullets: [
+          "Seat the retiree and close family near the stage, with a clear view of the speakers",
+          "Collect photographs, certificates and video messages before the event day",
+          "Present the shield or gift before the main course, while everyone is seated",
+        ],
+      },
+      {
+        heading: "Retirement Dinners and Lunches",
+        paragraphs: [
+          "Our in-house kitchen prepares halal Pakistani and continental menus, agreed with you before the event. A served meal suits a formal evening, while a buffet gives former colleagues more chance to move between tables. Let us know about low-salt, diabetic or other dietary needs when you choose the menu.",
+        ],
+      },
+    ],
     faqs: [
       {
         question: "What makes retirement celebrations special?",
@@ -1720,7 +1756,7 @@ const eventDetails: Record<string, {
   },
   "farewells-send-offs": {
     title: "Farewells & Send-offs",
-    description: "Warm and memorable setups for meaningful goodbyes.",
+    description: "Farewell parties and send-off gatherings in the Bhurban hills, for families, friends and colleagues.",
     longDescription: "Create meaningful farewell memories with our warm send-off celebrations. We design heartfelt events that honor relationships and create lasting positive memories.",
     features: [
       "Warm decor themes",
@@ -1732,6 +1768,54 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/himalaya-banquet.png",
     category: "Family & Social Celebrations",
+    intro: [
+      "When someone is moving abroad, changing cities or leaving a team, a proper send-off gives everyone time together before the departure date. Himalaya Villas and Resort hosts farewell parties in Bhurban, in the hills above Murree, for families, friends, classmates and work teams.",
+      "You can keep it to one long lunch or dinner, or stay the night and share breakfast before saying goodbye. The mood is yours to set: a quiet family table, a lively party with music, or an open-mic evening of stories.",
+    ],
+    capacity:
+      "Farewells range from a dozen close friends to a whole department, and guest lists often grow in the last week. Give us a realistic minimum and maximum, and we will suggest a villa lounge, the Private Hall, the main hall or the lawn to match. Groups turning the send-off into an overnight trip can reserve several rooms, a whole villa or all 22 rooms.",
+    facilities:
+      "Farewell setups are kept informal: shared tables, space to mingle, and a corner for the guest book, photographs and parting gifts. A slideshow or recorded messages from friends who cannot attend can be shown if you request the equipment when booking. Food comes from the in-house kitchen, and it is a nice touch to include the guest of honour's favourite dishes.",
+    seasonalLimits: [
+      "Spring (March and April): evenings are still cold and rain is common, so treat the lawn as a bonus and book a covered space.",
+      "Summer (May to September): the busiest season for families and for students leaving to study abroad. Reserve early, and expect monsoon showers in July and August.",
+      "Autumn (October and November): dry, clear days are ideal for group photographs outdoors. Start in the afternoon to use the light.",
+      "Winter (December to February): gather inside. If the guest of honour has a flight to catch, leave a spare day between the party and departure, as snow can close or slow the road.",
+    ],
+    enquire: {
+      text: "Send us the departure date, two possible party dates, an approximate headcount and whether anyone will stay overnight. If the party is a surprise, mention that in your first message.",
+      whatsappText: "Farewell / send-off enquiry. Preferred dates, approximate headcount, and day event or overnight stay:",
+    },
+    sections: [
+      {
+        heading: "Send-offs We Can Help You Plan",
+        bullets: [
+          [{ strong: "Moving abroad:" }, " a family meal with relatives from different cities, planned before the final week of packing."],
+          [{ strong: "Leaving a job or transferring:" }, " a team lunch or evening away from the office, with time for a few words and a gift."],
+          [{ strong: "Students and classmates:" }, " a day in the hills or an overnight stay before everyone goes in different directions."],
+        ],
+        paragraphsAfter: [
+          [
+            "If the guest of honour is finishing a career rather than starting a new chapter elsewhere, see our ",
+            { link: "retirement celebrations", href: "/events/retirement-celebrations" },
+            " page.",
+          ],
+        ],
+      },
+      {
+        heading: "Make It a Day Trip or an Overnight Stay",
+        paragraphs: [
+          "Bhurban is about 1 hour 20 minutes from Islamabad, so a lunch party is manageable as a day trip. For an evening event, staying over means nobody has to leave early for the drive.",
+          [
+            "Our ",
+            { link: "villas", href: "/accommodations/villas" },
+            " keep a group under one roof, and individual ",
+            { link: "rooms", href: "/accommodations/rooms" },
+            " include breakfast for two.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       {
         question: "What types of farewell events do you host?",
@@ -1753,7 +1837,7 @@ const eventDetails: Record<string, {
   },
   "bonfire-stargazing-nights": {
     title: "Bonfire & Stargazing Nights",
-    description: "High-demand evening add-on for guests and families.",
+    description: "An outdoor evening by the fire under Bhurban's night sky, for couples, families and groups.",
     longDescription: "Experience magical evenings under the stars with our bonfire and stargazing nights. Perfect for creating intimate memories in the serene mountain environment.",
     features: [
       "Bonfire setup with safety measures",
@@ -1765,6 +1849,45 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/journal-bonfire.jpg",
     category: "Experiences & Activities",
+    intro: [
+      "Spend an evening around the fire at Himalaya Villas and Resort, with pine forest on every side and far less light than you would find in central Murree. On a clear night in Bhurban, you can warm up with a hot drink, then step away from the flames and look for planets and constellations. It is an outdoor experience that depends on the sky and the wind, so ask about a second possible evening when you book.",
+    ],
+    capacity:
+      "Everyone needs a seat at a safe, comfortable distance from the fire, and telescopes are shared in turns. Smaller groups therefore get more time at the eyepiece. Tell us how many adults and children are coming, and we will confirm the seating for your evening.",
+    facilities:
+      "The bonfire is set up in a controlled outdoor area with safety barriers and staff supervision. Seating, hot drinks and light snacks are arranged around it, and telescopes, binoculars and star charts are available for the stargazing part. Bring a warm jacket and closed shoes in every season.",
+    seasonalLimits: [
+      "March to May: cool nights with clear spells between showers. Wind can prevent a fire from being lit, even on a dry evening.",
+      "June: warm days, mild nights and late sunsets. The sky is not fully dark until around 9:00 PM, so the fire comes first and the stars later.",
+      "July and August: the least reliable months. Monsoon cloud often hides the stars, and rain can cancel the bonfire.",
+      "September to November: usually the best balance, with drier weather, clearer skies and earlier darkness. Nights turn cold from October.",
+      "December to February: crisp nights can be excellent for stars and it is dark by early evening. The bonfire stays outdoors and goes ahead only when snow, ice and wind allow, so dress for freezing temperatures.",
+    ],
+    enquire: {
+      text: "Share your stay dates, the size of your group and the ages of any children. We will confirm availability and the price. The final go-ahead depends on the weather that day.",
+      whatsappText: "Bonfire and stargazing enquiry. Stay dates, number of adults and children, and preferred evening:",
+    },
+    sections: [
+      {
+        heading: "Choosing the Best Night for Stargazing",
+        bullets: [
+          "Check the moon: the nights around a new moon are darkest, while a full moon washes out fainter stars.",
+          "Allow about 20 minutes away from the fire and phone screens for your eyes to adjust.",
+          "In summer, look for the Milky Way after dark. In winter, Orion is easy for children to find.",
+        ],
+      },
+      {
+        heading: "If the Weather Changes",
+        paragraphs: [
+          "A bonfire cannot be moved indoors. If rain, snow or strong wind rules it out, speak to our team about another evening during your stay or a hot meal inside instead. A cloudy but dry night can still be a good one for the fire, even without the stars.",
+          [
+            "Staying on the estate makes this easier, since you do not have to drive after dark. See our ",
+            { link: "rooms and rates", href: "/accommodations/rooms" },
+            ".",
+          ],
+        ],
+      },
+    ],
     faqs: [
       {
         question: "What time do bonfire nights start?",
@@ -1786,7 +1909,7 @@ const eventDetails: Record<string, {
   },
   "guided-trails-forest-walks": {
     title: "Guided Trails & Forest Walks",
-    description: "Scenic nature experiences for groups and couples.",
+    description: "Guided walks through Bhurban's pine forest, from gentle family routes to full-day hikes.",
     longDescription: "Explore the beauty of nature with our guided trails and forest walks. Perfect for groups and couples seeking scenic mountain experiences with expert guidance.",
     features: [
       "Expert trail guides",
@@ -1798,6 +1921,49 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/murree-forest-pines.jpg",
     category: "Experiences & Activities",
+    intro: [
+      "Bhurban's pine-covered hillsides are best seen on foot. Guests at Himalaya Villas and Resort can join a guided walk that starts close to their room, without driving into Murree or searching for a trailhead.",
+      "Choose a gentle family walk of an hour or so, a longer route with hill views, or a full-day hike for experienced walkers. Your guide selects the route after hearing about your group's fitness, the time available and the condition of the paths.",
+    ],
+    capacity:
+      "A walk moves at the pace of its slowest member, so group size and fitness matter more than venue space. Families and couples can usually follow one route together. Larger school, company or mixed-age groups may need to be split by pace, which we agree with you before the day.",
+    facilities:
+      "Your guide leads the route, sets the pace and points out features of the forest along the way. Refreshments and safety equipment are arranged to suit the length of the walk. Wear shoes with good grip, and carry water, a light waterproof layer and any personal medication.",
+    seasonalLimits: [
+      "March and April: fresh, green and cool, but paths can be muddy after rain or melting snow.",
+      "May and June: long daylight hours suit full-day hikes. Start early to avoid the midday sun.",
+      "July and August: the forest is at its greenest, but monsoon rain makes slopes slippery. Shorter morning walks are the safer choice, and heavy rain or thunder means postponing.",
+      "September to November: settled weather and clear views make this the most dependable season. Daylight shortens quickly, so finish well before sunset.",
+      "December to February: short walks may be possible on dry or lightly snow-covered paths. Routes close to walkers when there is ice, heavy snow or poor visibility, and longer hikes are best saved for spring.",
+    ],
+    enquire: {
+      text: "Tell us your dates, how many people will walk, their ages and how active they are. We will suggest a suitable route length and confirm guide availability and price.",
+      whatsappText: "Guided walk enquiry. Date, number of walkers, ages, fitness level and preferred walk length:",
+    },
+    sections: [
+      {
+        heading: "Which Walk Is Right for Your Group?",
+        table: {
+          headers: ["Walk", "Good for", "What to expect"],
+          rows: [
+            ["Easy", "Young children, older guests, first-time walkers", "Gentle slopes, regular rests and a relaxed pace"],
+            ["Moderate", "Couples, friends and active families", "A steadier pace with some uphill sections"],
+            ["Challenging", "Fit, experienced walkers", "Steeper ground and longer distances, up to a full day"],
+          ],
+        },
+      },
+      {
+        heading: "Planning Around the Weather",
+        paragraphs: [
+          "Conditions in the Murree hills can change within an hour, so the route is confirmed on the day. If your stay is two nights or longer, keep more than one morning free. Mornings are generally calmer in summer, when storms tend to build later in the day.",
+          [
+            "After a cool-weather walk, a ",
+            { link: "bonfire and stargazing evening", href: "/events/bonfire-stargazing-nights" },
+            " is an easy way to end the day.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       {
         question: "What difficulty levels are available for forest walks?",
@@ -1819,7 +1985,7 @@ const eventDetails: Record<string, {
   },
   "private-chef-dining-experiences": {
     title: "Private Chef & Dining Experiences",
-    description: "Personalized dining themes and curated food journeys.",
+    description: "A private chef, a menu you choose and a table for 2 to 20 guests in Bhurban, Murree.",
     longDescription: "Indulge in exclusive dining experiences with our private chef services. Enjoy personalized themes and curated food journeys in intimate settings.",
     features: [
       "Private chef services",
@@ -1831,6 +1997,47 @@ const eventDetails: Record<string, {
     ],
     image: "/assets/gallery-dining-night.jpg",
     category: "Experiences & Activities",
+    intro: [
+      "Book a private chef at Himalaya Villas and Resort and enjoy a meal planned around your table: your choice of dishes, your timing and your company. It suits an anniversary dinner for two, a birthday with close family or a special meal during a group stay in Bhurban. Our chefs cook Pakistani, Continental, Chinese and fusion dishes, all halal. You agree the menu before the day, so there is time to source ingredients and plan for allergies or children's portions.",
+    ],
+    capacity:
+      "Private chef meals are arranged for 2 to 20 guests, depending on the setting and the menu. A plated, multi-course dinner works best at a small table, while a larger family group is often happier with shared dishes. For bigger numbers, ask about event catering instead.",
+    facilities:
+      "Depending on availability, your table can be set in your villa, in a private indoor space or on a terrace in good weather. The service covers menu planning, ingredients, cooking, table setting and serving. A cooking demonstration forms part of the experience, and mocktail or other drink pairings can be added on request.",
+    seasonalLimits: [
+      "March and April: lunch outdoors can be lovely on a bright day. Evenings are better inside.",
+      "May, June and September: the most comfortable months for a terrace dinner. Bring a shawl or light jacket, as it cools down after sunset.",
+      "July and August: sudden rain is likely, so we recommend an indoor table, with the terrace as an option if the evening stays dry.",
+      "October and November: a late lunch in the sun is a better choice than dinner outside, because plated food cools quickly.",
+      "December to February: dining indoors suits soups, slow-cooked dishes and hot desserts. Confirm your menu early, since snow on the road can affect ingredient deliveries.",
+    ],
+    enquire: {
+      text: "Send the date, meal time, number of diners, preferred cuisine and any allergies. The price depends on the menu and the number of guests, and we will confirm it in writing.",
+      whatsappText: "Private chef dining enquiry. Date, lunch or dinner, number of diners, preferred cuisine and dietary needs:",
+    },
+    sections: [
+      {
+        heading: "How to Plan Your Menu",
+        bullets: [
+          [{ strong: "Start with the occasion." }, " A romantic dinner, a family lunch and a birthday meal each need a different pace and style of service."],
+          [{ strong: "Pick a cuisine and a few favourites." }, " The chef can build the remaining courses around them."],
+          [{ strong: "List allergies and dietary needs." }, " Mention spice levels, vegetarian guests and children at the same time."],
+          [{ strong: "Agree the serving time." }, " This matters most if you have a cake, a surprise or a sunset view in mind."],
+        ],
+      },
+      {
+        heading: "Private Dining During Your Stay",
+        paragraphs: [
+          [
+            "A private meal is easy to add to a ",
+            { link: "villa stay", href: "/accommodations/villas" },
+            ", with no drive to a Murree restaurant and no need to rush the last course. To see other ways to eat at the estate, visit our ",
+            { link: "dining page", href: "/dining" },
+            ".",
+          ],
+        ],
+      },
+    ],
     faqs: [
       {
         question: "What types of cuisine do private chefs specialize in?",
@@ -2116,7 +2323,7 @@ const eventDetails: Record<string, {
     },
     bookStayHref: "/book-your-stay",
     guideLinks: [
-      { href: "/villas", title: "Our villas" },
+      { href: "/accommodations/villas", title: "Our villas" },
       { href: "/accommodations/rooms", title: "Rooms and rates" },
       { href: "/guides/getting-here", title: "Getting here" },
     ],
@@ -2192,7 +2399,7 @@ const MAIN_EVENT_LINKS = [
 const STAY_LINKS = [
   { href: "/accommodations/rooms", title: "Rooms from PKR 16,000 a night, breakfast for two included" },
   { href: "/accommodations/suites", title: "Suites at Himalaya Villas and Resort" },
-  { href: "/villas", title: "Whole villas and apartments for families and groups" },
+  { href: "/accommodations/villas", title: "Whole villas and apartments for families and groups" },
 ];
 
 /** Related event pages (the main event pages first, then the same category) plus accommodation pages. */

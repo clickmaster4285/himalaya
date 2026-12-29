@@ -94,7 +94,7 @@ function staticMarketingRoutes(includeBookRoutes = true): SitemapRouteDef[] {
   const core: SitemapRouteDef[] = [
     { path: "/", changeFrequency: "weekly", priority: 1 },
     { path: "/contact", changeFrequency: "monthly", priority: 0.75 },
-    { path: "/villas", changeFrequency: "weekly", priority: 0.95 },
+    { path: "/accommodations/villas", changeFrequency: "weekly", priority: 0.95 },
     { path: "/blogs", changeFrequency: "weekly", priority: 0.85 },
     { path: "/experience", changeFrequency: "monthly", priority: 0.85 },
     { path: "/thing-to-do-bhurban-murree2", changeFrequency: "monthly", priority: 0.65 },

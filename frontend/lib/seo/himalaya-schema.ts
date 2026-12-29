@@ -82,7 +82,7 @@ function defaults(): Required<
     organizationName: "Himalaya Villas and Resort",
     siteName: "Himalaya Villas and Resort",
     telephone: SITE_CONTACT.phoneDisplay,
-    bookingPath: "/villas",
+    bookingPath: "/accommodations/villas",
     contactPath: "/contact",
     logoPath: "/assets/himalaya-logo.png",
     lodgingImagePaths: ["/assets/gallery-exterior.jpg", "/assets/gallery-balcony.jpg", "/assets/journal-group-new.jpg"],

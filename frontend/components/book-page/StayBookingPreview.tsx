@@ -16,7 +16,7 @@ import BreadcrumbTrail from "@/components/BreadcrumbTrail";
 import ReservationCheckoutPreview from "@/components/book-page/ReservationCheckoutPreview";
 import { readStayBookingDraft, saveStayBookingDraft } from "@/lib/stay-booking-draft";
 import { stayDetailBreadcrumbs } from "@/lib/suite-breadcrumbs";
-import { ROOM_PAGES_BASE, villaPath } from "@/lib/villa-paths";
+import { VILLA_PAGES_BASE, villaPath } from "@/lib/villa-paths";
 import { buildWhatsAppVillaEnquiryUrl } from "@/lib/whatsapp";
 
 interface StayBookingPreviewProps {
@@ -64,13 +64,8 @@ export default function StayBookingPreview({
   initialRooms = "1",
   extraContent,
 }: StayBookingPreviewProps) {
-  // Suites and rooms labelled in lib/suite-breadcrumbs.ts show their full trail; other stays
-  // under /accommodations/rooms link back to Rooms; the rest keep "All villas".
-  const stayPath = villaPath(room.slug);
-  const stayCrumbs = stayDetailBreadcrumbs(stayPath);
-  const breadcrumbParent = stayPath.startsWith(`${ROOM_PAGES_BASE}/`)
-    ? { href: ROOM_PAGES_BASE, label: "Rooms" }
-    : { href: "/villas", label: "All villas" };
+  // Stays labelled in lib/suite-breadcrumbs.ts show their full trail; any other stay links to "All villas".
+  const stayCrumbs = stayDetailBreadcrumbs(villaPath(room.slug));
   const images = room.images.length ? room.images : ["/assets/villas/placeholder.jpg"];
   const [activeImageIndex, setActiveImageIndex] = useState(0);
   const [minimumDate] = useState(getLocalDateInputValue);
@@ -229,7 +224,7 @@ export default function StayBookingPreview({
           />
         ) : (
           <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-sm text-neutral-500">
-            <Link href={breadcrumbParent.href} className="transition hover:text-[#8b6914]">{breadcrumbParent.label}</Link>
+            <Link href={VILLA_PAGES_BASE} className="transition hover:text-[#8b6914]">All villas</Link>
             <span aria-hidden="true">/</span>
             <span className="truncate text-neutral-800">{room.name}</span>
           </nav>

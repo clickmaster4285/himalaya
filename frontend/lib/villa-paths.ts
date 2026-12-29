@@ -30,7 +30,17 @@ export const ROOM_PAGE_ROOM_SLUGS: Record<string, string> = {
   "luxury-attic-room": "luxury-attic",
 };
 
+/** Villas category page; its old URL /villas 301s here (legacy-redirects.ts). */
+export const VILLA_PAGES_BASE = "/accommodations/villas";
+
+/** Villa URL segment → room slug, for app/accommodations/villas/[villa]. */
+export const VILLA_PAGE_ROOM_SLUGS: Record<string, string> = {
+  "4-bedroom-luxury-villa": "luxury-complete-villa",
+  "5-bedroom-executive-villa": "rakaposhi-complete-villa",
+};
+
 export const VILLA_PATH_OVERRIDES: Record<string, string> = Object.fromEntries([
+  ...Object.entries(VILLA_PAGE_ROOM_SLUGS).map(([segment, slug]) => [slug, `${VILLA_PAGES_BASE}/${segment}`]),
   ...Object.entries(ROOM_PAGE_ROOM_SLUGS).map(([segment, slug]) => [slug, `${ROOM_PAGES_BASE}/${segment}`]),
   ...Object.entries(SUITE_PAGE_ROOM_SLUGS).map(([segment, slug]) => [slug, `${SUITE_PAGES_BASE}/${segment}`]),
   ...Object.entries(APARTMENT_PAGE_ROOM_SLUGS).map(([segment, slug]) => [slug, `${APARTMENT_PAGES_BASE}/${segment}`]),
@@ -41,9 +51,14 @@ export function villaPath(slug: string): string {
   return VILLA_PATH_OVERRIDES[slug] ?? `/villas/${encodeURIComponent(slug)}`;
 }
 
-/** True for any stay detail page: /villas/<slug> or a moved room, suite or apartment page. */
-export function isVillaDetailPath(pathname: string): boolean {
-  if (pathname.startsWith("/villas/")) return true;
+/** Room slug of a stay detail page (/villas/<slug> or a moved page), or null for any other path. */
+export function staySlugFromPath(pathname: string): string | null {
   const p = pathname.replace(/\/$/, "");
-  return Object.values(VILLA_PATH_OVERRIDES).includes(p);
+  const moved = Object.entries(VILLA_PATH_OVERRIDES).find(([, path]) => path === p);
+  return moved?.[0] ?? p.match(/^\/villas\/([^/]+)/)?.[1] ?? null;
+}
+
+/** True for any stay detail page: /villas/<slug> or a moved room, suite, apartment or villa page. */
+export function isVillaDetailPath(pathname: string): boolean {
+  return staySlugFromPath(pathname) !== null;
 }

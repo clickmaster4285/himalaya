@@ -10,6 +10,7 @@ import { unstable_cache } from "next/cache";
 import { CMS_API_URL, CMS_SITE_DOMAIN, cmsBaseUrl } from "@/lib/cms";
 import { absoluteUrl, getSiteOrigin } from "@/lib/seo/site-config";
 import { isMergedEditPath, normalizeEditPath, parsePageEdits, type ErpEdit } from "@/lib/erp-edits-shared";
+import { VILLA_PAGE_ROOM_SLUGS, VILLA_PAGES_BASE, villaPath } from "@/lib/villa-paths";
 
 export const EDITS_CACHE_TAG = "erp-edited-pages";
 // Safety net only: publishes expire the cache immediately via /api/erp-revalidate.
@@ -105,11 +106,28 @@ let lastFailureAt = 0;
 type FetchOptions = { fresh?: boolean };
 
 /**
- * Normalized paths ("/a/b", home "/") that have published edits. Empty on any error.
+ * New path → old path of pages that moved after their edits were published. The ERP
+ * stores those edits under the old path, so they apply to the new one until the page
+ * is edited in the ERP at its new path (those edits then win).
+ */
+const MOVED_EDIT_PATHS = new Map<string, string>([
+  [VILLA_PAGES_BASE, "/villas"],
+  ...Object.values(VILLA_PAGE_ROOM_SLUGS).map((slug): [string, string] => [villaPath(slug), `/villas/${slug}`]),
+]);
+
+/** Normalized paths that have published edits, moved pages included under both paths. Empty on any error. */
+export async function getEditedPaths(options: FetchOptions = {}): Promise<string[]> {
+  const paths = await getPublishedEditPaths(options);
+  const moved = [...MOVED_EDIT_PATHS].filter(([to, from]) => paths.includes(from) && !paths.includes(to));
+  return [...paths, ...moved.map(([to]) => to)];
+}
+
+/**
+ * Normalized paths ("/a/b", home "/") as stored in the ERP. Empty on any error.
  * Paths merged into the page source (MERGED_EDIT_PATHS) are left out, so their
  * ERP edits are never applied (filtered after the cache, so it applies at once).
  */
-export async function getEditedPaths({ fresh = false }: FetchOptions = {}): Promise<string[]> {
+async function getPublishedEditPaths({ fresh = false }: FetchOptions = {}): Promise<string[]> {
   if (!CMS_API_URL || Date.now() - lastFailureAt < FAILURE_BACKOFF_MS) return [];
   try {
     const paths = await (fresh ? fetchEditedPaths() : fetchEditedPathsCached());
@@ -140,10 +158,11 @@ export async function getEditedPageResult(
   path: string,
   { fresh = false }: FetchOptions = {},
 ): Promise<{ page: EditedPage | null; ok: boolean }> {
-  const slug = normalizeEditPath(path);
+  let slug = normalizeEditPath(path);
   if (!EDIT_PATH_REGEX.test(slug)) return { page: null, ok: true };
-  const paths = await getEditedPaths({ fresh });
+  const paths = await getPublishedEditPaths({ fresh });
   if (Date.now() - lastFailureAt < FAILURE_BACKOFF_MS) return { page: null, ok: false };
+  if (!paths.includes(slug)) slug = MOVED_EDIT_PATHS.get(slug) ?? slug;
   if (!paths.includes(slug)) return { page: null, ok: true };
   try {
     return { page: await (fresh ? fetchEditedPage(slug) : fetchEditedPageCached(slug)), ok: true };
@@ -176,7 +195,10 @@ export async function withEditedPageSeo(path: string, metadata: Metadata): Promi
   if (!page) return metadata;
   const { seo } = page;
   const ogImage = /^https?:\/\//i.test(seo.ogImage) ? seo.ogImage : "";
-  const canonical = siteCanonical(seo.canonicalUrl);
+  // A moved page's ERP canonical may still be its old URL, which now redirects: keep the route's own.
+  const erpCanonical = siteCanonical(seo.canonicalUrl);
+  const movedFrom = MOVED_EDIT_PATHS.get(normalizeEditPath(path));
+  const canonical = movedFrom && erpCanonical.replace(/\/$/, "") === absoluteUrl(movedFrom) ? "" : erpCanonical;
   const hasOg = Boolean(seo.ogTitle || seo.ogDescription || ogImage);
 
   return {

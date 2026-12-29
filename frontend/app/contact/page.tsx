@@ -355,7 +355,7 @@ export default function ContactPage() {
             trip purpose, and we will guide you to the most suitable residence. For faster response, WhatsApp is ideal
             for quick booking questions, while email is best for itinerary details, corporate requirements, and event
             coordination. You can also browse{" "}
-            <Link href="/villas" className="font-medium text-[#8b6914] underline underline-offset-4">
+            <Link href="/accommodations/villas" className="font-medium text-[#8b6914] underline underline-offset-4">
               available villas
             </Link>{" "}
             and proceed to{" "}

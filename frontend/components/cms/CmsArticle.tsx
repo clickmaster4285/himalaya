@@ -147,7 +147,7 @@ export default function CmsArticle({ page }: { page: CmsPage }) {
     ? actions
     : [
         { text: "Book a stay", link: "/book-your-stay" },
-        { text: "View villas", link: "/villas" },
+        { text: "View villas", link: "/accommodations/villas" },
       ];
 
   const erpRelated: RelatedGuideLink[] = related

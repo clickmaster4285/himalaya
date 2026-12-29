@@ -1,3 +1,5 @@
+import { staySlugFromPath } from "@/lib/villa-paths";
+
 /**
  * HIM-CRO-0011: GA4 key events through GTM's dataLayer (GTM-T4KVZ7PW), pushed once each.
  *   whatsapp_click  { unit, link_url, page_path }
@@ -24,8 +26,8 @@ export function pushConversion(event: ConversionEvent, params: Record<string, st
 
 /** The unit a WhatsApp link is about: the villa page it sits on, or the villa named in the message. */
 export function unitForWhatsAppLink(href: string, pathname: string): string {
-  const villa = pathname.match(/^\/villas\/([^/]+)/);
-  if (villa) return villa[1];
+  const villa = staySlugFromPath(pathname);
+  if (villa) return villa;
   try {
     const text = new URL(href).searchParams.get("text") ?? "";
     const named = text.match(/(?:book|enquire about|interested in)\s+(?:the\s+)?([^\n.,]+?)(?:\s+[-–(|]|\n|$)/i);

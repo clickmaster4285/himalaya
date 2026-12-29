@@ -3,7 +3,7 @@
  * sitemaps leave them out, so no sitemap lists a URL that redirects (HIM-TECH-0006 T2).
  */
 // Imported by next.config.ts: keep this file free of "@/" imports.
-import { VILLA_PATH_OVERRIDES } from "../villa-paths";
+import { VILLA_PAGES_BASE, VILLA_PATH_OVERRIDES } from "../villa-paths";
 
 export const WHY_VILLAS_POST = "/blogs/why-villas-are-the-ultimate-luxury-stays-in-bhurban";
 
@@ -60,7 +60,11 @@ export const legacyRedirects301: {
     statusCode: 301,
     missing: ["villa", "adults", "children", "rooms"].map((key) => ({ type: "query" as const, key })),
   },
-  // Room, suite and apartment pages moved under /accommodations (lib/villa-paths.ts):
+  // The Villas category page moved under /accommodations.
+  { source: "/villas", destination: VILLA_PAGES_BASE, statusCode: 301 },
+  // Villa, room, suite and apartment pages moved under /accommodations (lib/villa-paths.ts):
+  // /villas/luxury-complete-villa → /accommodations/villas/4-bedroom-luxury-villa,
+  // /villas/rakaposhi-complete-villa → /accommodations/villas/5-bedroom-executive-villa,
   // /villas/rakaposhi-single-executive → /accommodations/rooms/executive-room,
   // /villas/luxury-single → /accommodations/rooms/luxury-panoramic-view-room,
   // /villas/apartment-single-luxury → /accommodations/rooms/luxury-pine-view-room,

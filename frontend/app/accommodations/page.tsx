@@ -183,7 +183,7 @@ const jsonLd = {
         ["Rooms in Murree", "https://himalayavillas.com/accommodations/rooms/"],
         ["Apartments in Murree", "https://himalayavillas.com/accommodations/apartments/"],
         ["Suites in Murree", "https://himalayavillas.com/accommodations/suites/"],
-        ["Villas in Murree", "https://himalayavillas.com/villas"],
+        ["Villas in Murree", "https://himalayavillas.com/accommodations/villas"],
       ].map(([name, url], i) => ({
         "@type": "ListItem",
         position: i + 1,

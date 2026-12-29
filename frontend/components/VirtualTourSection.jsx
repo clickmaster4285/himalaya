@@ -20,19 +20,19 @@ const tourCollections = [
     label: "Himalaya Apartments",
     description:
       "Warm apartments with mountain-facing windows and separate living areas.",
-    href: "/villas?collection=apartments",
+    href: "/accommodations/villas?collection=apartments",
   },
   {
     label: "Rakaposhi Villa",
     description:
       "Executive rooms and full-villa options for groups and families.",
-    href: "/villas?collection=rakaposhi",
+    href: "/accommodations/villas?collection=rakaposhi",
   },
   {
     label: "Himalaya Luxury Villas",
     description:
       "Flagship residences ranging from cozy attic rooms to complete four-bedroom villas.",
-    href: "/villas?collection=luxury",
+    href: "/accommodations/villas?collection=luxury",
   },
 ];
 

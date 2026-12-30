@@ -103,7 +103,7 @@ export const INTENT_FAMILIES: IntentFamily[] = [
   },
   {
     id: "pc-bhurban-rates",
-    canonical: "/pc-hotel-bhurban-alternative",
+    canonical: "/pc-bhurban-rates-comparison",
     sources: ["/pc-bhurban-room-rates-2026"],
   },
   {

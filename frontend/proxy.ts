@@ -7,6 +7,7 @@ import { ERP_PREVIEW_PATH, erpPreviewFrameAncestors } from "./lib/erp-preview";
 import { deletedPageResponse, getDeletedPaths, shouldCheckDeletedPath } from "./lib/erp-deleted-pages";
 import { normalizeEditPath } from "./lib/erp-edits-shared";
 import { isRemovedPage, REMOVED_PAGE_REWRITE } from "./lib/seo/removed-pages";
+import { isGonePage } from "./lib/seo/retired-pages";
 
 const REMOVED_BOOK_STAY_PARAMS = ["villa", "adults", "children", "rooms"];
 
@@ -19,6 +20,10 @@ export async function proxy(request: NextRequest) {
   }
 
   const { pathname, search } = request.nextUrl;
+
+  // Guides deleted in code with no replacement page: 410 Gone. Before the
+  // lowercase redirect, so "/Old-Page" is 410 directly, not 301 → 410.
+  if (isGonePage(pathname)) return deletedPageResponse();
 
   // ERP Page Delete Requests: a deleted path answers 410 Gone before any page
   // (code-owned, ERP-created or ERP-edited) renders. Checked before the

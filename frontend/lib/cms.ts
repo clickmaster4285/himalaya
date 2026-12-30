@@ -9,6 +9,7 @@ import "server-only";
 import type { Metadata } from "next";
 import { unstable_cache } from "next/cache";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
+import { withoutRetiredLinksDeep } from "@/lib/seo/retired-pages";
 import { getSiteOrigin } from "@/lib/seo/site-config";
 
 import { CMS_API_URL, CMS_SITE_DOMAIN, cmsBaseUrl } from "@/lib/erp-config";
@@ -420,7 +421,8 @@ function parsePage(raw: unknown): CmsPage | null {
         id: str(s.id) || `section-${i}`,
         type: str(s.type),
         order: typeof s.order === "number" && Number.isFinite(s.order) ? s.order : i,
-        content: obj(s.content),
+        // Rich text written in the ERP may still link to pages deleted in code.
+        content: withoutRetiredLinksDeep(obj(s.content)),
         settings: { ...obj(sectionDefaults[str(s.type)]), ...obj(s.settings) },
       }))
       .sort((a, b) => a.order - b.order),

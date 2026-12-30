@@ -232,7 +232,7 @@ export const article15: Article = {
       type: "related",
       heading: "📎 Explore More",
       items: [
-        { href: "/murree-in-december", label: "Winter and snowfall guide" },
+        { href: "/murree-bhurban-in-december", label: "Winter and snowfall guide" },
         { href: "/things-to-do-in-murree", label: "Activities by season" },
         { href: "/bhurban-murree-all-distances", label: "Distance from Islamabad" },
         { href: "/accommodations/villas", label: "Browse villas at Himalaya Villas" },

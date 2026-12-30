@@ -8,6 +8,7 @@ import "server-only";
 import type { Metadata } from "next";
 import { unstable_cache } from "next/cache";
 import { CMS_API_URL, CMS_SITE_DOMAIN, cmsBaseUrl } from "@/lib/cms";
+import { withoutRetiredLinksDeep } from "@/lib/seo/retired-pages";
 import { absoluteUrl, getSiteOrigin } from "@/lib/seo/site-config";
 import { isMergedEditPath, normalizeEditPath, parsePageEdits, type ErpEdit } from "@/lib/erp-edits-shared";
 import { VILLA_PAGE_ROOM_SLUGS, VILLA_PAGES_BASE, villaPath } from "@/lib/villa-paths";
@@ -82,7 +83,8 @@ async function fetchEditedPage(slug: string): Promise<EditedPage | null> {
       ogDescription: str(seo.ogDescription),
       ogImage: str(seo.ogImage),
     },
-    edits: parsePageEdits(page),
+    // Text edited in the ERP may still link to pages deleted in code.
+    edits: withoutRetiredLinksDeep(parsePageEdits(page)),
   };
 }
 

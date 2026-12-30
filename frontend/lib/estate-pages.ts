@@ -60,7 +60,6 @@ export const ESTATE_PAGE_GROUPS: { title: string; links: { href: string; label: 
       { href: "/murree-hotel-packages", label: "Murree hotel packages" },
       { href: "/snowfall-in-murree", label: "Snowfall in Murree" },
       { href: "/luxury-travel-pakistan-murree-hills", label: "Luxury travel in the Murree Hills" },
-      { href: "/blogs/why-villas-are-the-ultimate-luxury-stays-in-bhurban", label: "Why villas suit Bhurban" },
     ],
   },
 ];

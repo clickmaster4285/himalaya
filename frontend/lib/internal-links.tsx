@@ -33,7 +33,6 @@ export const INTERNAL_LINKS: InternalLink[] = [
   { text: "summer trip", href: "https://himalayavillas.com/murree-in-summer" },
   { text: "snowfall", href: "https://himalayavillas.com/murree-bhurban-snowfall-guide", excludeSlugs: ["murree-bhurban-snowfall-guide"] },
   { text: "experience", href: "https://himalayavillas.com/experience" },
-  { text: "Amenities", href: "https://himalayavillas.com/blogs/amenities-that-matter" },
   { text: "villas", href: "https://himalayavillas.com/accommodations/villas" },
   { text: "Explore Villas & Check Latest Prices at Himalaya Villas and Resort", href: "https://himalayavillas.com/accommodations/villas" },
    { text: "explore the villas at Himalaya Villas and Resort", href: "https://himalayavillas.com/accommodations/villas" },
@@ -41,7 +40,7 @@ export const INTERNAL_LINKS: InternalLink[] = [
   text: "Message us on WhatsApp",
   href: buildWhatsAppBookingUrl(),
 },
-{text: "family accommodation in Murree", href: "https://himalayavillas.com/blogs/family-apartments-murree-booking-guide"},
+{text: "family accommodation in Murree", href: "https://himalayavillas.com/accommodations/apartments"},
    {
   text: "accommodation options at Himalaya Villas and Resort",
   href: "https://himalayavillas.com/accommodations/villas",
@@ -53,7 +52,7 @@ export const INTERNAL_LINKS: InternalLink[] = [
 },
 {
   text: "Hotel prices in Murree",
-  href: "https://himalayavillas.com/blogs/hotel-room-rent-in-murree",
+  href: "https://himalayavillas.com/accommodations/rooms",
 },
 {
   text: "budget-friendly Murree trip guide",
@@ -77,7 +76,8 @@ export const INTERNAL_LINKS: InternalLink[] = [
 },
 {
   text: "Murree villa booking guide",
-  href: "https://himalayavillas.com/blogs/villas-in-murree-pakistan-booking-guide",
+  href: "https://himalayavillas.com/booking-villa-bhurban-faq",
+  excludeSlugs: ["booking-villa-bhurban-faq"],
 },
 {
   text: "review the property's current accommodation details",

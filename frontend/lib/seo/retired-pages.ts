@@ -1,9 +1,10 @@
 /**
- * Guide pages deleted from the site (December 2026 content clean-up). Two outcomes:
+ * Guides and blog posts deleted from the site (December 2026 content clean-up). Two outcomes:
  *   - RETIRED_PAGE_REDIRECTS: a live page covers the same subject → 301 (legacy-redirects.ts)
  *   - GONE_PAGE_PATHS: nothing equivalent exists → 410 Gone (proxy.ts)
  * content/allArticles.tsx drops these articles and every link to them, so no page, guide hub,
  * related list or sitemap can show them. To delete another guide, add its path here.
+ * Deleted blog posts are also taken out of lib/villa-blog-posts.ts and lib/blog-content.ts.
  */
 // Imported by next.config.ts and proxy.ts: keep this file free of "@/" imports.
 import type { Article, Block, RelatedItem } from "../../content/types";
@@ -79,6 +80,33 @@ export const RETIRED_PAGE_REDIRECTS: Readonly<Record<string, string>> = {
   "/pakistan-medical-professionals-cedar-forest-break": "/mountain-retreat-medical-professionals",
   "/pakistan-healthcare-workers-retreat": "/mountain-retreat-medical-professionals",
   "/pakistan-creative-writing-mountain-retreat": "/creative-writing-retreat-bhurban",
+
+  // Blog posts: hotels and rooms
+  "/blogs/hotel-room-rent-in-murree": "/accommodations/rooms",
+  "/blogs/murree-bhurban-hotel": "/hotels-in-bhurban-murree",
+  "/blogs/hotels-in-bhurban-murree-why-bhurban-is-best": "/hotels-in-bhurban-murree",
+  "/blogs/murree-resorts-for-rent": "/accommodations",
+  "/blogs/book-best-hotel-in-murree": "/accommodations",
+  "/blogs/family-apartments-murree-booking-guide": "/accommodations/apartments",
+  "/blogs/best-hotel-in-nathiagali-booking-guide": "/galiyat-hotels-guide",
+
+  // Blog posts: villas
+  "/blogs/choosing-the-right-villa": "/accommodations/villas",
+  "/blogs/villas-in-murree-pakistan-booking-guide": "/accommodations/villas",
+  "/blogs/how-to-book-villa-large-family-murree": "/booking-villa-bhurban-faq",
+  "/blogs/how-much-does-villa-cost-in-murree": "/bhurban-villa-pricing-guide",
+  "/blogs/winter-villa-stay-in-murree": "/bhurban-snowfall-booking-guide",
+  "/blogs/extended-stays-and-remote-work": "/bhurban-slow-travel-extended-stay",
+  "/blogs/why-villas-are-the-ultimate-luxury-stays-in-bhurban": "/luxury-private-villa-bhurban-murree",
+  "/blogs/why-people-choose-himalaya-villas-resorts-in-murree": "/himalaya-villas-unique-experiences",
+  "/blogs/private-tours-and-walkthroughs": "/virtual-tour",
+
+  // Blog posts: event venues
+  "/blogs/wedding-reception-venues-near-me-bhurban-murree": "/wedding-venues-bhurban-murree",
+  "/blogs/banquet-hall-in-murree-bhurban": "/events",
+  "/blogs/himalaya-villas-function-hall-bhurban-murree": "/events",
+  "/blogs/events-venue-himalaya-villas-murree-bhurban": "/events",
+  "/blogs/hotels-in-murree-for-events-booking-guide": "/events",
 };
 
 /** Deleted paths with no equivalent page: 410 Gone. */
@@ -194,6 +222,9 @@ export const GONE_PAGE_PATHS: ReadonlySet<string> = new Set([
   "/pakistan-agriculture-sector-mountain-retreat",
   "/pakistan-agriculture-export-bhurban",
   "/pakistan-academic-research-retreat",
+  "/blogs/amenities-that-matter",
+  // Its old /blog/ URL, which would otherwise redirect to the 410 above.
+  "/blog/amenities-that-matter",
 ]);
 
 /** "/Some-Page/" or "some-page" → "/some-page". */
@@ -224,6 +255,29 @@ function liveRelatedItems(items: RelatedItem[], ownPath: string): RelatedItem[] 
     listed.add(href);
     return [{ ...item, href }];
   });
+}
+
+const SITE_ORIGIN = /^(?:https?:)?\/\/(?:www\.)?himalayavillas\.com(?=[/?#]|$)/i;
+const ANCHOR = /<a\b[^>]*?\shref\s*=\s*(["'])(.*?)\1[^>]*>([\s\S]*?)<\/a>/gi;
+
+/** HTML with links to deleted pages pointed at the replacement, or unwrapped to plain text for a 410 page. */
+export function withoutRetiredLinks(html: string): string {
+  return html.replace(ANCHOR, (anchor: string, _quote: string, href: string, text: string) => {
+    const path = href.trim().replace(SITE_ORIGIN, "").split(/[?#]/)[0];
+    if (!path.startsWith("/") || !isRetiredPage(path)) return anchor;
+    const replacement = RETIRED_PAGE_REDIRECTS[normalizePath(path)];
+    return replacement ? anchor.replace(href, replacement) : text;
+  });
+}
+
+/** withoutRetiredLinks on every string inside ERP content (page sections, page edits). */
+export function withoutRetiredLinksDeep<T>(value: T): T {
+  if (typeof value === "string") return withoutRetiredLinks(value) as T;
+  if (Array.isArray(value)) return value.map((item) => withoutRetiredLinksDeep(item)) as T;
+  if (value && typeof value === "object") {
+    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, withoutRetiredLinksDeep(item)])) as T;
+  }
+  return value;
 }
 
 /** Slug → article map without the deleted articles and without links to them. */

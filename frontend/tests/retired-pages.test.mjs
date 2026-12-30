@@ -18,27 +18,55 @@ registerHooks({
   },
 });
 
-const { RETIRED_PAGE_REDIRECTS, GONE_PAGE_PATHS, isGonePage, isRetiredPage, withoutRetiredArticles } = await import(
-  '../lib/seo/retired-pages.ts'
-);
+const {
+  RETIRED_PAGE_REDIRECTS,
+  GONE_PAGE_PATHS,
+  isGonePage,
+  isRetiredPage,
+  withoutRetiredArticles,
+  withoutRetiredLinks,
+  withoutRetiredLinksDeep,
+} = await import('../lib/seo/retired-pages.ts');
+const { VILLA_BLOG_POSTS } = await import('../lib/villa-blog-posts.ts');
 const { articlesBySlugBatch1 } = await import('../content/articles-batch1.ts');
 const { legacyRedirects, legacyRedirects301 } = await import('../lib/seo/legacy-redirects.ts');
 const { intentRedirects } = await import('../lib/seo/intent-canonicals.ts');
 const { isRemovedPage } = await import('../lib/seo/removed-pages.ts');
 
 const retired = [...Object.keys(RETIRED_PAGE_REDIRECTS), ...GONE_PAGE_PATHS];
+const isPost = (path) => /^\/blogs?\//.test(path);
+const retiredGuides = retired.filter((path) => !isPost(path));
+const retiredPosts = retired.filter((path) => path.startsWith('/blogs/'));
+// One-segment destinations that are routes in app/, not guides.
+const ROUTES = new Set(['/accommodations', '/events', '/virtual-tour']);
 const live = withoutRetiredArticles(articlesBySlugBatch1);
 const allRedirects = [...legacyRedirects301, ...legacyRedirects, ...intentRedirects];
 
 test('every deleted path was a real guide, and is listed once', () => {
   assert.equal(new Set(retired).size, retired.length);
-  assert.deepEqual(retired.filter((path) => !(path.slice(1) in articlesBySlugBatch1)), []);
+  assert.deepEqual(retiredGuides.filter((path) => !(path.slice(1) in articlesBySlugBatch1)), []);
+});
+
+test('the 22 deleted blog posts leave the post list', () => {
+  assert.equal(retiredPosts.length, 22);
+  const deleted = (path) => isRetiredPage(path.toLowerCase());
+  assert.deepEqual(VILLA_BLOG_POSTS.filter((p) => deleted(`/blogs/${p.slug}`) || deleted(p.href ?? '/')), []);
+});
+
+test('ERP links to deleted pages go to the replacement, or become plain text', () => {
+  assert.equal(
+    withoutRetiredLinks('<p><a class="x" href="https://himalayavillas.com/blogs/murree-bhurban-hotel/">Hotel</a></p>'),
+    '<p><a class="x" href="/hotels-in-bhurban-murree">Hotel</a></p>',
+  );
+  assert.equal(withoutRetiredLinks('See <a href="/blogs/amenities-that-matter">amenities</a>.'), 'See amenities.');
+  const kept = { n: 1, items: ['<a href="/blogs/seasons-in-the-hills">Seasons</a>', '<a href="https://example.com/blogs/murree-bhurban-hotel">x</a>'] };
+  assert.deepEqual(withoutRetiredLinksDeep(kept), kept);
 });
 
 test('deleted guides leave the article list; every other guide stays', () => {
   assert.deepEqual(Object.keys(live).filter(isRetiredPage), []);
   assert.deepEqual(Object.values(live).filter((article) => isRetiredPage(article.slug)).map((a) => a.slug), []);
-  assert.equal(Object.keys(live).length, Object.keys(articlesBySlugBatch1).length - retired.length);
+  assert.equal(Object.keys(live).length, Object.keys(articlesBySlugBatch1).length - retiredGuides.length);
   assert.deepEqual(Object.keys(live).filter((slug) => /^pakistani?-/.test(slug)).sort(), [
     'pakistan-university-alumni-mountain-reunion',
     'pakistan-women-entrepreneurs-retreat',
@@ -65,7 +93,7 @@ test('redirects reach a live page in one hop, and none points at a deleted page'
     assert.equal(sources.has(destination), false, `${source} chains through ${destination}`);
     assert.equal(isRemovedPage(destination), false, destination);
     // Guides must exist; section pages (/accommodations/…, /events/…) are routes.
-    if (destination.lastIndexOf('/') === 0) assert.ok(destination.slice(1) in live, destination);
+    if (destination.lastIndexOf('/') === 0 && !ROUTES.has(destination)) assert.ok(destination.slice(1) in live, destination);
     assert.equal(legacyRedirects301.find((r) => r.source === source)?.statusCode, 301, source);
   }
   for (const path of GONE_PAGE_PATHS) assert.equal(sources.has(path), false, path);

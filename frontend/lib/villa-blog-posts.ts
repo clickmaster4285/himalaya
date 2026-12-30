@@ -10,7 +10,7 @@ export type VillaBlogPost = {
   date: string;
   readMinutes: number;
   coverImage: string;
-  /** Optional direct article URL, e.g. /Why-Villas-are-the-ultimate-luxury-stays-in-Bhurban */
+  /** Optional direct article URL, e.g. /things-to-do-in-murree */
   href?: string;
   /** When set, primary CTA links to this villa detail page */
   relatedVillaSlug?: string;
@@ -28,16 +28,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
   },
 
   {
-    slug: "hotels-in-bhurban-murree-why-bhurban-is-best",
-    title: "Hotels in Bhurban Murree | Why Bhurban Is Best to Stay",
-    headline: "Hotels in Bhurban Murree: Why Bhurban Is a Better Choice for Your Stay",
-    excerpt:
-      "Looking for hotels in Bhurban, Murree? Discover why Bhurban offers quiet, mountain views, and easy access to Murree's attractions. Full guide with tips.",
-    date: "2026-04-21",
-    readMinutes: 12,
-    coverImage: "/assets/gallery-reflection.jpg",
-  },
-  {
     slug: "thing-to-do-bhurban-murree",
     href: "/things-to-do-in-murree",
     title: "Things to Do Near Bhurban Murree — A Complete Activity Guide",
@@ -46,36 +36,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
     date: "2026-04-11",
     readMinutes: 10,
     coverImage: "/assets/blog-bhurban-things-to-do-featured-v2.png",
-  },
-  {
-    slug: "Why-Villas-are-the-ultimate-luxury-stays-in-bhurban",
-    href: "/blogs/why-villas-are-the-ultimate-luxury-stays-in-bhurban",
-    title: "Why Villas Are the Ultimate Luxury Stay in Bhurban & Murree",
-    excerpt:
-      "Discover why private villas in Bhurban Murree deliver unmatched privacy, space, and exclusivity compared to hotels.",
-    date: "2026-04-18",
-    readMinutes: 14,
-    coverImage: "/assets/blog-villas-bhurban-murree-luxury-featured.png",
-  },
-  {
-    slug: "family-apartments-murree-booking-guide",
-    title: "Family Apartments in Murree – Booking Guide - Himalaya villas",
-    headline: "Apartments for Family Stay in Murree",
-    excerpt:
-      "Book family apartments in Murree at Himalaya Villas and Resort, Bhurban. Private, gated villas with kitchen, parking & heating. Book now.",
-    date: "2026-09-11",
-    readMinutes: 9,
-    coverImage: "/assets/blog-family-tour-featured-banner.png",
-  },
-  {
-    slug: "hotels-in-murree-for-events-booking-guide",
-    title: "Hotels in Murree for Events — Booking Guide | Himalaya Villas",
-    headline: "Plan Your Event in Murree: Venue & Booking Guide",
-    excerpt:
-      "Planning a wedding, retreat, or celebration in Murree? Compare venue options, pricing & booking tips at Himalaya Villas and Resort, Bhurban. Book now.",
-    date: "2026-09-11",
-    readMinutes: 10,
-    coverImage: "/assets/gallery-garden.jpg",
   },
   {
     slug: "budget-friendly-trip-to-murree",
@@ -88,26 +48,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
     coverImage: "/assets/murree-valley-view.jpg",
   },
   {
-    slug: "hotel-room-rent-in-murree",
-    title: "Hotel Room Rent in Murree – Prices, Rates & Rooms",
-    headline: "Hotel Room Rent in Murree – Budget Rooms & Best Options",
-    excerpt:
-      "Looking for hotel room rent in Murree? See real prices for rooms, suites & villas near Mall Road, complimentary breakfast included. Book now on WhatsApp.",
-    date: "2026-09-11",
-    readMinutes: 8,
-    coverImage: "/assets/amenities-interior-real.jpg",
-  },
-  {
-    slug: "murree-bhurban-hotel",
-    title: "Hotels in Bhurban Murree - Family Villas & Resorts - Himalaya villas",
-    headline: "Best Hotel in Murree Bhurban: Himalaya Villas and Resort",
-    excerpt:
-      "Looking for a hotel in Murree Bhurban? Himalaya Villas and Resort offers family villas, mountain views, parking & Wi-Fi. Book your stay today.",
-    date: "2026-09-11",
-    readMinutes: 7,
-    coverImage: "/assets/gallery-reflection.jpg",
-  },
-  {
     slug: "resorts-in-murree-for-couples",
     title: "Resorts in Murree for Couples - Himalaya Villas and Resort",
     headline: "Best Resorts in Murree for Couples: A Real Guide to Finding Privacy in the Hills",
@@ -116,26 +56,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
     date: "2026-09-11",
     readMinutes: 9,
     coverImage: "/assets/blog-family-tour-balcony.png",
-  },
-  {
-    slug: "murree-resorts-for-rent",
-    title: "Murree Resorts for Rent: Rates & Booking Guide",
-    headline: "Murree Resorts for Rent — Booking Guide",
-    excerpt:
-      "Looking for Murree resorts for rent? Compare rates, top areas & booking tips. Private villas in Bhurban from PKR 16,000/night. Book today!",
-    date: "2026-09-11",
-    readMinutes: 8,
-    coverImage: "/assets/why-villa-garden.jpg",
-  },
-  {
-    slug: "book-best-hotel-in-murree",
-    title: "Book the Best Hotel in Murree - Himalaya Villas",
-    headline: "Book the Best Hotel in Murree: Why Himalaya Villas and Resort Should Be Your First Choice",
-    excerpt:
-      "Looking for the best hotel in Murree? Himalaya Villas and Resort offers spacious villas, stunning views & family-friendly stays. Book today!",
-    date: "2026-09-11",
-    readMinutes: 8,
-    coverImage: "/assets/murree-hotels.jpeg",
   },
   {
     slug: "bhurban-mountain-escape",
@@ -147,47 +67,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
     coverImage: "/assets/why-villa-view.jpg",
   },
   {
-    slug: "choosing-the-right-villa",
-    title: "Choose the Right Villa in Murree — Himalaya Villas and Resort",
-    headline: "Choosing the Right Villa: Complete Guide",
-    excerpt:
-      "Choosing the right villa for your next getaway? Explore essential tips on location, budget, privacy, amenities, safety, and comfort with Himalaya Villas and Resort.",
-    date: "2026-09-11",
-    readMinutes: 8,
-    coverImage: "/images/blogs/choose-villa-1.jpg",
-  },
-
-{
-  slug: "how-to-book-villa-large-family-murree",
-  title: "How to Book a Large Family Villa in Murree | Himalaya Villas and Resort",
-  headline: "How to Book a Large Family Villa in Murree",
-  excerpt:
-    "Learn how to book a villa for a large family in Murree. Explore room capacity, amenities, budgets, booking tips, and family stays at Himalaya Villas and Resort.",
-  date: "2026-09-11",
-  readMinutes: 10,
-  coverImage: "/images/blogs/family-villa-1.webp",
-},
-{
-  slug: "winter-villa-stay-in-murree",
-  title: "Winter Villa Stay in Murree: Booking Guide",
-  headline: "Winter Villa Stay in Murree: A Complete Booking Guide",
-  excerpt:
-    "Plan a winter villa stay in Murree with tips on snowfall, villa prices, heating, locations, and booking. Explore winter accommodation with Himalaya Villas and Resort.",
-  date: "2026-09-11",
-  readMinutes: 10,
-  coverImage: "/images/blogs/winter-villa-1.webp",
-},
-
-  {
-    slug: "amenities-that-matter",
-    title: "Amenities that matter: what sets a luxury villa apart from a hotel",
-    excerpt:
-      "Private kitchens, terraces, dedicated hosts, and space to breathe — the details guests remember long after checkout.",
-    date: "2026-01-28",
-    readMinutes: 5,
-    coverImage: "/assets/amenities-interior-real.jpg",
-  },
-  {
     slug: "seasons-in-the-hills",
     title: "Seasons in the Hills — Murree-Bhurban | Himalaya Villas",
     headline: "Experience Every Season at Himalaya Villas and Resort",
@@ -197,54 +76,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
     readMinutes: 11,
     coverImage: "/assets/why-villa-garden.jpg",
   },
-  {
-    slug: "private-tours-and-walkthroughs",
-    title: "Private tours & virtual previews before you commit",
-    excerpt:
-      "How we help you see the property — in person or remotely — so your booking decision feels confident and calm.",
-    date: "2026-01-08",
-    readMinutes: 4,
-    coverImage: "/assets/gallery-interior.jpg",
-  },
-  {
-    slug: "extended-stays-and-remote-work",
-    title: "Extended stays & remote work from the mountains",
-    excerpt:
-      "Wi‑Fi, quiet workspaces, and housekeeping — making multi-night villa life as productive as it is restorative.",
-    date: "2025-12-20",
-    readMinutes: 6,
-    coverImage: "/assets/journal-bonfire.jpg",
-  },
-
-
-    {
-  slug: "banquet-hall-in-murree-bhurban",
-  title: "Banquet Hall in Bhurban, Murree – Himalaya Villas",
-  headline: "Best Banquet Hall in Murree-Bhurban for Events",
-  excerpt:
-    "Looking for a banquet hall in Murree-Bhurban? Himalaya Villas and Resort offers scenic indoor & outdoor spaces, catering, and villa stays. Book now",
-  date: "2026-04-24",
-  readMinutes: 14,
-  coverImage: "/assets/banquet-hall-murree.png",
-},
-{
-  slug: "wedding-reception-venues-near-me-bhurban-murree",
-  title: "Wedding Reception Venues Near Murree & Bhurban (2026 Guide)",
-  excerpt:
-    "Find the best wedding reception venues near Murree and Bhurban — luxury setups, mountain views, and premium event spaces for unforgettable celebrations.",
-  date: "2026-04-24",
-  readMinutes: 11,
-  coverImage: "/assets/wedding-reception-murree.png",
-},
-{
-  slug: "himalaya-villas-function-hall-bhurban-murree",
-  title: "Himalaya Villas and Resort Function Hall in Bhurban Murree",
-  excerpt:
-    "A premium event space at Himalaya Villas and Resort Bhurban — ideal for weddings, corporate events, private gatherings, and luxury mountain celebrations.",
-  date: "2026-04-24",
-  readMinutes: 10,
-  coverImage: "/assets/himalaya-villas-function-hall.png",
-},
 {
   slug: "himalaya-banquet-hall-bhurban-murree",
   title: "Himalaya Banquet Hall Bhurban Murree: Luxury Event Venue",
@@ -254,53 +85,4 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
   readMinutes: 9,
   coverImage: "/assets/himalaya-banquet.png",
 },
-{
-  slug: "events-venue-himalaya-villas-murree-bhurban",
-  title: "Events Venue at Himalaya Villas and Resort Murree & Bhurban",
-  excerpt:
-    "Premium event venue at Himalaya Villas and Resort offering wedding, corporate, and private event hosting in the heart of Bhurban Murree.",
-  date: "2026-04-24",
-  readMinutes: 10,
-  coverImage: "/assets/himalaya-event.png",
-},
-{
-  slug: "why-people-choose-himalaya-villas-resorts-in-murree",
-  title: "Why People Choose Himalaya Villas and Resort in Murree",
-  excerpt:
-    "Book private luxury villas at Himalaya Villas and Resort, Bhurban, Murree. Pine forest views, family-friendly stays & wedding venues. Reserve your escape today!",
-  date: "2026-04-25",
-  readMinutes: 14,
-  coverImage: "/assets/why-villa-private.jpg",
-},
-{
-  slug: "villas-in-murree-pakistan-booking-guide",
-  title: "Villas in Murree, Pakistan — Complete Booking Guide (2026)",
-  excerpt:
-    "Looking for villas in Murree, Pakistan? Get real pricing, seasonal tips & a step-by-step booking guide for private mountain villas in Bhurban.",
-  date: "2026-04-26",
-  readMinutes: 18,
-  coverImage: "/assets/blog-villas-bhurban-murree-luxury-featured.png",
-},
-{
-  slug: "how-much-does-villa-cost-in-murree",
-  title: "How Much Does a Villa Cost in Murree | Himalaya Villas and Resort",
-  headline: "How Much Does a Villa Cost in Murree?",
-  excerpt:
-    "Discover how much a villa costs in Murree at Himalaya Villas and Resort. Explore nightly rates, seasonal factors, group budgets, and tips before booking.",
-  date: "2026-10-30",
-  readMinutes: 12,
-  coverImage: "/images/blogs/villa-cost-in-murree-1.webp",
-},
-
-{
-  slug: "best-hotel-in-nathiagali-booking-guide",
-  title: "Best Hotel in Nathiagali - Himalaya Villas Booking Guide | Himalaya Villas and Resort",
-  headline: "Where to Stay in Nathiagali: Complete Guide",
-  excerpt:
-    "Looking for the best hotel in Nathiagali? Explore booking tips, room selection, seasonal advice and must-check amenities with Himalaya Villas and Resort.",
-  date: "2026-10-30",
-  readMinutes: 15,
-  coverImage: "/images/blogs/best-hotels-in-nathia-gali-1.webp",
-},
-
 ];

@@ -6,18 +6,19 @@
 import { VILLA_PAGES_BASE, VILLA_PATH_OVERRIDES } from "../villa-paths";
 import { RETIRED_PAGE_REDIRECTS } from "./retired-pages";
 
-export const WHY_VILLAS_POST = "/blogs/why-villas-are-the-ultimate-luxury-stays-in-bhurban";
+/** Replaces the deleted "Why villas are the ultimate luxury stays" post and its older URLs. */
+const LUXURY_VILLA_GUIDE = "/luxury-private-villa-bhurban-murree";
 
 export const legacyRedirects: { source: string; destination: string; permanent: true }[] = [
-  { source: "/villas-in-bhurban-murree", destination: WHY_VILLAS_POST, permanent: true },
+  { source: "/villas-in-bhurban-murree", destination: LUXURY_VILLA_GUIDE, permanent: true },
   { source: "/book-now", destination: "/accommodations", permanent: true },
   { source: "/journal", destination: "/blogs", permanent: true },
   { source: "/about", destination: "/about-himalaya-villas-bhurban", permanent: true },
   { source: "/services", destination: "/", permanent: true },
   { source: "/gallery", destination: "/our-gallery", permanent: true },
-  // One hop from every old form of this post to its final lowercase URL.
-  { source: "/Why-Villas-are-the-ultimate-luxury-stays-in-Bhurban", destination: WHY_VILLAS_POST, permanent: true },
-  { source: "/why-villas-are-the-ultimate-luxury-stays-in-bhurban", destination: WHY_VILLAS_POST, permanent: true },
+  // One hop from every old form of this deleted post to its replacement.
+  { source: "/Why-Villas-are-the-ultimate-luxury-stays-in-Bhurban", destination: LUXURY_VILLA_GUIDE, permanent: true },
+  { source: "/why-villas-are-the-ultimate-luxury-stays-in-bhurban", destination: LUXURY_VILLA_GUIDE, permanent: true },
   // Old internal links that returned 404.
   { source: "/blogs/hotels-in-bhurban-murree", destination: "/hotels-in-bhurban-murree", permanent: true },
   { source: "/murree-bhurban-ramadan", destination: "/bhurban-cedar-estate-eid-weekend-planning", permanent: true },
@@ -44,7 +45,7 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
   { source: "/corporate-hotels-murree-bhurban", destination: "/events/conferences-seminars", permanent: true },
   { source: "/birthday-party-venue-near-islamabad-mountains", destination: "/events/milestone-birthdays", permanent: true },
   { source: "/eid-at-bhurban-cedar-estate", destination: "/events/eid-gatherings-family-reunions", permanent: true },
-  { source: "/blogs/himalaya-banquet-hall-bhurban-murree", destination: "/blogs/banquet-hall-in-murree-bhurban", permanent: true },
+  { source: "/blogs/himalaya-banquet-hall-bhurban-murree", destination: "/events", permanent: true },
 ];
 
 /** 301 (not 308) for these two hub duplicates, as the register asked. */
@@ -95,12 +96,17 @@ export const legacyRedirects301: {
   { source: "/pakistan-school-leadership-retreat", destination: "/events", statusCode: 301 },
   { source: "/pakistan-private-schools-mountain-retreat", destination: "/events", statusCode: 301 },
   { source: "/environmental-education-bhurban-field-trip", destination: "/events", statusCode: 301 },
-  // Deleted guides that have a live equivalent (retired-pages.ts); the others answer 410 in proxy.ts.
-  ...Object.entries(RETIRED_PAGE_REDIRECTS).map(([source, destination]) => ({
-    source,
-    destination,
-    statusCode: 301 as const,
-  })),
+  // Old root-level URL of the deleted /blogs/book-best-hotel-in-murree post.
+  { source: "/book-best-hotel-in-murree", destination: "/accommodations", statusCode: 301 },
+  // Deleted guides and posts that have a live equivalent (retired-pages.ts); the others answer 410
+  // in proxy.ts. Posts are also redirected from /blog/…, which would otherwise hop through /blogs/….
+  ...Object.entries(RETIRED_PAGE_REDIRECTS).flatMap(([source, destination]) =>
+    [source, ...(source.startsWith("/blogs/") ? [source.replace("/blogs/", "/blog/")] : [])].map((from) => ({
+      source: from,
+      destination,
+      statusCode: 301 as const,
+    })),
+  ),
 ];
 
 const REDIRECT_SOURCES = new Set(

@@ -4,6 +4,7 @@
  */
 // Imported by next.config.ts: keep this file free of "@/" imports.
 import { VILLA_PAGES_BASE, VILLA_PATH_OVERRIDES } from "../villa-paths";
+import { RETIRED_PAGE_REDIRECTS } from "./retired-pages";
 
 export const WHY_VILLAS_POST = "/blogs/why-villas-are-the-ultimate-luxury-stays-in-bhurban";
 
@@ -94,6 +95,12 @@ export const legacyRedirects301: {
   { source: "/pakistan-school-leadership-retreat", destination: "/events", statusCode: 301 },
   { source: "/pakistan-private-schools-mountain-retreat", destination: "/events", statusCode: 301 },
   { source: "/environmental-education-bhurban-field-trip", destination: "/events", statusCode: 301 },
+  // Deleted guides that have a live equivalent (retired-pages.ts); the others answer 410 in proxy.ts.
+  ...Object.entries(RETIRED_PAGE_REDIRECTS).map(([source, destination]) => ({
+    source,
+    destination,
+    statusCode: 301 as const,
+  })),
 ];
 
 const REDIRECT_SOURCES = new Set(

@@ -2,6 +2,7 @@
 
 import type { Article } from "@/content/types";
 import { CONTENT_REVIEW } from "@/lib/seo/intent-canonicals";
+import { withoutRetiredArticles } from "@/lib/seo/retired-pages";
 
 import { articlesBySlugBatch1 } from "./articles-batch1";
 
@@ -9,7 +10,6 @@ const REVIEWED_SLUGS = new Set([
   "things-to-do-in-murree",
   "murree-bhurban-itinerary",
   "bhurban-murree-all-distances",
-  "pc-hotel-bhurban-alternative",
   "patriata-chairlift-bhurban",
 ]);
 
@@ -62,7 +62,8 @@ function publishArticle(article: Article): Article {
 }
 
 export const articlesBySlug: Record<string, Article> = Object.fromEntries(
-  Object.entries(articlesBySlugBatch1).map(([slug, article]) => [slug, publishArticle(article)]),
+  // Deleted guides (lib/seo/retired-pages.ts) and links to them never leave this module.
+  Object.entries(withoutRetiredArticles(articlesBySlugBatch1)).map(([slug, article]) => [slug, publishArticle(article)]),
 );
 
 // helper for Next.js static generation

@@ -7996,7 +7996,7 @@ export const article70: Article = {
       type: "section",
       heading: "Last-Minute Snowfall Bookings — A Special Case",
       paragraphs: [
-        "January snowfall is the scenario where 'last minute' has a specific dynamic: snowfall itself can't be predicted more than 48-72 hours out, so by definition, anyone wanting to book 'because it just snowed' is making a last-minute decision. The realistic outcome: if the snowfall is significant and gets shared widely on social media, availability for that weekend may already be gone by the time the decision is made. The alternative strategies are covered in detail at /murree-snowfall-season — primarily, booking a weekend in advance during snowfall season regardless of whether snow has fallen yet.",
+        "January snowfall is the scenario where 'last minute' has a specific dynamic: snowfall itself can't be predicted more than 48-72 hours out, so by definition, anyone wanting to book 'because it just snowed' is making a last-minute decision. The realistic outcome: if the snowfall is significant and gets shared widely on social media, availability for that weekend may already be gone by the time the decision is made. The alternative strategies are covered in detail at /murree-bhurban-snowfall-guide — primarily, booking a weekend in advance during snowfall season regardless of whether snow has fallen yet.",
       ],
       image: {
         src: article70View,

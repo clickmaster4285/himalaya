@@ -307,6 +307,8 @@ export const GONE_PAGE_PATHS: ReadonlySet<string> = new Set([
   "/bhurban-vs-swat-valley",
   "/birdwatching-bhurban-murree",
   "/birthday-escape-couples-islamabad",
+  "/blogs/bhurban-mountain-escape",
+  "/blog/bhurban-mountain-escape",
   "/blogs/seasons-in-the-hills",
   "/blog/seasons-in-the-hills",
   "/booking-villa-bhurban-faq",

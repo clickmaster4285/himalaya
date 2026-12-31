@@ -65,8 +65,8 @@ test('every deleted path was a real guide, and is listed once', () => {
   assert.deepEqual(retiredGuides.filter((path) => !(path.slice(1) in articlesBySlugBatch1)), []);
 });
 
-test('the 23 deleted blog posts leave the post list', () => {
-  assert.equal(retiredPosts.length, 23);
+test('the 24 deleted blog posts leave the post list', () => {
+  assert.equal(retiredPosts.length, 24);
   const deleted = (path) => isRetiredPage(path.toLowerCase());
   assert.deepEqual(VILLA_BLOG_POSTS.filter((p) => deleted(`/blogs/${p.slug}`) || deleted(p.href ?? '/')), []);
 });
@@ -77,7 +77,7 @@ test('ERP links to deleted pages go to the replacement, or become plain text', (
     '<p><a class="x" href="/hotels-in-bhurban-murree">Hotel</a></p>',
   );
   assert.equal(withoutRetiredLinks('See <a href="/blogs/amenities-that-matter">amenities</a>.'), 'See amenities.');
-  const kept = { n: 1, items: ['<a href="/blogs/bhurban-mountain-escape">Escape</a>', '<a href="https://example.com/blogs/murree-bhurban-hotel">x</a>'] };
+  const kept = { n: 1, items: ['<a href="/blogs/what-is-accommodation">Accommodation</a>', '<a href="https://example.com/blogs/murree-bhurban-hotel">x</a>'] };
   assert.deepEqual(withoutRetiredLinksDeep(kept), kept);
 });
 
@@ -113,7 +113,7 @@ test('redirects reach a live page in one hop, and none points at a deleted page'
 
 test('410 check ignores case and a trailing slash, and leaves other pages alone', () => {
   assert.equal(isGonePage('/Viva-Pines-Murree-Guide/'), true);
-  for (const path of ['/Murree-In-June', '/music/reserve-our-concert-venue', '/blogs/seasons-in-the-hills', '/blog/seasons-in-the-hills']) {
+  for (const path of ['/Murree-In-June', '/music/reserve-our-concert-venue', '/blogs/seasons-in-the-hills', '/blog/seasons-in-the-hills', '/blogs/bhurban-mountain-escape', '/blog/bhurban-mountain-escape']) {
     assert.equal(isGonePage(path), true, path);
   }
   for (const path of ['/', '/murree-in-december', '/best-time-to-visit-murree', '/accommodations/villas']) {

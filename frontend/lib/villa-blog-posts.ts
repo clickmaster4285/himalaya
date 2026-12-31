@@ -57,15 +57,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
     readMinutes: 9,
     coverImage: "/assets/blog-family-tour-balcony.png",
   },
-  {
-    slug: "bhurban-mountain-escape",
-    title: "Why Bhurban is Pakistan’s most sought-after mountain escape",
-    excerpt:
-      "Elevation, clean air, and privacy — how our estate pairs alpine calm with five-star hospitality, minutes from Murree.",
-    date: "2026-02-12",
-    readMinutes: 6,
-    coverImage: "/assets/why-villa-view.jpg",
-  },
 {
   slug: "himalaya-banquet-hall-bhurban-murree",
   title: "Himalaya Banquet Hall Bhurban Murree: Luxury Event Venue",

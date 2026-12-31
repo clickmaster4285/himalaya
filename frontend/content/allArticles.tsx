@@ -6,12 +6,7 @@ import { withoutRetiredArticles } from "@/lib/seo/retired-pages";
 
 import { articlesBySlugBatch1 } from "./articles-batch1";
 
-const REVIEWED_SLUGS = new Set([
-  "things-to-do-in-murree",
-  "murree-bhurban-itinerary",
-  "bhurban-murree-all-distances",
-  "patriata-chairlift-bhurban",
-]);
+const REVIEWED_SLUGS = new Set(["things-to-do-in-murree"]);
 
 function stripGuideYear(value: string): string {
   return value

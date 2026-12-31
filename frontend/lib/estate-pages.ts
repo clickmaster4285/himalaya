@@ -12,16 +12,12 @@ export const ESTATE_PAGE_GROUPS: { title: string; links: { href: string; label: 
       { href: "/weddings/walima-and-wedding-dinner", label: "Walima and wedding dinner" },
       { href: "/weddings/engagement-ceremonies", label: "Engagement ceremonies" },
       { href: "/weddings/dholki-and-bridal-shower", label: "Dholki and bridal shower" },
-      { href: "/wedding-venue-near-islamabad", label: "Wedding venue near Islamabad" },
     ],
   },
   {
     title: "Company events",
     links: [
       { href: "/events/corporate-retreat-packages", label: "Corporate retreats" },
-      { href: "/corporate/plan-your-next-corporate-retreat", label: "Plan a corporate retreat" },
-      { href: "/corporate/build-stronger-teams-together", label: "Team building" },
-      { href: "/corporate/professional-conference-venue", label: "Conference venue" },
       { href: "/events/conferences-seminars", label: "Corporate stays in Murree and Bhurban" },
     ],
   },
@@ -34,11 +30,10 @@ export const ESTATE_PAGE_GROUPS: { title: string; links: { href: string; label: 
   {
     title: "Music and culture",
     links: [
-      { href: "/music/reserve-our-live-music-venue", label: "Live music evenings" },
-      { href: "/music/reserve-our-concert-venue", label: "Private concerts" },
-      { href: "/music/reserve-our-sufi-qawwali-venue", label: "Sufi qawwali nights" },
-      { href: "/music/reserve-our-cultural-venue", label: "Cultural shows" },
-      { href: "/music/reserve-our-dj-party-venue", label: "DJ nights" },
+      { href: "/events/private-musical-concerts", label: "Private concerts" },
+      { href: "/events/sufi-qawwali-evenings", label: "Sufi qawwali nights" },
+      { href: "/events/cultural-shows-acts", label: "Cultural shows" },
+      { href: "/events/dj-nights-music-parties", label: "DJ nights" },
     ],
   },
   {
@@ -53,13 +48,10 @@ export const ESTATE_PAGE_GROUPS: { title: string; links: { href: string; label: 
     ],
   },
   {
-    title: "Stays and rates",
+    title: "Stays and seasons",
     links: [
-      { href: "/holiday-homes-murree", label: "Holiday homes in Murree" },
-      { href: "/himalaya-villas-bhurban-murree-rest-house", label: "Bhurban rest house" },
-      { href: "/murree-hotel-packages", label: "Murree hotel packages" },
+      { href: "/accommodations", label: "Accommodation at the estate" },
       { href: "/snowfall-in-murree", label: "Snowfall in Murree" },
-      { href: "/luxury-travel-pakistan-murree-hills", label: "Luxury travel in the Murree Hills" },
     ],
   },
 ];

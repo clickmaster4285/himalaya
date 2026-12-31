@@ -9,7 +9,7 @@ import "server-only";
 import type { Metadata } from "next";
 import { unstable_cache } from "next/cache";
 import { createPageMetadata } from "@/lib/seo/build-metadata";
-import { withoutRetiredLinksDeep } from "@/lib/seo/retired-pages";
+import { isRetiredPage, withoutRetiredLinksDeep } from "@/lib/seo/retired-pages";
 import { getSiteOrigin } from "@/lib/seo/site-config";
 
 import { CMS_API_URL, CMS_SITE_DOMAIN, cmsBaseUrl } from "@/lib/erp-config";
@@ -106,7 +106,8 @@ export type CmsBlogCard = {
  * so an ERP outage never crashes the site (or a build).
  */
 export async function getCmsPage(slug: string): Promise<CmsPage | null> {
-  if (!isCmsSlug(slug)) return null;
+  // Paths deleted in code never render again, even if the ERP publishes a page there.
+  if (!isCmsSlug(slug) || isRetiredPage(slug)) return null;
   if (!CMS_API_URL) {
     console.error("[cms] CMS_API_URL is not set");
     return null;
@@ -117,8 +118,10 @@ export async function getCmsPage(slug: string): Promise<CmsPage | null> {
     // and drops deleted pages from the ERP-attached post cards.
     const [page, deleted] = await Promise.all([fetchCmsPageCached(slug), getDeletedPathsForRender()]);
     if (!page || deleted.has(normalizeEditPath(slug))) return null;
-    if (!deleted.size) return page;
-    const live = (url: unknown) => !deleted.has(pathOfSiteUrl(typeof url === "string" ? url : "") ?? "");
+    const live = (url: unknown) => {
+      const path = pathOfSiteUrl(typeof url === "string" ? url : "");
+      return path === null || !(deleted.has(path) || isRetiredPage(path));
+    };
     return {
       ...page,
       posts: page.posts.filter((post) => live(post.url)),

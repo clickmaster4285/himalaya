@@ -56,9 +56,14 @@ export default function BlogsPageClient({
     ? VILLA_BLOG_POSTS.filter((post) => !deleted.has(`/blogs/${post.slug.toLowerCase()}`))
     : VILLA_BLOG_POSTS;
   // The curated featured post stays first; ERP posts come right after it, newest first.
-  const [featured, ...others] = posts;
+  // With no curated post left, the newest ERP post is featured.
+  const [curated, ...others] = posts;
+  const featured = curated ?? erpPosts[0];
   const erpHrefs = new Set(erpPosts.map((p) => p.href));
-  const rest = [...erpPosts, ...others.filter((p) => !erpHrefs.has(getPostHref(p)))];
+  const rest = [
+    ...(curated ? erpPosts : erpPosts.slice(1)),
+    ...others.filter((p) => !erpHrefs.has(getPostHref(p))),
+  ];
 
   return (
     <>

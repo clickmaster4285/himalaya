@@ -7,7 +7,7 @@ import { VILLA_PAGES_BASE, VILLA_PATH_OVERRIDES } from "../villa-paths";
 import { RETIRED_PAGE_REDIRECTS } from "./retired-pages";
 
 /** Replaces the deleted "Why villas are the ultimate luxury stays" post and its older URLs. */
-const LUXURY_VILLA_GUIDE = "/luxury-private-villa-bhurban-murree";
+const LUXURY_VILLA_GUIDE = VILLA_PAGES_BASE;
 
 export const legacyRedirects: { source: string; destination: string; permanent: true }[] = [
   { source: "/villas-in-bhurban-murree", destination: LUXURY_VILLA_GUIDE, permanent: true },
@@ -21,7 +21,7 @@ export const legacyRedirects: { source: string; destination: string; permanent: 
   { source: "/why-villas-are-the-ultimate-luxury-stays-in-bhurban", destination: LUXURY_VILLA_GUIDE, permanent: true },
   // Old internal links that returned 404.
   { source: "/blogs/hotels-in-bhurban-murree", destination: "/hotels-in-bhurban-murree", permanent: true },
-  { source: "/murree-bhurban-ramadan", destination: "/bhurban-cedar-estate-eid-weekend-planning", permanent: true },
+  { source: "/murree-bhurban-ramadan", destination: "/murree-eid-holiday-guide", permanent: true },
   // The ERP page /blogs/hotel-vs-resort links here three times; the post lives under /blogs.
   { source: "/what-is-a-resort", destination: "/blogs/what-is-a-resort", permanent: true },
   // Event types merged into the offering they belong to (HIM-CONTENT-0004).

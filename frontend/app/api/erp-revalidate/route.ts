@@ -8,20 +8,13 @@ import { timingSafeEqual } from "node:crypto";
 import { revalidatePath, revalidateTag } from "next/cache";
 import { NextResponse, type NextRequest } from "next/server";
 import { CMS_CACHE_TAG } from "@/lib/cms";
+import { SITEMAP_FILES } from "@/lib/seo/sitemap-xml";
 import { EDITS_CACHE_TAG, EDIT_PATH_REGEX } from "@/lib/erp-edits";
 import { normalizeEditPath } from "@/lib/erp-edits-shared";
 import { DELETED_PAGES_CACHE_TAG, clearDeletedPathsCache } from "@/lib/erp-deleted-pages";
 
 export const dynamic = "force-dynamic";
-const SITEMAPS = [
-  "/sitemap_index.xml",
-  "/sitemap_pages.xml",
-  "/sitemap_villas.xml",
-  "/sitemap_blogs.xml",
-  "/sitemap_blog.xml",
-  "/sitemap_events.xml",
-  "/sitemap_book.xml",
-];
+const SITEMAPS = ["/sitemap_index.xml", ...SITEMAP_FILES];
 const noStore = { "Cache-Control": "no-store" };
 
 function authorized(request: NextRequest): boolean {

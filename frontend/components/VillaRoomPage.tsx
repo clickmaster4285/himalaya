@@ -13,6 +13,7 @@ import { RelatedGuides } from "@/components/seo/RelatedGuides";
 import { featuredGuides, guideHubPath } from "@/lib/guides";
 import type { Room } from "@/content/villas/villa-content";
 import { withEditedPageSeo } from "@/lib/erp-edits";
+import { getStayImageOverrides } from "@/lib/stay-page-erp-images";
 import { villaPath } from "@/lib/villa-paths";
 
 function villaDocumentTitle(room: Room): string {
@@ -41,8 +42,10 @@ export async function villaRoomMetadata(room: Room): Promise<Metadata> {
   );
 }
 
-export default function VillaRoomPage({ room }: { room: Room }) {
+export default async function VillaRoomPage({ room }: { room: Room }) {
   const usedInline = getUsedSectionImages(room);
+  // Alt texts and image files edited in the ERP, so the HTML already has them.
+  const erpImages = await getStayImageOverrides(villaPath(room.slug), room.images.length);
 
   return (
     <div className="min-h-screen bg-white">
@@ -52,6 +55,8 @@ export default function VillaRoomPage({ room }: { room: Room }) {
       <StayBookingPreview
         key={room.slug}
         room={room}
+        erpMainImage={erpImages?.main}
+        erpThumbnails={erpImages?.thumbnails}
         extraContent={
           <>
             {/* Room SEO sections + FAQs (with FAQ schema) */}
@@ -66,6 +71,7 @@ export default function VillaRoomPage({ room }: { room: Room }) {
               roomName={room.name}
               exclude={usedInline}
               heading="More Views"
+              erpImages={erpImages?.gallery}
             />
             <VillaAmenitiesSection amenities={room.amenities} imageByAmenity={amenityImages} />
             <VirtualExperienceSection />

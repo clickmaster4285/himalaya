@@ -1,11 +1,8 @@
-// app/sitemap_blog.xml/route.ts
-// Legacy address. It used to serve a copy of /sitemap_blogs.xml (not in the
-// sitemap index), which put every blog page in two sitemaps. It now redirects
-// permanently, so any crawler or Search Console entry that still uses it
-// lands on the one blog sitemap.
-import { NextResponse } from "next/server";
-import { getSiteOrigin } from "@/lib/seo/site-config";
+// Legacy address from before the sitemap was split into pages, collections,
+// products and posts. It redirects permanently, so a crawler or Search Console
+// entry that still uses it lands on the sitemap that now lists these URLs.
+import { legacySitemapRedirect } from "@/lib/seo/sitemap-xml";
 
 export function GET() {
-  return NextResponse.redirect(`${getSiteOrigin()}/sitemap_blogs.xml`, 308);
+  return legacySitemapRedirect("/sitemap_blog.xml");
 }

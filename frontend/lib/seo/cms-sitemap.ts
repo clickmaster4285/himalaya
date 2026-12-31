@@ -1,11 +1,9 @@
 // lib/seo/cms-sitemap.ts
 // Pages created in the ERP (Page Creation, GET /public/:domain/pages) go into
 // the sitemap that matches them, the same way code-owned pages are split:
-//   /blogs/… or pageType "blog"     → sitemap_blogs.xml (sitemap_blog.xml redirects there)
-//   /events/… or pageType "event"   → sitemap_events.xml
-//   /villas/… or pageType "villa"   → sitemap_villas.xml
-//   /book/…                         → sitemap_book.xml
-//   anything else                   → sitemap_pages.xml
+//   /blogs/… or pageType "blog"       → sitemap_posts.xml
+//   /villas/… or pageType "villa"     → sitemap_products.xml
+//   /events/…, /book/…, anything else → sitemap_pages.xml
 // The URL section wins over pageType, so a page sits in the sitemap of the
 // section it is served under. noindex, deleted (Page Delete Requests) and
 // redirected paths are left out. /api/erp-revalidate refreshes every sitemap

@@ -6,7 +6,9 @@ import VillaRoomPage, { villaRoomMetadata } from "@/components/VillaRoomPage";
 import { APARTMENT_PAGE_ROOM_SLUGS } from "@/lib/villa-paths";
 
 export const revalidate = 300;
-export const dynamicParams = false;
+// No `dynamicParams = false`: with it, the first request after /api/erp-revalidate
+// (every ERP publish) answered 404 for a minute instead of re-rendering the page.
+// Unknown segments still get a 404 from notFound() below.
 
 const roomFor = (apartment: string) => {
   const slug = APARTMENT_PAGE_ROOM_SLUGS[apartment];

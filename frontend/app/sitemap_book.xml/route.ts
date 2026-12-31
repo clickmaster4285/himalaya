@@ -1,45 +1,8 @@
-import { getSiteOrigin } from "@/lib/seo/site-config";
-import { getCmsSitemapEntries } from "@/lib/seo/cms-sitemap";
-import { withoutDeletedPaths } from "@/lib/erp-deleted-pages-server";
+// Legacy address from before the sitemap was split into pages, collections,
+// products and posts. It redirects permanently, so a crawler or Search Console
+// entry that still uses it lands on the sitemap that now lists these URLs.
+import { legacySitemapRedirect } from "@/lib/seo/sitemap-xml";
 
-const DEFAULT_LASTMOD = "2026-12-09";
-
-export const revalidate = 300;
-
-// All static book routes from your folder structure
-const bookRoutes = [
-  { path: "/book-your-stay", priority: 0.95, changeFrequency: "weekly" as const },
-];
-
-export async function GET() {
-  const origin = getSiteOrigin();
-
-  // ERP Page Delete Requests: deleted paths leave the sitemap.
-  const deletedFiltered = await withoutDeletedPaths(bookRoutes, (route) => route.path);
-  // Book pages created in the ERP (/book/…).
-  const cmsEntries = await getCmsSitemapEntries("book", bookRoutes.map((route) => route.path));
-  const routes = [
-    ...deletedFiltered,
-    ...cmsEntries.map((page) => ({ path: page.path, priority: 0.8, changeFrequency: "weekly" as const, lastmod: page.lastmod })),
-  ];
-  const entries = routes.map((route) => {
-    return `  <url>
-    <loc>${origin}${route.path}</loc>
-    <lastmod>${("lastmod" in route && route.lastmod) || DEFAULT_LASTMOD}</lastmod>
-    <changefreq>${route.changeFrequency}</changefreq>
-    <priority>${route.priority}</priority>
-  </url>`;
-  });
-
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${entries.join("\n")}
-</urlset>`;
-
-  return new Response(xml, {
-    headers: {
-      "Content-Type": "application/xml; charset=utf-8",
-      "Cache-Control": "public, s-maxage=300, stale-while-revalidate=86400",
-    },
-  });
+export function GET() {
+  return legacySitemapRedirect("/sitemap_book.xml");
 }

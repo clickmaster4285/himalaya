@@ -57,20 +57,16 @@ export const INTENT_FAMILIES: IntentFamily[] = [
       "/thing-to-do-bhurban-murree",
       "/thing-to-do-bhurban-murree2",
       "/blogs/budget-friendly-trip-to-murree",
+      "/patriata-chairlift-bhurban-guide",
     ],
   },
   {
-    id: "itineraries",
-    canonical: "/murree-bhurban-itinerary",
+    // The planning guide covers both the itinerary and the drive to Bhurban.
+    id: "trip-planning",
+    canonical: "/murree-trip-planning-guide",
     sources: [
       "/3-day-murree-itinerary-bhurban",
       "/2-day-murree-itinerary",
-    ],
-  },
-  {
-    id: "distances",
-    canonical: "/bhurban-murree-all-distances",
-    sources: [
       "/how-far-is-bhurban-from-islamabad",
       "/bhurban-distance-from-major-cities",
       "/islamabad-to-murree-guide",
@@ -89,7 +85,7 @@ export const INTENT_FAMILIES: IntentFamily[] = [
   },
   {
     id: "audience-couples",
-    canonical: "/bhurban-cedar-estate-for-couples",
+    canonical: "/events/luxury-honeymoon-packages",
     sources: [
       "/murree-for-couples",
       "/blogs/resorts-in-murree-for-couples",
@@ -103,13 +99,8 @@ export const INTENT_FAMILIES: IntentFamily[] = [
   },
   {
     id: "pc-bhurban-rates",
-    canonical: "/pc-bhurban-rates-comparison",
+    canonical: "/hotels-in-bhurban-murree",
     sources: ["/pc-bhurban-room-rates-2026"],
-  },
-  {
-    id: "patriata-chairlift",
-    canonical: "/patriata-chairlift-bhurban",
-    sources: ["/patriata-chairlift-bhurban-guide"],
   },
 ];
 

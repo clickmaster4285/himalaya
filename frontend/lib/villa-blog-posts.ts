@@ -66,16 +66,6 @@ export const VILLA_BLOG_POSTS: VillaBlogPost[] = [
     readMinutes: 6,
     coverImage: "/assets/why-villa-view.jpg",
   },
-  {
-    slug: "seasons-in-the-hills",
-    title: "Seasons in the Hills — Murree-Bhurban | Himalaya Villas",
-    headline: "Experience Every Season at Himalaya Villas and Resort",
-    excerpt:
-      "Planning to Murree-Bhurban? See what each season offers, from monsoon greenery to winter snow, and find your ideal stay at Himalaya Villas and Resort.",
-    date: "2026-01-18",
-    readMinutes: 11,
-    coverImage: "/assets/why-villa-garden.jpg",
-  },
 {
   slug: "himalaya-banquet-hall-bhurban-murree",
   title: "Himalaya Banquet Hall Bhurban Murree: Luxury Event Venue",

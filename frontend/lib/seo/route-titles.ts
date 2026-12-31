@@ -58,10 +58,6 @@ const PAGE_SEO: Record<string, { title: string; description: string; noindex?: b
     title: "Corporate Retreats at Himalaya Villas Bhurban",
     description: "A private offsite for one company at Himalaya Villas, Bhurban.",
   },
-  "/himalaya-villas-bhurban-murree-rest-house": {
-    title: "Bhurban Rest House | Himalaya Villas",
-    description: "The Himalaya Villas estate in Bhurban, Murree.",
-  },
   "/premium-page": {
     title: "Premium Stay at Himalaya Villas Bhurban",
     description: "A private stay at Himalaya Villas, Bhurban.",

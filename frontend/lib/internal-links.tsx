@@ -19,18 +19,12 @@ export type InternalLink = {
 export const INTERNAL_LINKS: InternalLink[] = [
   { text: "Explore Accommodation in Murree", href: "https://himalayavillas.com/accommodations", slugs: ["what-is-accommodation"] },
   { text: "check availability at Himalaya Villas and Resort", href: "https://himalayavillas.com/contact" },
-  { text: "Islamabad to Bhurban transport guide", href: "https://himalayavillas.com/islamabad-to-bhurban-guide" },
   { text: "best villas in Murree", href: "https://himalayavillas.com/accommodations/villas" },
   { text: "Private Villas in Murree", href: "https://himalayavillas.com/accommodations/villas" },
   { text: "Himalaya Villas and Resort", href: "https://himalayavillas.com/accommodations/villas" },
   { text: "villas in Murree", href: "https://himalayavillas.com/accommodations/villas" },
   { text: "hotels in Murree", href: "https://himalayavillas.com/" },
-  { text: "Murree's Mall Road", href: "https://himalayavillas.com/bhurban-vs-murree-mall-road", excludeSlugs: ["bhurban-vs-murree-mall-road"] },
-  { text: "Kashmir Point", href: "https://himalayavillas.com/kashmir-point-murree-guide" },
-  { text: "PC Hotel Bhurban", href: "https://himalayavillas.com/bhurban-private-estate-vs-pc-hotel", excludeSlugs: ["bhurban-private-estate-vs-pc-hotel"] },
-  { text: "Rates in Murree", href: "https://himalayavillas.com/pc-bhurban-rates-comparison" },
   { text: "wedding venue", href: "https://himalayavillas.com/wedding-venues-bhurban-murree" },
-  { text: "summer trip", href: "https://himalayavillas.com/murree-in-summer" },
   { text: "snowfall", href: "https://himalayavillas.com/murree-bhurban-snowfall-guide", excludeSlugs: ["murree-bhurban-snowfall-guide"] },
   { text: "experience", href: "https://himalayavillas.com/experience" },
   { text: "villas", href: "https://himalayavillas.com/accommodations/villas" },
@@ -60,7 +54,7 @@ export const INTERNAL_LINKS: InternalLink[] = [
 },
 {
   text: "guide to seasons in the hills",
-  href: "https://himalayavillas.com/blogs/seasons-in-the-hills",
+  href: "https://himalayavillas.com/best-time-to-visit-murree",
 },
 {
   text: "Contact Himalaya Villas and Resort",
@@ -76,8 +70,7 @@ export const INTERNAL_LINKS: InternalLink[] = [
 },
 {
   text: "Murree villa booking guide",
-  href: "https://himalayavillas.com/booking-villa-bhurban-faq",
-  excludeSlugs: ["booking-villa-bhurban-faq"],
+  href: "https://himalayavillas.com/accommodations/villas",
 },
 {
   text: "review the property's current accommodation details",
@@ -110,7 +103,7 @@ export const INTERNAL_LINKS: InternalLink[] = [
 
 {
   text: "luxury private villas in Bhurban",
-  href: "https://himalayavillas.com/luxury-private-villa-bhurban-murree",
+  href: "https://himalayavillas.com/accommodations/villas",
 },
 {
   text: "Explore the property's current accommodation options",

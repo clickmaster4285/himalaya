@@ -33,7 +33,11 @@ import {
 import { sanitizeErpHtml } from '@/components/cms/erp-html';
 
 const CACHE_TTL_MS = 60_000;
-const MAX_HIDE_MS = 1500;
+// Fail-safe only: the page is normally revealed, already edited, right after
+// hydration. Same limit as the erp-hide animation in ErpAntiFlicker.tsx.
+const MAX_HIDE_MS = 4000;
+// How long after the first apply edits whose target was not in the DOM yet are
+// still applied when it appears.
 const MAX_WAIT_FOR_DOM_MS = 1500;
 const API = '/api/erp-edits';
 // An open page re-checks for newly published edits when its tab gets focus
@@ -51,10 +55,16 @@ type Cached<T> = { at: number; promise: Promise<T>; value?: T };
 
 let pathsCache: Cached<Set<string>> | null = null;
 const editsCache = new Map<string, Cached<ErpEdit[]>>();
+// The last list that loaded. Only used on a navigation to decide, before
+// paint, whether to hide the page and ask for its edits straight away; the
+// list itself is still asked again on every navigation.
+let knownPaths: Set<string> | null = null;
 
-// No result is kept: a request is only shared while it is still loading (the
+// No result is reused: a request is only shared while it is still loading (the
 // list starts loading when the bundle runs and the first route reuses it).
 // Every navigation after that asks again, so ERP publishes show immediately.
+// These requests are answered from the server cache (fast; cleared on every
+// ERP publish); `uncached` asks the ERP itself (background re-checks).
 const fresh = <T,>(c: Cached<T> | null | undefined): c is Cached<T> =>
   !!c && c.value === undefined && Date.now() - c.at < CACHE_TTL_MS;
 
@@ -69,7 +79,10 @@ function editedPaths(): Cached<Set<string>> {
   const entry: Cached<Set<string>> = {
     at: Date.now(),
     promise: getJson(API)
-      .then((json) => new Set((Array.isArray(json.paths) ? json.paths : []).filter((p): p is string => typeof p === 'string')))
+      .then((json) => {
+        knownPaths = new Set((Array.isArray(json.paths) ? json.paths : []).filter((p): p is string => typeof p === 'string'));
+        return knownPaths;
+      })
       .catch((error) => {
         warn('could not load edited pages list', error);
         return new Set<string>();
@@ -80,17 +93,18 @@ function editedPaths(): Cached<Set<string>> {
   return entry;
 }
 
-function pageEdits(path: string): Promise<ErpEdit[]> {
-  const cached = editsCache.get(path);
+function pageEdits(path: string, uncached = false): Promise<ErpEdit[]> {
+  const url = `${API}?path=${encodeURIComponent(path)}${uncached ? '&fresh=1' : ''}`;
+  const cached = editsCache.get(url);
   if (fresh(cached)) return cached.promise;
-  const promise = getJson(`${API}?path=${encodeURIComponent(path)}`).then((json) => {
+  const promise = getJson(url).then((json) => {
     // ERP unreachable: an error, not "no edits", so nothing already applied is reverted.
     if (json.ok === false) throw new Error('ERP unreachable');
     return Array.isArray(json.edits) ? (json.edits as ErpEdit[]) : [];
   });
   const entry: Cached<ErpEdit[]> = { at: Date.now(), promise };
-  promise.then((value) => (entry.value = value)).catch(() => editsCache.delete(path));
-  editsCache.set(path, entry);
+  promise.then((value) => (entry.value = value)).catch(() => editsCache.delete(url));
+  editsCache.set(url, entry);
   return promise;
 }
 
@@ -159,36 +173,49 @@ function resolveAll(edits: ErpEdit[]): { resolved: Resolved[]; missing: number }
   return { resolved, missing };
 }
 
-/**
- * Waits (briefly) until the route's content is in the DOM: resolves as soon as
- * every selector matches, or with whatever matched at the deadline.
- */
-function waitForTargets(edits: ErpEdit[], isCancelled: () => boolean): Promise<Resolved[]> {
-  return new Promise((resolve) => {
-    let result = resolveAll(edits);
-    if (result.missing === 0) return resolve(result.resolved);
+/** A mutation that put new page content (not one of our own copies) in the DOM. */
+const addsContent = (record: MutationRecord) =>
+  Array.from(record.addedNodes).some(
+    (node) => node instanceof Element && !NOT_CONTENT.test(node.tagName) && !node.closest('[data-erp-clone]'),
+  );
 
-    let frame = 0;
-    const finish = () => {
-      observer.disconnect();
-      clearTimeout(timer);
-      cancelAnimationFrame(frame);
-      resolve(isCancelled() ? [] : result.resolved);
-    };
-    const observer = new MutationObserver(() => {
-      if (frame) return;
-      frame = requestAnimationFrame(() => {
-        frame = 0;
-        result = resolveAll(edits);
-        if (result.missing === 0 || isCancelled()) finish();
-      });
+/**
+ * Some targets were not in the DOM when the edits were applied (content that
+ * renders late). The edits that resolved are already on the page; this keeps
+ * watching, and when new content appears applies everything again through the
+ * same session: revert, resolve against the original DOM (selectors are only
+ * valid there: moves and added sections shift positions), apply, all in one
+ * task before the next paint. Stops once nothing is missing, at the deadline,
+ * or when the returned function is called.
+ */
+function watchMissing(edits: ErpEdit[], session: EditSession, missing: number): () => void {
+  let frame = 0;
+  let stopped = false;
+  const stop = () => {
+    if (stopped) return;
+    stopped = true;
+    observer.disconnect();
+    clearTimeout(timer);
+    cancelAnimationFrame(frame);
+  };
+  const observer = new MutationObserver((records) => {
+    if (frame || !records.some(addsContent)) return;
+    frame = requestAnimationFrame(() => {
+      frame = 0;
+      session.revert();
+      const result = resolveAll(edits);
+      session.apply(result.resolved);
+      observer.takeRecords(); // our own changes are not new content
+      missing = result.missing;
+      if (missing === 0) stop();
     });
-    observer.observe(document.body, { childList: true, subtree: true });
-    const timer = setTimeout(() => {
-      if (result.missing) warn(`${result.missing} edit target(s) not found on this page`);
-      finish();
-    }, MAX_WAIT_FOR_DOM_MS);
   });
+  observer.observe(document.body, { childList: true, subtree: true });
+  const timer = setTimeout(() => {
+    warn(`${missing} edit target(s) not found on this page`);
+    stop();
+  }, MAX_WAIT_FOR_DOM_MS);
+  return stop;
 }
 
 /* ---------------------------- apply / revert ---------------------------- */
@@ -214,6 +241,14 @@ const LAZY_SRCSET = ['data-srcset', 'data-lazy-srcset', 'data-ll-srcset'];
 const LAZY_BACKGROUND = [
   'data-bg', 'data-background', 'data-bg-image', 'data-background-image', 'data-lazy-background', 'data-ll-bg',
 ];
+// Every attribute an edit can set: watched on edited elements (EditSession.setAttr).
+const EDITED_ATTRIBUTES = ['alt', 'src', 'srcset', 'sizes', ...LAZY_SRC, ...LAZY_SRCSET, ...LAZY_BACKGROUND];
+
+// An attribute the ERP set on an element: its ERP value, and the value the page
+// itself (React) wants there, which is what revert puts back.
+type EditedAttribute = { value: string | null; original: string | null };
+// `held`: the ERP values are on the element now (false while it shows another image).
+type EditedElement = { held: boolean; attributes: Map<string, EditedAttribute> };
 
 /*
  * Sections added in the ERP editor ("insert"). REFERENCE_SECTION_CSS is
@@ -416,6 +451,13 @@ class EditSession {
   private grow: [Styled, Gap[]][] = [];
   // Bumped by revert, so late load/font callbacks of an old apply do nothing.
   private generation = 0;
+  // Attributes set by edits (alt, src, …), kept applied when React rewrites them.
+  private edited = new Map<Element, EditedElement>();
+  private attributeWatcher: MutationObserver | null = null;
+  // Which image each edited element showed when it was first edited (its own
+  // src + srcset). Kept across revert, so a re-apply while a slider shows
+  // another slide does not take that slide for the edited one.
+  private editedImage = new WeakMap<Element, string>();
 
   private setStyle(el: Styled, property: string, value: string) {
     if (!this.styles.has(el)) this.styles.set(el, el.getAttribute('style'));
@@ -428,16 +470,75 @@ class EditSession {
     return el?.isConnected ? el : null;
   }
 
-  /** Sets (or removes, for null) an attribute; revert puts the previous value back. */
-  private setAttr(el: Element, name: string, value: string | null) {
-    const original = el.getAttribute(name);
-    if (original === value) return;
-    this.undo.push(() => {
-      if (original === null) el.removeAttribute(name);
-      else el.setAttribute(name, original);
-    });
+  private static write(el: Element, name: string, value: string | null) {
+    if (el.getAttribute(name) === value) return;
     if (value === null) el.removeAttribute(name);
     else el.setAttribute(name, value);
+  }
+
+  /** The page's own value of an attribute: what React last wrote, not what an edit put there. */
+  private ownValue(el: Element, name: string): string | null {
+    const attribute = this.edited.get(el)?.attributes.get(name);
+    return attribute ? attribute.original : el.getAttribute(name);
+  }
+
+  /** Identifies the image the page itself shows in the element (its own src and srcset). */
+  private ownImage(el: Element): string {
+    return `${this.ownValue(el, 'src')}\n${this.ownValue(el, 'srcset')}`;
+  }
+
+  /**
+   * Sets (or removes, for null) an attribute and keeps it that way: React
+   * rewrites the attributes of elements it re-renders (a slider's <img> gets a
+   * new src and alt on every slide), which used to wipe the edit. Revert puts
+   * back the page's own value, as React last wrote it.
+   */
+  private setAttr(el: Element, name: string, value: string | null) {
+    let state = this.edited.get(el);
+    if (!state) {
+      if (!this.editedImage.has(el)) this.editedImage.set(el, this.ownImage(el));
+      state = { held: this.editedImage.get(el) === this.ownImage(el), attributes: new Map() };
+      this.edited.set(el, state);
+      this.attributeWatcher ??= new MutationObserver((records) => this.onAttributesChanged(records));
+      this.attributeWatcher.observe(el, { attributes: true, attributeFilter: EDITED_ATTRIBUTES });
+    }
+    const attribute = state.attributes.get(name);
+    if (attribute) attribute.value = value;
+    else state.attributes.set(name, { value, original: el.getAttribute(name) });
+    if (state.held) EditSession.write(el, name, value);
+  }
+
+  /**
+   * React changed an attribute of an edited element. Its new value becomes the
+   * one to restore, and the ERP values are put back, unless the element now
+   * shows another image than the one that was edited (its own src/srcset
+   * differ from when the edit was first applied: a slider moved to another
+   * slide). Then React's values stand until that image is showing again.
+   */
+  private onAttributesChanged(records: MutationRecord[]) {
+    const changed = new Set<Element>();
+    for (const record of records) {
+      const el = record.target as Element;
+      const state = this.edited.get(el);
+      const name = record.attributeName;
+      if (!state || !name) continue;
+      const attribute = state.attributes.get(name);
+      if (attribute) {
+        const current = el.getAttribute(name);
+        // Our own write (or nothing new): not a change by the page.
+        if (current === (state.held ? attribute.value : attribute.original)) continue;
+        attribute.original = current;
+      }
+      changed.add(el);
+    }
+    for (const el of changed) {
+      const state = this.edited.get(el)!;
+      state.held = this.editedImage.get(el) === this.ownImage(el);
+      for (const [name, attribute] of state.attributes) {
+        EditSession.write(el, name, state.held ? attribute.value : attribute.original);
+      }
+    }
+    this.attributeWatcher?.takeRecords(); // drop the records of our own writes
   }
 
   /** Takes a node out of the page; revert puts it back in the same place. */
@@ -814,6 +915,13 @@ class EditSession {
     });
     this.undo = [];
     this.styles.clear();
+    // Edited attributes: stop watching, then give each its own (React's) value back.
+    this.attributeWatcher?.disconnect();
+    this.attributeWatcher = null;
+    this.edited.forEach((state, el) => {
+      state.attributes.forEach((attribute, name) => EditSession.write(el, name, attribute.original));
+    });
+    this.edited.clear();
   }
 }
 
@@ -867,6 +975,10 @@ export default function ErpPageEdits() {
     let ready = false;
     let checking = false;
     let lastCheck = Date.now();
+    let stopWatching = () => {};
+    // An edits request was made for this page / its answer came from the ERP itself.
+    let requested = false;
+    let uncached = false;
 
     // First load of an edited page: the <head> script has hidden <main> since
     // the first paint and already requested this path's edits. Its <style> is
@@ -877,63 +989,83 @@ export default function ErpPageEdits() {
     if (initial) reveal = removeAntiFlicker;
     else removeAntiFlicker();
 
-    // When the list is already known (client navigations), hide before paint
-    // so the unedited page never flashes.
+    // Client navigations: when the last list has this path, hide before paint
+    // so the unedited page never flashes, and ask for its edits at once. The
+    // list is asked again in any case, for the next navigation.
+    const known = !initial && !!knownPaths?.has(path);
     const paths = editedPaths();
-    if (!initial && paths.value?.has(path)) reveal = hideMain();
+    if (known) reveal = hideMain();
 
-    (async () => {
-      let edits: ErpEdit[];
-      if (initial) {
-        const json = await initial;
-        if (cancelled) return;
-        if (!json) return warn('could not load edits for this page');
-        edits = Array.isArray(json.edits) ? (json.edits as ErpEdit[]) : [];
-      } else {
-        const edited = paths.value ?? (await paths.promise);
-        if (cancelled || !edited.has(path)) return;
-        edits = await pageEdits(path);
-      }
-      if (cancelled || edits.length === 0) return;
-      const resolved = await waitForTargets(edits, () => cancelled);
-      if (cancelled) return;
-      // Reveal and apply in the same task: no paint in between, and the
-      // recorded <main> style never includes the temporary opacity.
+    // Puts `edits` on the page in place of whatever is applied now. Revert,
+    // resolve against the original DOM, reveal and apply all happen in this
+    // one task: no paint in between, the page never shows unedited or
+    // half-updated, and the recorded <main> style never includes the temporary
+    // opacity. Edits whose target is not in the DOM yet do not hold the rest
+    // back: watchMissing applies them when it appears.
+    const show = (edits: ErpEdit[]) => {
+      stopWatching();
+      session.revert();
+      const { resolved, missing } = resolveAll(edits);
       reveal();
-      session.apply(resolved);
+      if (edits.length) session.apply(resolved);
       applied = JSON.stringify(edits);
-    })()
-      .catch((error) => warn('could not apply edits', error))
-      .finally(() => {
-        // Cancelled runs were revealed (or handed on) by the cleanup.
-        if (!cancelled) reveal();
-        ready = true;
-      });
+      if (missing) stopWatching = watchMissing(edits, session, missing);
+    };
 
-    // When the tab gets focus again (at most every RECHECK_MIN_MS), ask once
-    // more and swap in the new edits if they changed, so a publish shows on a
-    // page left open without a refresh. A failed check changes nothing.
-    const check = async () => {
-      if (!ready || checking || cancelled || document.visibilityState !== 'visible') return;
-      if (Date.now() - lastCheck < RECHECK_MIN_MS) return;
+    // Asks the ERP itself (no server cache) and swaps the edits in if they
+    // differ from what is applied. A failed check changes nothing.
+    //  - once right after the first apply, so a page served from a cache that
+    //    a publish failed to clear still corrects itself;
+    //  - when the tab gets focus again (at most every RECHECK_MIN_MS), so a
+    //    publish shows on a page left open without a refresh.
+    const check = async (onFocus: boolean) => {
+      if (!ready || checking || cancelled) return;
+      if (onFocus && (document.visibilityState !== 'visible' || Date.now() - lastCheck < RECHECK_MIN_MS)) return;
       lastCheck = Date.now();
       checking = true;
       try {
-        const edits = await pageEdits(path);
-        const signature = JSON.stringify(edits);
-        if (cancelled || signature === applied) return;
-        // Revert first, then resolve against the original DOM and re-apply in
-        // the same task: the page never paints half-updated.
-        session.revert();
-        if (edits.length) session.apply(resolveAll(edits).resolved);
-        applied = signature;
+        const edits = await pageEdits(path, true);
+        if (cancelled || JSON.stringify(edits) === applied) return;
+        show(edits);
       } catch (error) {
         warn('could not check for new edits', error);
       } finally {
         checking = false;
       }
     };
-    const onVisible = () => void check();
+
+    (async () => {
+      let edits: ErpEdit[];
+      if (initial) {
+        const json = await initial;
+        if (cancelled) return;
+        requested = true;
+        if (json && json.ok !== false) {
+          edits = Array.isArray(json.edits) ? (json.edits as ErpEdit[]) : [];
+        } else {
+          // The head request failed: one more try, still hidden (fail-safe: MAX_HIDE_MS).
+          uncached = true;
+          edits = await pageEdits(path, true);
+        }
+      } else {
+        if (!known && (cancelled || !(await paths.promise).has(path))) return;
+        if (cancelled) return;
+        requested = true;
+        edits = await pageEdits(path);
+      }
+      if (cancelled || edits.length === 0) return;
+      show(edits);
+    })()
+      .catch((error) => warn('could not apply edits', error))
+      .finally(() => {
+        // Cancelled runs were revealed (or handed on) by the cleanup.
+        if (cancelled) return;
+        reveal();
+        ready = true;
+        if (requested && !uncached) void check(false);
+      });
+
+    const onVisible = () => void check(true);
     document.addEventListener('visibilitychange', onVisible);
     window.addEventListener('focus', onVisible);
 
@@ -941,6 +1073,7 @@ export default function ErpPageEdits() {
       cancelled = true;
       document.removeEventListener('visibilitychange', onVisible);
       window.removeEventListener('focus', onVisible);
+      stopWatching();
       if (!initial) reveal();
       session.revert();
     };

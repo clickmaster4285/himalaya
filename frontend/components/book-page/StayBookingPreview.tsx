@@ -14,6 +14,7 @@ import type { Room } from "@/content/villas/villa-content";
 import { BookingTermsCompact } from "@/components/BookingTerms";
 import BreadcrumbTrail from "@/components/BreadcrumbTrail";
 import ReservationCheckoutPreview from "@/components/book-page/ReservationCheckoutPreview";
+import { withErpImage, type ErpImageOverride } from "@/lib/erp-image-overrides";
 import { readStayBookingDraft, saveStayBookingDraft } from "@/lib/stay-booking-draft";
 import { stayDetailBreadcrumbs } from "@/lib/suite-breadcrumbs";
 import { VILLA_PAGES_BASE, villaPath } from "@/lib/villa-paths";
@@ -28,6 +29,13 @@ interface StayBookingPreviewProps {
   initialRooms?: string;
   /** Extra page content shown below the booking panel; hidden during checkout. */
   extraContent?: ReactNode;
+  /**
+   * ERP alt / file edit of the main photo (lib/stay-page-erp-images.ts). It was made
+   * against the first slide, so it is used for that slide only.
+   */
+  erpMainImage?: ErpImageOverride | null;
+  /** ERP alt / file edits of the thumbnails, by position. */
+  erpThumbnails?: (ErpImageOverride | null)[];
 }
 
 function getLocalDateInputValue(): string {
@@ -63,6 +71,8 @@ export default function StayBookingPreview({
   initialChildren = "0",
   initialRooms = "1",
   extraContent,
+  erpMainImage,
+  erpThumbnails,
 }: StayBookingPreviewProps) {
   // Stays labelled in lib/suite-breadcrumbs.ts show their full trail; any other stay links to "All villas".
   const stayCrumbs = stayDetailBreadcrumbs(villaPath(room.slug));
@@ -191,6 +201,12 @@ export default function StayBookingPreview({
     }
   }
 
+  const mainImage = withErpImage(
+    activeImageIndex === 0 ? erpMainImage : null,
+    images[activeImageIndex] ?? images[0]!,
+    `${room.name} photo ${activeImageIndex + 1}`,
+  );
+
   const moveImage = (offset: number) => {
     setActiveImageIndex((index) => (index + offset + images.length) % images.length);
   };
@@ -242,10 +258,12 @@ export default function StayBookingPreview({
               <p className="mt-3 max-w-3xl text-[15px] leading-7 text-neutral-600">{room.description}</p>
             </div>
 
+            {/* Photo and thumbnail markup is mirrored by the selectors in lib/stay-page-erp-images.ts. */}
             <div className="relative aspect-[1.7] overflow-hidden bg-neutral-100">
               <Image
-                src={images[activeImageIndex] ?? images[0]!}
-                alt={`${room.name} photo ${activeImageIndex + 1}`}
+                src={mainImage.src}
+                alt={mainImage.alt}
+                unoptimized={mainImage.unoptimized}
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 66vw"
@@ -282,7 +300,9 @@ export default function StayBookingPreview({
 
             {images.length > 1 && (
               <div className="grid grid-cols-4 gap-2 px-4 pt-4 sm:px-5">
-                {images.slice(0, 4).map((src, index) => (
+                {images.slice(0, 4).map((src, index) => {
+                  const thumbnail = withErpImage(erpThumbnails?.[index], src, "");
+                  return (
                   <button
                     key={`${src}-${index}`}
                     type="button"
@@ -296,14 +316,16 @@ export default function StayBookingPreview({
                     }`}
                   >
                     <Image
-                      src={src}
-                      alt=""
+                      src={thumbnail.src}
+                      alt={thumbnail.alt}
+                      unoptimized={thumbnail.unoptimized}
                       fill
                       sizes="(max-width: 640px) 25vw, 16vw"
                       className="object-cover"
                     />
                   </button>
-                ))}
+                  );
+                })}
               </div>
             )}
 

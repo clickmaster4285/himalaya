@@ -101,10 +101,11 @@ const fetchEditedPageCached = isDev
 
 let lastFailureAt = 0;
 
-// `fresh: true` skips the cache and asks the ERP directly. Used by
-// /api/erp-edits (the edits the browser applies), so a publish shows on the
-// very next page view. Server-rendered metadata keeps the cache, so pages
-// stay static; /api/erp-revalidate clears it on publish.
+// `fresh: true` skips the cache and asks the ERP directly. Everything uses the
+// cache by default (server-rendered metadata, so pages stay static, and
+// /api/erp-edits, so the first answer is fast); /api/erp-revalidate clears it
+// on publish. /api/erp-edits?...&fresh=1 is the browser's background re-check,
+// which corrects a page if that revalidate call was ever missed.
 type FetchOptions = { fresh?: boolean };
 
 /**
@@ -155,19 +156,30 @@ export async function getEditedPage(path: string, options: FetchOptions = {}): P
  * network error, 5xx or the failure backoff). Lets /api/erp-edits tell "no
  * edits" apart from "ERP unreachable", so open pages keep their edits during
  * an outage instead of reverting to the original.
+ * `fresh: true` makes one ERP request, not the list and then the page:
+ * page-edits answers `data: null` for a page without edits.
  */
 export async function getEditedPageResult(
   path: string,
   { fresh = false }: FetchOptions = {},
 ): Promise<{ page: EditedPage | null; ok: boolean }> {
-  let slug = normalizeEditPath(path);
-  if (!EDIT_PATH_REGEX.test(slug)) return { page: null, ok: true };
-  const paths = await getPublishedEditPaths({ fresh });
-  if (Date.now() - lastFailureAt < FAILURE_BACKOFF_MS) return { page: null, ok: false };
-  if (!paths.includes(slug)) slug = MOVED_EDIT_PATHS.get(slug) ?? slug;
-  if (!paths.includes(slug)) return { page: null, ok: true };
+  const slug = normalizeEditPath(path);
+  // Merged paths never get ERP edits (getPublishedEditPaths leaves them out too).
+  if (!EDIT_PATH_REGEX.test(slug) || isMergedEditPath(slug)) return { page: null, ok: true };
+  if (!CMS_API_URL) return { page: null, ok: true };
+  const movedFrom = MOVED_EDIT_PATHS.get(slug);
   try {
-    return { page: await (fresh ? fetchEditedPage(slug) : fetchEditedPageCached(slug)), ok: true };
+    if (fresh) {
+      // A moved page not yet edited at its new path costs a second request, for its old path.
+      const page = await fetchEditedPage(slug);
+      if (page || !movedFrom || isMergedEditPath(movedFrom)) return { page, ok: true };
+      return { page: await fetchEditedPage(movedFrom), ok: true };
+    }
+    const paths = await getPublishedEditPaths();
+    if (Date.now() - lastFailureAt < FAILURE_BACKOFF_MS) return { page: null, ok: false };
+    const stored = paths.includes(slug) ? slug : movedFrom;
+    if (!stored || !paths.includes(stored)) return { page: null, ok: true };
+    return { page: await fetchEditedPageCached(stored), ok: true };
   } catch (error) {
     if (isDev) console.warn(`[erp-edits] failed to fetch edited page ${slug}:`, error);
     return { page: null, ok: false };

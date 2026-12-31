@@ -1,22 +1,21 @@
-import { getSiteOrigin } from "@/lib/seo/site-config";
 import { isExcludedFromSitemap } from "@/lib/seo/sitemap-filter";
 import { GUIDE_TOPICS, guideHubPath } from "@/lib/guides";
 import { getCmsSitemapEntries } from "@/lib/seo/cms-sitemap";
 import { withoutDeletedPaths } from "@/lib/erp-deleted-pages-server";
+import { EVENT_SLUGS } from "@/lib/seo/event-slugs";
+import { urlsetResponse } from "@/lib/seo/sitemap-xml";
+import { getStayCollectionPaths, getStayProductPaths } from "@/lib/seo/stay-sitemap";
 import fs from "fs";
 import path from "path";
 
-const DEFAULT_LASTMOD = "2026-12-09";
-
 export const revalidate = 300;
 
-// Paths to exclude (these have their own sitemaps or shouldn't be indexed)
+// Sections the folder scan skips: not indexable, or listed another way
+// (blog posts are in sitemap_posts.xml, stays in sitemap_products.xml).
 const EXCLUDED_PATHS = new Set([
   "/villas",
   "/book",
-  "/book-your-stay", // listed in sitemap_book.xml
   "/blogs",
-  "/events",
   "/api",
   "/admin",
   "/manager",
@@ -27,9 +26,8 @@ const EXCLUDED_PATHS = new Set([
   "/erp-preview", // ERP draft preview (noindex)
 ]);
 
-// Homepage and section hub pages. Their child pages stay in their own sitemaps.
-// The villas hub (/accommodations/villas) is found by getAllPages.
-const HUB_PAGES = ["/", "/blogs", "/events"];
+// The homepage and the blog index: the folder scan skips the app root and /blogs.
+const HUB_PAGES = ["/", "/blogs"];
 
 // File patterns to ignore
 const IGNORED_FILES = new Set([
@@ -144,89 +142,38 @@ function getAllPages(
 }
 
 export async function GET() {
-  const origin = getSiteOrigin();
-  
-  // Get all pages from the app directory
+  // Every page file in the app directory, plus the article slugs.
   const appDir = path.join(process.cwd(), "app");
   const allPages = getAllPages(appDir, "", EXCLUDED_PATHS);
-
-  // Remove duplicates and sort
   const guideHubs = GUIDE_TOPICS.map((topic) => guideHubPath(topic.id));
-  // Published ERP CMS pages (skipping noindex, invalid and code-owned paths).
-  // Empty when the ERP is unreachable, so the sitemap never breaks.
-  const codeOwned = new Set(allPages);
-  // ERP pages that belong in no other sitemap (lib/seo/cms-sitemap.ts):
-  // blogs, events, villas and book pages go to their own sitemaps.
-  const cmsPages = (await getCmsSitemapEntries("pages", codeOwned)).filter(
-    (page) => !EXCLUDED_PATHS.has(`/${page.path.split("/")[1]}`),
-  );
-  // getAllPages skips the app root and the EXCLUDED_PATHS sections, so the homepage and the
-  // section hub pages are added explicitly. They still pass through isExcludedFromSitemap below.
+  const eventPages = EVENT_SLUGS.map((slug) => `/events/${slug}`);
+
+  // Stay category and detail pages are in sitemap_collections.xml and sitemap_products.xml.
+  const listedElsewhere = new Set([...(await getStayCollectionPaths()), ...(await getStayProductPaths())]);
+
+  // Published ERP pages (lib/seo/cms-sitemap.ts) that are not blog posts or stays:
+  // general, event and booking pages. Empty when the ERP is unreachable, so the
+  // sitemap never breaks. Paths the code already owns are skipped.
+  const codeOwned = [...allPages, ...guideHubs, ...eventPages];
+  const cmsPages = [
+    ...(await getCmsSitemapEntries("pages", codeOwned)).filter(
+      (page) => !EXCLUDED_PATHS.has(`/${page.path.split("/")[1]}`),
+    ),
+    ...(await getCmsSitemapEntries("events", codeOwned)),
+    ...(await getCmsSitemapEntries("book", codeOwned)),
+  ];
+  // ERP pages carry their own last-change date.
+  const cmsLastmod = new Map(cmsPages.map((page) => [page.path, page.lastmod]));
+
   // ERP Page Delete Requests: deleted paths (code-owned or ERP) leave the sitemap.
-  const uniquePages = (
+  const paths = (
     await withoutDeletedPaths(
-      [...new Set([...HUB_PAGES, ...allPages, ...guideHubs, ...cmsPages.map((page) => page.path)])],
+      [...new Set([...HUB_PAGES, ...codeOwned, ...cmsPages.map((page) => page.path)])],
       (pagePath) => pagePath,
     )
   )
-    .filter((pagePath) => !isExcludedFromSitemap(pagePath))
+    .filter((pagePath) => !listedElsewhere.has(pagePath) && !isExcludedFromSitemap(pagePath))
     .sort();
 
-  // Generate priority and changefreq based on path
-  const getPriority = (path: string): number => {
-    if (path === "/") return 1.0;
-    if (path === "/accommodations/villas" || path === "/events") return 0.95;
-    if (path === "/blogs") return 0.85;
-    if (path === "/experience") return 0.9;
-    if (path === "/contact") return 0.85;
-    if (path === "/faqs") return 0.8;
-    if (path.startsWith("/weddings")) return 0.8;
-    if (path.startsWith("/corporate")) return 0.8;
-    if (path.startsWith("/family-celebrations")) return 0.8;
-    if (path.startsWith("/music")) return 0.75;
-    if (path.startsWith("/experiences")) return 0.8;
-    if (path.startsWith("/dining")) return 0.8;
-    if (path.startsWith("/virtual-tour")) return 0.75;
-    return 0.7;
-  };
-
-  const getChangeFrequency = (path: string): string => {
-    if (path === "/") return "daily";
-    if (["/accommodations/villas", "/blogs", "/events"].includes(path)) return "weekly";
-    if (path === "/experience") return "weekly";
-    if (path.startsWith("/weddings")) return "weekly";
-    if (path.startsWith("/corporate")) return "monthly";
-    if (path.startsWith("/family-celebrations")) return "monthly";
-    if (path.startsWith("/music")) return "monthly";
-    if (path.startsWith("/experiences")) return "weekly";
-    if (path.startsWith("/contact")) return "monthly";
-    if (path.startsWith("/faqs")) return "monthly";
-    return "monthly";
-  };
-
-  // ERP pages carry their own last-change date.
-  const cmsLastmod = new Map(cmsPages.map((page) => [page.path, page.lastmod]));
-  const entries = uniquePages.map((path) => {
-    const priority = getPriority(path);
-    const changeFrequency = getChangeFrequency(path);
-    
-    return `  <url>
-    <loc>${origin}${path}</loc>
-    <lastmod>${cmsLastmod.get(path) ?? DEFAULT_LASTMOD}</lastmod>
-    <changefreq>${changeFrequency}</changefreq>
-    <priority>${priority}</priority>
-  </url>`;
-  });
-
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${entries.join("\n")}
-</urlset>`;
-
-  return new Response(xml, {
-    headers: {
-      "Content-Type": "application/xml; charset=utf-8",
-      "Cache-Control": "public, s-maxage=300, stale-while-revalidate=86400",
-    },
-  });
+  return urlsetResponse(paths.map((pagePath) => ({ path: pagePath, lastmod: cmsLastmod.get(pagePath) })));
 }

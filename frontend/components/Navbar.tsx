@@ -79,7 +79,7 @@ const navItems: NavItem[] = [
   },
   { label: "Virtual Tour", href: "/virtual-tour" },
   { label: "Gallery", href: "/our-gallery" },
-  { label: "Guest Reviews", href: "/#testimonials" },
+  { label: "Guest Reviews", href: "/guest-reviews" },
   { label: "Contact Us", href: "/contact" },
 ];
 

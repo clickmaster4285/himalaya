@@ -57,7 +57,7 @@ const PAGE_URL = `${SITE}${PAGE_PATH}`;
 const GOOGLE_PROFILE_URL =
   "https://www.google.com/maps/place/Himalaya+Villas+and+Resort/@33.941325,73.4427227,17z/data=!4m8!3m7!1s0x38dfd74ab1203d17:0x1de5f92d61bfb6e3!8m2!3d33.941325!4d73.4427227!9m1!1b1!16s%2Fg%2F11svlq49dz?entry=ttu&hl=en";
 const GOOGLE_WRITE_REVIEW_URL =
-  "https://www.google.com/maps?cid=2154401970075449059&hl=en&action=write";
+  "https://www.google.com/maps/place/Himalaya+Villas+and+Resort/@33.941325,73.4427227,17z/data=!4m8!3m7!1s0x38dfd74ab1203d17:0x1de5f92d61bfb6e3!8m2!3d33.941325!4d73.4427227!9m1!1b1!16s%2Fg%2F11svlq49dz?entry=ttu&hl=en&action=write";
 
 const videos = [
   {
@@ -149,7 +149,7 @@ export default function GuestReviewsPage() {
         {/* Background image — slow zoom */}
         <div className="absolute inset-0 animate-[heroZoom_18s_ease-out_forwards]">
           <Image
-            src="/images/articles/article-image11.jpg"
+            src="/assets/outdoor-celebrations.jpg"
             alt="Himalaya Villas and Resort exterior with surrounding mountains and pine forests in Bhurban, Murree"
             fill
             className="object-cover"
@@ -336,7 +336,7 @@ export default function GuestReviewsPage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 md:py-24 bg-white">
+      {/* <section className="py-16 md:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="font-display text-3xl md:text-4xl text-neutral-900 mb-4">
@@ -365,7 +365,7 @@ export default function GuestReviewsPage() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Booking CTA */}
       <section className="relative py-20 md:py-28 overflow-hidden">
@@ -410,7 +410,7 @@ export default function GuestReviewsPage() {
         </div>
       </section>
 
-      <section aria-labelledby="occasions-heading" className="bg-[#faf7f1] px-6 py-12">
+      {/* <section aria-labelledby="occasions-heading" className="bg-[#faf7f1] px-6 py-12">
         <div className="mx-auto max-w-6xl">
           <h2 id="occasions-heading" className="font-display text-2xl text-neutral-900 md:text-3xl">
             Plan an occasion
@@ -423,7 +423,7 @@ export default function GuestReviewsPage() {
             <li className="flex"><Link href="/events/eid-gatherings-family-reunions" className="flex w-full items-center rounded-xl border border-[#e5e1d8] bg-white px-4 py-3 text-sm text-neutral-800 hover:border-[#c9a55b] hover:text-[#8b6914]">Eid gathering venue in Bhurban</Link></li>
           </ul>
         </div>
-      </section>
+      </section> */}
 
       <Footer />
     </div>

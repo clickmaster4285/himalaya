@@ -30,7 +30,7 @@ const FOOTER_COLUMNS = [
       { label: "Virtual Tour", href: "/virtual-tour" },
       { label: "Gallery", href: "/our-gallery" },
       { label: "Blog", href: "/blogs" },
-      { label: "Guest Reviews", href: "/#testimonials" },
+      { label: "Guest Reviews", href: "/guest-reviews" },
     ],
   },
   {
